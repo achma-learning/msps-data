@@ -1,0 +1,110 @@
+"""MkDocs hook: turns data/documents.yml into wiki pages at build time.
+
+Nothing here is written to disk — pages are injected as virtual files (MkDocs >= 1.6),
+so `mkdocs serve` never loops and the repo only stores the YAML.
+
+Generated:
+  documents/<id>.md   one page per document (tags: year, type, theme)
+  themes/<theme>.md   table per theme
+  annees.md           documents grouped by release year
+  tous.md             every document in one filterable table
+"""
+from collections import defaultdict
+from pathlib import Path
+import yaml
+from mkdocs.structure.files import File
+
+# theme slug -> (label, material icon). Keep slugs in sync with scripts/make_catalogue.py THEMES.
+THEMES = {
+    "infectieux": ("Maladies infectieuses & surveillance", ":material-virus-outline:"),
+    "mere-enfant": ("Santé de la mère, de l'enfant & des jeunes", ":material-human-female-boy:"),
+    "mnt": ("Maladies non transmissibles", ":material-heart-pulse:"),
+    "urgences": ("Urgences", ":material-ambulance:"),
+    "addictologie-sante-mentale": ("Addictologie & santé mentale", ":material-brain:"),
+    "nutrition": ("Nutrition", ":material-food-apple-outline:"),
+    "statistiques": ("Statistiques & enquêtes nationales", ":material-chart-bar:"),
+    "organisation": ("Organisation, stratégie & coopération", ":material-domain:"),
+    "ressources-humaines": ("Ressources humaines & administratif", ":material-account-tie:"),
+}
+
+def _load(config):
+    path = Path(config["config_file_path"]).parent / "data" / "documents.yml"
+    return yaml.safe_load(path.read_text(encoding="utf-8"))["documents"]
+
+def _md(s):  # escape table-breaking chars
+    return (s or "").replace("|", "∣").replace("\n", " ")
+
+def _download(d, rel):
+    """Markdown link to the file: local copy first, else official URL."""
+    if d.get("file"):
+        return f"[:material-download: PDF]({rel}{d['file']})"
+    ext = (d.get("url") or "").rsplit(".", 1)[-1].upper()[:4] or "lien"
+    return f"[:material-download: {ext}]({d['url']})"
+
+def _year(d):
+    return str(d["year"]) if d.get("year") else "Année inconnue"
+
+def _anchor(y):
+    return y if y.isdigit() else "annee-inconnue"
+
+def _table(docs, rel, show_theme=False):
+    head = "| Année | Titre | Type | " + ("Thème | " if show_theme else "") + "Fichier |\n"
+    head += "|---|---|---|" + ("---|" if show_theme else "") + "---|\n"
+    rows = []
+    for d in sorted(docs, key=lambda x: (-(x.get("year") or 0), x["title"].lower())):
+        theme = f"[{THEMES[d['theme']][0]}]({rel}themes/{d['theme']}.md) | " if show_theme else ""
+        rows.append(f"| {_year(d)} | [{_md(d['title'])}]({rel}documents/{d['id']}.md) | {d['type']} | {theme}{_download(d, rel)} |")
+    return head + "\n".join(rows) + "\n"
+
+def _doc_page(d):
+    label, icon = THEMES[d["theme"]]
+    tags = [_year(d), d["type"], label]
+    fm = yaml.safe_dump({"title": d["title"], "tags": tags, "hide": ["toc"]}, allow_unicode=True, width=1000)
+    lines = [f"---\n{fm}---\n", f"# {d['title']}\n"]
+    if d.get("note"):
+        lines.append(f"{d['note']}\n")
+    lines.append("| Champ | Valeur |\n|---|---|")
+    lines.append(f"| **Année de publication** | {_year(d)} |")
+    lines.append(f"| **Type** | {d['type']} |")
+    lines.append(f"| **Thème** | {icon} [{label}](../themes/{d['theme']}.md) |")
+    lines.append(f"| **Rubrique d'origine** | {d['source']} |")
+    if d.get("pages"):
+        lines.append(f"| **Pages** | {d['pages']} |")
+    lines.append("")
+    if d.get("file"):
+        lines.append(f"[:material-download: Télécharger le PDF](../{d['file']}){{ .md-button .md-button--primary download }}\n")
+        lines.append(f'<object data="../../{d["file"]}" type="application/pdf" width="100%" height="800px">'
+                     f'<p>Aperçu indisponible — utilisez le bouton de téléchargement.</p></object>\n')
+    if d.get("url"):
+        lines.append(f"[:material-download: Télécharger (site officiel)]({d['url']}){{ .md-button .md-button--primary }}")
+    if d.get("source_page"):
+        lines.append(f"[:material-open-in-new: Page source sur sante.gov.ma]({d['source_page']}){{ .md-button }}")
+    return "\n".join(lines) + "\n"
+
+def on_files(files, config):
+    docs = _load(config)
+    by_theme, by_year = defaultdict(list), defaultdict(list)
+    for d in docs:
+        assert d["theme"] in THEMES, f"unknown theme {d['theme']!r} in {d['id']} — add it to hooks/generate_pages.py"
+        by_theme[d["theme"]].append(d)
+        by_year[_year(d)].append(d)
+        files.append(File.generated(config, f"documents/{d['id']}.md", content=_doc_page(d)))
+
+    for slug, (label, icon) in THEMES.items():
+        items = by_theme.get(slug, [])
+        body = f"# {icon} {label}\n\n{len(items)} document(s).\n\n" + (_table(items, "../") if items else "_Aucun document pour l'instant._\n")
+        files.append(File.generated(config, f"themes/{slug}.md", content=body))
+
+    years = sorted(by_year, key=lambda y: (y == "Année inconnue", -int(y) if y.isdigit() else 0))
+    body = "# Par année de publication\n\nL'année est celle du dossier de publication sur sante.gov.ma (`/Documents/AAAA/`), sinon celle du titre.\n\n"
+    body += " · ".join(f"[{y}](#{_anchor(y)}) ({len(by_year[y])})" for y in years) + "\n\n"
+    for y in years:
+        body += f"## {y} {{#{_anchor(y)}}}\n\n" + _table(by_year[y], "", show_theme=True) + "\n"
+    files.append(File.generated(config, "annees.md", content=body))
+
+    body = ("---\nhide: [toc]\n---\n# Tous les documents\n\n"
+            f"{len(docs)} documents. Tapez pour filtrer le tableau (titre, année, type, thème) :\n\n"
+            '<input id="doc-filter" class="doc-filter" type="search" placeholder="ex. tuberculose 2024 guide" autofocus>\n\n'
+            + _table(docs, "", show_theme=True))
+    files.append(File.generated(config, "tous.md", content=body))
+    return files

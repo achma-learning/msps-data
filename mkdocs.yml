@@ -1,0 +1,81 @@
+site_name: MSPS Data — Wiki des documents du Ministère de la Santé
+site_description: Guides, protocoles, stratégies, enquêtes et bulletins du Ministère de la Santé et de la Protection Sociale (Maroc), rassemblés et classés.
+site_url: https://achma-learning.github.io/msps-data/
+repo_url: https://github.com/achma-learning/msps-data
+repo_name: achma-learning/msps-data
+edit_uri: edit/main/docs/
+copyright: Documents © Ministère de la Santé et de la Protection Sociale — Maroc. Ce wiki ne fait que les référencer.
+
+theme:
+  name: material
+  language: fr
+  logo: assets/logos/ms-embleme.svg
+  favicon: assets/logos/ms-embleme.png
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    - scheme: default
+      primary: teal
+      accent: green
+      toggle: { icon: material/brightness-7, name: Mode sombre }
+    - scheme: slate
+      primary: teal
+      accent: green
+      toggle: { icon: material/brightness-4, name: Mode clair }
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.action.edit
+
+hooks:
+  - hooks/generate_pages.py   # builds documents/, themes/, annees.md, tous.md from data/documents.yml
+
+plugins:
+  - search:
+      lang: fr
+  - tags
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.details
+  - pymdownx.keys
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css: [stylesheets/extra.css]
+extra_javascript: [javascripts/filter.js]
+
+not_in_nav: |
+  /documents/*
+
+nav:
+  - Accueil: index.md
+  - Documents:
+      - Tous les documents: tous.md
+      - Par année: annees.md
+      - Par tag: tags.md
+  - Thèmes:
+      - themes/infectieux.md
+      - themes/mere-enfant.md
+      - themes/mnt.md
+      - themes/urgences.md
+      - themes/addictologie-sante-mentale.md
+      - themes/nutrition.md
+      - themes/statistiques.md
+      - themes/organisation.md
+      - themes/ressources-humaines.md
+  - Liens officiels: liens-officiels.md
+  - Chercher sur le web: recherche-avancee.md
+  - Contribuer: contribuer.md
