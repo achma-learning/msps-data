@@ -1,0 +1,34 @@
+---
+hide: [toc]
+---
+<img src="assets/logos/msps-logo-horizontal.png" alt="Ministère de la Santé et de la Protection Sociale" class="hero-logo">
+
+# Wiki des documents du MSPS
+
+Les guides, protocoles, stratégies, enquêtes et bulletins publiés par le **Ministère de la Santé et de la Protection Sociale** (Maroc), rassemblés en un seul endroit, classés par **thème**, **type** et **année**, avec un lien de téléchargement direct.
+
+!!! tip "Trouver un document"
+    - Barre de recherche en haut (touche ++s++ ou ++f++) — cherche dans tous les titres.
+    - [Tous les documents](tous.md) — un seul tableau filtrable (ex. `tuberculose 2024 guide`).
+    - [Par année](annees.md) · [Par tag](tags.md) — retrouver les nouveautés 2024, 2025, 2026…
+
+## Thèmes
+
+<div class="grid cards" markdown>
+
+- :material-virus-outline: [Maladies infectieuses & surveillance](themes/infectieux.md) — VIH, tuberculose, hépatites, COVID, diphtérie, bulletins épidémiologiques
+- :material-human-female-boy: [Mère, enfant & jeunes](themes/mere-enfant.md) — PCIE, pédiatrie, planification familiale, santé scolaire
+- :material-heart-pulse: [Maladies non transmissibles](themes/mnt.md) — HTA, risque cardiovasculaire, AVC/SCA, cancers, RAA, dialyse
+- :material-ambulance: [Urgences](themes/urgences.md)
+- :material-brain: [Addictologie & santé mentale](themes/addictologie-sante-mentale.md)
+- :material-food-apple-outline: [Nutrition](themes/nutrition.md)
+- :material-chart-bar: [Statistiques & enquêtes](themes/statistiques.md) — Santé en chiffres, ENPSF, comptes nationaux
+- :material-domain: [Organisation & stratégie](themes/organisation.md)
+- :material-account-tie: [Ressources humaines](themes/ressources-humaines.md) — Guide des Actes DRH
+
+</div>
+
+!!! warning "Liens cassés `auth-` sur sante.gov.ma"
+    Beaucoup de liens du site officiel pointent vers `https://auth-www.sante.gov.ma/...` et ne s'ouvrent pas. Tous les liens de ce wiki sont **déjà corrigés** (préfixe `auth-` retiré). En naviguant sur le site officiel, installez le userscript [Sante.gov.ma – Fix auth- broken links](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) (Tampermonkey / Violentmonkey).
+
+<small>Ce wiki n'est pas un site officiel. Les documents restent la propriété du Ministère ; vérifiez toujours la version la plus récente sur [sante.gov.ma](https://www.sante.gov.ma/Pages/Accueil.aspx).</small>

@@ -1,0 +1,32 @@
+# Liens officiels du MSPS
+
+Repris de [linktr.ee/msps_gov_ma](https://linktr.ee/msps_gov_ma) (relevé le 2026-12-12).
+
+| Canal | Lien |
+|---|---|
+| :material-web: Site officiel | [sante.gov.ma](https://www.sante.gov.ma/Pages/Accueil.aspx) |
+| :material-hospital-box: صحتي Sehati | [sehati.gov.ma](https://sehati.gov.ma/) |
+| :fontawesome-brands-whatsapp: WhatsApp (chaîne) | [whatsapp.com/channel/…](https://whatsapp.com/channel/0029Va94XzXEwEjzdhb1Hm1I) |
+| :fontawesome-brands-facebook: Facebook | [facebook.com/msps.gov.ma](https://www.facebook.com/msps.gov.ma) |
+| :fontawesome-brands-instagram: Instagram | [instagram.com/msps_gov_ma](https://www.instagram.com/msps_gov_ma/) |
+| :fontawesome-brands-linkedin: LinkedIn | [linkedin.com/company/msps_gov_ma](https://www.linkedin.com/company/msps_gov_ma/) |
+| :fontawesome-brands-x-twitter: X / Twitter | [twitter.com/msps_gov_ma](https://twitter.com/msps_gov_ma) |
+| :fontawesome-brands-youtube: YouTube | [Ministère de la Santé et de la Protection Sociale](https://www.youtube.com/c/Minist%C3%A8redelaSant%C3%A9etdelaProtectionSociale?sub_confirmation=1) |
+
+## Rubriques « Publications » du site officiel
+
+Ce sont les pages d'où viennent les documents du wiki (colonne *Rubrique d'origine*).
+
+| Rubrique | Page | Documents extraits |
+|---|---|---|
+| Documents Stratégiques | [Dossiers.aspx](https://www.sante.gov.ma/Pages/Dossiers.aspx) | oui |
+| Etudes & Enquêtes | [Etudes_enquete](https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx) | oui |
+| Guides & Manuels | [Guides-Manuels](https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx) | oui |
+| Surveillance Epidémiologique | [Bulletins](https://www.sante.gov.ma/Publications/Bulletins/Pages/default.aspx) → [Bulletin épidémiologique](https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx) | oui |
+| Rapports | [Rapports.aspx](https://www.sante.gov.ma/Publications/Pages/Rapports.aspx) | oui |
+| Guides et Procédures | [Guideetprocedure.aspx](https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx) | aucun lien de document trouvé dans la page |
+
+## Outil : corriger les liens `auth-`
+
+Le site renvoie souvent vers `https://auth-www.sante.gov.ma/…` (lien mort). Remplacez `auth-www` par `www`, ou installez le userscript :
+[**Sante.gov.ma – Fix auth- broken links**](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) — retire `auth-` de tous les `href`, `src` et `action`, y compris des liens ajoutés dynamiquement.

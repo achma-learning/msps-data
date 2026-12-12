@@ -1,0 +1,4 @@
+.doc-filter { width: 100%; padding: .6em .8em; font-size: .8rem; border: 1px solid var(--md-default-fg-color--lighter); border-radius: .3em; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+.md-typeset table:not([class]) { font-size: .7rem; }
+.hero-logo { max-width: 420px; width: 100%; display: block; margin: 0 auto 1rem; }
+[data-md-color-scheme="slate"] .hero-logo { background: #fff; border-radius: .4em; padding: .5em; }

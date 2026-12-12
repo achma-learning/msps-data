@@ -1,0 +1,1748 @@
+documents:
+- id: guide-des-actes-drh-2012
+  title: Guide des Actes — Direction des Ressources Humaines (Service des Affaires Sociales, Cellule d'Accueil)
+  year: 2012
+  theme: ressources-humaines
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: files/ressources-humaines/guide-des-actes-drh-2012.pdf
+  pages: 97
+  note: 'Procédures administratives DRH : recrutement, résidanat, congés, détachement, disponibilité… (médical, paramédical, administratif). PDF déjà doté de signets.'
+- id: protocole-medical-de-prise-en-charge-des-patients-atteints-d
+  title: PROTOCOLE MEDICAL DE PRISE EN CHARGE DES PATIENTS ATTEINTS DE DIPHTERIE
+  year: 2026
+  theme: infectieux
+  type: Protocole
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2026/10/Protocole%20Medical%20DIPHTERIE_oct26.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: diphterie-protocole-national-de-prise-en-charge-therapeutiqu
+  title: 'Diphtérie: Protocole National de prise en charge Thérapeutique'
+  year: 2026
+  theme: infectieux
+  type: Protocole
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2026/10/Protocole%20th%C3%A9rapeutique%20national%20DIPHTERIE.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: l-algorithme-de-veille-de-surveillance-et-de-gestion-d-un-ca
+  title: L'algorithme de veille, de surveillance et de gestion d'un cas suspect de diphtérie
+  year: 2026
+  theme: infectieux
+  type: Logigramme
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2026/10/L'algorithme%20de%20veille,%20de%20surveillance%20et%20de%20gestion%20d'un%20cas%20suspect%20de%20dipht%C3%A9rie.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: gestion-des-contacts-dun-cas-de-diphterie
+  title: GESTION DES CONTACTS D’UN CAS DE DIPHTÉRIE
+  year: 2026
+  theme: infectieux
+  type: Protocole
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2026/10/Gestion_contacts_dipht%C3%A9rie.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: plan-strategique-national-de-prevention-et-de-controle-du-rh
+  title: Plan Stratégique National de Prévention et de Contrôle du Rhumatime Articulaire Aigu/ Maladies Cardiaques Rhumatismales 2026-2030
+  year: 2026
+  theme: mnt
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2026/09/plan%20strate%CC%81gique%20RAA%20VERSION%20FINALE.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-national-de-diagnostic-et-de-prise-en-charge-du-rhumat
+  title: Guide National de diagnostic et de prise en charge du Rhumatisme Articulaire Aigu (RAA)et des Maladies CardiaquesRhumatismales (MCR)EDITION
+  year: 2026
+  theme: mnt
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2026/09/guide%20clinique%20RAA%20VERSION%20FINALE.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: fievre-de-la-vallee-du-rift-fvr-manuel-de-veille-et-de-ripos
+  title: FIEVRE DE LA VALLEE DU RIFT (FVR) Manuel de veille et de riposte 1ère Edition ; Novembre 2025
+  year: 2025
+  theme: infectieux
+  type: Manuel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2025/11/RVF_%20CNOUSP%202025.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: la-circoncision-de-lenfant-guide-pratique-a-lusage-des-profe
+  title: LA CIRCONCISION DE L’ENFANT Guide pratique à l’usage des professionnels de santé
+  year: 2025
+  theme: mere-enfant
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2025/11/GUIDE%20DE%20LA%20CIRCONCISION%20DE%20L%E2%80%99ENFANT.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: manuel-de-surveillance-et-de-riposte-a-lepidemie-de-rougeole
+  title: Manuel de surveillance et de riposte à l’épidémie de rougeole
+  year: 2025
+  theme: infectieux
+  type: Manuel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2025/01/Circulaire_diffusion_manuel_rougeole.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: projet-de-construction-du-centre-hospitalier-regional-de-ben
+  title: Projet de Construction du Centre Hospitalier Régional de Béni Mellal.
+  year: 2024
+  theme: organisation
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/12/EIES%20CHRBM%20VF(2).pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: strategie-nationale-de-la-sante-des-adolescents-et-des-jeune
+  title: Stratégie Nationale de la Santé des Adolescents et des Jeunes 2022 - 2030
+  year: 2024
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/11/SNSAJ%202022%202030.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: strategie-nationale-multisectorielle-de-nutrition-2024-2030
+  title: Stratégie Nationale Multisectorielle de Nutrition 2024-2030
+  year: 2024
+  theme: nutrition
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/09/Strat%C3%A9gie%20nationale%20multisectorielle%20de%20nutrition%20Maroc%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: programme-national-de-la-sante-pour-la-prise-en-charge-des-f
+  title: Programme National de la Santé pour la Prise en charge des Femmes et des Enfants Victimes de Violence
+  year: 2024
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/08/PNPFEVV-%20analyse%20de%20performance%20final.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: bulletin-genre-et-sante-n01-2023
+  title: BULLETIN Genre et Santé N°01 - 2023
+  year: 2024
+  theme: infectieux
+  type: Bulletin
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/07/BULLETIN%20GENRE%20ET%20SANTE%20FIN.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: strategie-nationale-multisectorielle-de-nutrition-2024-2030-2
+  title: Stratégie nationale multisectorielle de nutrition 2024-2030
+  year: 2024
+  theme: nutrition
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/07/Strat%C3%A9gie%20nationale%20multisectorielle%20de%20nutrition-A5-MAROC.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: strategie-nationale-de-la-sante-des-personnes-agees-2024-203
+  title: Stratégie Nationale de la Santé des Personnes Agées 2024-2030
+  year: 2024
+  theme: mnt
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/07/V.%20Document%20de%20cadrage%20Strat%C3%A9gie%20Nationale%20de%20la%20Sant%C3%A9%20des%20Personnes%20Ag%C3%A9es%202024-2030%20V-images-0-fusionn%C3%A9.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-national-de-prise-en-charge-des-principales-affections
+  title: Guide national de prise en charge des principales affections respiratoires de l’enfant de moins de 18 ans
+  year: 2024
+  theme: mere-enfant
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/07/Guide%20AFFECTIONS%20RESPIRATOIRES%20DE%20L%20ENFANT.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-du-developpement-psychomoteur-de-la-petite-enfance
+  title: Guide du Developpement Psychomoteur de la Petite Enfance
+  year: 2024
+  theme: mere-enfant
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/07/Guide%20DPM.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-national-de-prise-en-charge-de-la-co-infection-tubercu
+  title: Guide national de prise en charge de la co-infection TUBERCULOSE/VIH
+  year: 2024
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/04/Guide%20national%20de%20p.e.c%20de%20la%20co-infection%20TB%20-VIH%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-national-de-prise-en-charge-de-la-tuberculose-chez-l-e
+  title: Guide national de prise en charge de la tuberculose chez l'enfant et l'adolescent
+  year: 2024
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/04/GUIDE%20NATIONAL%20DE%20PRISE%20EN%20CHARGE%20LA%20TB%20CHEZ%20L'ENFANT%20ET%20L'ADOSCENT%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: lignes-directrices-nationales-pour-le-diagnostic-et-la-prise
+  title: Lignes directrices nationales pour le diagnostic et la prise en charge de la tuberculose extra pulmonaire
+  year: 2024
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/04/Version%20Finale%20Lignes%20Directrices%20TEP%20PNLAT%20Version%20finale%20%20Ao%C3%BBt%202023.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: le-premier-rapport-annuel-de-surveillance-de-la-resistance-a
+  title: Le Premier Rapport Annuel de Surveillance de la Résistance aux Antimicrobiens
+  year: 2024
+  theme: infectieux
+  type: Bulletin
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2024/02/R%C3%A9ssitanceGuideF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: la-strategie-nationale-de-la-sante-des-adolescents-et-des-je
+  title: La Stratégie Nationale de la Santé des Adolescents et des Jeunes
+  year: 2023
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/12/SNSAJ%202020-2030.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: projet-etablissements-d-enseignement-superieur-sans-tabac
+  title: Projet Etablissements d'Enseignement Superieur Sans Tabac
+  year: 2023
+  theme: mnt
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/12/PEESST%20%202022.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: programme-national-de-sante-scolaire-et-universitaire-recuei
+  title: PROGRAMME NATIONAL DE SANTE SCOLAIRE ET UNIVERSITAIRE RECUEIL DES DIRECTIVES
+  year: 2023
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/12/Guide%20des%20activites%202023.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: lignes-directrices-nationales-pour-la-dispensation-multi-moi
+  title: Lignes Directrices Nationales pour la Dispensation Multi-Mois du traitement ANTIRÉTROVIRAL
+  year: 2023
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/DMM.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-national-pour-la-prevention-de-la-transmission-mere-en
+  title: Guide National pour la prévention de la transmission mère-enfant du VIH, de l’Hépatite Virale B et de la syphilis congénitale
+  year: 2023
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/GUIDE%20NATIONAL%20PTME.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-national-de-la-prise-en-charge-des-accidents-dexpositi
+  title: GUIDE NATIONAL DE LA PRISE EN CHARGE DES ACCIDENTS D’EXPOSITION AU SANG ET SEXUELLE 2023
+  year: 2023
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/Guide%20AES.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: strategie-nationale-de-depistage-et-de-confirmation-du-vih-2
+  title: Stratégie Nationale de dépistage et de confirmation du VIH 2021-2026
+  year: 2023
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/strat%C3%A9gie%20d%C3%A9pistage%202021-2026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: rapport-national-sida-sante-25-10-2023-vf
+  title: Rapport national sida santé 25-10-2023 VF
+  year: 2023
+  theme: infectieux
+  type: Rapport
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/Rapport%20national%20sida%20sante%CC%81%2025-10-2023%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: plan-strategique-national-integre-de-lutte-contre-le-sida-le
+  title: PLAN STRATÉGIQUE NATIONAL INTÉGRÉ DE LUTTE CONTRE LE SIDA LES HÉPATITES VIRALES ET LES INFECTIONS SEXUELLEMENT TRANSMISSIBLES
+  year: 2023
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/PSNI%202024-2030.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: strategie-nationale-sur-les-droits-humains-et-le-vih-tubercu
+  title: STRATÉGIE NATIONALE SUR LES DROITS HUMAINS ET LE VIH, TUBERCULOSE ET HÉPATITES VIRALES
+  year: 2023
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/strat%C3%A9gie%20DH%202024-2030.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: action-national-multisectoriel-de-prevention-et-de-controle
+  title: Action National Multisectoriel de Prévention et de Contrôle des Maladies Non Transmissibles 2023-2024
+  year: 2023
+  theme: mnt
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/PA%20multisectoriel%20MNT%20pour%20la%20p%C3%A9riode%2023-24.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: referentiel-de-depistage-de-diagnostic-et-de-prise-en-charge
+  title: Référentiel de dépistage, de diagnostic et de prise en charge du Trouble du Spectre de l’Autisme
+  year: 2023
+  theme: mere-enfant
+  type: Référentiel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/R%C3%A9f%C3%A9rentiel%20de%20d%C3%A9pistage,%20de%20diagnostic%20et%20de%20prise%20en%20charge%20du%20Trouble%20du%20Spectre%20de%20l%E2%80%99Autisme.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-des-evictions-scolaires
+  title: Guide des évictions scolaires
+  year: 2023
+  theme: mere-enfant
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/Guide%20des%20%C3%A9victions%20scolaires.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: plan-strategique-national-pour-la-prevention-et-le-controle
+  title: Plan Stratégique National pour la Prévention et le Contrôle de la Tuberculose au Maroc
+  year: 2023
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/Plan%20strate%C3%ACgique%20National%20TB%202024-2030.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-de-planification-familiale
+  title: Guide de Planification Familiale
+  year: 2023
+  theme: mere-enfant
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2023/Crit%C3%A8res%20recevabilt%C3%A9%20PF%202019.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: prise-en-charge-de-l-infertilite-du-couple
+  title: Prise en Charge de l'Infertilité du Couple
+  year: 2023
+  theme: mere-enfant
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2023/Guide%20Infertilit%C3%A9%20.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: strategie-nationale-de-la-sante-sexuelle-et-reproductive-202
+  title: Stratégie Nationale de la Santé Sexuelle et Reproductive 2021-2030
+  year: 2023
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/04/SNSSR%202021-2030.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-de-la-lutte-antilepreuse
+  title: GUIDE DE LA LUTTE ANTILEPREUSE
+  year: 2023
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/04/Guide%20lutte%20ANTI-LEPREUSE%202014.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: droits-humains-et-lutte-contre-le-vih-sida-au-maroc
+  title: DROITS HUMAINS ET LUTTE CONTRE LE VIH/SIDA AU MAROC
+  year: 2023
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/04/Bonnes%20Pratiques%20Droits%20Humains%20et%20lutte%20contre%20le%20VIH_sida%20au%20Maroc.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-national-de-prise-en-charge-de-lhepatite-virale-c
+  title: Guide national de prise en charge de l’hépatite virale C
+  year: 2023
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/04/Guide%20de%20prise%20en%20charge%20HVC.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: programme-dappui-a-lacces-inclusif-aux-infrastructures-de-sa
+  title: PROGRAMME D’APPUI A L’ACCES INCLUSIF AUX INFRASTRUCTURES DE SANTE (PAAIIS)
+  year: 2023
+  theme: organisation
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/PAAIIS-ESES-versmars2023-compact.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: gestion-du-risque-cardiovasculaire
+  title: Gestion du Risque Cardiovasculaire
+  year: 2023
+  theme: mnt
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/fiche%20A4%20calculateur%20logigramme%20de%20PEC.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-devaluation-et-de-prise-en-charge-du-risque-cardiovasc
+  title: GUIDE D’EVALUATION ET DE PRISE EN CHARGE DU RISQUE CARDIOVASCULAIRE
+  year: 2023
+  theme: mnt
+  type: Enquête / Étude
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/Guide%20risque%20cardiovasculaire%20VF%20%20AZ%2008%20juillet%202019.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: modes-de-vie-sains-chez-les-patients-souffrant-d-hypertensio
+  title: Modes de vie sains Chez les patients souffrant d'hypertension artérielle
+  year: 2023
+  theme: mnt
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/HTA%20et%20modes%20de%20vie%20sains%20VF%20janv%202020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: la-prevention-des-complications-chez-les-patients-souffrant
+  title: La prévention des Complications Chez les patients souffrant d'hypertension artérielle
+  year: 2023
+  theme: mnt
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/HTA%20et%20pr%C3%A9vention%20des%20complications%20VF%20janv%202020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: filieres-de-soins-et-protocoles-therapeutiques-des-urgences
+  title: Filières de soins et protocoles thérapeutiques des Urgences Neuro-Cardiovasculaires (SCA et AVC)
+  year: 2023
+  theme: mnt
+  type: Protocole
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/11/guide%20Fili%C3%A8res%20DE%20SOINS%20UNCV%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: avc-orientation-et-prise-en-charge
+  title: 'AVC: Orientation et prise en charge'
+  year: 2023
+  theme: mnt
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20AVC.png
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: logigramme-filieres-de-soins-avc
+  title: Logigramme filières de soins AVC
+  year: 2023
+  theme: mnt
+  type: Logigramme
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20fili%C3%A8res%20de%20soins%20AVC.png
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: logigramme-filieres-de-soins-sca
+  title: Logigramme filières de soins SCA
+  year: 2023
+  theme: mnt
+  type: Logigramme
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20fili%C3%A8res%20de%20soins%20SCA.png
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: logigramme-sca-st-negatif
+  title: Logigramme SCA ST négatif
+  year: 2023
+  theme: mnt
+  type: Logigramme
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20SCA%20ST%20n%C3%A9gatif.png
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: logigramme-sca-st-positif
+  title: Logigramme SCA ST positif
+  year: 2023
+  theme: mnt
+  type: Logigramme
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20SCA%20ST%20positif.png
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: referentiel-de-depistage-et-de-prise-en-charge-de-la-surdite
+  title: Référentiel de Dépistage et de Prise en Charge de la Surdité Chez l’Enfant
+  year: 2022
+  theme: mere-enfant
+  type: Référentiel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2022/Re%C4%9Bfe%C4%9Brnetiel%20de%C4%9Bpistage%20n%C3%A9onatal%20de%20la%20surdit%C3%A9%20chez%20l'enfant%20publi%C3%A9.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de
+  title: COVID-19 et infection au SARS-CoV-2 Manuel de procédures de veille et de riposte
+  year: 2023
+  theme: infectieux
+  type: Manuel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/Manuel-Proc%C3%A9dures_version%20MARS23.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: protocole-national-therapeutique-covid-19
+  title: Protocole National therapeutique Covid-19
+  year: 2023
+  theme: infectieux
+  type: Protocole
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2023/03/Affiche%20Protocole%20Covid-19.jpg
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: calendrier-national-de-vaccination
+  title: Calendrier National de Vaccination
+  year: 2018
+  theme: infectieux
+  type: Référentiel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/PublishingImages/2018/04/calendrier%20national%20de%20vaccination-%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: carnet-de-sante-de-l-enfant
+  title: Carnet de Santé de l'Enfant
+  year: 2018
+  theme: mere-enfant
+  type: Référentiel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2018/CS_Enfant_A5_Deux_Couleur_Depot_Leg_Fev2017%20(2).pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de-2
+  title: COVID-19 et infection au SARS-CoV-2 Manuel de procédures de Veille et de Riposte 3ème mise à jour Version Janvier 2022
+  year: 2022
+  theme: infectieux
+  type: Manuel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/PublishingImages/2022/Manuel-Proc%C3%A9dures_version%20prefinale.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: psnsi-2021-2025-delm
+  title: PSNSI 2021-2025 (DELM)
+  year: 2021
+  theme: organisation
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/PSNSI%202021-2025%20(DELM).pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-de-suivi-et-evaluation-de-la-riposte-nationale-au-vih
+  title: Guide de Suivi et Evaluation de la Riposte Nationale au VIH/Sida (2020-2023)
+  year: 2021
+  theme: infectieux
+  type: Enquête / Étude
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2021/09/Guide%20de%20Suivi%20et%20Evaluation%20%202020-2023%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-national-de-prise-en-charge-vih
+  title: Guide National de Prise en Charge VIH
+  year: 2021
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Guide%20National%20%20de%20prise%20en%20charge%20VF%20M.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced
+  title: Programme d'appui du Fonds Mondial au Maroc :Manuel de procédures (2021)
+  year: 2021
+  theme: organisation
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Manuel%20proc%C3%A9dures%20Programme%20Fonds%20mondial%20VF%202021.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: plan-national-de-prevention-et-de-controle-du-cancer-2020-20
+  title: Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VF
+  year: 2021
+  theme: mnt
+  type: Document
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2021/03/Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: plan-strategique-national-de-lutte-contre-le-sida-plan-dexte
+  title: Plan Stratégique National de Lutte contre le SIDA (Plan d’extension 2023)
+  year: 2021
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/PSNL%20SIDA_EXE%20Edit%C3%A9.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: rapport-final-odis-1
+  title: Rapport final_ODIS-1
+  year: 2021
+  theme: organisation
+  type: Rapport
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Rapport%20final_ODIS-1.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: covid-19-infection-au-sars-cov-2-manuel-de-procedures-de-vei
+  title: 'Covid-19 : infection au SARS-CoV-2, Manuel de procédures de veille et de riposte ( janvier 2021)'
+  year: 2021
+  theme: infectieux
+  type: Manuel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Manuel-Proc%C3%A9dures_VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: covid-19-infection-au-sars-cov-2-manuel-de-procedures-de-vei-2
+  title: 'Covid-19 : infection au SARS-CoV-2, Manuel de procédures de veille et de riposte ( Novembre 2020)'
+  year: 2021
+  theme: infectieux
+  type: Manuel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Covid-19%20infection%20au%20SARS-CoV-2%20Manuel%20de%20proc%C3%A9dures%20de%20veille%20et%20de%20riposte.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: nutrition-durant-la-pandemie-de-covid-19-guide-de-questions
+  title: 'Nutrition durant la pandémie de COVID-19: Guide de questions réponses A l’usage des professionnels de santé'
+  year: 2020
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/GUIDE%20DE%20NUTRITION%20DURANT%20LA%20PANDEMIE%20DE%20COVID%2019.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: cadre-referentiel-structures-des-urgences
+  title: Cadre Référentiel Structures des Urgences
+  year: 2020
+  theme: urgences
+  type: Référentiel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/CADRE%20REFERENTIEL%20STRUCTURES%20DES%20URGENCES.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: evaluation-des-systemes-environnementaux-et-sociaux
+  title: évaluation des systèmes environnementaux et sociaux
+  year: 2020
+  theme: organisation
+  type: Enquête / Étude
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/%C3%A9valuation%20des%20syst%C3%A8mes%20environnementaux%20et%20sociaux.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: politique-nationale-integree-de-la-sante-de-l-enfant
+  title: Politique nationale intégrée de la santé de l'enfant
+  year: 2020
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Politique%20nationale%20int%C3%A9gr%C3%A9e%20de%20la%20sant%C3%A9%20de%20l'enfant.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: strategie-nationale-sur-les-droits-humains-et-le-vih-sida-20
+  title: Stratégie Nationale sur les Droits Humains et le VIH_sida 2018-2021
+  year: 2020
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Strat%C3%A9gie%20Nationale%20sur%20les%20Droits%20Humains%20et%20le%20VIH_sida%202018-2021%20(4)%20final%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: covid-19-l-organisation-et-la-prise-en-charge-de-la-grossess
+  title: 'Covid-19: l''organisation et la prise en charge de la grossesse de l''accouchement et du post partum'
+  year: 2020
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/PLAN%20GUIDE%20COVID-19%20GROSSESSE.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-national-du-depistage-a-visee-diagnostique-de-l-infect
+  title: Guide National Du Dépistage à visée Diagnostique de L'infection à VIH
+  year: 2020
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Guide%20DAD%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-des-prelevementsbiologiques-pour-l-investigation-des-m
+  title: Guide des PrélèvementsBiologiques pour L'investigation des Maladies à Caractère épidémique
+  year: 2020
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Guide%20des%20pr%C3%A9l%C3%A9vements.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: le-paquet-minimum-des-analyses-de-biologie-medicale-par-nive
+  title: Le Paquet Minimum des Analyses de Biologie Médicale par niveau de Laboratoire Hospitalier
+  year: 2020
+  theme: organisation
+  type: Enquête / Étude
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/LE%20paquet%20Minumum.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: depistage-non-medicalise-a-base-communautaire-de-l-infection
+  title: Dépistage non médicalisé à base communautaire de l'infection à VIH au Maroc
+  year: 2019
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2019/4.%20Cahier%20des%20charges%20d%C3%A9pistage%20communautaire%20de%20l'infection%20%C3%A0%20VIH_V_25_Avril_2018%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: paquet-minimum-de-services-en-addictologie
+  title: Paquet Minimum de Services en Addictologie
+  year: 2019
+  theme: addictologie-sante-mentale
+  type: Référentiel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2019/10/PAQUET%20MINIMUM%20DE%20SERVICES%20EN%20%20ADDICTOLOGIE.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: protocole-national-de-prevention-et-de-gestion-des-overdoses
+  title: Protocole National de Prévention et de Gestion des Overdoses chez les Consommateurs de Drogues au MAROC
+  year: 2019
+  theme: addictologie-sante-mentale
+  type: Protocole
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2019/10/Protocole%20National%20et%20Kit%20de%20_Pr%C3%A9vention%20et%20de%20gestion%20des%20Overdoses%20Chez%20les%20PUD_.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: plan-strategique-national-de-prevention-et-de-prise-en-charg
+  title: Plan Stratégique National de Prévention et de Prise en Charge des Troubles Addictifs
+  year: 2019
+  theme: addictologie-sante-mentale
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2019/10/PLAN%20STRATEGIQUE%20NATIONAL%20DE%20PREVENTION%20ET%20DE%20PRISE%20EN%20CHARGE%20DES%20TROUBLES%20ADDICTIFS.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: programme-national-de-nutrition
+  title: Programme National de Nutrition
+  year: 2019
+  theme: nutrition
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2019/06/Programme%20National%20de%20Nutrition.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced-2
+  title: 'Programme d''Appui du Fonds Mondial au Maroc : MANUEL DE PROCEDURES'
+  year: 2019
+  theme: organisation
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2019/05/Manuel%20des%20procA%CC%83%C2%A9dures%20Janvier%202019%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-des-urgences-pediatriques
+  title: Guide des URGENCES PÉDIATRIQUES
+  year: 2019
+  theme: mere-enfant
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2019/02/Guide%20des%20Urgences%20P%C3%A9diatriques.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-national-de-reference
+  title: Guide National de Référence
+  year: 2018
+  theme: organisation
+  type: Référentiel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/10/Guide%20national%20de%20reference%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-de-reglementation-de-la-methadone-2018
+  title: GUIDE de REGLEMENTATION de la METHADONE 2018
+  year: 2018
+  theme: addictologie-sante-mentale
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/10/GUIDE%20REGLEMENTATION%20METHADONE%202018%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: cadre-de-reference-des-centres-d-hemodialyse
+  title: Cadre de référence des Centres d'hémodialyse -
+  year: 2018
+  theme: mnt
+  type: Référentiel
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/09/Cadre%20r%C3%A9f%C3%A9rentiel%20%C3%A9quipements%20dialyse.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: circulaire-783-centres-hemodialyse
+  title: Circulaire 783 centres hemodialyse
+  year: 2018
+  theme: mnt
+  type: Protocole
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/09/Circulaire%20783%20centres%20hemodialyse%20.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-de-la-couverture-sanitaire-des-pelerins-aux-lieux-sain
+  title: Guide de la couverture sanitaire des pèlerins aux Lieux Saints de l'Islam
+  year: 2018
+  theme: organisation
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/06/Guide%20de%20la%20couverture%20sanitaire.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-de-la-sante-du-haj
+  title: Guide de la Santé du HAJ
+  year: 2018
+  theme: organisation
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/06/Guide%20sante%CC%81%20Haj.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: examen-systematique-de-surveillance-du-developpement-de-lenf
+  title: EXAMEN SYSTEMATIQUE DE SURVEILLANCE DU DEVELOPPEMENT DE L’ENFANT DE MOINS DE 5 ANS
+  year: 2018
+  theme: mere-enfant
+  type: Document
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2018/01/Guid_Couv_PCIE_Enf_Sain_FINAL_OK_27%20dec17.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: prise-en-charge-integree-des-problemes-du-nouveau-ne
+  title: PRISE EN CHARGE INTEGREE DES PROBLÈMES DU NOUVEAU-NÉ
+  year: 2018
+  theme: mere-enfant
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2018/01/Guid_PEC_NNE_Hopital_11Nov17.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: prise-en-charge-integree-de-lenfant
+  title: PRISE EN CHARGE INTEGREE DE L’ENFANT
+  year: null
+  theme: mere-enfant
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/Guid_COUV_Protocol_PCIE_EM_RG_Nov17-1.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-daide-au-sevrage-tabagique
+  title: Guide d’aide au sevrage tabagique
+  year: 2018
+  theme: mnt
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/02/Guide%20tabac%20complet.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: programme-national-de-detection-precocedes-cancers-du-sein-e
+  title: Programme National de Détection Précocedes Cancers du Sein et du Col de l’utérus
+  year: 2018
+  theme: mnt
+  type: Stratégie / Plan
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/02/Guide_Pratique_v3.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: guide-de-detection-precoce-des-cancers-du-sein-et-du-col-de
+  title: GUIDE DE DÉTECTION PRÉCOCE DES CANCERS DU SEIN ET DU COL DE L’UTÉRUS
+  year: 2018
+  theme: mnt
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/02/strat%C3%A9gie%20de%20com%20et%20couseling%20DPCSC%20MAROC.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+- id: rapport-snfs-vd-avril-2021
+  title: rapport_SNFS VD avril 2021
+  year: 2021
+  theme: organisation
+  type: Rapport
+  source: Documents Stratégiques
+  url: https://www.sante.gov.ma/Documents/2021/rapport_SNFS%20VD%20avril%202021.pdf
+  source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+- id: rapport-cooperation-internationale-en-sante-2024
+  title: Rapport- Coopération internationale en santé 2024
+  year: 2026
+  theme: organisation
+  type: Rapport
+  source: Documents Stratégiques
+  url: https://www.sante.gov.ma/Documents/2026/07/rapport%20DPRF%202024.pdf
+  source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+- id: plan-strategique-national-pour-la-prevention-et-le-controle-2
+  title: PLAN STRATÉGIQUE NATIONAL POUR LA PRÉVENTION ET LE CONTRÔLE DE LA TUBERCULOSE AU MAROC
+  year: 2022
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Documents Stratégiques
+  url: https://www.sante.gov.ma/Documents/2022/03/Guide%20PEC%20TB%20enfant%20et%20adolescent%20VF%20r%C3%A9ctifi%C3%A9e%2029%20nov%202020.pdf
+  source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+- id: cooperation-internationale-en-sante-2020
+  title: COOPERATION INTERNATIONALE EN SANTE 2020
+  year: 2022
+  theme: organisation
+  type: Rapport
+  source: Documents Stratégiques
+  url: https://www.sante.gov.ma/Documents/2022/03/coop%C3%A9ration%20en%20sant%C3%A9%202020.pdf
+  source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+- id: strategie-sectorielle-2012-2016
+  title: Stratégie Sectorielle 2012-2016
+  year: 2016
+  theme: organisation
+  type: Stratégie / Plan
+  source: Documents Stratégiques
+  url: https://www.sante.gov.ma/Docs/Documents/secteur%20sant%C3%A9.pdf
+  source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+- id: politique-nationale-integree-de-la-sante-de-l-enfant-2
+  title: Politique Nationale Intégrée de la Santé de l'Enfant
+  year: 2020
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: Documents Stratégiques
+  url: https://www.sante.gov.ma/Documents/2020/12/Politique%20nationale%20int%C3%A9gr%C3%A9e%20de%20la%20sant%C3%A9%20de%20l'enfant.pdf
+  source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+- id: rapport-national-sur-la-mise-en-oeuvre-de-lodd-3-2024
+  title: Rapport national sur la mise en oeuvre de l’ODD-3 2024
+  year: 2025
+  theme: organisation
+  type: Rapport
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2025/07/Rapport%20National%20sur%20la%20Mise%20en%20%C5%92uvre%20de%20l%E2%80%99ODD-3%20au%20titre%20de%20l'ann%C3%A9e%202024.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: rapport-national-sur-la-mise-en-oeuvre-de-l-odd-3-2022
+  title: Rapport national sur la mise en oeuvre de L'ODD-3 2022
+  year: 2025
+  theme: statistiques
+  type: Rapport
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2025/07/Rapport%20National%20sur%20la%20mev%20de%20l'ODD%203%20%20au%20titre%20de%20l'ann%C3%A9e%202022.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: comptes-nationaux-de-la-sante-2022
+  title: Comptes nationaux de la santé 2022
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2025/Comptes%20Nationaux%20de%20la%20Sant%C3%A9%20-2022.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: premiere-enquete-nationale-sur-la-securite-alimentaire-des-p
+  title: PREMIERE ENQUETE NATIONALE SUR LA SECURITE ALIMENTAIRE DES PERSONNES VIVANT AVEC LE VIH AU MAROC
+  year: 2023
+  theme: infectieux
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2023/04/Nutrition%20et%20PVVIH-2021.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: deuxieme-enquete-nationale-sur-la-stigmatisation-et-la-discr
+  title: DEUXIEME ENQUETE NATIONALE SUR LA STIGMATISATION ET LA DISCRIMINATION DES PERSONNES VIVANT AVEC LE VIH AU MAROC (ETUDE STIGMA INDEX 2.0)
+  year: 2023
+  theme: infectieux
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2023/04/Etude%20Stigma-index%202.0_%202022.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: resultats-d-une-enquete-de-surveillance-comportementale-et-b
+  title: Résultats d'une enquête de surveillance comportementale et biologique intégrée du VIH, 2020
+  year: 2023
+  theme: infectieux
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2023/04/Etude%20biocomportementale%20HSH_2020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: etude-sur-la-sante-des-migrants-au-maroc-en-2022
+  title: ETUDE SUR LA SANTE DES MIGRANTS AU MAROC EN 2022
+  year: 2023
+  theme: organisation
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2023/04/Etude%20Sant%C3%A9%20Migrants-2022.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: evaluation-rapide-des-besoins-des-personnes-vivant-avec-le-v
+  title: Evaluation rapide des besoins des personnes vivant avec LE VIH DANS LE CONTEXTE DE LA COVID-19 – AVRIL 2020
+  year: 2023
+  theme: infectieux
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2023/04/pvvih%20et%20covid%2019.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-la-nutrition-enn-2019-2020
+  title: ENQUETE NATIONALE SUR LA NUTRITION(ENN 2019-2020)
+  year: 2022
+  theme: nutrition
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2022/07/rapport%20ENN%202019-2020%20ajout%20preface%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enpsf-2018-composante-personne-agees
+  title: ENPSF 2018 - Composante personne âgées
+  year: 2022
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2022/06/Enqu%C3%AAte%20Nationale%20sur%20la%20Population%20et%20la%20Sant%C3%A9%20de%20la%20Famille%20(ENPSF%202018)%20-%20Personnes%20%C3%82g%C3%A9es.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enpsf-2018-composante-sante-de-la-reproduction
+  title: ENPSF 2018 - Composante Santé de la Reproduction
+  year: 2022
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2022/06/Enqu%C3%AAte%20Nationale%20sur%20la%20Population%20et%20la%20Sant%C3%A9%20de%20la%20Famille%20(ENPSF%202018)%20-%20Sant%C3%A9%20de%20la%20Reproduction.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enpsf-2018-composante-sante-de-l-enfant
+  title: ENPSF 2018 - Composante Santé de l'Enfant
+  year: 2022
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2022/06/Enqu%C3%AAte%20Nationale%20sur%20la%20Population%20et%20la%20Sant%C3%A9%20de%20la%20Famille%20(ENPSF%202018)%20-%20Sant%C3%A9%20de%20l'Enfant.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: rapport-de-l-analyse-des-iniquites-en-sante-au-maroc
+  title: Rapport de l'analyse des iniquités en santé au Maroc
+  year: 2022
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2022/Rapport%20Analyse%20iniquit%C3%A9s%20en%20sant%C3%A9%20au%20Maroc%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-de-seroprevalence-des-hepatites-virales-20
+  title: Enquête Nationale de séroprévalence des hépatites virales 2019 Principaux résultats
+  year: 2022
+  theme: infectieux
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2022/Brochure_Etude-HV_VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: comptes-nationaux-de-la-sante-2018
+  title: Comptes nationaux de la santé 2018
+  year: 2021
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2021/CNS-2018.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-la-population-et-la-sante-familiale-20
+  title: Enquête Nationale sur la Population et la Santé Familiale 2018 (édition Mars 2020)(version Arabe)
+  year: 2021
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2021/05/Enqu%C3%AAte%20Nationale%20sur%20la%20Population%20et%20la%20Sant%C3%A9%20Familiale%202018%20(%C3%A9dition%20Mars%202020)(version%20Arabe).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-la-population-et-la-sante-familiale-en
+  title: Enquête Nationale sur la Population et la Santé Familiale(ENPSF 2018)(2ème édition)
+  year: 2020
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2020/03/Rapport%20ENPSF%202018%202i%C3%A8me%20%C3%A9dition.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-les-facteurs-de-risque-communs-des-mal
+  title: Enquête Nationale sur les Facteurs de Risque communs des Maladies Non Transmissibles 2017-2018
+  year: 2019
+  theme: mnt
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2019/05/Rapport%20de%20l%20enqu%C3%AAte%20Stepwise.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-2
+  title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018 (RAPPORT PRÉLIMINAIRE)
+  year: 2019
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2019/03/Rapport%20pr%C3%A9liminaire_ENPSF-2018.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-3
+  title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018(Principaux Indicateurs Régionaux)
+  year: 2019
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2019/03/Principaux%20Indicateurs%20r%C3%A9gionaux_ENPSF-2018.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-4
+  title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018(Résumé desprincipaux indicateurs français)
+  year: 2019
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2019/03/Brochure_Fran%C3%A7ais_ENPSF-2018.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-5
+  title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018(Résumé desprincipaux indicateurs Arabe)
+  year: 2019
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2019/03/Brochure_Arabe_ENPSF-2018.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: population-cibles-des-programmes-de-sante-pour-la-periode-20
+  title: 'Population cibles des programmes de santé pour la période 2024-2034 : Note méthodologique'
+  year: 2026
+  theme: statistiques
+  type: Stratégie / Plan
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2026/05/Note%20M%C3%A9thodologique%202026%20version%20finale.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: fichier-excel
+  title: / Fichier Excel
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2026/05/Populations_Cibles_Programmes%20Sanitaires%202024-2034.xlsx
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: programme-pour-resultats-damelioration-de-la-sante-primaire
+  title: PROGRAMME POUR RESULTATS D’AMELIORATION DE LA SANTE PRIMAIRE DANS LES ZONES RURALES Évaluation des systèmes de gestion environnementale et sociale
+  year: null
+  theme: addictologie-sante-mentale
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ESSA%20Report%20final%20April%208.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: principaux-indicateurs-regionaux-enpsf-2011
+  title: Principaux indicateurs régionaux (ENPSF-2011)
+  year: 2011
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Indicateurs%20regionaux_ENPSF-2011.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-6
+  title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF-2011)
+  year: 2011
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/Enqu%C3%AAte%20.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: comptes-nationaux-de-la-sante-rapport-2015
+  title: Comptes Nationaux de la Santé Rapport 2015
+  year: 2015
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Comptes%20Nationaux%20de%20la%20Sant%C3%A9%20Rapport%202015.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: comptes-nationaux-de-la-sante-2010
+  title: Comptes nationaux de la santé 2010
+  year: 2010
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: http://conference2013.sante.gov.ma/DocumentsConf/COMPTESSANTE2010.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: comptes-nationaux-de-la-sante-2006
+  title: Comptes nationaux de la santé 2006
+  year: 2006
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Comptes_Nationaux_de_la_Sant%C3%A9_2006.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: comptes-nationaux-de-la-sante-2001
+  title: Comptes nationaux de la santé 2001
+  year: 2001
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Comptes%20nationaux2001.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-sur-la-population-et-la-sante-familiale-2003-2004
+  title: Enquête sur la Population et la Santé Familiale 2003-2004
+  year: 2021
+  theme: organisation
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2021/ENPSF%202003-2004.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-a-indicateurs-multiples-et-sante-des-jeune
+  title: Enquête Nationale à Indicateurs Multiples et Santé des Jeunes 2006-2007 (Rapport final)
+  year: 2007
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ENIMSJ_%20Rapport%20final.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-sur-la-sante-et-la-reactivite-du-systeme-de-sante-ma
+  title: Enquête sur la Santé et la Réactivité du Système de Santé-Maroc 2003
+  year: 2003
+  theme: organisation
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ESRSSM2003.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-la-sante-de-la-mere-et-de-l-enfant-199
+  title: Enquête Nationale sur la Santé de la Mère et de l'Enfant 1997
+  year: 1997
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/PAPCHILD1997.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-de-panel-sur-la-population-et-la-sante-1995
+  title: Enquête de Panel sur la Population et la Santé 1995
+  year: 1995
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/EPPS-1995.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-de-panel-sur-la-population-et-la-sante-1992
+  title: Enquête de Panel sur la Population et la Santé 1992
+  year: 1992
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ENPS-II92.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: enquete-nationale-sur-la-population-et-la-sante-1987
+  title: Enquête Nationale sur la Population et la Santé 1987
+  year: 1987
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ENPS87.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2024-nouveau
+  title: Santé en Chiffres 2024 (Nouveau)
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2026/06/Sante%20en%20chiffre%202024%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2023
+  title: Santé en Chiffres 2023
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2025/03/Sante%20en%20chiffre%202023%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2022
+  title: Santé en Chiffres 2022
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2025/01/Sante%20en%20chiffre%202022%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2021
+  title: Santé en Chiffres 2021
+  year: 2024
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2024/04/Sante%20en%20chiffre%202021%20VF%20(2).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2020
+  title: Santé en Chiffres 2020
+  year: 2024
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2024/04/Sante%20en%20chiffre%202020%20VF%20(2).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2019
+  title: Santé en Chiffres 2019
+  year: 2023
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2023/03/Sante%20en%20chiffre%202019%20VF%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2018
+  title: Santé en Chiffres 2018
+  year: 2021
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2021/12/Sant%C3%A9%20en%20chiffres%202018%20.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2017
+  title: Santé en Chiffres 2017
+  year: 2023
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2023/sante%20en%20chiffres%202017%20VF%20.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2016
+  title: Santé en Chiffres 2016
+  year: 2019
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2019/11/Sant%C3%A9%20en%20chiffres%202016.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2015-edition-2016
+  title: santé en chiffres 2015 Edition 2016
+  year: 2016
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202015%20Edition%202016.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2014-edition-2015
+  title: santé en chiffres 2014 Edition 2015
+  year: 2015
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202014%20Edition%202015.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2013-edition-2014
+  title: santé en chiffres 2013 Edition 2014
+  year: 2014
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202013%20Edition%202014%20(version%20rectifi%C3%A9e%20).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2012-edition-2013
+  title: santé en chiffres 2012 Edition 2013
+  year: 2013
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202012%20Edition%202013%20(version%20rectifi%C3%A9e).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2011-edition-2012
+  title: santé en chiffres 2011 Edition 2012
+  year: 2012
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202011%20Edition%202012%20(version%20rectifi%C3%A9e%20).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2010-edition-2011
+  title: Santé en chiffres 2010 Edition 2011
+  year: 2011
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202010%20Edition%202011%20(version%20rectifi%C3%A9e%20).pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2009-edition-2010
+  title: Santé en chiffres 2009 Edition 2010
+  year: 2010
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202009%20Edition%202010.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2008-edition-2009
+  title: Santé en chiffres 2008 Edition 2009
+  year: 2009
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202008%20Edition%202009.PDF
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2007-edition-2008
+  title: Santé en chiffres 2007 Edition 2008
+  year: 2021
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2021/05/SANTE%20EN%20CHIFFRES%202007%20%C3%A9dition%202008.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2006-edition-2007
+  title: Santé en chiffres 2006 Edition 2007
+  year: 2007
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/SanteEnChiffre2007.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2005-edition-2006
+  title: Santé en chiffres 2005 Edition 2006
+  year: 2006
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/SanteEnchiffre2006.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2004-edition-2005
+  title: Santé en chiffres 2004 Edition 2005
+  year: 2021
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2021/05/SANTE%20EN%20CHIFFRES%202004%20%C3%A9dition%202005.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: sante-en-chiffres-2003-edition-2004
+  title: Santé en chiffres 2003 Edition 2004
+  year: 2004
+  theme: statistiques
+  type: Statistiques
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Santeenchiffre2004.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+- id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-4-ma
+  title: Bulletin de l’Urgence de Santé Publique liée au COVID-19 4 mars 2020
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20de%20l%E2%80%99Urgence%20de%20Sant%C3%A9%20Publique%20li%C3%A9e%20au%20COVID-19%204%20mars%202020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-14-f
+  title: Bulletin de l’urgence de Santé Publique liée au COVID-19 14 février 2020
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20de%20l%E2%80%99urgence%20de%20Sant%C3%A9%20Publique%20li%C3%A9e%20au%20COVID-19%2014%20f%C3%A9vrier%202020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-16-f
+  title: Bulletin de l’urgence de Santé Publique liée au COVID-19 16 février 2020
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20de%20l%E2%80%99urgence%20de%20Sant%C3%A9%20Publique%20li%C3%A9e%20au%20COVID-19%2016%20f%C3%A9vrier%202020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-26-f
+  title: Bulletin de l’urgence de Santé Publique liée au COVID-19 26 février 2020
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20de%20l%E2%80%99urgence%20de%20Sant%C3%A9%20Publique%20li%C3%A9e%20au%20COVID-19%2026%20f%C3%A9vrier%202020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: covid-19-rapport-detape-au-31-mars-2020
+  title: COVID-19 Rapport d’étape au 31 mars 2020
+  year: 2020
+  theme: infectieux
+  type: Rapport
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/COVID-19%20Rapport%20d%E2%80%99%C3%A9tape%20au%2031%20mars%202020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: covid-19-situation-epidemiologique-au-03-avril-2020
+  title: COVID-19 Situation épidémiologique au 03 avril 2020
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20COVID-19%20Situation%20%C3%A9pid%C3%A9miologique%20au%2003%20avril%202020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-hebdomadaire-covid-19
+  title: Bulletin hebdomadaire COVID 19
+  year: null
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20hebdomadaire%20COVID%2019.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-covid-19-chez-l-enfant-au-maroc
+  title: Bulletin COVID-19 Chez l'Enfant au Maroc
+  year: null
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20COVID-19%20CHEZ%20L%E2%80%99ENFANT%20AU%20MAROC.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-hebdomadaire-n5-covid-19-11-mai-202
+  title: 'bulletin épidémiologique hebdomadaire N°5: COVID-19 11 Mai 2020'
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20%20bulletin%20%C3%A9pid%C3%A9miologique%20hebdomadaire%20N%C2%B05.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-17-j
+  title: Bulletin de l’urgence de Santé Publique liée au COVID-19 17- juin -2020
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20de%20l%E2%80%99urgence%20de%20Sant%C3%A9%20Publique%20li%C3%A9e%20au%20COVID-19.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: 3-covid-19-bulletin-epidemiologique-30-06-2020
+  title: 3-COVID-19 Bulletin épidémiologique (30-06-2020)
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/3-COVID-19%20%20Bulletin%20%C3%A9pid%C3%A9miologique%20(30-06-2020).pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: 2-bulletin-epidemiologique-numero-9-du-06-08-2020
+  title: 2-Bulletin épidémiologique Numéro 9 du 06/08/2020
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/2-Bulletin%20%C3%A9pid%C3%A9miologique%20Num%C3%A9ro%209.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: 1-bulletin-epidemiologique-n-9-du-06-08-2020
+  title: 1-Bulletin Epidémiologique N 9 du 06-08-2020
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/1-BE-Covid-Num%C3%A9ro%209%20du%2006-08-2020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-grippe-et-infections-respiratoires
+  title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères (06-Mars-2020)
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe_%2006%20MARS%2020.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-grippe-et-infections-respiratoires-2
+  title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères (17-janvier-2021)
+  year: 2021
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe_17%20JAN%2021.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-grippe-et-infections-respiratoires-3
+  title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères ( 07 fèvrier 2021 )
+  year: 2021
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe_%2007%20FEV%202021.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-de-sante-publique-2020
+  title: Bulletin épidémiologique de santé publique 2020
+  year: 2020
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BESP%2078%20DELM.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-d-epidemiologie-et-de-sante-publique-n79-delm
+  title: Bulletin d'épidémiologie et de santé publique N°79 _ DELM
+  year: null
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BESP%20N%C2%B0%2079%20-%20DELM.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-de-la-grippe-et-des-iras-delm
+  title: BULLETIN EPIDEMIOLOGIQUE DE LA GRIPPE ET DES IRAS - DELM
+  year: null
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BULLETIN%20EPIDEMIOLOGIQUE%20DE%20LA%20GRIPPE%20ET%20DES%20IRAS%20-%20N3-22.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-grippe-et-infections-respiratoires-4
+  title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères N°1 saison 2022-23
+  year: 2022
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%20N%C2%B01%2026%20d%C3%A9cembre%202022V1.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-depidemiologie-et-de-sante-publique-volume-64-n-80
+  title: Bulletin d’Epidémiologie et de Santé Publique, Volume 64, N° 80
+  year: null
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BESP%2080%20-%20DELM%20.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-grippe-et-infections-respiratoires-5
+  title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères
+  year: 2023
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%20N%C2%B02%2028%20Mars%202023.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-grippe-et-infections-respiratoires-6
+  title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères saison 2023-24
+  year: 2023
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%2030%20Nov%202023_ym%20(2).pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-grippe-et-infections-respiratoires-7
+  title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères saison 2023-24
+  year: 2023
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20%C3%A9pid%C3%A9miologique%20%20Grippe%20et%20IRA.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-grippe-et-infections-respiratoires-8
+  title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères saison 2023-24
+  year: 2024
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%20f%C3%A9v%202024_vf.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-grippe-et-infections-respiratoires-9
+  title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères saison 2023-24
+  year: 2024
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%20avril%202024.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-d-epidemiologie-et-de-sante-publique-n81-delm
+  title: Bulletin d'épidémiologie et de santé publique N°81 _ DELM
+  year: 2024
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%20d%C3%A9cembre%202024.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: saison-de-la-grippe-et-des-ira-maroc-2024-2025
+  title: Saison de la grippe et des IRA, Maroc 2024-2025
+  year: 2025
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_18avril2025%20VFY.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: saison-de-la-grippe-et-des-ira-maroc-2024-2025-au-19-mai-202
+  title: Saison de la grippe et des IRA, Maroc 2024-2025 au 19 mai 2025
+  year: 2025
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Situation%20%C3%A9pid%C3%A9miologique%20au%2019%20mai%202025.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: surveillance-de-la-grippe-et-des-ira-au-maroc-4-novembre-202
+  title: Surveillance de la grippe et des IRA au Maroc 4 Novembre 2025
+  year: 2025
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_04novembre%202025vf.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: surveillance-de-la-grippe-et-des-ira-au-maroc-15-decembre-20
+  title: Surveillance de la grippe et des IRA au Maroc 15 décembre 2025
+  year: 2025
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE_Grippe-IRA_15d%C3%A9c2025.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-epidemiologique-grippe-et-infections-respiratoires-10
+  title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères saison 2025-26
+  year: 2025
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_23d%C3%A9c2025_vf.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid
+  title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 30 décembre 2025
+  year: 2025
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_30d%C3%A9c2025.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-2
+  title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 06 janvier 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_06janv2026_vf.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-3
+  title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 13 janvier2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_13%20janvier2026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-4
+  title: Bulletin hebdomadaire de la grippe et des IRA-Situation épidémiologique au 20 janvier 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE_G&IRA%20%2020%20janvier%202026-2.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-5
+  title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 27 janvier 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_27%20janv2026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-6
+  title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 03 février 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_03f%C3%A9vrier%202026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-7
+  title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 10 février 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_10%20f%C3%A9vrier%202026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-8
+  title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 24 février 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA__24%20f%C3%A9vrier%202026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-9
+  title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 10 mars 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEH-G&IRA_10mars2026_DELM.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: beh-g-ira-25mars2026-ubr-vf
+  title: BEH-G&IRA_25mars2026_UBr VF
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEH-G&IRA_25mars2026_UBr%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-de-la-grippe-et-des-ira-situation-epidemiologique-a
+  title: Bulletin de la grippe et des IRA Situation épidémiologique au 23 avril 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_23avril2026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-de-la-grippe-et-des-ira-situation-epidemiologique-a-2
+  title: Bulletin de la grippe et des IRA Situation épidémiologique au 22 Mai 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_22mai2026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: bulletin-de-la-grippe-et-des-ira-situation-epidemiologique-a-3
+  title: Bulletin de la grippe et des IRA Situation épidémiologique au 26 Juin 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_26juin2026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: grippe-et-infections-respiratoires-aigues-bulletin-epidemiol
+  title: Grippe et Infections Respiratoires Aigues Bulletin épidémiologique Période de 22 juin au 26 juillet 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_26juillet2026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: grippe-et-infections-respiratoires-aigues-periode-de-31-aout
+  title: Grippe et Infections Respiratoires Aigues Période de 31 août au 27 septembre 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_%20Septembre%202026%20%20vf.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: grippe-et-infections-respiratoires-aigues-bulletin-epidemiol-2
+  title: Grippe et Infections Respiratoires Aiguës Bulletin épidémiologique Période de 26 octobre au 29 novembre 2026
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_30%20nov2026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+- id: surveillance-de-la-resistance-aux-antimicrobiens-rapport-ann
+  title: Surveillance de la Résistance aux Antimicrobiens Rapport annuel N°3, données de surveillance de l’année 2024
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Rapports
+  url: https://www.sante.gov.ma/Documents/2026/05/Rapport%20final%20RAM_2024%20mai%202026.%20(1).pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+- id: rapport-evaluation-sp-maroc-atlantes-oms
+  title: rapport evaluation SP _ Maroc Atlantes_OMS
+  year: 2025
+  theme: organisation
+  type: Enquête / Étude
+  source: Rapports
+  url: https://www.sante.gov.ma/Documents/2025/01/rapport%20evaluation%20SP%20_%20Maroc%20Atlantes_OMS.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+- id: rapport-national-sida-2024
+  title: Rapport National SIDA 2024
+  year: 2024
+  theme: infectieux
+  type: Rapport
+  source: Rapports
+  url: https://www.sante.gov.ma/Documents/2024/11/Rapport%20SIDA%202024%20VF%20.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+- id: rapport-final-devaluation-du-systeme-de-pharmacovigilance-de
+  title: Rapport Final d’Évaluation du Système de Pharmacovigilance des Centres Hospitaliers Universitaires (CHU)
+  year: 2024
+  theme: organisation
+  type: Enquête / Étude
+  source: Rapports
+  url: https://www.sante.gov.ma/Documents/2024/04/VF%20Rapport%20final%20d'evaluation.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+- id: rapport-cooperation-internationale-en-sante-2022
+  title: Rapport- Coopération internationale en santé 2022
+  year: 2024
+  theme: organisation
+  type: Rapport
+  source: Rapports
+  url: https://www.sante.gov.ma/Documents/2024/03/Rapport-%20Coop%C3%A9ration%20internationale%20en%20sant%C3%A9%202022.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+- id: rapport-cooperation-internationale-en-sante-2021
+  title: Rapport Coopération Internationale en Santé 2021
+  year: 2023
+  theme: organisation
+  type: Rapport
+  source: Rapports
+  url: https://www.sante.gov.ma/Documents/2023/09/Rapport%20de%20coope%C4%9Bration%20vf.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+- id: rapport-national-de-lutte-contre-le-sida-pnls
+  title: Rapport National de Lutte Contre le Sida (PNLS)
+  year: 2021
+  theme: infectieux
+  type: Rapport
+  source: Rapports
+  url: https://www.sante.gov.ma/Documents/2021/09/Rapport%20National%20Sida%202021%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
