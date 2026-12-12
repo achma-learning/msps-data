@@ -22,9 +22,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2026/10/Protocole%20Medical%20DIPHTERIE_oct26.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/protocole-medical-de-prise-en-charge-des-patients-atteints-d.pdf
-  size: 2183127
-  sha256: dafd47bbe18b249df3774a47a7a5f31c1eec3505089e7ad4b2031ea93e7775c2
+  size: 2282026
+  sha256: 2b00afe3b2e3f183e7385591f875c538ef7fd62133b0f3300d6a16e4dc1a695d
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: diphterie-protocole-national-de-prise-en-charge-therapeutiqu
   title: 'Diphtérie: Protocole National de prise en charge Thérapeutique'
   year: 2026
@@ -71,9 +72,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/mnt/plan-strategique-national-de-prevention-et-de-controle-du-rh.pdf
-  size: 814007
-  sha256: bc2d697293efbd2046cd4f59ae42e31f8ed17beac87b311678e5c02660815ff6
+  size: 811141
+  sha256: 27c7f3cda25813aaac9fad5d7e04986b27ff7ce6f885dd41b87a3b63414cb9e9
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: guide-national-de-diagnostic-et-de-prise-en-charge-du-rhumat
   title: Guide National de diagnostic et de prise en charge du Rhumatisme Articulaire Aigu (RAA)et des Maladies CardiaquesRhumatismales (MCR)EDITION
   year: 2026
@@ -83,9 +85,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2026/09/guide%20clinique%20RAA%20VERSION%20FINALE.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mnt/guide-national-de-diagnostic-et-de-prise-en-charge-du-rhumat.pdf
-  size: 3541274
-  sha256: 221c2365a54c76e8043ac88066d12e24c0681540eb49cdfec77f172ec95af9ef
+  size: 4312864
+  sha256: 3d722e3dfaedad7c9a3c05b8598d53a6f8aca50c8ab8a46b2537f31a524ccd8d
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: fievre-de-la-vallee-du-rift-fvr-manuel-de-veille-et-de-ripos
   title: FIEVRE DE LA VALLEE DU RIFT (FVR) Manuel de veille et de riposte 1ère Edition ; Novembre 2025
   year: 2025
@@ -108,9 +111,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/mere-enfant/la-circoncision-de-lenfant-guide-pratique-a-lusage-des-profe.pdf
-  size: 2541704
-  sha256: d8a52c9e8a18e5e3be1de2a6f3528a7d948d8c39014f9d011d7057ef16992120
+  size: 2528814
+  sha256: a183151111c3d96d9d3b0aba52c81c124f72a6b3f2919c97531eaede2b50f782
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: manuel-de-surveillance-et-de-riposte-a-lepidemie-de-rougeole
   title: Manuel de surveillance et de riposte à l’épidémie de rougeole
   year: 2025
@@ -120,9 +124,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2025/01/Circulaire_diffusion_manuel_rougeole.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/manuel-de-surveillance-et-de-riposte-a-lepidemie-de-rougeole.pdf
-  size: 1473785
-  sha256: e1e548f2125c867eaba7633e7a9fa9953cabe79ef5701c54c4644bce73f4fa5e
+  size: 1674610
+  sha256: 096389ed8123b1b4769ba21aafe1c7b6f651882f19a207b537e1e8bcdd26246b
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: projet-de-construction-du-centre-hospitalier-regional-de-ben
   title: Projet de Construction du Centre Hospitalier Régional de Béni Mellal.
   year: 2024
@@ -132,9 +137,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2024/12/EIES%20CHRBM%20VF(2).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/organisation/projet-de-construction-du-centre-hospitalier-regional-de-ben.pdf
-  size: 6442308
-  sha256: a28f72f33b992697a901617ca87a54b8b6e309a43eaee620772a74eb2b8907ad
+  size: 7366056
+  sha256: e09fe67dbce2bd7db3dfe5eb15a7c04182ccf66794a7fc8dded9ca8659276584
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: strategie-nationale-de-la-sante-des-adolescents-et-des-jeune
   title: Stratégie Nationale de la Santé des Adolescents et des Jeunes 2022 - 2030
   year: 2024
@@ -169,9 +175,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/mere-enfant/programme-national-de-la-sante-pour-la-prise-en-charge-des-f.pdf
-  size: 5664280
-  sha256: 72a2581f7b9a4d86b8d3fd8291e1d76dd64155686ac3b79c1fadc7722876e1c6
+  size: 5652775
+  sha256: d12815c1fd82d7ff33919e81033389980ba00e3e8544a0ffb4fbeeda004ee51d
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: bulletin-genre-et-sante-n01-2023
   title: BULLETIN Genre et Santé N°01 - 2023
   year: 2024
@@ -230,7 +237,12 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/07/Guide%20DPM.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
-  archive_error: 'curl: (35) Recv failure: Connection reset by peer'
+  compressed: true
+  original_sha256: d1aae0d591ddb581009202e7c87af8b4a8d2da5b787061564dec8941729fd998
+  file: archive/mere-enfant/guide-du-developpement-psychomoteur-de-la-petite-enfance.pdf
+  size: 1561225
+  sha256: 047ed6e548fe18efda5815585a91e79fb94adcfabce908c4be7b8981a4576b40
+  archived: '2026-12-12'
 - id: guide-national-de-prise-en-charge-de-la-co-infection-tubercu
   title: Guide national de prise en charge de la co-infection TUBERCULOSE/VIH
   year: 2024
@@ -240,9 +252,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2024/04/Guide%20national%20de%20p.e.c%20de%20la%20co-infection%20TB%20-VIH%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/guide-national-de-prise-en-charge-de-la-co-infection-tubercu.pdf
-  size: 14059978
-  sha256: e568e0daa66fda918a5f4c5e25ab916660a7b769110a77fe07a34d08226bcb12
+  size: 14048829
+  sha256: 1c9b4ad5c7e6f166c4fd73f18d5516b43ee97546aa30c4992b7d22478adecd5d
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: guide-national-de-prise-en-charge-de-la-tuberculose-chez-l-e
   title: Guide national de prise en charge de la tuberculose chez l'enfant et l'adolescent
   year: 2024
@@ -264,9 +277,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2024/04/Version%20Finale%20Lignes%20Directrices%20TEP%20PNLAT%20Version%20finale%20%20Ao%C3%BBt%202023.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/lignes-directrices-nationales-pour-le-diagnostic-et-la-prise.pdf
-  size: 2041092
-  sha256: 458b259cff0ac5c13485416fdb5e8aa5e00737142b537bdb68b260cffce785b2
+  size: 2146179
+  sha256: 902ea20d9adaecfdeda211026437067da94c6a9bf6892cd82b54a5abeeed153b
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: le-premier-rapport-annuel-de-surveillance-de-la-resistance-a
   title: Le Premier Rapport Annuel de Surveillance de la Résistance aux Antimicrobiens
   year: 2024
@@ -276,9 +290,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2024/02/R%C3%A9ssitanceGuideF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/le-premier-rapport-annuel-de-surveillance-de-la-resistance-a.pdf
-  size: 3034411
-  sha256: 4857fd25152bc4a42ba57356086d2ff91e5004b2736e1b9797b6b82c262ef3e4
+  size: 3262188
+  sha256: dc0b2431a1379ff1961824c8ec00a1e61ec11adc373b229e66c7f23948d16b2d
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: la-strategie-nationale-de-la-sante-des-adolescents-et-des-je
   title: La Stratégie Nationale de la Santé des Adolescents et des Jeunes
   year: 2023
@@ -302,9 +317,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/mnt/projet-etablissements-d-enseignement-superieur-sans-tabac.pdf
-  size: 1897107
-  sha256: c861ed225f6ee24672b1e02b73dfba2ec952d8a33ac66a11883c32c4551aa604
+  size: 1889798
+  sha256: 2d2598af8705152d542e48aa3e7e24fe8aeb23120ab9c713d5b8b52738298cd4
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: programme-national-de-sante-scolaire-et-universitaire-recuei
   title: PROGRAMME NATIONAL DE SANTE SCOLAIRE ET UNIVERSITAIRE RECUEIL DES DIRECTIVES
   year: 2023
@@ -351,9 +367,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/11/Guide%20AES.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/guide-national-de-la-prise-en-charge-des-accidents-dexpositi.pdf
-  size: 8732547
-  sha256: 566c3a841553cdaa669e60aac78b429c25dd15df0d2c96866cb42b0a53702685
+  size: 8765801
+  sha256: aea3c53cfaee5f48d5e13662ad1515390e8ef0e93095d5667bdeb86467d7c064
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: strategie-nationale-de-depistage-et-de-confirmation-du-vih-2
   title: Stratégie Nationale de dépistage et de confirmation du VIH 2021-2026
   year: 2023
@@ -403,9 +420,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/infectieux/strategie-nationale-sur-les-droits-humains-et-le-vih-tubercu.pdf
-  size: 6550623
-  sha256: 65b1b4d1527dde4f81086e84c325ef6ff9d4376b6159e18564d6e291b180f1e1
+  size: 6529278
+  sha256: 780aaac5bc52cdee78563363c7d6c115bc5a11e0376c3da48128c43d478c9e05
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: action-national-multisectoriel-de-prevention-et-de-controle
   title: Action National Multisectoriel de Prévention et de Contrôle des Maladies Non Transmissibles 2023-2024
   year: 2023
@@ -416,9 +434,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/mnt/action-national-multisectoriel-de-prevention-et-de-controle.pdf
-  size: 4592624
-  sha256: 54ef33b74477bf1f29fdd62f034897857b460eec7e1247c99ff75f464df599c3
+  size: 4575733
+  sha256: 9e655d074b8e9a57a3b1bce4b7f41cb17590435ea1ee99c07e60f116aee87006
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: referentiel-de-depistage-de-diagnostic-et-de-prise-en-charge
   title: Référentiel de dépistage, de diagnostic et de prise en charge du Trouble du Spectre de l’Autisme
   year: 2023
@@ -441,9 +460,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/11/Guide%20des%20%C3%A9victions%20scolaires.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mere-enfant/guide-des-evictions-scolaires.pdf
-  size: 7818967
-  sha256: 8a7009d25a69a2b1efd26e353bd96182656864d7df36602a85c23ecb7ec51870
+  size: 8366058
+  sha256: a2ca39b19ef34fc09f36b56d4f5b812c8d439b2602d21faddf33a91d43dd2cf6
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: plan-strategique-national-pour-la-prevention-et-le-controle
   title: Plan Stratégique National pour la Prévention et le Contrôle de la Tuberculose au Maroc
   year: 2023
@@ -453,9 +473,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/11/Plan%20strate%C3%ACgique%20National%20TB%202024-2030.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/plan-strategique-national-pour-la-prevention-et-le-controle.pdf
-  size: 4436412
-  sha256: 2de1dacd2b5ffa759c7ff954b2942f53754a7dcb7cbf760ad6e80d394717421e
+  size: 4506464
+  sha256: 5086f289a17895764948354e7fa8d372db076b893e435a16ad5e68806ff84e2c
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: guide-de-planification-familiale
   title: Guide de Planification Familiale
   year: 2023
@@ -478,9 +499,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2023/Guide%20Infertilit%C3%A9%20.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mere-enfant/prise-en-charge-de-l-infertilite-du-couple.pdf
-  size: 2070424
-  sha256: 0f7c50b7cd5b667cef9efa60579e32f1d0d5e76db919eae9a3ee0214743800b9
+  size: 2083873
+  sha256: 306a457554b23ac1a2c4ca35b5bf49d7cd802bf5e736586afbc5ec9b6dc591c4
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: strategie-nationale-de-la-sante-sexuelle-et-reproductive-202
   title: Stratégie Nationale de la Santé Sexuelle et Reproductive 2021-2030
   year: 2023
@@ -491,9 +513,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/mere-enfant/strategie-nationale-de-la-sante-sexuelle-et-reproductive-202.pdf
-  size: 1753492
-  sha256: ebf64cd20c6d0e713e91b44e00161650620457d5ec9d99ffe05c9ad6a9a4071b
+  size: 1748898
+  sha256: 82fe43584ffd4bac14e060a1e7e1eaa5585239d28886d3c237d2c590631bd41e
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: guide-de-la-lutte-antilepreuse
   title: GUIDE DE LA LUTTE ANTILEPREUSE
   year: 2023
@@ -504,9 +527,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/infectieux/guide-de-la-lutte-antilepreuse.pdf
-  size: 3412369
-  sha256: 79dc699d27b3cd82378c9406b73b21aa459acc79928375816a4d7588ca0e2356
+  size: 3399549
+  sha256: 6885c74f3c19ef55b63c5891db1af1309d1baee721cc77802112918088501609
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: droits-humains-et-lutte-contre-le-vih-sida-au-maroc
   title: DROITS HUMAINS ET LUTTE CONTRE LE VIH/SIDA AU MAROC
   year: 2023
@@ -529,9 +553,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/04/Guide%20de%20prise%20en%20charge%20HVC.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/guide-national-de-prise-en-charge-de-lhepatite-virale-c.pdf
-  size: 6631285
-  sha256: 409baee9741e23b278e4648e40d898d70c7dd425bf70645270aa57785a8a8fa1
+  size: 8184890
+  sha256: 0b98fe7a6e8cf143d1feb183b8fd3f92ee793cbe52966936675ae1845320b6ec
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: programme-dappui-a-lacces-inclusif-aux-infrastructures-de-sa
   title: PROGRAMME D’APPUI A L’ACCES INCLUSIF AUX INFRASTRUCTURES DE SANTE (PAAIIS)
   year: 2023
@@ -541,9 +566,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/03/PAAIIS-ESES-versmars2023-compact.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/organisation/programme-dappui-a-lacces-inclusif-aux-infrastructures-de-sa.pdf
-  size: 1546818
-  sha256: ff6e3b446ea90e095eec076bcaaa20990930842b1a6b43e5e91e53f759b4e2b7
+  size: 1879466
+  sha256: 4c148481d4fc513687dda45b2bcb30f7c2fb31fdc2d85b2a4b7b25ac2f602a71
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: gestion-du-risque-cardiovasculaire
   title: Gestion du Risque Cardiovasculaire
   year: 2023
@@ -566,9 +592,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/03/Guide%20risque%20cardiovasculaire%20VF%20%20AZ%2008%20juillet%202019.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mnt/guide-devaluation-et-de-prise-en-charge-du-risque-cardiovasc.pdf
-  size: 3378295
-  sha256: da6a8cd0ac008a3c8d0dda2f309e06156b50fdc6894f86337372c77befc8fe7b
+  size: 3425362
+  sha256: 51f55bc04f8c8d3173de8a210b7a8c20f9d10cb64f39032bc5256122e829a9b1
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: modes-de-vie-sains-chez-les-patients-souffrant-d-hypertensio
   title: Modes de vie sains Chez les patients souffrant d'hypertension artérielle
   year: 2023
@@ -602,9 +629,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/11/guide%20Fili%C3%A8res%20DE%20SOINS%20UNCV%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mnt/filieres-de-soins-et-protocoles-therapeutiques-des-urgences.pdf
-  size: 7730062
-  sha256: 4ddfaa20f35360c6f2989a2e58c1e69d2fa08f2c4eada582b3fd7daaa74b9804
+  size: 7671923
+  sha256: 51a54e8c0e573ab1ee42bace8d73bbe7daae4a9624631d299bd718da0eda9b69
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: avc-orientation-et-prise-en-charge
   title: 'AVC: Orientation et prise en charge'
   year: 2023
@@ -674,9 +702,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2022/Re%C4%9Bfe%C4%9Brnetiel%20de%C4%9Bpistage%20n%C3%A9onatal%20de%20la%20surdit%C3%A9%20chez%20l'enfant%20publi%C3%A9.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mere-enfant/referentiel-de-depistage-et-de-prise-en-charge-de-la-surdite.pdf
-  size: 1941486
-  sha256: 0a63fd2909742711976148a5bcc3f0a73b21982605b22b1997337d6326502c27
+  size: 1975726
+  sha256: c919d7644751aaf22e7c79fcb0c07743609ef0962e45bed826684eb7224d9033
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de
   title: COVID-19 et infection au SARS-CoV-2 Manuel de procédures de veille et de riposte
   year: 2023
@@ -686,9 +715,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/03/Manuel-Proc%C3%A9dures_version%20MARS23.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de.pdf
-  size: 1910486
-  sha256: 42a48deb9c39c72a4e1cd3860accc2c31906679aad4dad57df55dbfbed5ce5fb
+  size: 2043020
+  sha256: 7d845e9bbf996d8a612ed66fa31bfe5f06a9d0ae55f4f1469356e4c13e14a28a
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: protocole-national-therapeutique-covid-19
   title: Protocole National therapeutique Covid-19
   year: 2023
@@ -759,9 +789,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/infectieux/guide-de-suivi-et-evaluation-de-la-riposte-nationale-au-vih.pdf
-  size: 1558353
-  sha256: 26ca212eaa3b72474b07a35a1f6b27dfd39be7b0e5139bee678075ea1b19af1f
+  size: 1483368
+  sha256: 537c8124bfbd91f1fcd62b836b71246adf81bcd9c46714e028bbc03d208c18d5
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: guide-national-de-prise-en-charge-vih
   title: Guide National de Prise en Charge VIH
   year: 2021
@@ -771,9 +802,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Guide%20National%20%20de%20prise%20en%20charge%20VF%20M.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/guide-national-de-prise-en-charge-vih.pdf
-  size: 8143252
-  sha256: bfa5b8db9f81e5d1e7edf2c1280ef208f549f2386a2c9704fa0ba9956ff4ad98
+  size: 8267097
+  sha256: aa12338283010ee6b8400da105fce7af9afaae78cf716e96cbb942983a340f96
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced
   title: Programme d'appui du Fonds Mondial au Maroc :Manuel de procédures (2021)
   year: 2021
@@ -784,9 +816,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/organisation/programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced.pdf
-  size: 1893071
-  sha256: cc5cd1e233824e29e287c98f308b654ac75efe0f21389ad4db6245bba6cee1cf
+  size: 1893644
+  sha256: d85981edf756436abf03ad6f7838fbb1e9ebedda12d5b63ff80988410d18f467
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: plan-national-de-prevention-et-de-controle-du-cancer-2020-20
   title: Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VF
   year: 2021
@@ -809,9 +842,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/infectieux/plan-strategique-national-de-lutte-contre-le-sida-plan-dexte.pdf
-  size: 2407328
-  sha256: 872bd583f76886b817e1f4f0398727b5ae4e72f1fbce041c80d74c0c5b7ed7a1
+  size: 2332735
+  sha256: 26e8a0034638f1aca5b3402d9078f1e6e13a35262110583fc535f0d3a6002295
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: rapport-final-odis-1
   title: Rapport final_ODIS-1
   year: 2021
@@ -857,9 +891,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/GUIDE%20DE%20NUTRITION%20DURANT%20LA%20PANDEMIE%20DE%20COVID%2019.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/nutrition-durant-la-pandemie-de-covid-19-guide-de-questions.pdf
-  size: 2385257
-  sha256: f4618d2bf87dd9ee674981620315fdb7d1714171f1fb1b95fc84e1239651436c
+  size: 2365454
+  sha256: 52dccd0be1940018f84e8d0f5f5c06f5ade61b7160a939988f6f910e55784e25
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: cadre-referentiel-structures-des-urgences
   title: Cadre Référentiel Structures des Urgences
   year: 2020
@@ -942,9 +977,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/infectieux/guide-des-prelevementsbiologiques-pour-l-investigation-des-m.pdf
-  size: 1969470
-  sha256: fcb9581e8a903af1af99162d2217bc0c17a87efc8577f7871fa5d43495fb3010
+  size: 1934567
+  sha256: b09d20c48cfdfe7d2f0c664d5c8b097548b1598884c82162163afee54a9956fa
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: le-paquet-minimum-des-analyses-de-biologie-medicale-par-nive
   title: Le Paquet Minimum des Analyses de Biologie Médicale par niveau de Laboratoire Hospitalier
   year: 2020
@@ -966,9 +1002,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2019/4.%20Cahier%20des%20charges%20d%C3%A9pistage%20communautaire%20de%20l'infection%20%C3%A0%20VIH_V_25_Avril_2018%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/infectieux/depistage-non-medicalise-a-base-communautaire-de-l-infection.pdf
-  size: 997091
-  sha256: 7198118d658d227f604916f7ef2a28b1966adbe79bd702662fd72974d7f3ef35
+  size: 1046142
+  sha256: 8e2cc1332bc5fe891b00d85439b46a3994339dcb88f74a459777d40ddf8f5b6b
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: paquet-minimum-de-services-en-addictologie
   title: Paquet Minimum de Services en Addictologie
   year: 2019
@@ -978,9 +1015,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2019/10/PAQUET%20MINIMUM%20DE%20SERVICES%20EN%20%20ADDICTOLOGIE.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/addictologie-sante-mentale/paquet-minimum-de-services-en-addictologie.pdf
-  size: 2560999
-  sha256: d6034d2568deae2289d252ea18851634e356a51d9c4d80bacc878da227058cea
+  size: 2580467
+  sha256: 7614c31ff336e27fa0f2cb60d002f376fe36455cef195c635bf57ca6a6f82b7d
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: protocole-national-de-prevention-et-de-gestion-des-overdoses
   title: Protocole National de Prévention et de Gestion des Overdoses chez les Consommateurs de Drogues au MAROC
   year: 2019
@@ -1003,9 +1041,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/addictologie-sante-mentale/plan-strategique-national-de-prevention-et-de-prise-en-charg.pdf
-  size: 1944642
-  sha256: e93cea8e505a32c1d42e5d644fa8c39076d399cc9d21f0b1c00bab6edbebb215
+  size: 1919957
+  sha256: 7241c705c1a3d094a84ccaf7ca8ff36835fa1cff72fd5569d01fbff9dec26d20
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: programme-national-de-nutrition
   title: Programme National de Nutrition
   year: 2019
@@ -1015,9 +1054,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2019/06/Programme%20National%20de%20Nutrition.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/nutrition/programme-national-de-nutrition.pdf
-  size: 3193259
-  sha256: 59ac8d0294beb08bc234376efaec089566f68a3e0d5e08bbd756e56baeba0f97
+  size: 3179731
+  sha256: 834f0f646cc11754b68066939fcdf76eeffb113406c5781b69a5b1034e0ccbc7
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced-2
   title: 'Programme d''Appui du Fonds Mondial au Maroc : MANUEL DE PROCEDURES'
   year: 2019
@@ -1027,9 +1067,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2019/05/Manuel%20des%20procA%CC%83%C2%A9dures%20Janvier%202019%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/organisation/programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced-2.pdf
-  size: 3139196
-  sha256: 903e7c4fcc9f2be8467dfc2232c5c0e2517f036450b15c836a0c0ffb9ec076ef
+  size: 3804441
+  sha256: 75085f81021e4dd0c6a823e9f37aa900a7d8b2445ee8d86bd7859da14cb663e8
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: guide-des-urgences-pediatriques
   title: Guide des URGENCES PÉDIATRIQUES
   year: 2019
@@ -1053,9 +1094,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/organisation/guide-national-de-reference.pdf
-  size: 1354933
-  sha256: dfb876fde7fc26e870198ffea60f59c9bad2d7f6595bb0dd3bfa73e303252854
+  size: 1301272
+  sha256: e1823310fd8f083705f527a2cb60f68f0a87c5969a64f88c1e972937236be87f
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: guide-de-reglementation-de-la-methadone-2018
   title: GUIDE de REGLEMENTATION de la METHADONE 2018
   year: 2018
@@ -1065,9 +1107,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/10/GUIDE%20REGLEMENTATION%20METHADONE%202018%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/addictologie-sante-mentale/guide-de-reglementation-de-la-methadone-2018.pdf
-  size: 3616891
-  sha256: 9a7c2a789983e8d5b0c9e7db0288271c8fff99f0dc310b3dab8545a3b1f1aad7
+  size: 3807097
+  sha256: c1e51961aa47c35f1082e5da5a8a237b84f211a031080c3468019f06778ab631
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: cadre-de-reference-des-centres-d-hemodialyse
   title: Cadre de référence des Centres d'hémodialyse -
   year: 2018
@@ -1077,9 +1120,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/09/Cadre%20r%C3%A9f%C3%A9rentiel%20%C3%A9quipements%20dialyse.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mnt/cadre-de-reference-des-centres-d-hemodialyse.pdf
-  size: 1300267
-  sha256: 9338f592cddf3e9706bb225f739681c7058240f60718652fb4cfe08587098898
+  size: 1269906
+  sha256: 7e60f153771d3816fcc3c4044b4279912416833075e9eff0dfca50533afd168b
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: circulaire-783-centres-hemodialyse
   title: Circulaire 783 centres hemodialyse
   year: 2018
@@ -1101,9 +1145,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/06/Guide%20de%20la%20couverture%20sanitaire.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/organisation/guide-de-la-couverture-sanitaire-des-pelerins-aux-lieux-sain.pdf
-  size: 6540363
-  sha256: 7f3b2ad2c8cf178ac658bfc953286780f5e41f58387c3a319c83bf7f5d7b6e1b
+  size: 6588727
+  sha256: 919aeb4261d020b38140923912e8c188ce935f67575264010dad6ebf56e36458
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: guide-de-la-sante-du-haj
   title: Guide de la Santé du HAJ
   year: 2018
@@ -1140,9 +1185,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   compressed: true
   file: archive/mere-enfant/prise-en-charge-integree-des-problemes-du-nouveau-ne.pdf
-  size: 8210358
-  sha256: 3dff9f485a5179a69b5e3acb172473765d21bc871ffa8761b8160798a79f5c14
+  size: 8142858
+  sha256: d90167e6b01888081c5f3f265f1db3aa10aca06bf9c4ab956d242e7826c580b9
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: prise-en-charge-integree-de-lenfant
   title: PRISE EN CHARGE INTEGREE DE L’ENFANT
   year: null
@@ -1217,10 +1263,10 @@ documents:
   sha256: fe18525dfc5073efa7658f881e4f0d8367eb965c19a80c612a99fb0f3789eddd
   archived: '2026-12-12'
 - id: plan-strategique-national-pour-la-prevention-et-le-controle-2
-  title: PLAN STRATÉGIQUE NATIONAL POUR LA PRÉVENTION ET LE CONTRÔLE DE LA TUBERCULOSE AU MAROC
-  year: 2022
+  title: Guide national de prise en charge de la tuberculose chez l'enfant et l'adolescent (2020)
+  year: 2020
   theme: infectieux
-  type: Stratégie / Plan
+  type: Guide
   source: Documents Stratégiques
   url: https://www.sante.gov.ma/Documents/2022/03/Guide%20PEC%20TB%20enfant%20et%20adolescent%20VF%20r%C3%A9ctifi%C3%A9e%2029%20nov%202020.pdf
   source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
@@ -1228,6 +1274,7 @@ documents:
   size: 1283152
   sha256: 20e6880593fbd1a3a06d4951e6b668c1a71a9173d350c52b557ebbf3aa764ab5
   archived: '2026-12-12'
+  note: 'Lien publié sur sante.gov.ma (Documents Stratégiques) sous un titre erroné de plan stratégique : c''est le guide TB enfant/adolescent 2020.'
 - id: cooperation-internationale-en-sante-2020
   title: COOPERATION INTERNATIONALE EN SANTE 2020
   year: 2022
@@ -1250,9 +1297,10 @@ documents:
   url: https://www.sante.gov.ma/Docs/Documents/secteur%20sant%C3%A9.pdf
   source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
   file: archive/organisation/strategie-sectorielle-2012-2016.pdf
-  size: 2977081
-  sha256: df5a12eb246a84e455ac85da1cef0e20046c5b522f239b1dddb06e8fe2b87cbf
+  size: 5010355
+  sha256: 2c13100da14bdb9d1ff6e1683e343dbff3b0237ac23bcd269cbd61465dcf2bac
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: politique-nationale-integree-de-la-sante-de-l-enfant-2
   title: Politique Nationale Intégrée de la Santé de l'Enfant
   year: 2020
@@ -1274,9 +1322,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2025/07/Rapport%20National%20sur%20la%20Mise%20en%20%C5%92uvre%20de%20l%E2%80%99ODD-3%20au%20titre%20de%20l'ann%C3%A9e%202024.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   file: archive/organisation/rapport-national-sur-la-mise-en-oeuvre-de-lodd-3-2024.pdf
-  size: 3753436
-  sha256: ea4d9467e7512a00809a1840d98ad214f3b4b88d0a07d718b0c7c29800a8a769
+  size: 4384124
+  sha256: de47a0a2aac58ead43ecc57011f4017a6cb5dbd010b091d25bee1f67a49820f0
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: rapport-national-sur-la-mise-en-oeuvre-de-l-odd-3-2022
   title: Rapport national sur la mise en oeuvre de L'ODD-3 2022
   year: 2025
@@ -1384,9 +1433,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2022/06/Enqu%C3%AAte%20Nationale%20sur%20la%20Population%20et%20la%20Sant%C3%A9%20de%20la%20Famille%20(ENPSF%202018)%20-%20Personnes%20%C3%82g%C3%A9es.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   file: archive/statistiques/enpsf-2018-composante-personne-agees.pdf
-  size: 6671904
-  sha256: 309583c6f1509b1c035950a35b05df303ae952929f0f277a9c453ad3926a6b1e
+  size: 6686947
+  sha256: aed9b45819a5e301c8a71239e977488c2ca39231046c27b997622a1d22b250af
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: enpsf-2018-composante-sante-de-la-reproduction
   title: ENPSF 2018 - Composante Santé de la Reproduction
   year: 2022
@@ -1397,9 +1447,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   compressed: true
   file: archive/statistiques/enpsf-2018-composante-sante-de-la-reproduction.pdf
-  size: 1634598
-  sha256: 46cf1035d0c0082de432defb54e1f2c1e27711a321567014e504be46839b8f8a
+  size: 1613530
+  sha256: 4ff0051201c663ea3c2d00e7ed38b4c16bbeaf0d3fc9a05a4163c577af6d3793
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: enpsf-2018-composante-sante-de-l-enfant
   title: ENPSF 2018 - Composante Santé de l'Enfant
   year: 2022
@@ -1410,9 +1461,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   compressed: true
   file: archive/statistiques/enpsf-2018-composante-sante-de-l-enfant.pdf
-  size: 2078241
-  sha256: 3401a0398f34f1b37e1206a30fe42ccc93a9087eab6407dbf4a4655d9d45e80a
+  size: 2073024
+  sha256: 108dc7e20f8d6cd33ee091066bb7303be48436a49fe3b5e48762bc8e9708b10c
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: rapport-de-l-analyse-des-iniquites-en-sante-au-maroc
   title: Rapport de l'analyse des iniquités en santé au Maroc
   year: 2022
@@ -1472,9 +1524,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2020/03/Rapport%20ENPSF%202018%202i%C3%A8me%20%C3%A9dition.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-familiale-en.pdf
-  size: 9416737
-  sha256: 322c8d9717909088d0cdddf06324ed09917f35925ef8213ebeccd11ac80bb669
+  size: 9719106
+  sha256: 8413b8f1ac646d02b583ecb290cd9ed416093403422fbe935a1b469c514c47d6
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: enquete-nationale-sur-les-facteurs-de-risque-communs-des-mal
   title: Enquête Nationale sur les Facteurs de Risque communs des Maladies Non Transmissibles 2017-2018
   year: 2019
@@ -1496,9 +1549,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2019/03/Rapport%20pr%C3%A9liminaire_ENPSF-2018.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-familiale-en-2.pdf
-  size: 9515335
-  sha256: 366981ae018a7381ea354cecc9b2b67cc55c7db5dab123c248240f434c97a80b
+  size: 9517869
+  sha256: 4db3791b0efa33996f6ac9ab6a0e2006d6cf521a32fab232b09ae15177cb98b6
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-3
   title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018(Principaux Indicateurs Régionaux)
   year: 2019
@@ -1508,9 +1562,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2019/03/Principaux%20Indicateurs%20r%C3%A9gionaux_ENPSF-2018.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-familiale-en-3.pdf
-  size: 7432940
-  sha256: 367d0a435beb8ae7636b116542944f34997376af64d51a791f648652dfe2207e
+  size: 7426101
+  sha256: cfae8a4980a318130af3facef2fe5d056e9982627c5bd9c3a8c73868ce9f019e
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-4
   title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018(Résumé desprincipaux indicateurs français)
   year: 2019
@@ -1544,9 +1599,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2026/05/Note%20M%C3%A9thodologique%202026%20version%20finale.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   file: archive/statistiques/population-cibles-des-programmes-de-sante-pour-la-periode-20.pdf
-  size: 1943326
-  sha256: 6582a421a571bfd76b0d393b32873e624632c6462251cd9bd589e60d6b229736
+  size: 2044558
+  sha256: a489c7837e6c185c61098f20c4e9897fea0063bba8d7a21c640c14eb60ddf2f2
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: fichier-excel
   title: / Fichier Excel
   year: 2026
@@ -1568,9 +1624,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ESSA%20Report%20final%20April%208.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   file: archive/addictologie-sante-mentale/programme-pour-resultats-damelioration-de-la-sante-primaire.pdf
-  size: 1886206
-  sha256: 5cabcf6900a6e90627bf3320380a05427870c0abe237d0bc8ca2889988e575ac
+  size: 2222364
+  sha256: 17dcd8b7a7a990ad6c607b7899a39b1475669fbed241568cb7eaf9cfd053e04c
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: principaux-indicateurs-regionaux-enpsf-2011
   title: Principaux indicateurs régionaux (ENPSF-2011)
   year: 2011
@@ -1580,9 +1637,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Indicateurs%20regionaux_ENPSF-2011.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   file: archive/statistiques/principaux-indicateurs-regionaux-enpsf-2011.pdf
-  size: 818459
-  sha256: 64c5284a9913f189253328aff1a4e047405e29b4df628ff7468bc3e7d5fb464a
+  size: 849894
+  sha256: a844230c25a354842ebaee753ef8e724d09060c1dbe3c874859f6429df38b63b
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-6
   title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF-2011)
   year: 2011
@@ -1627,9 +1685,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   compressed: true
   file: archive/statistiques/comptes-nationaux-de-la-sante-2006.pdf
-  size: 3444373
-  sha256: f6a2d777e4669488e656fde33dcc411b1a70da6212fb7aceafa3ed770ce77b38
+  size: 3378588
+  sha256: 25d80c09f7203bc2ffa5c7fe1c8798c1b223458aede9277e2c519542df4289b9
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: comptes-nationaux-de-la-sante-2001
   title: Comptes nationaux de la santé 2001
   year: 2001
@@ -1640,9 +1699,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   compressed: true
   file: archive/statistiques/comptes-nationaux-de-la-sante-2001.pdf
-  size: 3504512
-  sha256: e3ba80986a1ffcaf4ff2a002a9c3b51d75c5397bfd36d6de980302213e450b6e
+  size: 3455064
+  sha256: 389cfaa94befc07d1bd7066aa9a9bb734ea6eea11e5486939c294a620aec4318
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: enquete-sur-la-population-et-la-sante-familiale-2003-2004
   title: Enquête sur la Population et la Santé Familiale 2003-2004
   year: 2021
@@ -1676,9 +1736,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ESRSSM2003.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   file: archive/organisation/enquete-sur-la-sante-et-la-reactivite-du-systeme-de-sante-ma.pdf
-  size: 890766
-  sha256: 859f5c9094ebb8907a8a7e59b1a27f0df8557cf4fa79f024336dfd6eb556a557
+  size: 915847
+  sha256: c8e7001a2a0afcf3680046c50f3c7826e6379f921cc643d17d84dea0367d1146
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: enquete-nationale-sur-la-sante-de-la-mere-et-de-l-enfant-199
   title: Enquête Nationale sur la Santé de la Mère et de l'Enfant 1997
   year: 1997
@@ -1700,9 +1761,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/EPPS-1995.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   file: archive/statistiques/enquete-de-panel-sur-la-population-et-la-sante-1995.pdf
-  size: 8591764
-  sha256: 8c4e134be3c1e3053d1b49a309509ec84ac28df7bcd37e12b2bea2f02277ec1a
+  size: 8429680
+  sha256: 8441a7197c93ab4f8311f863eadb1bcb3e25c18370d6f0d4cf07d290776d1fbb
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: enquete-de-panel-sur-la-population-et-la-sante-1992
   title: Enquête de Panel sur la Population et la Santé 1992
   year: 1992
@@ -1841,9 +1903,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
   compressed: true
   file: archive/statistiques/sante-en-chiffres-2016.pdf
-  size: 2967282
-  sha256: 67880faf4f65de194828536c935253e5edfe60a0526696f416cba6b7cf32ca29
+  size: 2969206
+  sha256: a3840ddfa8efae4d771ca7baf9ed1e4caed1c173b2be3d9f2b41b5767b264231
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: sante-en-chiffres-2015-edition-2016
   title: santé en chiffres 2015 Edition 2016
   year: 2016
@@ -2107,9 +2170,10 @@ documents:
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20%20bulletin%20%C3%A9pid%C3%A9miologique%20hebdomadaire%20N%C2%B05.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
   file: archive/infectieux/bulletin-epidemiologique-hebdomadaire-n5-covid-19-11-mai-202.pdf
-  size: 541154
-  sha256: 53f227a825efdea3e83a6fe84e386bf50baa351323beb33b6e4b05c80e7a378a
+  size: 538296
+  sha256: 8bc302abd5ea7939ff9f3125a1a49cdf3a8ddc08673a91f904bea0de255b30b5
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-17-j
   title: Bulletin de l’urgence de Santé Publique liée au COVID-19 17- juin -2020
   year: 2020
@@ -2217,9 +2281,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
   compressed: true
   file: archive/infectieux/bulletin-d-epidemiologie-et-de-sante-publique-n79-delm.pdf
-  size: 16290047
-  sha256: 72efff79a900c985e3e4ec7567c70594183c576b3d77ec9a049b37048742e932
+  size: 16329832
+  sha256: 0655d5fd29f7bdfc08276efe83dd7e6ad645b1a17b32995ed45d052c17397613
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: bulletin-epidemiologique-de-la-grippe-et-des-iras-delm
   title: BULLETIN EPIDEMIOLOGIQUE DE LA GRIPPE ET DES IRAS - DELM
   year: null
@@ -2327,9 +2392,10 @@ documents:
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
   compressed: true
   file: archive/infectieux/bulletin-d-epidemiologie-et-de-sante-publique-n81-delm.pdf
-  size: 28617744
-  sha256: 6d9c4239b9f9f2cffbdad800514a0e3bbeed6df1832cf397b85ef986f873a9f9
+  size: 28660496
+  sha256: e2cb6c82e4b6a7e910a97ac648be6f6c61fbc892a9e5ac8250c5a095ce07a185
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: saison-de-la-grippe-et-des-ira-maroc-2024-2025
   title: Saison de la grippe et des IRA, Maroc 2024-2025
   year: 2025
@@ -2591,9 +2657,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2026/05/Rapport%20final%20RAM_2024%20mai%202026.%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
   file: archive/infectieux/surveillance-de-la-resistance-aux-antimicrobiens-rapport-ann.pdf
-  size: 2679981
-  sha256: 1ac9e782f6f226d90eb4eb82bfd97f15781db331392eae0f081933069065c3e0
+  size: 3531018
+  sha256: efabb62d5997e34d186a895bcc6144b9caa7506ec887b5ad04a47c7ec0903587
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: rapport-evaluation-sp-maroc-atlantes-oms
   title: rapport evaluation SP _ Maroc Atlantes_OMS
   year: 2025
@@ -2615,9 +2682,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2024/11/Rapport%20SIDA%202024%20VF%20.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
   file: archive/infectieux/rapport-national-sida-2024.pdf
-  size: 22185666
-  sha256: 6fdfa9bd2be6cff5edb7166dfc8dfe93b5c88da4e1ab2d8ee19b0959b74b23cf
+  size: 22221917
+  sha256: 30f9cdd75e076aae40f63e053394dd2047b1ab8c6798bef520357adbaa4434f9
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: rapport-final-devaluation-du-systeme-de-pharmacovigilance-de
   title: Rapport Final d’Évaluation du Système de Pharmacovigilance des Centres Hospitaliers Universitaires (CHU)
   year: 2024
@@ -2652,9 +2720,10 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/09/Rapport%20de%20coope%C4%9Bration%20vf.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
   file: archive/organisation/rapport-cooperation-internationale-en-sante-2021.pdf
-  size: 4017869
-  sha256: 584ad700d1be4804ae1314ab3602f4ff4ff0ac458711da7013878aa4cc5be144
+  size: 4128739
+  sha256: 9d7e182cb46f6c42af8c24b8cd01df9ee86c72b7b088a4e9ae93c24b5fe676eb
   archived: '2026-12-12'
+  bookmarks_added: true
 - id: rapport-national-de-lutte-contre-le-sida-pnls
   title: Rapport National de Lutte Contre le Sida (PNLS)
   year: 2021
@@ -2663,5 +2732,1842 @@ documents:
   source: Rapports
   url: https://www.sante.gov.ma/Documents/2021/09/Rapport%20National%20Sida%202021%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
-  archive_error: Command '['gs', '-q', '-dNOPAUSE', '-dBATCH', '-dSAFER', '-sDEVICE=pdfwrite', '-dCompatibilityLevel=1.6', '-dPDFSETTINGS=/ebook', '-dColorImageResolution=200', '-dGrayImageResolution=200',
-    '-dMonoImag
+  original_sha256: 20f8a4d66b9e72d79d8fe9bc57190f430fec5aaa2e3518517a3f58be306efd4c
+  file: archive/infectieux/rapport-national-de-lutte-contre-le-sida-pnls.pdf
+  size: 10240334
+  sha256: 3a1ea6d54b457fb89e6f5d3e2af94f7970442d920561a9648e841042aa8288a9
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: calendrier-national-de-vaccination-2025
+  title: Calendrier National de Vaccination 2025
+  year: 2026
+  theme: infectieux
+  type: Référentiel
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2026/09/Calendrier%20National%20de%20Vaccination%202025.pdf
+  source_page: https://www.sante.gov.ma/Pages/Accueil.aspx
+  note: Calendrier national de vaccination (PNI) en vigueur, édition 2025.
+  original_sha256: 5fd53bfe9b208245d8e0d2bd280e3b7cf341086ad66565a0a1f1ecd9b9514cdd
+  file: archive/infectieux/calendrier-national-de-vaccination-2025.pdf
+  size: 551285
+  sha256: 5fd53bfe9b208245d8e0d2bd280e3b7cf341086ad66565a0a1f1ecd9b9514cdd
+  archived: '2026-12-12'
+- id: manuel-de-surveillance-et-de-riposte-a-l-epidemie-de-diphter
+  title: Manuel de surveillance et de riposte à l'épidémie de diphtérie (version septembre 2026)
+  year: 2026
+  theme: infectieux
+  type: Manuel
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2026/09/Dipht%C3%A9rie_Version%20septembre26.pdf
+  source_page: https://www.sante.gov.ma/Pages/Accueil.aspx
+  note: Manuel national standardisé de surveillance, définition de cas et riposte face à la diphtérie.
+  original_sha256: 640c854fce4f76667f69061198573b3e756688a6bbb80dce19eb03b0f53ba229
+  file: archive/infectieux/manuel-de-surveillance-et-de-riposte-a-l-epidemie-de-diphter.pdf
+  size: 1833928
+  sha256: ec1f3f0126453d302cda092ba4e335247662fbfd13762ebdf4af49f2e69a285c
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: prise-en-charge-de-la-tuberculose-chez-l-enfant-l-adolescent
+  title: 'Prise en charge de la tuberculose chez l''enfant, l''adolescent et l''adulte : Algorithmes et procédures opérationnelles standards'
+  year: null
+  theme: infectieux
+  type: Logigramme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/Prise-en-charge-de-la-TB.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  note: Algorithmes diagnostiques et thérapeutiques et POS du PNLAT pour la tuberculose à tous les âges.
+  original_sha256: 9822afff79c45597a1b0839089bf2bae57f5f2805c4c0f333fc13261918f9a89
+  file: archive/infectieux/prise-en-charge-de-la-tuberculose-chez-l-enfant-l-adolescent.pdf
+  size: 1443936
+  sha256: 368ee72342d4a459ce7b04d6a52f72c5c49b2e14c08932541f2b3a5d698bec7f
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: protocole-therapeutique-de-prise-en-charge-du-diabete-editio
+  title: Protocole thérapeutique de prise en charge du diabète (édition 2023)
+  year: 2024
+  theme: mnt
+  type: Protocole
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2024/11/PT%20Diabete%20(3).pdf
+  source_page: https://www.sante.gov.ma/Pages/Diab%C3%A8te.aspx
+  note: Protocole thérapeutique national de prise en charge du diabète, édition 2023.
+  compressed: true
+  original_sha256: 5ceb19ca4d62ad1889e4108fa0e7d939b6ff3a69011f62c0f54352aff9895f02
+  file: archive/mnt/protocole-therapeutique-de-prise-en-charge-du-diabete-editio.pdf
+  size: 5608178
+  sha256: 8319604c05c438a23bdd4dcee1d33d14548674db02a3d044acf75929a61ee314
+  archived: '2026-12-12'
+- id: education-therapeutique-des-diabetiques
+  title: Éducation thérapeutique des diabétiques
+  year: 2024
+  theme: mnt
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2024/11/Guide%20Th%C3%A9rapeutique%20des%20diab%C3%A9tiques.pdf
+  source_page: https://www.sante.gov.ma/Pages/Diab%C3%A8te.aspx
+  note: Guide d'éducation thérapeutique du patient diabétique à l'usage des soignants.
+  original_sha256: 79d1b1dbc1c7ba227afbba6d5ee6fcc1f4b1c6a2e692f66131d4d44970d21b1b
+  file: archive/mnt/education-therapeutique-des-diabetiques.pdf
+  size: 4520500
+  sha256: 2e85e3535dc3e85d7e42fb82171868f95286ba060f1a050790572e67eebca096
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: didacticiel-d-education-therapeutique-du-patient-etp-diabeti
+  title: Didacticiel d'éducation thérapeutique du patient (ETP) diabétique
+  year: 2024
+  theme: mnt
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2024/11/Didacticiel%20ETP.pdf
+  source_page: https://www.sante.gov.ma/Pages/Diab%C3%A8te.aspx
+  note: Didacticiel de formation des professionnels à l'ETP du diabète.
+  original_sha256: 3c592f6e5a15505a0bce765fd9ffb44fa67a85efdb4f88385b6896055880ccb2
+  file: archive/mnt/didacticiel-d-education-therapeutique-du-patient-etp-diabeti.pdf
+  size: 2675928
+  sha256: 3c592f6e5a15505a0bce765fd9ffb44fa67a85efdb4f88385b6896055880ccb2
+  archived: '2026-12-12'
+- id: fiches-intercalaires-education-therapeutique
+  title: Fiches intercalaires – Éducation thérapeutique
+  year: 2024
+  theme: mnt
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2024/11/Fiches%20Intercallaires%20Education%20th%C3%A9rapeutiques.pdf
+  source_page: https://www.sante.gov.ma/Pages/Diab%C3%A8te.aspx
+  note: Fiches d'animation des séances d'éducation thérapeutique du diabétique.
+  compressed: true
+  original_sha256: d63d7d1f8b20d5d55e760c78d81d0eee95f655636a9fdedc13c305a11e495801
+  file: archive/mnt/fiches-intercalaires-education-therapeutique.pdf
+  size: 990887
+  sha256: 5dd335b3a1cd651194f449bf428380b420b7ef9c1b80ae8bbbee7368350bd171
+  archived: '2026-12-12'
+- id: e-book-education-therapeutique-du-diabete
+  title: E-Book – Éducation thérapeutique du diabète
+  year: 2024
+  theme: mnt
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2024/11/E-Boock.pdf
+  source_page: https://www.sante.gov.ma/Pages/Diab%C3%A8te.aspx
+  note: Livre numérique du kit national d'éducation thérapeutique du diabète.
+  original_sha256: f7030c48a3f137abe04f3d57a0480eaf4729d044958b923f272aa46dbbe69633
+  file: archive/mnt/e-book-education-therapeutique-du-diabete.pdf
+  size: 11405351
+  sha256: f7030c48a3f137abe04f3d57a0480eaf4729d044958b923f272aa46dbbe69633
+  archived: '2026-12-12'
+- id: depliant-le-pied-diabetique
+  title: 'Dépliant : Le pied diabétique'
+  year: 2024
+  theme: mnt
+  type: Dépliant
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2024/11/depliant_Pied.pdf
+  source_page: https://www.sante.gov.ma/Pages/Diab%C3%A8te.aspx
+  note: Support ETP sur la prévention et les soins du pied diabétique.
+  original_sha256: e070cb6171babe9639d189612bbc158316e1a2a04d691c521bcb0d6bc4e4e9f5
+  file: archive/mnt/depliant-le-pied-diabetique.pdf
+  size: 455956
+  sha256: e070cb6171babe9639d189612bbc158316e1a2a04d691c521bcb0d6bc4e4e9f5
+  archived: '2026-12-12'
+- id: depliant-alimentation-du-patient-diabetique
+  title: 'Dépliant : Alimentation du patient diabétique'
+  year: 2024
+  theme: mnt
+  type: Dépliant
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2024/11/depliant_Alimentation.pdf
+  source_page: https://www.sante.gov.ma/Pages/Diab%C3%A8te.aspx
+  note: Support ETP sur les conseils diététiques du patient diabétique.
+  original_sha256: 0cde26f11093ec72ceeebb5f2fa199592b1561fa9c2d7975f37feaac7f31b247
+  file: archive/mnt/depliant-alimentation-du-patient-diabetique.pdf
+  size: 1124857
+  sha256: 0cde26f11093ec72ceeebb5f2fa199592b1561fa9c2d7975f37feaac7f31b247
+  archived: '2026-12-12'
+- id: recommandations-de-bonnes-pratiques-medicales-ald-14-l-hyper
+  title: 'Recommandations de bonnes pratiques médicales – ALD 14 : L''hypertension artérielle de l''adulte'
+  year: 2012
+  theme: mnt
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Documents/Hypertention%20art%C3%A9rielle%20de%20l'adulte.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx
+  note: RBPM nationales (ALD) sur le diagnostic et le traitement de l'HTA de l'adulte (janvier 2012).
+  publisher: ANAM
+  compressed: true
+  original_sha256: 19d3eb7e29c50813945f48528298f9eb38d760ec1f05cadfe6106f064464f9e5
+  file: archive/mnt/recommandations-de-bonnes-pratiques-medicales-ald-14-l-hyper.pdf
+  size: 1157030
+  sha256: a09a3d28df68a7f11ce373629cbf00da8422d3e40b0027a23644df33c374ab33
+  archived: '2026-12-12'
+- id: syndrome-nephrotique-recommandations-de-bonnes-pratiques-med
+  title: 'Syndrome néphrotique : Recommandations de bonnes pratiques médicales'
+  year: 2012
+  theme: mnt
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Documents/Syndrome%20n%C3%A9phrotique.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx
+  note: RBPM nationales (ALD) sur la prise en charge du syndrome néphrotique.
+  publisher: ANAM
+  original_sha256: 1c39371178dd03f46175974cd6227c1905f5434b7aae5888d1ac24abe4dd8960
+  file: archive/mnt/syndrome-nephrotique-recommandations-de-bonnes-pratiques-med.pdf
+  size: 2568714
+  sha256: 1c39371178dd03f46175974cd6227c1905f5434b7aae5888d1ac24abe4dd8960
+  archived: '2026-12-12'
+- id: glomerulonephrites-recommandations-de-bonnes-pratiques-medic
+  title: 'Glomérulonéphrites : Recommandations de bonnes pratiques médicales'
+  year: null
+  theme: mnt
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Documents/document%20glom%C3%A9rulon%C3%A9phrite.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx
+  note: RBPM nationales (ALD) sur la prise en charge des glomérulonéphrites.
+  publisher: ANAM
+  compressed: true
+  original_sha256: d74ba0b9e4c84eda3173db287264097b9c1e0a423dd7e5ff9714cab3daadf9e4
+  file: archive/mnt/glomerulonephrites-recommandations-de-bonnes-pratiques-medic.pdf
+  size: 1986469
+  sha256: e14dd31f082c0c26644fca987cc846df3cb2acec15e75e8b62cdc51f813334d8
+  archived: '2026-12-12'
+- id: mpox-procedures-de-veille-et-de-riposte
+  title: 'Mpox : Procédures de veille et de riposte'
+  year: 2024
+  theme: infectieux
+  type: Manuel
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/PublishingImages/2024/08/Mpox.%20Proc%C3%A9dures%20Moaroc.pdf
+  source_page: https://www.sante.gov.ma/Pages/Mpox.aspx
+  note: Définitions de cas, conduite à tenir, prise en charge et riposte face au Mpox au Maroc.
+  original_sha256: a83e3583428a275e35121e59ef686a78756f7b4aa9a43ea527c63f0bda911b20
+  file: archive/infectieux/mpox-procedures-de-veille-et-de-riposte.pdf
+  size: 1638157
+  sha256: a83e3583428a275e35121e59ef686a78756f7b4aa9a43ea527c63f0bda911b20
+  archived: '2026-12-12'
+- id: procedure-de-detection-et-de-notification-d-un-cas-d-infecti
+  title: Procédure de détection et de notification d'un cas d'infection par le MERS-CoV
+  year: null
+  theme: organisation
+  type: Manuel
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/corona%20virus/Fiche-procedure-de-Detection-Coronavirus-AVEC-MAJ.pdf
+  source_page: https://www.sante.gov.ma/Pages/corona.aspx
+  note: 'Fiche procédure : définition de cas, détection et notification du MERS-CoV.'
+  original_sha256: ee6ac7978ee86c843d2198d8a371d1c2a6ea4b680b30e067a093d8c37a8e4a89
+  file: archive/organisation/procedure-de-detection-et-de-notification-d-un-cas-d-infecti.pdf
+  size: 280809
+  sha256: ee6ac7978ee86c843d2198d8a371d1c2a6ea4b680b30e067a093d8c37a8e4a89
+  archived: '2026-12-12'
+- id: plan-national-de-preparation-et-de-riposte-a-l-infection-par
+  title: Plan national de préparation et de riposte à l'infection par le Coronavirus du Syndrome Respiratoire du Moyen-Orient
+  year: null
+  theme: organisation
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/corona%20virus/Plan%20national%20de%20pr%C3%A9paration%20et%20de%20riposte%20%C3%A0%20l%E2%80%99infection%20par%20le%20Coronavirus%20du%20Syndrome%20Respiratoire%20du%20Moyen-Orient.pdf
+  source_page: https://www.sante.gov.ma/Pages/corona.aspx
+  note: Plan national MERS-CoV incluant procédures de surveillance et de prise en charge des cas.
+  original_sha256: 926f3feb5da11128c211d8d2fde9ee902c1a9caaf567414ca594295bd15f2cdf
+  file: archive/organisation/plan-national-de-preparation-et-de-riposte-a-l-infection-par.pdf
+  size: 1150333
+  sha256: dab6e579e27a744fa644c2dd15b3d516749ffbef92658ebdccf9b7390f7eb7c4
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: virus-ebola-plan-de-veille
+  title: 'Virus Ebola : Plan de veille'
+  year: null
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/EBOLA/leplan.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx
+  note: Plan national de veille et de riposte face à la maladie à virus Ebola.
+  compressed: true
+  original_sha256: 3ec04d1a509905fdbc6a05b1c99c90ea776cf64e3f3750a6b527c9bffe1c3543
+  file: archive/infectieux/virus-ebola-plan-de-veille.pdf
+  size: 1463176
+  sha256: 692073d49b368865fc97767d4682034d5ee9dd1c4ade60b706ddaf1f16e4f940
+  archived: '2026-12-12'
+- id: guide-marocain-de-nutrition-a-l-usage-des-professionnels-de
+  title: Guide marocain de nutrition à l'usage des professionnels de santé
+  year: null
+  theme: nutrition
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/GUIDE-M-P.pdf
+  source_page: null
+  note: Guide national de nutrition (allaitement, carences en micronutriments, alimentation) pour soignants (≈2016).
+  original_sha256: 50ed3b48338e12c3c2a650b6fdba5aa1b8e475477b03634d0862a9126ba682c7
+  file: archive/nutrition/guide-marocain-de-nutrition-a-l-usage-des-professionnels-de.pdf
+  size: 4507535
+  sha256: 540adfa7987788795eb946bf0e115f874b640eb7d16d4e452a7c50dc6c6c2f49
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: les-standards-des-methodes-de-planification-familiale-au-mar
+  title: Les standards des méthodes de planification familiale au Maroc (édition 2007)
+  year: 2007
+  theme: mere-enfant
+  type: Référentiel
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/les%20standards%20PF.pdf
+  source_page: null
+  note: Standards nationaux de prescription et de suivi des méthodes contraceptives.
+  original_sha256: 46884cbe312ffe7aa90223048b0c5345cda5ada22299ca839cbcfce1e1319a78
+  file: archive/mere-enfant/les-standards-des-methodes-de-planification-familiale-au-mar.pdf
+  size: 912112
+  sha256: 46884cbe312ffe7aa90223048b0c5345cda5ada22299ca839cbcfce1e1319a78
+  archived: '2026-12-12'
+- id: guide-des-activites-de-lutte-contre-les-leishmanioses
+  title: Guide des activités de lutte contre les leishmanioses
+  year: null
+  theme: organisation
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/paludisme/Guide%20des%20activit%C3%A9s%20de%20lutte%20contre%20les%20leishmanioses.pdf
+  source_page: null
+  note: 'Guide DELM/INH : diagnostic, traitement et lutte contre les leishmanioses cutanées et viscérale.'
+  compressed: true
+  original_sha256: 4bb86d8f8911fff2825f753ededede32e85e916daa1362657fe0b203463db665
+  file: archive/organisation/guide-des-activites-de-lutte-contre-les-leishmanioses.pdf
+  size: 3573731
+  sha256: 29ed1601256a174db035751ee84cf074815a5fc290d0880548016f55b01a0beb
+  archived: '2026-12-12'
+- id: programme-national-d-immunisation-calendrier-de-vaccination
+  title: Programme National d'Immunisation – Calendrier de vaccination 2014
+  year: 2014
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/Calendrier%202014%20PNI2.pdf
+  source_page: null
+  note: Ancien calendrier national de vaccination du PNI (2014).
+  original_sha256: 44166dbea54f097f8d2e4b7bd212991f75e4dcc2e936dd81fa37b69f31a00439
+  file: archive/infectieux/programme-national-d-immunisation-calendrier-de-vaccination.pdf
+  size: 504396
+  sha256: 44166dbea54f097f8d2e4b7bd212991f75e4dcc2e936dd81fa37b69f31a00439
+  archived: '2026-12-12'
+- id: le-secourisme-et-les-gestes-elementaires-de-survie
+  title: Le secourisme et les gestes élémentaires de survie
+  year: null
+  theme: urgences
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/GES-%20site%20MS.pdf
+  source_page: null
+  note: Manuel de secourisme et gestes de survie, incluant la médecine d'urgence préhospitalière (SAMU).
+  original_sha256: 1f1ae694ad25124f16235b41ef60b6094d819e9012b3f782767daf08756c2e4e
+  file: archive/urgences/le-secourisme-et-les-gestes-elementaires-de-survie.pdf
+  size: 2803921
+  sha256: 1f1ae694ad25124f16235b41ef60b6094d819e9012b3f782767daf08756c2e4e
+  archived: '2026-12-12'
+- id: guide-de-la-lutte-contre-les-meningites-bacteriennes-communa
+  title: Guide de la lutte contre les méningites bactériennes communautaires
+  year: 2010
+  theme: organisation
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/guide%20m%C3%A9ningites.pdf
+  source_page: null
+  note: Guide national de surveillance, prise en charge et chimioprophylaxie des méningites bactériennes (2010).
+  original_sha256: 2b71bb290b11cacd26409fb290e6d2d0b3539dc75734a55b4a715be867617102
+  file: archive/organisation/guide-de-la-lutte-contre-les-meningites-bacteriennes-communa.pdf
+  size: 1797850
+  sha256: d3199afbf1d4f6fec411d1eefc5c7567a45e54bb8e2535b2176a0cacf7befc29
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: carnet-de-sante-de-la-femme
+  title: Carnet de santé de la femme
+  year: null
+  theme: organisation
+  type: Référentiel
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/carnet%20de%20sant%C3%A9%20de%20la%20femme.pdf
+  source_page: null
+  note: Carnet national de suivi de la santé de la femme (grossesse, accouchement, post-partum, PF).
+  original_sha256: 377cb64f4dfbc8067a70c72a281615836cb09f887c144d9e14bdabc45b5e21fc
+  file: archive/organisation/carnet-de-sante-de-la-femme.pdf
+  size: 1089557
+  sha256: 377cb64f4dfbc8067a70c72a281615836cb09f887c144d9e14bdabc45b5e21fc
+  archived: '2026-12-12'
+- id: document-de-cadrage-programme-national-de-prise-en-charge-de
+  title: Document de cadrage – Programme national de prise en charge des femmes et enfants victimes de violence
+  year: null
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/document%20de%20cadrage%20ProgrammePrise%20en%20charge%20des%20femmes%20et%20enfants%20victimes%20de%20violence.pdf
+  source_page: null
+  note: Cadre de la prise en charge médicale et médico-sociale intégrée (UIPFEVV) des victimes de violence.
+  compressed: true
+  original_sha256: 2c2af37db546a5c44fae22b186c6554111821257a5e94191d391d5ca2440ac71
+  file: archive/mere-enfant/document-de-cadrage-programme-national-de-prise-en-charge-de.pdf
+  size: 7570519
+  sha256: b4e635dde11009c6b5f74a362b766ef92c7fd0e9e3da58289437cfbdedc566e3
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: guide-de-la-certification-des-causes-medicales-de-deces
+  title: Guide de la certification des causes médicales de décès
+  year: 2021
+  theme: organisation
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2021/guide%20de%20la%20certification%20des%20causes%20m%C3%A9dicales%20de%20d%C3%A9c%C3%A8s%20.pdf
+  source_page: null
+  note: Guide à l'usage des médecins pour remplir le certificat médical de décès (causes de décès, CIM).
+  compressed: true
+  original_sha256: f5fbfe384e0619420ff93aaf0c4cc390cf3011203b0f29b4edf28884c7a3f539
+  file: archive/organisation/guide-de-la-certification-des-causes-medicales-de-deces.pdf
+  size: 2943985
+  sha256: e2603c3d257cbf953a393db9e9395edd7a5135c675cce2e4bad92e4054d19256
+  archived: '2026-12-12'
+- id: carte-des-centres-de-prise-en-charge-de-la-rage-centres-anti
+  title: Carte des centres de prise en charge de la rage (centres antirabiques)
+  year: 2025
+  theme: organisation
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/PublishingImages/2025/12/Carte%20centres%20rage_Fr.png
+  source_page: https://www.sante.gov.ma/Pages/Accueil.aspx
+  note: Carte nationale des centres antirabiques pour l'orientation de la prophylaxie post-exposition.
+  original_sha256: 008d82a07a2b3bbe8044424c09e03497370a8b1f4e621a819155a0e428343aa9
+  file: archive/organisation/carte-des-centres-de-prise-en-charge-de-la-rage-centres-anti.png
+  size: 855016
+  sha256: 008d82a07a2b3bbe8044424c09e03497370a8b1f4e621a819155a0e428343aa9
+  archived: '2026-12-12'
+- id: accueil-et-orientation-des-usagers-des-hopitaux-publics
+  title: Accueil et orientation des usagers des hôpitaux publics
+  year: null
+  theme: organisation
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Programmes/Documents/Accueil.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme DHSA sur l'accueil et l'orientation des usagers à l'hôpital public
+  original_sha256: 3797ec4445a3a7b5a9960f33a4dd2509735177de6e5f9465f7d9f595de4eea72
+  file: archive/organisation/accueil-et-orientation-des-usagers-des-hopitaux-publics.pdf
+  size: 112498
+  sha256: 3797ec4445a3a7b5a9960f33a4dd2509735177de6e5f9465f7d9f595de4eea72
+  archived: '2026-12-12'
+- id: garde-et-astreinte
+  title: Garde et Astreinte
+  year: null
+  theme: organisation
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Programmes/Documents/GARDE_ASTREINTE.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme DHSA sur l'organisation de la garde et de l'astreinte hospitalières
+  original_sha256: 2c808bf2b088bb5797bdc0d2f64900a6c8448990b146de2c625c5e17dd8bb740
+  file: archive/organisation/garde-et-astreinte.pdf
+  size: 123200
+  sha256: 2c808bf2b088bb5797bdc0d2f64900a6c8448990b146de2c625c5e17dd8bb740
+  archived: '2026-12-12'
+- id: gestion-des-dechets-medicaux-et-pharmaceutiques-au-niveau-de
+  title: Gestion des déchets médicaux et pharmaceutiques au niveau des établissements hospitaliers
+  year: null
+  theme: organisation
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Programmes/Documents/GESTION_DECHETS.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme sur la gestion des déchets médicaux et pharmaceutiques à l'hôpital
+  original_sha256: 8edca701c3fd041053fe29cff9d122aed9f005ccb52dadf2b43d455f3062c9be
+  file: archive/organisation/gestion-des-dechets-medicaux-et-pharmaceutiques-au-niveau-de.pdf
+  size: 129591
+  sha256: 8edca701c3fd041053fe29cff9d122aed9f005ccb52dadf2b43d455f3062c9be
+  archived: '2026-12-12'
+- id: maternite-sans-risque
+  title: Maternité sans risque
+  year: null
+  theme: mere-enfant
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Programmes/Documents/MATERNITE_SANS_RISQUE.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme hospitalier maternité sans risque (DHSA)
+  original_sha256: 211d2d97a8574eb7c4301434b8fcc7fb268a50ec34996ec679ec45570900b555
+  file: archive/mere-enfant/maternite-sans-risque.pdf
+  size: 142673
+  sha256: 211d2d97a8574eb7c4301434b8fcc7fb268a50ec34996ec679ec45570900b555
+  archived: '2026-12-12'
+- id: organisation-hospitaliere
+  title: Organisation hospitalière
+  year: null
+  theme: organisation
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Programmes/Documents/ORGANISATION_HOSPITALIERE.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme DHSA sur l'organisation hospitalière
+  original_sha256: 43e51e6c641a7b4fa3a335e4daf4cc105c582dd1ab1b21ceeeb2c1fb01f446d3
+  file: archive/organisation/organisation-hospitaliere.pdf
+  size: 123202
+  sha256: 43e51e6c641a7b4fa3a335e4daf4cc105c582dd1ab1b21ceeeb2c1fb01f446d3
+  archived: '2026-12-12'
+- id: organisation-de-la-prise-en-charge-des-urgences
+  title: Organisation de la prise en charge des urgences
+  year: null
+  theme: urgences
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Programmes/Documents/ORGANISATION_PEC_URGENCES.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme sur l'organisation des urgences hospitalières (circuits rouge/vert/bleu)
+  original_sha256: 7a29db71769c74c589612d6c6b8e711a8eabd5a2c6a179e5a88cb4cadb533411
+  file: archive/urgences/organisation-de-la-prise-en-charge-des-urgences.pdf
+  size: 126821
+  sha256: 7a29db71769c74c589612d6c6b8e711a8eabd5a2c6a179e5a88cb4cadb533411
+  archived: '2026-12-12'
+- id: prevention-et-prise-en-charge-de-l-insuffisance-renale-chron
+  title: Prévention et prise en charge de l'insuffisance rénale chronique terminale
+  year: null
+  theme: mnt
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Programmes/Documents/PEC_INSUFFISANCE_RENALE.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme sur la prévention et la prise en charge de l'IRCT
+  original_sha256: 57e22caec96efefca8e71d0c1ce89c7575ddefd4611a0c8398ef311fcef47d54
+  file: archive/mnt/prevention-et-prise-en-charge-de-l-insuffisance-renale-chron.pdf
+  size: 140296
+  sha256: 57e22caec96efefca8e71d0c1ce89c7575ddefd4611a0c8398ef311fcef47d54
+  archived: '2026-12-12'
+- id: promotion-de-l-accreditation-hospitaliere
+  title: Promotion de l'accréditation hospitalière
+  year: null
+  theme: organisation
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Programmes/Documents/PROMOTION_ACCREDITATION_HOSPITALIERE.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme sur la démarche d'accréditation des hôpitaux
+  original_sha256: 98f370228d1ab15e3b486f1e956e847d52d11c5358850c923a45a12993d9698d
+  file: archive/organisation/promotion-de-l-accreditation-hospitaliere.pdf
+  size: 119247
+  sha256: 98f370228d1ab15e3b486f1e956e847d52d11c5358850c923a45a12993d9698d
+  archived: '2026-12-12'
+- id: mise-en-place-d-un-systeme-de-controle-des-infections-nosoco
+  title: Mise en place d'un système de contrôle des infections nosocomiales
+  year: null
+  theme: infectieux
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Programmes/Documents/Systeme_controle_infections_%20nosocomiales.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme sur le contrôle des infections nosocomiales (CLIN)
+  original_sha256: edde85d7b3624400ed95aa0eaa1c0066a91bd2845e92a09363475171306265d7
+  file: archive/infectieux/mise-en-place-d-un-systeme-de-controle-des-infections-nosoco.pdf
+  size: 122516
+  sha256: edde85d7b3624400ed95aa0eaa1c0066a91bd2845e92a09363475171306265d7
+  archived: '2026-12-12'
+- id: programme-de-rehabilitation-handicap-et-rehabilitation
+  title: Programme de réhabilitation (Handicap et réhabilitation)
+  year: null
+  theme: mnt
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Handicap%20et%20Rehabilitation.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national handicap et réhabilitation
+  original_sha256: b5dbe5dd046ccc76db09a7203a582b7460a5fd36fbea31483552398d30904387
+  file: archive/mnt/programme-de-rehabilitation-handicap-et-rehabilitation.pdf
+  size: 39155
+  sha256: b5dbe5dd046ccc76db09a7203a582b7460a5fd36fbea31483552398d30904387
+  archived: '2026-12-12'
+- id: programme-national-de-lutte-contre-l-hydatidose-echinococcos
+  title: Programme national de lutte contre l'Hydatidose/Echinococcose
+  year: null
+  theme: infectieux
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20Hydatidose.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de lutte contre l'hydatidose
+  original_sha256: de63be542e3a36aff75bdaac2162503348cbb31565a74e888dcb97f58fe53eb2
+  file: archive/infectieux/programme-national-de-lutte-contre-l-hydatidose-echinococcos.pdf
+  size: 50272
+  sha256: de63be542e3a36aff75bdaac2162503348cbb31565a74e888dcb97f58fe53eb2
+  archived: '2026-12-12'
+- id: programme-de-la-lutte-contre-les-vecteurs
+  title: Programme de la lutte contre les Vecteurs
+  year: null
+  theme: infectieux
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20Les%20vecteurs.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de lutte antivectorielle
+  original_sha256: 633bfcab77d64a9ad08a6692e61c172b9feba97ea124bbe45eeb83ffc7f8d6a0
+  file: archive/infectieux/programme-de-la-lutte-contre-les-vecteurs.pdf
+  size: 36281
+  sha256: 633bfcab77d64a9ad08a6692e61c172b9feba97ea124bbe45eeb83ffc7f8d6a0
+  archived: '2026-12-12'
+- id: programme-national-de-lutte-contre-les-maladies-dermatologiq
+  title: Programme national de lutte contre les maladies Dermatologiques et la Lèpre
+  year: null
+  theme: infectieux
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20la%20L%C3%A8pre.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de lutte contre la lèpre et les dermatoses
+  original_sha256: e79077489a98eea8a1f1a234ee1720ba3b4c7f78d987d625a9cba4b7b0ae0923
+  file: archive/infectieux/programme-national-de-lutte-contre-les-maladies-dermatologiq.pdf
+  size: 35836
+  sha256: e79077489a98eea8a1f1a234ee1720ba3b4c7f78d987d625a9cba4b7b0ae0923
+  archived: '2026-12-12'
+- id: programme-national-de-nutrition-lutte-contre-la-malnutrition
+  title: 'Programme national de nutrition : Lutte contre la Malnutrition Protéino-Énergétique'
+  year: null
+  theme: nutrition
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20la%20Malnutrition%20proteino-energitique.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de lutte contre la malnutrition protéino-énergétique
+  original_sha256: a5d47e681f6660c8ff288e804adef892a66ded263f97df82a7450dd2fd2a1763
+  file: archive/nutrition/programme-national-de-nutrition-lutte-contre-la-malnutrition.pdf
+  size: 39841
+  sha256: a5d47e681f6660c8ff288e804adef892a66ded263f97df82a7450dd2fd2a1763
+  archived: '2026-12-12'
+- id: programme-national-de-lutte-contre-la-toxicomanie
+  title: Programme national de lutte contre la Toxicomanie
+  year: null
+  theme: addictologie-sante-mentale
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20la%20Toxicomanie.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de lutte contre la toxicomanie
+  original_sha256: 1222463c0ef30dd3a16d0d5aca8bf2b618bf20b674452c7716c729e5b91ece7e
+  file: archive/addictologie-sante-mentale/programme-national-de-lutte-contre-la-toxicomanie.pdf
+  size: 47852
+  sha256: 1222463c0ef30dd3a16d0d5aca8bf2b618bf20b674452c7716c729e5b91ece7e
+  archived: '2026-12-12'
+- id: programme-national-de-lutte-antituberculeuse
+  title: Programme national de lutte Antituberculeuse
+  year: null
+  theme: infectieux
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20la%20Tuberculose.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de lutte antituberculeuse (PNLAT)
+  original_sha256: a6e2e3b28bddaf8201a2ed2a4b2424c788a0fe29a7546db0f69378e8783a5b6c
+  file: archive/infectieux/programme-national-de-lutte-antituberculeuse.pdf
+  size: 46418
+  sha256: a6e2e3b28bddaf8201a2ed2a4b2424c788a0fe29a7546db0f69378e8783a5b6c
+  archived: '2026-12-12'
+- id: programme-national-de-prevention-et-de-lutte-contre-le-cance
+  title: Programme national de prévention et de lutte contre le Cancer
+  year: null
+  theme: mnt
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20le%20Cancer.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de prévention et de lutte contre le cancer
+  original_sha256: bfc0cf37c8b2d5c791b52374c92f014b1093aa81a93dc787e218bf55887636be
+  file: archive/mnt/programme-national-de-prevention-et-de-lutte-contre-le-cance.pdf
+  size: 54572
+  sha256: bfc0cf37c8b2d5c791b52374c92f014b1093aa81a93dc787e218bf55887636be
+  archived: '2026-12-12'
+- id: programme-national-de-lutte-contre-le-tabagisme
+  title: Programme national de lutte contre le Tabagisme
+  year: null
+  theme: mnt
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20le%20Tabagisme.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de lutte contre le tabagisme
+  original_sha256: 332262f5ff8a3d8881057d849025be54a9254474be13bd0f176edb5292133690
+  file: archive/mnt/programme-national-de-lutte-contre-le-tabagisme.pdf
+  size: 51742
+  sha256: 332262f5ff8a3d8881057d849025be54a9254474be13bd0f176edb5292133690
+  archived: '2026-12-12'
+- id: programme-national-de-lutte-contre-les-infections-sexuelleme
+  title: Programme national de lutte contre les Infections Sexuellement Transmissibles et Sida
+  year: null
+  theme: infectieux
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20les%20IST-SIDA.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de lutte contre les IST/sida
+  original_sha256: 6523bbbc082d0625fa9a63af907c0072e2737ea045d59a54012236a6833735e3
+  file: archive/infectieux/programme-national-de-lutte-contre-les-infections-sexuelleme.pdf
+  size: 62034
+  sha256: 6523bbbc082d0625fa9a63af907c0072e2737ea045d59a54012236a6833735e3
+  archived: '2026-12-12'
+- id: programme-national-de-lutte-contre-les-leishmanioses
+  title: Programme national de lutte contre les Leishmanioses
+  year: null
+  theme: infectieux
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20les%20Leishmanioses.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de lutte contre les leishmanioses
+  original_sha256: 1716d36e5aadc292ac361ee4b4adc104172f5842e1a46210337f3653c7efa9e5
+  file: archive/infectieux/programme-national-de-lutte-contre-les-leishmanioses.pdf
+  size: 54903
+  sha256: 1716d36e5aadc292ac361ee4b4adc104172f5842e1a46210337f3653c7efa9e5
+  archived: '2026-12-12'
+- id: programme-national-de-lutte-contre-la-cecite
+  title: Programme national de lutte contre la Cécité
+  year: null
+  theme: mnt
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20les%20maladies%20oculaires%20c%C3%A9citantes.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de lutte contre les maladies oculaires cécitantes
+  original_sha256: ba0544f0f88d7aa4230314bbe371578ca41c9fd82ff54db663f6b753b34dd3f7
+  file: archive/mnt/programme-national-de-lutte-contre-la-cecite.pdf
+  size: 50359
+  sha256: ba0544f0f88d7aa4230314bbe371578ca41c9fd82ff54db663f6b753b34dd3f7
+  archived: '2026-12-12'
+- id: programme-national-de-lutte-contre-les-troubles-dus-a-la-car
+  title: Programme national de lutte contre les troubles dus à la Carence en Iode
+  year: null
+  theme: nutrition
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20maladies%20de%20la%20Carence%20en%20Iode.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de lutte contre les troubles dus à la carence en iode
+  original_sha256: e16492ee047f4ded333b74f10f5379f3e5e1272f2df42574aa96cd2c2c61da87
+  file: archive/nutrition/programme-national-de-lutte-contre-les-troubles-dus-a-la-car.pdf
+  size: 34593
+  sha256: e16492ee047f4ded333b74f10f5379f3e5e1272f2df42574aa96cd2c2c61da87
+  archived: '2026-12-12'
+- id: les-programmes-sanitaires-geres-par-le-service-des-maladies
+  title: Les programmes sanitaires gérés par le service des Maladies Epidémiques
+  year: null
+  theme: infectieux
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Organisation%20de%20la%20lutte%20contre%20les%20Maladies%20%C3%A9pid%C3%A9miques.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche sur l'organisation de la lutte contre les maladies épidémiques (DELM)
+  original_sha256: b47aae2103329960d68d208030081effaec359371ead75214e45a6d2535b9ae0
+  file: archive/infectieux/les-programmes-sanitaires-geres-par-le-service-des-maladies.pdf
+  size: 45875
+  sha256: b47aae2103329960d68d208030081effaec359371ead75214e45a6d2535b9ae0
+  archived: '2026-12-12'
+- id: programme-de-prise-en-charge-integree-de-la-sante-de-l-enfan
+  title: Programme de prise en charge intégrée de la Santé de l'Enfant
+  year: null
+  theme: mere-enfant
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/PEC%20integree%20de%20la%20Sant%C3%A9%20de%20l'enfant.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme PCIE (prise en charge intégrée de l'enfant)
+  original_sha256: 69d701d0f724ed5c1715b695ecf28d64e809434352b3592509db3abd2a5bfa50
+  file: archive/mere-enfant/programme-de-prise-en-charge-integree-de-la-sante-de-l-enfan.pdf
+  size: 45274
+  sha256: 69d701d0f724ed5c1715b695ecf28d64e809434352b3592509db3abd2a5bfa50
+  archived: '2026-12-12'
+- id: programme-national-de-planification-familiale
+  title: Programme national de Planification Familiale
+  year: null
+  theme: mere-enfant
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Planification%20familiale.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de planification familiale
+  original_sha256: d3f749e6031ba0065e09c1d0a1694cd6f240c18687f7bac80608c730ceefcce2
+  file: archive/mere-enfant/programme-national-de-planification-familiale.pdf
+  size: 59450
+  sha256: d3f749e6031ba0065e09c1d0a1694cd6f240c18687f7bac80608c730ceefcce2
+  archived: '2026-12-12'
+- id: programme-national-de-prevention-et-de-lutte-contre-les-mala
+  title: Programme national de prévention et de lutte contre les Maladies Cardiovasculaires
+  year: null
+  theme: mnt
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Prevention%20maladies%20cardiovasculaires.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de lutte contre les maladies cardiovasculaires
+  original_sha256: 1c274c2c9aee11485680324c76cf4d7a8ec99ed3f0fce7a08d5fcd61117d6ca6
+  file: archive/mnt/programme-national-de-prevention-et-de-lutte-contre-les-mala.pdf
+  size: 40570
+  sha256: 1c274c2c9aee11485680324c76cf4d7a8ec99ed3f0fce7a08d5fcd61117d6ca6
+  archived: '2026-12-12'
+- id: programme-d-assainissement-de-base-controle-sanitaire-des-ea
+  title: Programme d'assainissement de base (Contrôle Sanitaire des Eaux de Boisson et de l'Assainissement)
+  year: null
+  theme: organisation
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Programme%20Controle%20Eau%20et%20Assainissement.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de contrôle sanitaire de l'eau et de l'assainissement
+  original_sha256: 565b0458733e6fe77b4282a337268ffb6f3596c1a702b1a2362b9023b8bc2ae8
+  file: archive/organisation/programme-d-assainissement-de-base-controle-sanitaire-des-ea.pdf
+  size: 45565
+  sha256: 565b0458733e6fe77b4282a337268ffb6f3596c1a702b1a2362b9023b8bc2ae8
+  archived: '2026-12-12'
+- id: programme-national-de-prevention-et-de-lutte-contre-le-diabe
+  title: Programme national de prévention et de lutte contre le Diabète
+  year: null
+  theme: mnt
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Programme%20Diab%C3%A8te.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de lutte contre le diabète
+  original_sha256: 08c0468c3fda9ee229085ddbb592a98867aa8c0aa198f9b3cd9c8457bcd7114c
+  file: archive/mnt/programme-national-de-prevention-et-de-lutte-contre-le-diabe.pdf
+  size: 39638
+  sha256: 08c0468c3fda9ee229085ddbb592a98867aa8c0aa198f9b3cd9c8457bcd7114c
+  archived: '2026-12-12'
+- id: programme-national-d-immunisation
+  title: Programme national d'Immunisation
+  year: null
+  theme: infectieux
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Programme%20National%20d'Immunisation.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national d'immunisation (PNI)
+  original_sha256: 4113f66690cdfb16b1836f50694c63b99efd2a80ed50146080ba3489c76ea81b
+  file: archive/infectieux/programme-national-d-immunisation.pdf
+  size: 37717
+  sha256: 4113f66690cdfb16b1836f50694c63b99efd2a80ed50146080ba3489c76ea81b
+  archived: '2026-12-12'
+- id: programme-national-de-nutrition-lutte-contre-les-troubles-du
+  title: 'Programme national de nutrition : Lutte contre les troubles dus aux carences en Micronutriments'
+  year: null
+  theme: nutrition
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Programme%20National%20de%20Lutte%20contre%20la%20Malnutrition.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de lutte contre les carences en micronutriments
+  original_sha256: e194c45eaf12565c259da787d49548eb644bc970376ee6888c30d88ac9ebd27e
+  file: archive/nutrition/programme-national-de-nutrition-lutte-contre-les-troubles-du.pdf
+  size: 43757
+  sha256: e194c45eaf12565c259da787d49548eb644bc970376ee6888c30d88ac9ebd27e
+  archived: '2026-12-12'
+- id: programme-de-la-surveillance-epidemiologique
+  title: Programme de la Surveillance Epidémiologique
+  year: null
+  theme: infectieux
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Programme%20de%20Surveillance%20%C3%A9pid%C3%A9miologique.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de surveillance épidémiologique (DELM)
+  original_sha256: bdcd3b59b7a656c2944efdd3e0785c2aec6d5fa65bf8da810ecadfef70c216d6
+  file: archive/infectieux/programme-de-la-surveillance-epidemiologique.pdf
+  size: 41601
+  sha256: bdcd3b59b7a656c2944efdd3e0785c2aec6d5fa65bf8da810ecadfef70c216d6
+  archived: '2026-12-12'
+- id: programme-de-la-geriatrie
+  title: Programme de la Gériatrie
+  year: null
+  theme: mnt
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Programme%20de%20la%20Geriatrie.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de santé des personnes âgées
+  original_sha256: f8a3e6455dd31e230c0dd24919d10f38326d76d58aa7c8b7addb711d1fe3bdd9
+  file: archive/mnt/programme-de-la-geriatrie.pdf
+  size: 39130
+  sha256: f8a3e6455dd31e230c0dd24919d10f38326d76d58aa7c8b7addb711d1fe3bdd9
+  archived: '2026-12-12'
+- id: programme-national-de-nutrition-promotion-protection-et-sout
+  title: 'Programme national de nutrition : Promotion, Protection et Soutien de l''Allaitement Maternel'
+  year: null
+  theme: nutrition
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Promotion%20de%20l'Allaitement%20maternel.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de promotion de l'allaitement maternel
+  original_sha256: c344d6e8e626e6350e2106eb723a3c6d85d17d3f0f2be0a12cb7978441ebf387
+  file: archive/nutrition/programme-national-de-nutrition-promotion-protection-et-sout.pdf
+  size: 45987
+  sha256: c344d6e8e626e6350e2106eb723a3c6d85d17d3f0f2be0a12cb7978441ebf387
+  archived: '2026-12-12'
+- id: programme-de-la-protection-de-la-sante-de-la-mere-maternite
+  title: 'Programme de la protection de la santé de la mère : « maternité sans risques »'
+  year: null
+  theme: mere-enfant
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Protection%20Sante%20de%20la%20m%C3%A8re.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de santé maternelle
+  original_sha256: 47a716d993493b346b548de0e8ab3d25d7f3d370fc644064e820d61fec9b5ce9
+  file: archive/mere-enfant/programme-de-la-protection-de-la-sante-de-la-mere-maternite.pdf
+  size: 55934
+  sha256: 47a716d993493b346b548de0e8ab3d25d7f3d370fc644064e820d61fec9b5ce9
+  archived: '2026-12-12'
+- id: programme-national-de-sante-bucco-dentaire
+  title: Programme national de santé Bucco-dentaire
+  year: null
+  theme: mnt
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Sante%20Buccodentaire.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de santé bucco-dentaire
+  original_sha256: 33a641c0b8f0256fd0f24901537e801a504aca39bb42cda60f14ee61fe3f3b69
+  file: archive/mnt/programme-national-de-sante-bucco-dentaire.pdf
+  size: 64614
+  sha256: 33a641c0b8f0256fd0f24901537e801a504aca39bb42cda60f14ee61fe3f3b69
+  archived: '2026-12-12'
+- id: programme-enfants-et-femmes-victimes-de-violence
+  title: Programme Enfants et Femmes Victimes de Violence
+  year: null
+  theme: mere-enfant
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Sante%20des%20Enfants%20et%20femmes%20victimes%20de%20violence%5D.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de prise en charge des femmes et enfants victimes de violence
+  original_sha256: 27425ba83b7ebc104ea5cabc93240f0a97560481f9cc2d5ebd6962eff0aa211a
+  file: archive/mere-enfant/programme-enfants-et-femmes-victimes-de-violence.pdf
+  size: 36597
+  sha256: 27425ba83b7ebc104ea5cabc93240f0a97560481f9cc2d5ebd6962eff0aa211a
+  archived: '2026-12-12'
+- id: programme-national-de-sante-mentale
+  title: Programme national de Santé Mentale
+  year: null
+  theme: addictologie-sante-mentale
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Sante%20mentale.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de santé mentale
+  original_sha256: c3f375b2c62d28dfbe6a5482688ca3053a21171ab1db31e67802eacd56040f76
+  file: archive/addictologie-sante-mentale/programme-national-de-sante-mentale.pdf
+  size: 49368
+  sha256: c3f375b2c62d28dfbe6a5482688ca3053a21171ab1db31e67802eacd56040f76
+  archived: '2026-12-12'
+- id: programme-de-la-sante-des-adolescents-et-des-jeunes
+  title: Programme de la santé des Adolescents et des Jeunes
+  year: null
+  theme: mere-enfant
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Sant%C3%A9%20des%20Adolescents%20et%20des%20jeunes.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme de santé des adolescents et des jeunes
+  original_sha256: 718ee2761c8b27e3f189110e155d10696e06f73a003b62f72146078f02cf3648
+  file: archive/mere-enfant/programme-de-la-sante-des-adolescents-et-des-jeunes.pdf
+  size: 42639
+  sha256: 718ee2761c8b27e3f189110e155d10696e06f73a003b62f72146078f02cf3648
+  archived: '2026-12-12'
+- id: programme-national-de-la-sante-des-travailleurs
+  title: Programme national de la Santé des Travailleurs
+  year: null
+  theme: organisation
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Sant%C3%A9%20des%20travailleurs.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de santé au travail
+  original_sha256: 8d8f9b138c76137cfa821935e388614b32b16d04aab6100f5249dd856e0d2664
+  file: archive/organisation/programme-national-de-la-sante-des-travailleurs.pdf
+  size: 40388
+  sha256: 8d8f9b138c76137cfa821935e388614b32b16d04aab6100f5249dd856e0d2664
+  archived: '2026-12-12'
+- id: programme-national-de-la-sante-scolaire-et-universitaire
+  title: Programme national de la Santé Scolaire et Universitaire
+  year: null
+  theme: mere-enfant
+  type: Fiche programme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Sant%C3%A9%20scolaire%20et%20universitaire.pdf
+  source_page: https://www.sante.gov.ma/Programmes/Pages/default.aspx
+  note: Fiche programme national de santé scolaire et universitaire
+  original_sha256: e08b3e041b8a66db5f0e5dc2b6c66f9425c10b8900b152540ff1ba4e876812ad
+  file: archive/mere-enfant/programme-national-de-la-sante-scolaire-et-universitaire.pdf
+  size: 44895
+  sha256: e08b3e041b8a66db5f0e5dc2b6c66f9425c10b8900b152540ff1ba4e876812ad
+  archived: '2026-12-12'
+- id: politique-pharmaceutique-nationale-2015
+  title: Politique Pharmaceutique Nationale 2015
+  year: 2016
+  theme: pharmacie
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2016/02/PPN-Fr-2015.pdf
+  source_page: https://www.sante.gov.ma/Medicaments/Pages/Guides.aspx
+  note: Document de politique pharmaceutique nationale (DMP)
+  original_sha256: 401d77cd1cf3b66690b8020d8f816350d8f08016b6d201dc7f26bf531df83e12
+  file: archive/pharmacie/politique-pharmaceutique-nationale-2015.pdf
+  size: 909325
+  sha256: 401d77cd1cf3b66690b8020d8f816350d8f08016b6d201dc7f26bf531df83e12
+  archived: '2026-12-12'
+- id: 2eme-conference-nationale-sur-la-sante-1-3-juillet-2013-rapp
+  title: 'المناظرة الوطنية الثانية للصحة : التقرير العام (2ème Conférence nationale sur la santé, 1-3 juillet 2013 – Rapport général)'
+  year: 2022
+  theme: organisation
+  type: Rapport
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2022/09/2%C3%A8me%20Conf%C3%A9rence%20Nationale%20sur%20la%20Sant%C3%A9%201er,%202%20et%203%20Juillet%202013%20Rapport%20G%C3%A9n%C3%A9ral.pdf
+  source_page: https://www.sante.gov.ma/sites/Ar/Publications/Pages/Dossiers.aspx
+  note: Rapport général de la 2e conférence nationale sur la santé (Marrakech 2013)
+  compressed: true
+  original_sha256: 91ae663acebaf3bbc45e890deaf0fa9c826a6748d4eba10f5c1be859c9255e9f
+  file: archive/organisation/2eme-conference-nationale-sur-la-sante-1-3-juillet-2013-rapp.pdf
+  size: 20046354
+  sha256: f31739268ba5a4a727191181b61323f44adbd014b5cf0d20a66df4b1ca7a1667
+  archived: '2026-12-12'
+- id: nomenclature-nationale-des-medicaments-et-dispositifs-medica
+  title: Nomenclature nationale des médicaments et dispositifs médicaux essentiels – LNM Essentiels édition 2019 (circulaire + listes)
+  year: 2024
+  theme: pharmacie
+  type: Protocole
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2024/07/2020%20DHSA%20-%20Nomenclature%20nationale%20MDM%20Essentiels%20%C3%A9d.2019%20-%20Circulaire%20+%20listes%20version%20int%C3%A9grale.pdf
+  source_page: https://www.sante.gov.ma/Medicaments/PHCS/Pages/default.aspx
+  note: Circulaire DHSA et liste nationale des médicaments et DM essentiels
+  original_sha256: 37492e6ac77bc12b6ada1371cfbd4ce173c258e1ababcf972e71cc8a7c3ae30e
+  file: archive/pharmacie/nomenclature-nationale-des-medicaments-et-dispositifs-medica.pdf
+  size: 28340251
+  sha256: 37492e6ac77bc12b6ada1371cfbd4ce173c258e1ababcf972e71cc8a7c3ae30e
+  archived: '2026-12-12'
+- id: circulaire-liste-nationale-des-medicaments-et-dispositifs-me
+  title: Circulaire – Liste nationale des médicaments et dispositifs médicaux essentiels (Commission nationale, 2024)
+  year: 2024
+  theme: pharmacie
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2024/07/2024%20DHSA%20-%20Nouvelle%20lettre%20circulaire%20Commission%20nationale%20MPS%20Ess.pdf
+  source_page: https://www.sante.gov.ma/Medicaments/PHCS/Pages/default.aspx
+  note: Lettre circulaire DHSA 2024 sur la commission nationale des médicaments et DM essentiels
+  original_sha256: f1830e3953e9de70f71ffe675182f6229c461e4487bf8a9009ed20d0d7b5fe17
+  file: archive/pharmacie/circulaire-liste-nationale-des-medicaments-et-dispositifs-me.pdf
+  size: 1067990
+  sha256: f1830e3953e9de70f71ffe675182f6229c461e4487bf8a9009ed20d0d7b5fe17
+  archived: '2026-12-12'
+- id: guide-des-medicaments-remboursables
+  title: Guide des médicaments remboursables
+  year: null
+  theme: pharmacie
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/Activite/guide%20mdcts%20remboursables.pdf
+  source_page: https://www.sante.gov.ma/Medicaments/Pages/Guides.aspx
+  note: Guide des médicaments admis au remboursement (AMO)
+  compressed: true
+  original_sha256: 944e1cb4f8a794e7611441e9e54710353806d9989bad0635ebc2a0e6d0d3bff1
+  file: archive/pharmacie/guide-des-medicaments-remboursables.pdf
+  size: 794153
+  sha256: 23a415b6d5bfa9f851158371044eba51b876ff719b4f3324fc5d9b1b4419961a
+  archived: '2026-12-12'
+- id: livre-blanc
+  title: 'الكتاب الأبيض : من أجل حكامة جديدة لقطاع الصحة (Livre blanc)'
+  year: null
+  theme: organisation
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/annonces/Livre%20Blanc%20Arabe.pdf
+  source_page: https://www.sante.gov.ma/sites/Ar/Publications/Pages/Dossiers.aspx
+  note: Livre blanc (version arabe) issu de la 2e conférence nationale sur la santé
+  original_sha256: 21870386c70a7d726b6a6eb542963ff87548613b238cdfbac8d4df9bdc607cfb
+  file: archive/organisation/livre-blanc.pdf
+  size: 3010332
+  sha256: 21870386c70a7d726b6a6eb542963ff87548613b238cdfbac8d4df9bdc607cfb
+  archived: '2026-12-12'
+- id: attentes-en-sante
+  title: إنتظارات الصحة (Attentes en santé)
+  year: null
+  theme: organisation
+  type: Rapport
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/annonces/intidarate%20arabe.pdf
+  source_page: https://www.sante.gov.ma/sites/Ar/Publications/Pages/Dossiers.aspx
+  note: Document stratégique en arabe sur les attentes de la population en matière de santé
+  compressed: true
+  original_sha256: e8a41861c7b6ae1ef6e7be178e22b65ee1961b298f64cbe089a2d1b9f6a03ee3
+  file: archive/organisation/attentes-en-sante.pdf
+  size: 2257623
+  sha256: 6617ae4aefdf9edcbd714feb53a02fb3f52b9be9ff4f95f41e1d7960a93b2c3a
+  archived: '2026-12-12'
+- id: 2012-2016
+  title: الاستراتيجية القطاعية للصحة 2012-2016
+  year: null
+  theme: organisation
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/annonces/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9%D9%8A%D8%A9%20%D9%84%D9%84%D8%B5%D8%AD%D8%A9%202012-2016.pdf
+  source_page: https://www.sante.gov.ma/sites/Ar/Publications/Pages/Dossiers.aspx
+  note: Stratégie sectorielle de santé 2012-2016 (version arabe)
+  original_sha256: 4678a4f43e86683097057d7bdb29c825837fe74122b0d1dc33c461d12c678f2d
+  file: archive/organisation/2012-2016.pdf
+  size: 1974796
+  sha256: 4678a4f43e86683097057d7bdb29c825837fe74122b0d1dc33c461d12c678f2d
+  archived: '2026-12-12'
+- id: guide-d-organisation-et-de-fonctionnement-de-la-pharmacie-ho
+  title: Guide d'organisation et de fonctionnement de la pharmacie hospitalière
+  year: null
+  theme: pharmacie
+  type: Guide
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/Guide%20d'organisation%20et%20de%20fonctionnement%20de%20la%20pharmacie%20hospitali%C3%A8re.pdf
+  source_page: https://www.sante.gov.ma/Medicaments/Pages/Guides.aspx
+  note: Guide normatif de la pharmacie hospitalière (appui UE)
+  original_sha256: a9be30da35668c98470cfde2d2c54c4cd9ade85ef3a59391e399e451a4b4e5bc
+  file: archive/pharmacie/guide-d-organisation-et-de-fonctionnement-de-la-pharmacie-ho.pdf
+  size: 13648456
+  sha256: 81d239f1bada5f3dd3b226ace010ad4a6b9a1ab68f2f56d789b31489e32c7a04
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: rapport-sur-la-cooperation-en-sante-biennie-2012-2013
+  title: Rapport sur la coopération en santé – Biennie 2012-2013
+  year: null
+  theme: organisation
+  type: Rapport
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Style%20Library/Images/Activit%C3%A9s/rapportsante.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx
+  note: Rapport de la coopération internationale en santé 2012-2013
+  original_sha256: 6b6d135b48b554d63cac49b43974e3742a6e56e727a0dab45c169a4e858a6af6
+  file: archive/organisation/rapport-sur-la-cooperation-en-sante-biennie-2012-2013.pdf
+  size: 5108534
+  sha256: 2e485f379692d380f53bb13e83d4f758eaf412e7e6fe08c74b16cbf2c7604f63
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: circulaire-n-4-relative-a-la-creation-du-comite-de-gestion-d
+  title: Circulaire n° 4 relative à la création du comité de gestion des centres hospitaliers
+  year: null
+  theme: organisation
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/ETABLISSEMENTSSOUSTUTELLEDUMINISTEREDELASANTE/CIRCULAIRE%20RELATIVE%20A%20LA%20CREATION%20DU%20COMITE%20DE%20GESTION%20DES%20CENTRES%20HOSPITALIERS.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/ETABLISSEMENTS-SOUS-TUTELLE-DU-MINISTERE-DE-LA-SANTE.aspx
+  note: Circulaire sur les comités de gestion des centres hospitaliers
+  original_sha256: 44356fdd8b620228b17bea9ab77d342e0978630cd55d932b0ab45b1dd5fc3a73
+  file: archive/organisation/circulaire-n-4-relative-a-la-creation-du-comite-de-gestion-d.pdf
+  size: 52371
+  sha256: 44356fdd8b620228b17bea9ab77d342e0978630cd55d932b0ab45b1dd5fc3a73
+  archived: '2026-12-12'
+- id: circulaire-n-07-relative-a-la-reorganisation-du-centre-natio
+  title: Circulaire n° 07 relative à la réorganisation du Centre National de Transfusion Sanguine
+  year: 1999
+  theme: organisation
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/ETABLISSEMENTSSOUSTUTELLEDUMINISTEREDELASANTE/Circulaire%20relative%20%C3%A0%20la%20r%C3%A9organisation%20du%20Centre%20National%20de%20Transfusion%20Sanguine.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/ETABLISSEMENTS-SOUS-TUTELLE-DU-MINISTERE-DE-LA-SANTE.aspx
+  note: Circulaire du 8 avril 1999 réorganisant le CNTS
+  original_sha256: 2426d0e2b73c9b8b0e72dd76f1c6494f192db9d8cac554bc4cd6b9c825248027
+  file: archive/organisation/circulaire-n-07-relative-a-la-reorganisation-du-centre-natio.pdf
+  size: 327447
+  sha256: 2426d0e2b73c9b8b0e72dd76f1c6494f192db9d8cac554bc4cd6b9c825248027
+  archived: '2026-12-12'
+- id: circulaire-n-40-236-de10-relative-a-la-collecte-des-dechets
+  title: Circulaire N° 40 236 DE10 relative à la collecte des déchets hospitaliers
+  year: null
+  theme: organisation
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/GESTIONETELIMINATIONDESDECHETS/Circulaire%20N%C2%B0%2040%20236%20DE10%20relative%20%C3%A0%20la%20collecte%20des%20d%C3%A9chets%20hospitaliers.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/GESTION-ET-ELIMINATION-DES-DECHETS.aspx
+  note: Circulaire sur la collecte des déchets hospitaliers
+  original_sha256: 396d509f45c9a556aa98ea9f182295ec020ec1dcf014cb952665054a0eb24f42
+  file: archive/organisation/circulaire-n-40-236-de10-relative-a-la-collecte-des-dechets.pdf
+  size: 125837
+  sha256: 396d509f45c9a556aa98ea9f182295ec020ec1dcf014cb952665054a0eb24f42
+  archived: '2026-12-12'
+- id: circulaire-n-16-de-10-creation-des-commissions-d-inspection
+  title: Circulaire n° 16 DE 10 – Création des commissions d'inspection des établissements de soins
+  year: null
+  theme: organisation
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/GESTIONETELIMINATIONDESDECHETS/Circulaire%20n%C2%B0%2016%20DE%2010%20Cr%C3%A9ation%20des%20commissions%20d'inspection%20des%20%C3%A9tablissements%20de.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/GESTION-ET-ELIMINATION-DES-DECHETS.aspx
+  note: Circulaire créant les commissions d'inspection des établissements de soins
+  original_sha256: 62accca3800223e1e9579a5e1834a9316edb642871d69c97dd67e36c698b5c3b
+  file: archive/organisation/circulaire-n-16-de-10-creation-des-commissions-d-inspection.pdf
+  size: 102194
+  sha256: 62accca3800223e1e9579a5e1834a9316edb642871d69c97dd67e36c698b5c3b
+  archived: '2026-12-12'
+- id: circulaire-n-230-dhsa-22-sur-la-proprete-l-hygiene-des-locau
+  title: Circulaire n° 230 DHSA/22 sur la propreté, l'hygiène des locaux, la gestion et le traitement des déchets des établissements de soins
+  year: 1996
+  theme: organisation
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/GESTIONETELIMINATIONDESDECHETS/Circulaire%20n%C2%B0%20230%20DHSA%20%2022%20sur%20la%20propret%C3%A9,%20l'hygi%C3%A8ne%20des%20locaux,%20la%20gestion%20et%20le%20traitement.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/GESTION-ET-ELIMINATION-DES-DECHETS.aspx
+  note: Circulaire sur l'hygiène des locaux et la gestion des déchets de soins
+  original_sha256: c351f92ce9e8fd400e1e3ba2edda09f81ed38762d4995285e04ec7edf6298f9c
+  file: archive/organisation/circulaire-n-230-dhsa-22-sur-la-proprete-l-hygiene-des-locau.pdf
+  size: 188807
+  sha256: c351f92ce9e8fd400e1e3ba2edda09f81ed38762d4995285e04ec7edf6298f9c
+  archived: '2026-12-12'
+- id: circulaire-du-21-decembre-2015-relative-a-la-tenue-professio
+  title: Circulaire du 21 décembre 2015 relative à la tenue professionnelle en milieu hospitalier
+  year: 2015
+  theme: organisation
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/ORGANISATIONETATTRIBUTIONSDUMINISTEREDELASANTE/Circulaire%20du%2021%20d%C3%A9cembre%202015%20relative%20au%20tenue%20professionnelle%20en%20milieu%20hospitalier.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/ORGANISATION-ET-ATTRIBUTIONS-DU-MINISTERE-DE-LA-SANTE.aspx
+  note: Circulaire sur la tenue professionnelle à l'hôpital
+  original_sha256: 99b015cb4ea65a3b7d0b6129beb5f1fda7146a3a58381fb293730684f359e545
+  file: archive/organisation/circulaire-du-21-decembre-2015-relative-a-la-tenue-professio.pdf
+  size: 64373
+  sha256: 99b015cb4ea65a3b7d0b6129beb5f1fda7146a3a58381fb293730684f359e545
+  archived: '2026-12-12'
+- id: securite-du-systeme-d-information-du-ministere-de-la-sante
+  title: Sécurité du Système d'information du Ministère de la Santé
+  year: null
+  theme: organisation
+  type: Référentiel
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/ORGANISATIONETATTRIBUTIONSDUMINISTEREDELASANTE/S%C3%A9curit%C3%A9%20du%20Syst%C3%A8me%20d'information%20du%20Minist%C3%A8re%20de%20la%20Sant%C3%A9.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/ORGANISATION-ET-ATTRIBUTIONS-DU-MINISTERE-DE-LA-SANTE.aspx
+  note: Texte/circulaire sur la sécurité du système d'information du ministère
+  original_sha256: 3e6e2f5f70db3a7bf06a2f1d71d7877ba3e9bbf1bfc3725b572c332bb8fd9032
+  file: archive/organisation/securite-du-systeme-d-information-du-ministere-de-la-sante.pdf
+  size: 1520483
+  sha256: 3e6e2f5f70db3a7bf06a2f1d71d7877ba3e9bbf1bfc3725b572c332bb8fd9032
+  archived: '2026-12-12'
+- id: circulaire-du-09-11-2015-relative-a-la-declaration-des-deces
+  title: Circulaire du 09-11-2015 relative à la déclaration des décès des femmes âgées entre 15-49 ans
+  year: 2015
+  theme: mere-enfant
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/PROTECTION_DE_LA_SANTE_PUBLIQUE/Circulaire%20du%2009%2011%202015.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/PROTECTION%20DE%20LA%20SANTE%20PUBLIQUE.aspx
+  note: Circulaire DHSA sur la surveillance des décès maternels
+  original_sha256: 2447407e2e2e6e64e81e5a266520083c4f7e417c8933bb82f43345ef7364180c
+  file: archive/mere-enfant/circulaire-du-09-11-2015-relative-a-la-declaration-des-deces.pdf
+  size: 415130
+  sha256: 2447407e2e2e6e64e81e5a266520083c4f7e417c8933bb82f43345ef7364180c
+  archived: '2026-12-12'
+- id: circulaire-n-029972-2009-relative-a-l-obligation-de-la-decla
+  title: Circulaire n° 029972 (2009) relative à l'obligation de la déclaration de certaines maladies et la prescription des mesures prophylactiques
+  year: 2009
+  theme: organisation
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/PROTECTION_DE_LA_SANTE_PUBLIQUE/Circulaire%20n%C2%B0%20029972%20relative%20%C3%A0%20l'obligation%20de%20la%20d%C3%A9claration%20de%20certaines%20maladies%20et%20la%20prescription%20des.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/PROTECTION%20DE%20LA%20SANTE%20PUBLIQUE.aspx
+  note: Circulaire sur les maladies à déclaration obligatoire
+  original_sha256: 0576825c07123d4bc68ccf25932862203fb1259aa25594e27c282631c9a2f185
+  file: archive/organisation/circulaire-n-029972-2009-relative-a-l-obligation-de-la-decla.pdf
+  size: 77084
+  sha256: 0576825c07123d4bc68ccf25932862203fb1259aa25594e27c282631c9a2f185
+  archived: '2026-12-12'
+- id: circulaire-relative-a-la-procedure-d-autorisation-d-importat
+  title: Circulaire relative à la procédure d'autorisation d'importation de médicaments et de dispositifs médicaux à titre de dons
+  year: null
+  theme: pharmacie
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/REGLEMENTATIONAPPLICABLEAUPRODUITSDESANTE/Circulaire%20relative%20%C3%A0%20proc%C3%A9dure%20d'autorisation%20d'importation%20de%20m%C3%A9dicaments%20et%20de%20dispositifs%20m%C3%A9dicaux%20%C3%A0%20titre%20de%20dons.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/REGLEMENTATION-APPLICABLE-AU-PRODUITS-DE-SANTE.aspx
+  note: Circulaire DMP sur l'importation de médicaments et DM en dons
+  original_sha256: de853e178fbdb5a2bbaa6ed7b816589aaae273c2ab945228d2cc68c897627677
+  file: archive/pharmacie/circulaire-relative-a-la-procedure-d-autorisation-d-importat.pdf
+  size: 468800
+  sha256: de853e178fbdb5a2bbaa6ed7b816589aaae273c2ab945228d2cc68c897627677
+  archived: '2026-12-12'
+- id: circulaire-relative-a-la-liste-des-medicaments-et-des-dispos
+  title: Circulaire relative à la liste des médicaments et des dispositifs médicaux essentiels pour les établissements de soins de santé de base en milieu rural
+  year: null
+  theme: pharmacie
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/REGLEMENTATIONAPPLICABLEAUPRODUITSDESANTE/DISPOSITIFS%20DE%20SOINS%20DE%20SANTE%20DE%20BASE%20EN%20MILIEU%20RURAL.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/REGLEMENTATION-APPLICABLE-AU-PRODUITS-DE-SANTE.aspx
+  note: Circulaire sur la liste des médicaments essentiels des ESSB ruraux
+  original_sha256: ba916a88cbbd26539edee1573fae081d144367dde27e1cd8a25b9cc3b0beb0b0
+  file: archive/pharmacie/circulaire-relative-a-la-liste-des-medicaments-et-des-dispos.pdf
+  size: 719751
+  sha256: ba916a88cbbd26539edee1573fae081d144367dde27e1cd8a25b9cc3b0beb0b0
+  archived: '2026-12-12'
+- id: circulaire-n-48-dmp-20-cadre-relatif-a-l-enregistrement-des
+  title: Circulaire N° 48 DMP/20 – Cadre relatif à l'enregistrement des produits cosmétiques et d'hygiène corporelle
+  year: 2020
+  theme: pharmacie
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Reglementation/REGLEMENTATIONDESPRATIQUESMEDICALES/Circulaire%20N%C2%B0%2048%20DMP20%20Cadre%20relatif%20%C3%A0%20l%E2%80%99enregistrement%20des%20produits%20cosm%C3%A9tique.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/REGLEMENTATION-DES-PRATIQUES-MEDICALES.aspx
+  note: Circulaire DMP sur l'enregistrement des produits cosmétiques
+  original_sha256: 01e601b7d7145547cfb79e45d8a38f6a624fc0aca3aeed6b68ae55ad0a52dee2
+  file: archive/pharmacie/circulaire-n-48-dmp-20-cadre-relatif-a-l-enregistrement-des.pdf
+  size: 1051462
+  sha256: 01e601b7d7145547cfb79e45d8a38f6a624fc0aca3aeed6b68ae55ad0a52dee2
+  archived: '2026-12-12'
+- id: plan-strategique-national-de-lutte-contre-les-hepatites-vira
+  title: Plan Stratégique National de lutte contre les Hépatites Virales 2022-2026
+  year: 2022
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/ActivitesImages/PLAN%20STRAT%C3%89GIQUE%20NATIONAL%20DE%20LUTTE%20CONTRE%20LES%20H%C3%89PATITES%20VIRALES%202022-2026.pdf
+  source_page: null
+  note: Premier plan stratégique national d'élimination des hépatites virales
+  original_sha256: f381a5c73891d990fc1757bf60cb02bd91b2c9d70b3e42427df2d27fe89030ee
+  file: archive/infectieux/plan-strategique-national-de-lutte-contre-les-hepatites-vira.pdf
+  size: 3192924
+  sha256: 08f42cd8db7dfe27a00b1d123a3e3b5fce556656a95ef6c8694100048a1ac782
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: bilan-d-etape-du-plan-sante-2025-mai-2018-mai-2019-dhsa-essp
+  title: Bilan d'étape du Plan Santé 2025 (mai 2018 - mai 2019) – DHSA ESSP
+  year: 2019
+  theme: organisation
+  type: Rapport
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2019/06/Bilan%20d%E2%80%99%C3%A9tape%20%20DHSA%20ESSP.pdf
+  source_page: null
+  note: Bilan d'étape du Plan Santé 2025 pour les soins de santé primaires
+  original_sha256: 4807b1ba0fe1d74a18bfa14a9338719d4e889afcd29fbbac68eb457ed65ac459
+  file: archive/organisation/bilan-d-etape-du-plan-sante-2025-mai-2018-mai-2019-dhsa-essp.pdf
+  size: 1508571
+  sha256: 4807b1ba0fe1d74a18bfa14a9338719d4e889afcd29fbbac68eb457ed65ac459
+  archived: '2026-12-12'
+- id: reglement-interieur-des-hopitaux
+  title: Règlement Intérieur des Hôpitaux
+  year: 2010
+  theme: organisation
+  type: Référentiel
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/Reglement%20Fr.pdf
+  source_page: null
+  note: Règlement intérieur des hôpitaux publics (organisation des services, CLIN, urgences)
+  original_sha256: f6d5242c73c577a05c27afba056eb6d27bf57321b6736fe0adb025d0b426597b
+  file: archive/organisation/reglement-interieur-des-hopitaux.pdf
+  size: 608574
+  sha256: f6d5242c73c577a05c27afba056eb6d27bf57321b6736fe0adb025d0b426597b
+  archived: '2026-12-12'
+- id: strategie-nationale-multisectorielle-de-prevention-et-de-con
+  title: Stratégie Nationale Multisectorielle de Prévention et de Contrôle des Maladies Non Transmissibles 2019-2029
+  year: 2019
+  theme: mnt
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2019/02/Plan%20Strate%CC%81gique.pdf
+  source_page: null
+  note: Stratégie multisectorielle MNT 2019-2029 (plan stratégique)
+  original_sha256: e5723b8ea3b2891f29b0d91770bd6af96c5ff94f83d75f94db12b79a8111893f
+  file: archive/mnt/strategie-nationale-multisectorielle-de-prevention-et-de-con.pdf
+  size: 5564613
+  sha256: 11031078902ee3e329ff5286c75577e7d86b0810108e188dce2c641b85f25e42
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: plan-d-action-national-multisectoriel-de-prevention-et-de-co
+  title: Plan d'Action National Multisectoriel de Prévention et de Contrôle des MNT – rapport du bilan (version 09/06/2022)
+  year: 2022
+  theme: mnt
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/rapport%20du%20bilan%20-%20plan%20multisectoriel%20version%2009%2006%202022.pdf
+  source_page: null
+  note: Bilan du plan d'action multisectoriel MNT 2020-2021
+  original_sha256: cb97cc175b0fcf50a2a6665bd25b12b1c702a21c3cc520968304d5c89a31df66
+  file: archive/mnt/plan-d-action-national-multisectoriel-de-prevention-et-de-co.pdf
+  size: 1212936
+  sha256: 27f660f07ae79de90640bb53d4abd5d390e4fbaacd5829e47623085339faf170
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: plan-d-action-sante-2008-2012
+  title: Plan d'action santé 2008-2012
+  year: 2008
+  theme: organisation
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Ministere/Mission/strategie/Documents/plan_action_sante_2008_2012.pdf
+  source_page: null
+  note: Plan d'action stratégique du ministère pour 2008-2012
+  original_sha256: ec9bcf4c4daa49e5302e42fd3db2e23844c503e4b323504d5ac23c9bf12f5351
+  file: archive/organisation/plan-d-action-sante-2008-2012.pdf
+  size: 806677
+  sha256: b54634c0f6494289fb9b3447baa162b413b21fa1e77ae8fa09cb11e6c81e88d9
+  archived: '2026-12-12'
+  bookmarks_added: true
+- id: bulletin-epidemiologique-avril-2012
+  title: Bulletin Epidémiologique – Avril 2012
+  year: 2012
+  theme: infectieux
+  type: Bulletin
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/bulletin/BE%20edition%20complet.pdf
+  source_page: null
+  note: Bulletin épidémiologique DELM, édition avril 2012
+  original_sha256: 0d4d874f57e705f6206134a4fce76a11c78ac0bebd6dfd63e7e4d8998c45ef8a
+  file: archive/infectieux/bulletin-epidemiologique-avril-2012.pdf
+  size: 913110
+  sha256: 0d4d874f57e705f6206134a4fce76a11c78ac0bebd6dfd63e7e4d8998c45ef8a
+  archived: '2026-12-12'
+- id: d-e-l-m-bulletin-epidemiologique-bilan-2006
+  title: D.E.L.M. Bulletin épidémiologique – bilan 2006
+  year: 2006
+  theme: infectieux
+  type: Bulletin
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Publications/Bulletins/Documents/final%202006.pdf
+  source_page: null
+  note: Bulletin épidémiologique annuel DELM (maladies à déclaration obligatoire 2006)
+  original_sha256: ae53b25e2d606978be9a81cf0be008282ad79ca2c7ec8fe629f9e12c395485f1
+  file: archive/infectieux/d-e-l-m-bulletin-epidemiologique-bilan-2006.pdf
+  size: 1295612
+  sha256: ae53b25e2d606978be9a81cf0be008282ad79ca2c7ec8fe629f9e12c395485f1
+  archived: '2026-12-12'
+- id: circulaire-n-16-dmp-00-du-24-mai-2005
+  title: دورية حول اختصاصات الصيادلة المعينين بالمراكز الاستشفائية والصيدليات الإقليمية (Circulaire n° 16 DMP/00 du 24 mai 2005)
+  year: 2005
+  theme: pharmacie
+  type: Circulaire
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/sites/Ar/reglementation/DocLib1/%D8%AF%D9%88%D8%B1%D9%8A%D8%A9%20%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%AF%D9%84%D8%A9.pdf
+  source_page: null
+  note: Circulaire en arabe sur les attributions des pharmaciens hospitaliers et provinciaux
+  original_sha256: 27b1d57103d1a4438dd17d81133b0bac859f65702b9406b6ac712311ec0594b9
+  file: archive/pharmacie/circulaire-n-16-dmp-00-du-24-mai-2005.pdf
+  size: 28051
+  sha256: 27b1d57103d1a4438dd17d81133b0bac859f65702b9406b6ac712311ec0594b9
+  archived: '2026-12-12'
+- id: bilan-d-etape-du-plan-sante-2025-mai-2018-mai-2019-drh
+  title: Bilan d'étape du Plan Santé 2025 (mai 2018 - mai 2019) – DRH
+  year: 2019
+  theme: organisation
+  type: Rapport
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2019/06/Bilan%20d%E2%80%99%C3%A9tape%20DRH.pdf
+  source_page: null
+  note: Bilan d'étape du Plan Santé 2025 volet ressources humaines
+  original_sha256: 3e1fff314084abda2c5b32751db819115a5d327bb943e42ae083530197a0a8c5
+  file: archive/organisation/bilan-d-etape-du-plan-sante-2025-mai-2018-mai-2019-drh.pdf
+  size: 1748988
+  sha256: 3e1fff314084abda2c5b32751db819115a5d327bb943e42ae083530197a0a8c5
+  archived: '2026-12-12'
+- id: couverture-sanitaire-de-la-cop22
+  title: Couverture sanitaire de la COP22
+  year: 2016
+  theme: organisation
+  type: Rapport
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2016/11/Couverture%20Sanitaire%20COP22_16,5x23,5.pdf
+  source_page: null
+  note: Dispositif de couverture sanitaire de la COP22 Marrakech 2016
+  original_sha256: 0df2ee935ce3656b565b7836e86b2667f4cebf9943eb3e905e4b7e96e3a5e4db
+  file: archive/organisation/couverture-sanitaire-de-la-cop22.pdf
+  size: 2504737
+  sha256: 0df2ee935ce3656b565b7836e86b2667f4cebf9943eb3e905e4b7e96e3a5e4db
+  archived: '2026-12-12'
+- id: bilan-d-etape-du-plan-sante-2025-et-dynamique-de-suivi-pmo
+  title: Bilan d'étape du Plan Santé 2025 et dynamique de suivi (PMO)
+  year: 2019
+  theme: organisation
+  type: Rapport
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2019/06/Bilan%20d%E2%80%99%C3%A9tape%20duPlan%20Sant%C3%A9%202025et%20dynamique%20de%20suivi%20PMO%20Pr%20Hicham%20Nejmi.pdf
+  source_page: https://www.sante.gov.ma/Pages/activites.aspx?activiteID=270
+  note: Bilan d'étape global du Plan Santé 2025, juin 2019
+  compressed: true
+  original_sha256: b288604d50df051e2656c5d22de0f623d80814d28247c98a20e20e1f97d21209
+  file: archive/organisation/bilan-d-etape-du-plan-sante-2025-et-dynamique-de-suivi-pmo.pdf
+  size: 4698569
+  sha256: 8d4cfb1620acb1fcbb8fa6c6726cdabcbedc01a35321476ee4dda85ebb9e1446
+  archived: '2026-12-12'
+- id: bilan-d-etape-du-plan-sante-2025-mai-2018-mai-2019-dhsa-hopi
+  title: Bilan d'étape du Plan Santé 2025 (mai 2018 - mai 2019) – DHSA Hôpital public
+  year: 2019
+  theme: organisation
+  type: Rapport
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2019/06/Bilan%20d%E2%80%99%C3%A9tape%20DHSA%20H%C3%B4pital%20public.pdf
+  source_page: https://www.sante.gov.ma/Pages/activites.aspx?activiteID=270
+  note: Bilan d'étape du Plan Santé 2025 pour l'hôpital public
+  compressed: true
+  original_sha256: 4c484c42d3a135e9047ba805dc73fe780cc380cab6cd4933b212611adf5c9518
+  file: archive/organisation/bilan-d-etape-du-plan-sante-2025-mai-2018-mai-2019-dhsa-hopi.pdf
+  size: 2005821
+  sha256: c59808273ea6b7e28c7444a1bf94752c3b5058954dbc8d9c59f4942ec2dd9bd1
+  archived: '2026-12-12'
+- id: guide-inspections-sanitaires-eau-de-boisson-2023
+  title: Guide des Inspections Sanitaires des Systèmes d'alimentation en Eau de Boisson
+  year: 2023
+  theme: organisation
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  compressed: true
+  file: archive/organisation/guide-inspections-sanitaires-eau-de-boisson-2023.pdf
+  size: 3411098
+  sha256: b9e31c3f39bfcd1f78654068bc1b636595d660ec2af4be3640c99a3919dc1e36
+  archived: '2026-12-12'
+  pages: 207
+- id: guide-portail-rh-portal-sante
+  title: دليل بوابة — Guide d'inscription au portail RH (portal.sante.gov.ma) pour suivre sa situation administrative
+  year: null
+  theme: ressources-humaines
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  note: Guide en arabe, pas à pas, pour s'inscrire sur portal.sante.gov.ma.
+  file: archive/ressources-humaines/guide-portail-rh-portal-sante.pdf
+  size: 2026908
+  sha256: f0dfd3605d9f1ba4556aa5bf084ba700485636ae3a7b635816be7c9f1a9c2143
+  archived: '2026-12-12'
+  pages: 16
+- id: guide-procedures-actes-grh-services-deconcentres-2022
+  title: Guide des procédures des actes de gestion des ressources humaines délégués aux services déconcentrés
+  year: 2022
+  theme: ressources-humaines
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/ressources-humaines/guide-procedures-actes-grh-services-deconcentres-2022.pdf
+  size: 942070
+  sha256: 69c18b416bb21b6326a3d5b57aaf674fc3490528ef6247b37388c258b8efaf77
+  archived: '2026-12-12'
+  pages: 29
+  bookmarks_added: true
+- id: guide-sante-bucco-dentaire
+  title: Guide de santé bucco-dentaire (Stratégie de développement du secteur bucco-dentaire 2015-2025)
+  year: null
+  theme: mnt
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/mnt/guide-sante-bucco-dentaire.pdf
+  size: 895356
+  sha256: 23cb36433a41c60a62468295a6548d63554e41ddb4f80821cd3de6029eaefcb4
+  archived: '2026-12-12'
+  pages: 38
+- id: programme-national-lutte-contre-la-rage-2018
+  title: Programme national de lutte contre la rage (présentation DELM, JMLR 2018)
+  year: 2018
+  theme: infectieux
+  type: Rapport
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/infectieux/programme-national-lutte-contre-la-rage-2018.pdf
+  size: 918752
+  sha256: 7193cd9a793e9d8a2dc9db05df63081869107658b6161771852e475d7597751e
+  archived: '2026-12-12'
+  pages: 23
+- id: guide-thematique-education-therapeutique-dt2
+  title: Guide thématique — Éducation thérapeutique des diabétiques de type 2
+  year: null
+  theme: mnt
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/mnt/guide-thematique-education-therapeutique-dt2.pdf
+  size: 2590663
+  sha256: fe9d5faaccf02c8511d57b4ce76f20ab23e6979efddb30d8b73fc1439d260101
+  archived: '2026-12-12'
+  pages: 44
+- id: strategie-cooperation-maroc-oms-2023-2027
+  title: Stratégie de coopération Maroc–OMS (SCP) 2023-2027
+  year: 2023
+  theme: organisation
+  type: Stratégie / Plan
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: OMS / MSPS
+  compressed: true
+  file: archive/organisation/strategie-cooperation-maroc-oms-2023-2027.pdf
+  size: 2339981
+  sha256: b16d77b8707fc941075fd269cd4a67e8012752d8cf61abefca8c2b3ace89a61d
+  archived: '2026-12-12'
+  pages: 72
+  bookmarks_added: true
+- id: lutte-antituberculeuse-progres-defis-perspectives-2019
+  title: 'Lutte antituberculeuse au Maroc : progrès, défis et perspectives (présentation DELM)'
+  year: 2019
+  theme: infectieux
+  type: Rapport
+  source: Fichier personnel
+  url: null
+  source_page: null
+  compressed: true
+  file: archive/infectieux/lutte-antituberculeuse-progres-defis-perspectives-2019.pdf
+  size: 1880117
+  sha256: 77adabadd0b3e0f85484dca7e1d470d5ee7d911177e642468fa57375bccf8360
+  archived: '2026-12-12'
+  pages: 29
+- id: guide-pratique-maladies-respiratoires-pal-2002
+  title: Guide pratique pour la prise en charge des maladies respiratoires dans les services de santé publique (approche PAL)
+  year: 2002
+  theme: infectieux
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: OMS / MSPS
+  file: archive/infectieux/guide-pratique-maladies-respiratoires-pal-2002.pdf
+  size: 441778
+  sha256: 52190ad5e148523313d0493fba5d4a1e4dad4a4bc9c9fef64ca79372b8a6f3de
+  archived: '2026-12-12'
+  pages: 62
+  bookmarks_added: true
+- id: strategie-multisectorielle-mnt-2016-2025
+  title: Stratégie Multisectorielle de Prévention et de Contrôle des Maladies Non Transmissibles 2016-2025
+  year: 2016
+  theme: mnt
+  type: Stratégie / Plan
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/mnt/strategie-multisectorielle-mnt-2016-2025.pdf
+  size: 2569586
+  sha256: d5848d82ed5c75217f51c6f96a9b71d9fa1fee28c63b1086bcfc52965e1abfc2
+  archived: '2026-12-12'
+  pages: 57
+  bookmarks_added: true
+- id: oms-suivi-progres-mnt-2022
+  title: Suivi des progrès dans la lutte contre les maladies non transmissibles 2022
+  year: 2022
+  theme: mnt
+  type: Rapport
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: OMS
+  file: archive/mnt/oms-suivi-progres-mnt-2022.pdf
+  size: 1722791
+  sha256: 2f07fa2ecde7e667f4c3c5f6f96e078fd9d9403c0f69cbb5fb1216368b718ef4
+  archived: '2026-12-12'
+  pages: 234
+- id: plan-sante-2025
+  title: Plan « Santé 2025 » — 3 piliers, 25 axes, 125 actions
+  year: 2018
+  theme: organisation
+  type: Stratégie / Plan
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/organisation/plan-sante-2025.pdf
+  size: 921808
+  sha256: 54b117d590dee24744f44000391c2cdae3ea7f6b2ed13e201f6ec51f4c05cef1
+  archived: '2026-12-12'
+  pages: 11
+- id: calendrier-vaccination-nutrition-2025
+  title: Calendrier national de vaccination et de nutrition 2025
+  year: 2025
+  theme: infectieux
+  type: Référentiel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/infectieux/calendrier-vaccination-nutrition-2025.pdf
+  size: 136548
+  sha256: 33e214bdd5c62d3c4d1d12a65a0bea22dab11b1620f4f08a3c1ebcd2df43fd13
+  archived: '2026-12-12'
+  pages: 1
+- id: calendrier-vaccination-maroc-tableau
+  title: Calendrier de vaccination du Maroc (tableau par âge et antigène)
+  year: null
+  theme: infectieux
+  type: Référentiel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/infectieux/calendrier-vaccination-maroc-tableau.pdf
+  size: 197130
+  sha256: 425d9c2a7ef24a2a8a577fca3b8b30782018e5ade6b87e754b51e7316d9b3157
+  archived: '2026-12-12'
+  pages: 1
+- id: has-calendrier-vaccinal-enfants-2025-extrait
+  title: Calendrier vaccinal 2025 — tableau enfants et adolescents (extrait, France)
+  year: 2025
+  theme: infectieux
+  type: Référentiel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: HAS / Ministère de la Santé (France)
+  file: archive/infectieux/has-calendrier-vaccinal-enfants-2025-extrait.pdf
+  size: 103114
+  sha256: b8b6bd6992d95bbd5e14176b6da94e46a70da7a63bfc9d8790f194bd03c09675
+  archived: '2026-12-12'
+  pages: 3
+- id: cdc-vaccins-enfants-0-6-ans-2025
+  title: 2025 Recommended Immunizations for Birth Through 6 Years Old
+  year: 2025
+  theme: infectieux
+  type: Référentiel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: CDC (États-Unis)
+  file: archive/infectieux/cdc-vaccins-enfants-0-6-ans-2025.pdf
+  size: 84036
+  sha256: e5a5dedeb7f0be065196e332e8e54c5d67880b0988c060519c8160147e33b72e
+  archived: '2026-12-12'
+  pages: 2
+- id: pni-evolution-et-perspectives-2016
+  title: 'Programme National d''Immunisation : évolution et perspectives (présentation, 2016)'
+  year: 2016
+  theme: infectieux
+  type: Rapport
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/infectieux/pni-evolution-et-perspectives-2016.pdf
+  size: 1914569
+  sha256: 098c99786e6691f1236d4f84deafe5527175bac5fcb2f8e3959b74ac015f71f4
+  archived: '2026-12-12'
+  pages: 34
+- id: has-calendrier-vaccinal-2025
+  title: Calendrier des vaccinations et recommandations vaccinales 2025 (France)
+  year: 2025
+  theme: infectieux
+  type: Référentiel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: HAS / Ministère de la Santé (France)
+  compressed: true
+  file: archive/infectieux/has-calendrier-vaccinal-2025.pdf
+  size: 4753589
+  sha256: 372a9753deded54749a24a89a4059b443f880d1d7cee30d6305a8a9eded2fbb5
+  archived: '2026-12-12'
+  pages: 100
+- id: guide-marocain-de-vaccinologie
+  title: Guide marocain de vaccinologie
+  year: null
+  theme: infectieux
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/infectieux/guide-marocain-de-vaccinologie.pdf
+  size: 8926667
+  sha256: 985ae6717541884ce175caf93155da28d3bdc6bf08ffcf9978f8c962a8a946fe
+  archived: '2026-12-12'
+  pages: 340
+- id: pni-manuel-aspects-pratiques-vaccination-2013
+  title: Programme National d'Immunisation — Aspects pratiques de la vaccination (manuel de formation)
+  year: 2013
+  theme: infectieux
+  type: Manuel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/infectieux/pni-manuel-aspects-pratiques-vaccination-2013.pdf
+  size: 6150389
+  sha256: 29d295da9e1de548c52b203921a5cdc8845b300701c706fbf418de984618c1e9
+  archived: '2026-12-12'
+  pages: 130
+  bookmarks_added: true
+- id: oms-vaccination-systematique-recommandee-2025
+  title: Vaccination systématique recommandée — résumé des notes d'information de l'OMS (janvier 2025)
+  year: 2025
+  theme: infectieux
+  type: Référentiel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: OMS
+  file: archive/infectieux/oms-vaccination-systematique-recommandee-2025.pdf
+  size: 281381
+  sha256: 71d5fb36dd47f309b442983f3a23fc5924ea5029435f001a09db25b2a3952274
+  archived: '2026-12-12'
+  pages: 14
+- id: recomedicales-recommandations-vaccination-2025
+  title: Recommandations vaccination 2025 (RecoMédicales)
+  year: 2025
+  theme: infectieux
+  type: Référentiel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: RecoMédicales (France)
+  file: archive/infectieux/recomedicales-recommandations-vaccination-2025.pdf
+  size: 2272466
+  sha256: 8c78cf13bcffe74814e9ee269adc80a8779fab54b4d92762ecfc7747d2d6a93d
+  archived: '2026-12-12'
+  pages: 9
+- id: aide-memoire-eipv
+  title: Événements indésirables post-vaccinaux (EIPV) — généralités et modalités pratiques de gestion (aide-mémoire)
+  year: null
+  theme: infectieux
+  type: Logigramme
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/infectieux/aide-memoire-eipv.pdf
+  size: 832236
+  sha256: d0025d6e853d99f8bbf2a404416dcc0e15998b67c0d55ef91ad90cd10e72a568
+  archived: '2026-12-12'
+  pages: 1
+- id: oms-aefi-causality-assessment-2013
+  title: 'Assessment of causality of individual adverse events following immunization (AEFI): a WHO tool for global use'
+  year: 2013
+  theme: infectieux
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: OMS (article, Vaccine)
+  file: archive/infectieux/oms-aefi-causality-assessment-2013.pdf
+  size: 954680
+  sha256: 4f93e14ac17de7b6b516a7eb1e6ef2ac623ab1e516c54bc178ca3eaf3ed10dab
+  archived: '2026-12-12'
+  pages: 6
+- id: oms-global-manual-surveillance-aefi-2014
+  title: Global Manual on Surveillance of Adverse Events Following Immunization
+  year: 2014
+  theme: infectieux
+  type: Manuel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: OMS
+  file: archive/infectieux/oms-global-manual-surveillance-aefi-2014.pdf
+  size: 4066582
+  sha256: 4ab0dde309cd51abce5f08b6dc90e686f4d4b5cc2a4276abeded84e7ef43955f
+  archived: '2026-12-12'
+  pages: 129
+  bookmarks_added: true
+- id: manuel-pratique-vaccination-professionnels-2016
+  title: Manuel pratique sur la vaccination à l'intention des professionnels de santé
+  year: 2016
+  theme: infectieux
+  type: Manuel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  compressed: true
+  file: archive/infectieux/manuel-pratique-vaccination-professionnels-2016.pdf
+  size: 3268325
+  sha256: dac9ac6fde05bf7f17d0e17751d07a205678a8ae708ff82949745fd3aba81aad
+  archived: '2026-12-12'
+  pages: 194
+  bookmarks_added: true
+- id: surveillance-grossesse-post-partum-2011
+  title: Surveillance de la grossesse et du post-partum — manuel à l'usage des professionnels de santé
+  year: 2011
+  theme: mere-enfant
+  type: Manuel
+  source: Fichier personnel
+  url: null
+  source_page: null
+  compressed: true
+  file: archive/mere-enfant/surveillance-grossesse-post-partum-2011.pdf
+  size: 5589717
+  sha256: 73ea30b997ef859607cad96e458df237f45b6f4720e810f1f9a04cf180181718
+  archived: '2026-12-12'
+  pages: 138
+  bookmarks_added: true

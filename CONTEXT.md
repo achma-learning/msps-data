@@ -1,5 +1,5 @@
 # msps-data — AI Context File
-_Last synced: 2026-12-12 @ f46935c (+ uncommitted wiki build on `claude/beautiful-mendel-ynnggf`)_
+_Last synced: 2026-12-12 @ bf6c022 (+ agent finds, upload import, bookmarks)_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** a searchable wiki that lists every guide, protocol, strategy, survey and bulletin published by Morocco's Ministry of Health (MSPS), sorted by theme, type and year, with a direct download link for each.
@@ -58,8 +58,14 @@ _Last synced: 2026-12-12 @ f46935c (+ uncommitted wiki build on `claude/beautifu
 - **Material for MkDocs is EOL on 2027-05-05** (successor: Zensical). Pinned versions in `requirements.txt`.
 
 ## 7. Current State
-- **Last shipped:** MkDocs Material wiki with 218 documents (217 official links scraped from 5 sante.gov.ma publication pages on 2026-12-12 + 1 local PDF), year/type/theme tags, filterable "Tous les documents" table, MSPS logos (from the `logos-officiels-maroc` skill), official-links page (from linktr.ee/msps_gov_ma), web-search-operators page, GitHub Pages workflow.
-- **Working on now:** first PR of the wiki.
+- **Last shipped:** 347 documents in `data/documents.yml`, **346 backed up in `archive/` (1.1 GB)**:
+  - 217 scraped from 5 sante.gov.ma publication pages;
+  - 102 found by two AI search agents (programme fiches, circulaires, ANAM RBPM, diabetes ETP kit, MERS/Ebola/Mpox plans…);
+  - 28 from the owner's zip upload (67 more were byte-identical to official files and skipped automatically).
+  - 85 PDFs got bookmarks from their own table of contents.
+  - Every page has "Copie GitHub" and "Version en ligne MSPS" buttons.
+- **Only gap:** `comptes-nationaux-de-la-sante-2010` (official link returns 503, no backup).
+- **Working on now:** PR #1 review/merge; then enable Pages.
 - **Next up:** see `TRAJECTORY.md`.
 
 ## Finding more documents (search operators + agents)

@@ -8,9 +8,9 @@
 
 ## What it is
 
-A MkDocs Material wiki listing 218 MSPS documents: national guides, treatment protocols, national strategies, surveys (ENPSF, Santé en chiffres), epidemiological bulletins and reports. Each one has its own page with year, type and theme tags and a download button.
+A MkDocs Material wiki listing 347 MSPS documents: national guides, treatment protocols, strategies, circulars, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins and reports. Each one has its own page with year, type and theme tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
 
-What makes it different: **the whole site comes from one YAML file** (`data/documents.yml`). No pages are written by hand per document, and every link points to the official sante.gov.ma file **with the broken `auth-` prefix already removed**.
+What makes it different: **every PDF is backed up in this repo** (`archive/<theme>/`, 1.1 GB), so nothing is lost when sante.gov.ma moves or deletes a file. The whole site comes from one YAML file (`data/documents.yml`), and every official link has the broken `auth-` prefix removed.
 
 ## Install & run
 
@@ -38,7 +38,7 @@ To build the static site into `site/`:
 mkdocs build --strict
 ```
 
-Pushing to `main` deploys to GitHub Pages through `.github/workflows/pages.yml` (set Settings → Pages → Source to "GitHub Actions" once).
+Clone size: about 1.1 GB because of `archive/`. Pushing to `main` deploys to GitHub Pages through `.github/workflows/pages.yml` (set Settings → Pages → Source to "GitHub Actions" once).
 
 ## Usage
 
@@ -53,7 +53,15 @@ python3 scripts/extract_links.py page.html --source "Guides & Manuels" --page-ur
 python3 scripts/make_catalogue.py links.jsonl
 ```
 
-Only new URLs are added; your hand edits are never overwritten. Theme and type are guessed, so check them.
+Only new URLs are added; your hand edits are never overwritten. Theme and type are guessed, so check them. Then back them up and add bookmarks:
+
+```bash
+python3 scripts/archive_files.py
+```
+
+```bash
+python3 scripts/add_bookmarks.py --write --catalogue
+```
 
 - **Your own PDFs:** list them in a small manifest and run `python3 scripts/import_local.py manifest.yml --root <folder>`. They land in `archive/<theme>/`, never at the repo root (format in `docs/contribuer.md`).
 
@@ -61,7 +69,7 @@ Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` an
 
 ## What's new
 
-First version of the wiki: 217 official documents scraped from 5 sante.gov.ma publication pages + the DRH *Guide des Actes* (2012), with year tags, a filterable table, the official MSPS links and a page of Google search tricks (`guide site:sante.gov.ma/Documents/ filetype:pdf`).
+**Backups:** 346 of 347 documents now have a copy in the repo, 102 more documents were found by AI search agents, your zip of personal PDFs was imported (duplicates skipped by checksum), and 85 PDFs got clickable bookmarks.
 
 ## Why I built this
 
@@ -69,7 +77,7 @@ The Ministry publishes great material, but it's spread over a dozen SharePoint p
 
 ## License
 
-_No license file yet._ The documents themselves belong to the Ministère de la Santé et de la Protection Sociale. This repo only links to them (plus one locally stored guide). It is not an official site.
+_No license file yet._ The documents belong to the Ministère de la Santé et de la Protection Sociale (and the other bodies named on each page: ANAM, OMS, HAS…). This repo keeps backup copies so they stay available. It is not an official site.
 
 ## See also
 

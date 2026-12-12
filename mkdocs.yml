@@ -4,7 +4,7 @@ site_url: https://achma-learning.github.io/msps-data/
 repo_url: https://github.com/achma-learning/msps-data
 repo_name: achma-learning/msps-data
 edit_uri: edit/main/docs/
-copyright: Documents © Ministère de la Santé et de la Protection Sociale — Maroc. Ce wiki ne fait que les référencer.
+copyright: Documents © Ministère de la Santé et de la Protection Sociale (Maroc) et organismes cités. Copies de sauvegarde conservées dans le dépôt GitHub ; ceci n’est pas un site officiel.
 
 theme:
   name: material
