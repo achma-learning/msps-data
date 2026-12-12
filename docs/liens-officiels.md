@@ -24,6 +24,7 @@ Ce sont les pages d'où viennent les documents du wiki (colonne *Rubrique d'orig
 | Guides & Manuels | [Guides-Manuels](https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx) | oui |
 | Surveillance Epidémiologique | [Bulletins](https://www.sante.gov.ma/Publications/Bulletins/Pages/default.aspx) → [Bulletin épidémiologique](https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx) | oui |
 | Rapports | [Rapports.aspx](https://www.sante.gov.ma/Publications/Pages/Rapports.aspx) | oui |
+| Dossiers santé (revue de presse) | [revuepresse/dossiersante](https://www.sante.gov.ma/revuepresse/dossiersante/Pages/default.aspx) | non (fiches programmes importées depuis un dossier personnel) |
 | Guides et Procédures | [Guideetprocedure.aspx](https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx) | aucun lien de document trouvé dans la page |
 
 ## Outil : corriger les liens `auth-`

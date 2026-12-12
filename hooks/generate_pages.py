@@ -13,6 +13,9 @@ from collections import defaultdict
 from pathlib import Path
 import yaml
 from mkdocs.structure.files import File
+import logging
+
+log = logging.getLogger('mkdocs.hooks.generate_pages')
 
 # theme slug -> (label, material icon). Keep slugs in sync with scripts/make_catalogue.py THEMES.
 THEMES = {
@@ -24,8 +27,19 @@ THEMES = {
     "nutrition": ("Nutrition", ":material-food-apple-outline:"),
     "statistiques": ("Statistiques & enquêtes nationales", ":material-chart-bar:"),
     "organisation": ("Organisation, stratégie & coopération", ":material-domain:"),
+    "pharmacie": ("Médicaments & pharmacie", ":material-pill:"),
     "ressources-humaines": ("Ressources humaines & administratif", ":material-account-tie:"),
 }
+
+REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"}  # set from mkdocs.yml in on_config
+
+def on_config(config):
+    REPO["url"] = (config.get("repo_url") or REPO["url"]).rstrip("/")
+    return config
+
+def _gh(d, kind="raw"):
+    """GitHub URL of the backup copy. kind: raw (download) or blob (GitHub's PDF viewer)."""
+    return f"{REPO['url']}/{kind}/{REPO['branch']}/{d['file']}"
 
 def _load(config):
     path = Path(config["config_file_path"]).parent / "data" / "documents.yml"
@@ -35,11 +49,14 @@ def _md(s):  # escape table-breaking chars
     return (s or "").replace("|", "∣").replace("\n", " ")
 
 def _download(d, rel):
-    """Markdown link to the file: local copy first, else official URL."""
+    """Table cell: GitHub backup (always first) + official MSPS link."""
+    out = []
     if d.get("file"):
-        return f"[:material-download: PDF]({rel}{d['file']})"
-    ext = (d.get("url") or "").rsplit(".", 1)[-1].upper()[:4] or "lien"
-    return f"[:material-download: {ext}]({d['url']})"
+        ext = d["file"].rsplit(".", 1)[-1].upper()
+        out.append(f"[:material-github: {ext}]({_gh(d)} \"Copie GitHub\")")
+    if d.get("url"):
+        out.append(f"[:material-web: MSPS]({d['url']} \"Version en ligne MSPS\")")
+    return " · ".join(out) or "—"
 
 def _year(d):
     return str(d["year"]) if d.get("year") else "Année inconnue"
@@ -58,7 +75,7 @@ def _table(docs, rel, show_theme=False):
 
 def _doc_page(d):
     label, icon = THEMES[d["theme"]]
-    tags = [_year(d), d["type"], label]
+    tags = [_year(d), d["type"], label] + ([d["publisher"]] if d.get("publisher") not in (None, "MSPS") else [])
     fm = yaml.safe_dump({"title": d["title"], "tags": tags, "hide": ["toc"]}, allow_unicode=True, width=1000)
     lines = [f"---\n{fm}---\n", f"# {d['title']}\n"]
     if d.get("note"):
@@ -71,14 +88,27 @@ def _doc_page(d):
     if d.get("pages"):
         lines.append(f"| **Pages** | {d['pages']} |")
     lines.append("")
+    if d.get("publisher") and d["publisher"] != "MSPS":
+        lines.insert(-1, f"| **Organisme** | {d['publisher']} |")
     if d.get("file"):
-        lines.append(f"[:material-download: Télécharger le PDF](../{d['file']}){{ .md-button .md-button--primary download }}\n")
-        lines.append(f'<object data="../../{d["file"]}" type="application/pdf" width="100%" height="800px">'
-                     f'<p>Aperçu indisponible — utilisez le bouton de téléchargement.</p></object>\n')
+        size = f" · {d['size'] / 2**20:.1f} Mo" if d.get("size") else ""
+        lines.append(f"[:material-github: Télécharger la copie GitHub{size}]({_gh(d)}){{ .md-button .md-button--primary }}")
+        lines.append(f"[:material-file-eye-outline: Voir sur GitHub]({_gh(d, 'blob')}){{ .md-button }}")
     if d.get("url"):
-        lines.append(f"[:material-download: Télécharger (site officiel)]({d['url']}){{ .md-button .md-button--primary }}")
-    if d.get("source_page"):
-        lines.append(f"[:material-open-in-new: Page source sur sante.gov.ma]({d['source_page']}){{ .md-button }}")
+        lines.append(f"[:material-web: Version en ligne MSPS]({d['url']}){{ .md-button }}")
+    if d.get("source_page") and d["source_page"].startswith("http"):
+        lines.append(f"[:material-open-in-new: Page source]({d['source_page']}){{ .md-button }}")
+    notes = []
+    if d.get("file"):
+        notes.append(f"Copie de sauvegarde archivée le {d.get('archived', '?')} dans le dépôt GitHub (`{d['file']}`), au cas où le fichier disparaîtrait de sante.gov.ma.")
+    if d.get("compressed"):
+        notes.append("La copie GitHub a été compressée (images à 200 dpi) ; l'original non modifié est sur le site du MSPS.")
+    if d.get("bookmarks_added"):
+        notes.append("Signets (table des matières) ajoutés à la copie GitHub.")
+    if d.get("url") and not d.get("file"):
+        notes.append("Pas encore de copie GitHub" + (f" ({d['archive_error']})" if d.get("archive_error") else "") + ".")
+    if notes:
+        lines.append("\n!!! info \"Sauvegarde\"\n" + "\n".join(f"    {n}\n" for n in notes))
     return "\n".join(lines) + "\n"
 
 def on_files(files, config):
@@ -86,6 +116,8 @@ def on_files(files, config):
     by_theme, by_year = defaultdict(list), defaultdict(list)
     for d in docs:
         assert d["theme"] in THEMES, f"unknown theme {d['theme']!r} in {d['id']} — add it to hooks/generate_pages.py"
+        if d.get("file") and not (Path(config["config_file_path"]).parent / d["file"]).exists():
+            log.warning(f"{d['id']}: file {d['file']} is missing from the repo")
         by_theme[d["theme"]].append(d)
         by_year[_year(d)].append(d)
         files.append(File.generated(config, f"documents/{d['id']}.md", content=_doc_page(d)))

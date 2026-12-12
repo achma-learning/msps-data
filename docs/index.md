@@ -24,7 +24,8 @@ Les guides, protocoles, stratégies, enquêtes et bulletins publiés par le **Mi
 - :material-food-apple-outline: [Nutrition](themes/nutrition.md)
 - :material-chart-bar: [Statistiques & enquêtes](themes/statistiques.md) — Santé en chiffres, ENPSF, comptes nationaux
 - :material-domain: [Organisation & stratégie](themes/organisation.md)
-- :material-account-tie: [Ressources humaines](themes/ressources-humaines.md) — Guide des Actes DRH
+- :material-pill: [Médicaments & pharmacie](themes/pharmacie.md) — politique pharmaceutique, médicaments remboursables, pharmacie hospitalière
+- :material-account-tie: [Ressources humaines](themes/ressources-humaines.md) — Guide des Actes DRH, procédures GRH
 
 </div>
 

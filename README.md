@@ -55,7 +55,7 @@ python3 scripts/make_catalogue.py links.jsonl
 
 Only new URLs are added; your hand edits are never overwritten. Theme and type are guessed, so check them.
 
-- **Your own PDF:** put it in `docs/files/<theme>/`, never at the repo root, and add an entry with `file:` instead of `url:`.
+- **Your own PDFs:** list them in a small manifest and run `python3 scripts/import_local.py manifest.yml --root <folder>`. They land in `archive/<theme>/`, never at the repo root (format in `docs/contribuer.md`).
 
 Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` and die. Install the userscript [Sante.gov.ma – Fix auth- broken links](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) (Tampermonkey / Violentmonkey).
 

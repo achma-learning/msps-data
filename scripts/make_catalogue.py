@@ -26,6 +26,7 @@ THEMES = [
     ("addictologie-sante-mentale", r"addict|drogue|overdose|methadone|mentale|psychiatr"),
     ("urgences", r"urgence"),
     ("nutrition", r"nutrition|alimentaire"),
+    ("pharmacie", r"medicament|pharmac|remboursab|officine"),
     ("organisation", r"referen|strategie sectorielle|cooperation|infrastructure|construction|environnement|fonds mondial|laboratoire|biologie|haj|pelerin|migrants|genre|droits humains|rapport|ressources humaines|actes"),
 ]
 TYPES = [
