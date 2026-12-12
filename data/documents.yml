@@ -7,9 +7,12 @@ documents:
   source: Fichier personnel
   url: null
   source_page: null
-  file: files/ressources-humaines/guide-des-actes-drh-2012.pdf
+  file: archive/ressources-humaines/guide-des-actes-drh-2012.pdf
   pages: 97
   note: 'Procédures administratives DRH : recrutement, résidanat, congés, détachement, disponibilité… (médical, paramédical, administratif). PDF déjà doté de signets.'
+  size: 494754
+  sha256: 7c2ea35d60536eba30ad51f312c6644e9d3fa16427a5d078dedbf8fa0d4d0deb
+  archived: '2026-12-12'
 - id: protocole-medical-de-prise-en-charge-des-patients-atteints-d
   title: PROTOCOLE MEDICAL DE PRISE EN CHARGE DES PATIENTS ATTEINTS DE DIPHTERIE
   year: 2026
@@ -18,6 +21,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2026/10/Protocole%20Medical%20DIPHTERIE_oct26.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/protocole-medical-de-prise-en-charge-des-patients-atteints-d.pdf
+  size: 2183127
+  sha256: dafd47bbe18b249df3774a47a7a5f31c1eec3505089e7ad4b2031ea93e7775c2
+  archived: '2026-12-12'
 - id: diphterie-protocole-national-de-prise-en-charge-therapeutiqu
   title: 'Diphtérie: Protocole National de prise en charge Thérapeutique'
   year: 2026
@@ -26,6 +33,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2026/10/Protocole%20th%C3%A9rapeutique%20national%20DIPHTERIE.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/diphterie-protocole-national-de-prise-en-charge-therapeutiqu.pdf
+  size: 2952257
+  sha256: d3db933a52f563f7db8d577647a6ec24ec1403cdf53fe54f5c9458bf19d16824
+  archived: '2026-12-12'
 - id: l-algorithme-de-veille-de-surveillance-et-de-gestion-d-un-ca
   title: L'algorithme de veille, de surveillance et de gestion d'un cas suspect de diphtérie
   year: 2026
@@ -34,6 +45,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2026/10/L'algorithme%20de%20veille,%20de%20surveillance%20et%20de%20gestion%20d'un%20cas%20suspect%20de%20dipht%C3%A9rie.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/l-algorithme-de-veille-de-surveillance-et-de-gestion-d-un-ca.pdf
+  size: 292825
+  sha256: ba8afeaf987495d354706ce517150e539dacf29108273f6d07e437dcf3c5f887
+  archived: '2026-12-12'
 - id: gestion-des-contacts-dun-cas-de-diphterie
   title: GESTION DES CONTACTS D’UN CAS DE DIPHTÉRIE
   year: 2026
@@ -42,6 +57,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2026/10/Gestion_contacts_dipht%C3%A9rie.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/gestion-des-contacts-dun-cas-de-diphterie.pdf
+  size: 489534
+  sha256: 613944e3519240c915949e37c7b0cc66614f5b28d3c9e36ed56dccf2d579c456
+  archived: '2026-12-12'
 - id: plan-strategique-national-de-prevention-et-de-controle-du-rh
   title: Plan Stratégique National de Prévention et de Contrôle du Rhumatime Articulaire Aigu/ Maladies Cardiaques Rhumatismales 2026-2030
   year: 2026
@@ -50,6 +69,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2026/09/plan%20strate%CC%81gique%20RAA%20VERSION%20FINALE.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mnt/plan-strategique-national-de-prevention-et-de-controle-du-rh.pdf
+  size: 814007
+  sha256: bc2d697293efbd2046cd4f59ae42e31f8ed17beac87b311678e5c02660815ff6
+  archived: '2026-12-12'
 - id: guide-national-de-diagnostic-et-de-prise-en-charge-du-rhumat
   title: Guide National de diagnostic et de prise en charge du Rhumatisme Articulaire Aigu (RAA)et des Maladies CardiaquesRhumatismales (MCR)EDITION
   year: 2026
@@ -58,6 +82,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2026/09/guide%20clinique%20RAA%20VERSION%20FINALE.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/guide-national-de-diagnostic-et-de-prise-en-charge-du-rhumat.pdf
+  size: 3541274
+  sha256: 221c2365a54c76e8043ac88066d12e24c0681540eb49cdfec77f172ec95af9ef
+  archived: '2026-12-12'
 - id: fievre-de-la-vallee-du-rift-fvr-manuel-de-veille-et-de-ripos
   title: FIEVRE DE LA VALLEE DU RIFT (FVR) Manuel de veille et de riposte 1ère Edition ; Novembre 2025
   year: 2025
@@ -66,6 +94,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2025/11/RVF_%20CNOUSP%202025.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/fievre-de-la-vallee-du-rift-fvr-manuel-de-veille-et-de-ripos.pdf
+  size: 1112794
+  sha256: d447263c043d183c32564f69bedf426750d364ed92ce3e03223d7253ac9d85a5
+  archived: '2026-12-12'
 - id: la-circoncision-de-lenfant-guide-pratique-a-lusage-des-profe
   title: LA CIRCONCISION DE L’ENFANT Guide pratique à l’usage des professionnels de santé
   year: 2025
@@ -74,6 +106,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2025/11/GUIDE%20DE%20LA%20CIRCONCISION%20DE%20L%E2%80%99ENFANT.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mere-enfant/la-circoncision-de-lenfant-guide-pratique-a-lusage-des-profe.pdf
+  size: 2541704
+  sha256: d8a52c9e8a18e5e3be1de2a6f3528a7d948d8c39014f9d011d7057ef16992120
+  archived: '2026-12-12'
 - id: manuel-de-surveillance-et-de-riposte-a-lepidemie-de-rougeole
   title: Manuel de surveillance et de riposte à l’épidémie de rougeole
   year: 2025
@@ -82,6 +119,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2025/01/Circulaire_diffusion_manuel_rougeole.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/manuel-de-surveillance-et-de-riposte-a-lepidemie-de-rougeole.pdf
+  size: 1473785
+  sha256: e1e548f2125c867eaba7633e7a9fa9953cabe79ef5701c54c4644bce73f4fa5e
+  archived: '2026-12-12'
 - id: projet-de-construction-du-centre-hospitalier-regional-de-ben
   title: Projet de Construction du Centre Hospitalier Régional de Béni Mellal.
   year: 2024
@@ -90,6 +131,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/12/EIES%20CHRBM%20VF(2).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/organisation/projet-de-construction-du-centre-hospitalier-regional-de-ben.pdf
+  size: 6442308
+  sha256: a28f72f33b992697a901617ca87a54b8b6e309a43eaee620772a74eb2b8907ad
+  archived: '2026-12-12'
 - id: strategie-nationale-de-la-sante-des-adolescents-et-des-jeune
   title: Stratégie Nationale de la Santé des Adolescents et des Jeunes 2022 - 2030
   year: 2024
@@ -98,6 +143,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/11/SNSAJ%202022%202030.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mere-enfant/strategie-nationale-de-la-sante-des-adolescents-et-des-jeune.pdf
+  size: 24187292
+  sha256: 3de7bc8bcfd95ffa59912a0ed64b6014b8ab0041011242f35c1c90ef6d958926
+  archived: '2026-12-12'
 - id: strategie-nationale-multisectorielle-de-nutrition-2024-2030
   title: Stratégie Nationale Multisectorielle de Nutrition 2024-2030
   year: 2024
@@ -106,6 +155,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/09/Strat%C3%A9gie%20nationale%20multisectorielle%20de%20nutrition%20Maroc%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/nutrition/strategie-nationale-multisectorielle-de-nutrition-2024-2030.pdf
+  size: 10912803
+  sha256: 9af25e83a0d1a2a3dcb8b9edc706ea88d7769e3af52c619f5afdd5299443e8de
+  archived: '2026-12-12'
 - id: programme-national-de-la-sante-pour-la-prise-en-charge-des-f
   title: Programme National de la Santé pour la Prise en charge des Femmes et des Enfants Victimes de Violence
   year: 2024
@@ -114,6 +167,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/08/PNPFEVV-%20analyse%20de%20performance%20final.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mere-enfant/programme-national-de-la-sante-pour-la-prise-en-charge-des-f.pdf
+  size: 5664280
+  sha256: 72a2581f7b9a4d86b8d3fd8291e1d76dd64155686ac3b79c1fadc7722876e1c6
+  archived: '2026-12-12'
 - id: bulletin-genre-et-sante-n01-2023
   title: BULLETIN Genre et Santé N°01 - 2023
   year: 2024
@@ -122,6 +180,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/07/BULLETIN%20GENRE%20ET%20SANTE%20FIN.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/bulletin-genre-et-sante-n01-2023.pdf
+  size: 2849878
+  sha256: 55e1b20049404680c87839d91a5e64fd4e734cdcd2d1d177c2ac540b6a602ed1
+  archived: '2026-12-12'
 - id: strategie-nationale-multisectorielle-de-nutrition-2024-2030-2
   title: Stratégie nationale multisectorielle de nutrition 2024-2030
   year: 2024
@@ -130,6 +193,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/07/Strat%C3%A9gie%20nationale%20multisectorielle%20de%20nutrition-A5-MAROC.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/nutrition/strategie-nationale-multisectorielle-de-nutrition-2024-2030-2.pdf
+  size: 10342152
+  sha256: a1bcbd6927a37113709b5dc7283eb9d061003fe34430ceb0637c57a859c6f67d
+  archived: '2026-12-12'
 - id: strategie-nationale-de-la-sante-des-personnes-agees-2024-203
   title: Stratégie Nationale de la Santé des Personnes Agées 2024-2030
   year: 2024
@@ -138,6 +205,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/07/V.%20Document%20de%20cadrage%20Strat%C3%A9gie%20Nationale%20de%20la%20Sant%C3%A9%20des%20Personnes%20Ag%C3%A9es%202024-2030%20V-images-0-fusionn%C3%A9.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mnt/strategie-nationale-de-la-sante-des-personnes-agees-2024-203.pdf
+  size: 34673666
+  sha256: bddc1f2175e0e57e25fe2afec3349c54b6bfc522f7a8da8fca68d75e53f2eec6
+  archived: '2026-12-12'
 - id: guide-national-de-prise-en-charge-des-principales-affections
   title: Guide national de prise en charge des principales affections respiratoires de l’enfant de moins de 18 ans
   year: 2024
@@ -146,6 +218,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/07/Guide%20AFFECTIONS%20RESPIRATOIRES%20DE%20L%20ENFANT.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mere-enfant/guide-national-de-prise-en-charge-des-principales-affections.pdf
+  size: 13522567
+  sha256: dd4e3e73c0853b831d6e51aafd3aec7ae4db21888a261fff318dfaab3351791b
+  archived: '2026-12-12'
 - id: guide-du-developpement-psychomoteur-de-la-petite-enfance
   title: Guide du Developpement Psychomoteur de la Petite Enfance
   year: 2024
@@ -154,6 +230,7 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/07/Guide%20DPM.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  archive_error: 'curl: (35) Recv failure: Connection reset by peer'
 - id: guide-national-de-prise-en-charge-de-la-co-infection-tubercu
   title: Guide national de prise en charge de la co-infection TUBERCULOSE/VIH
   year: 2024
@@ -162,6 +239,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/04/Guide%20national%20de%20p.e.c%20de%20la%20co-infection%20TB%20-VIH%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/guide-national-de-prise-en-charge-de-la-co-infection-tubercu.pdf
+  size: 14059978
+  sha256: e568e0daa66fda918a5f4c5e25ab916660a7b769110a77fe07a34d08226bcb12
+  archived: '2026-12-12'
 - id: guide-national-de-prise-en-charge-de-la-tuberculose-chez-l-e
   title: Guide national de prise en charge de la tuberculose chez l'enfant et l'adolescent
   year: 2024
@@ -170,6 +251,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/04/GUIDE%20NATIONAL%20DE%20PRISE%20EN%20CHARGE%20LA%20TB%20CHEZ%20L'ENFANT%20ET%20L'ADOSCENT%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/guide-national-de-prise-en-charge-de-la-tuberculose-chez-l-e.pdf
+  size: 1114544
+  sha256: 1a3758b65983f3cc60b5bc08ff0582a755022c5efd72879577e4ea43ccf31329
+  archived: '2026-12-12'
 - id: lignes-directrices-nationales-pour-le-diagnostic-et-la-prise
   title: Lignes directrices nationales pour le diagnostic et la prise en charge de la tuberculose extra pulmonaire
   year: 2024
@@ -178,6 +263,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/04/Version%20Finale%20Lignes%20Directrices%20TEP%20PNLAT%20Version%20finale%20%20Ao%C3%BBt%202023.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/lignes-directrices-nationales-pour-le-diagnostic-et-la-prise.pdf
+  size: 2041092
+  sha256: 458b259cff0ac5c13485416fdb5e8aa5e00737142b537bdb68b260cffce785b2
+  archived: '2026-12-12'
 - id: le-premier-rapport-annuel-de-surveillance-de-la-resistance-a
   title: Le Premier Rapport Annuel de Surveillance de la Résistance aux Antimicrobiens
   year: 2024
@@ -186,6 +275,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2024/02/R%C3%A9ssitanceGuideF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/le-premier-rapport-annuel-de-surveillance-de-la-resistance-a.pdf
+  size: 3034411
+  sha256: 4857fd25152bc4a42ba57356086d2ff91e5004b2736e1b9797b6b82c262ef3e4
+  archived: '2026-12-12'
 - id: la-strategie-nationale-de-la-sante-des-adolescents-et-des-je
   title: La Stratégie Nationale de la Santé des Adolescents et des Jeunes
   year: 2023
@@ -194,6 +287,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/12/SNSAJ%202020-2030.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mere-enfant/la-strategie-nationale-de-la-sante-des-adolescents-et-des-je.pdf
+  size: 2699607
+  sha256: 098a11d59a2b883d47138d24f77162221fcc489cc8e6afec1c88f0219d622306
+  archived: '2026-12-12'
 - id: projet-etablissements-d-enseignement-superieur-sans-tabac
   title: Projet Etablissements d'Enseignement Superieur Sans Tabac
   year: 2023
@@ -202,6 +300,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/12/PEESST%20%202022.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mnt/projet-etablissements-d-enseignement-superieur-sans-tabac.pdf
+  size: 1897107
+  sha256: c861ed225f6ee24672b1e02b73dfba2ec952d8a33ac66a11883c32c4551aa604
+  archived: '2026-12-12'
 - id: programme-national-de-sante-scolaire-et-universitaire-recuei
   title: PROGRAMME NATIONAL DE SANTE SCOLAIRE ET UNIVERSITAIRE RECUEIL DES DIRECTIVES
   year: 2023
@@ -210,6 +313,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/12/Guide%20des%20activites%202023.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mere-enfant/programme-national-de-sante-scolaire-et-universitaire-recuei.pdf
+  size: 957125
+  sha256: d335eedaa73067110a3b6279d56187a3d850c4f2897dac0a272ca44eaa623b2c
+  archived: '2026-12-12'
 - id: lignes-directrices-nationales-pour-la-dispensation-multi-moi
   title: Lignes Directrices Nationales pour la Dispensation Multi-Mois du traitement ANTIRÉTROVIRAL
   year: 2023
@@ -218,6 +325,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/DMM.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/lignes-directrices-nationales-pour-la-dispensation-multi-moi.pdf
+  size: 1051090
+  sha256: 47e5b2bdaa331d5139d58cb24259eb28d86159f5d556776c27786ea564d75eb1
+  archived: '2026-12-12'
 - id: guide-national-pour-la-prevention-de-la-transmission-mere-en
   title: Guide National pour la prévention de la transmission mère-enfant du VIH, de l’Hépatite Virale B et de la syphilis congénitale
   year: 2023
@@ -226,6 +337,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/GUIDE%20NATIONAL%20PTME.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/guide-national-pour-la-prevention-de-la-transmission-mere-en.pdf
+  size: 2366592
+  sha256: 6bbc71c7292f719c3bcca70fb6ac2ab94287edcbbefcc9038603a46b83cf3b71
+  archived: '2026-12-12'
 - id: guide-national-de-la-prise-en-charge-des-accidents-dexpositi
   title: GUIDE NATIONAL DE LA PRISE EN CHARGE DES ACCIDENTS D’EXPOSITION AU SANG ET SEXUELLE 2023
   year: 2023
@@ -234,6 +350,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/Guide%20AES.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/guide-national-de-la-prise-en-charge-des-accidents-dexpositi.pdf
+  size: 8732547
+  sha256: 566c3a841553cdaa669e60aac78b429c25dd15df0d2c96866cb42b0a53702685
+  archived: '2026-12-12'
 - id: strategie-nationale-de-depistage-et-de-confirmation-du-vih-2
   title: Stratégie Nationale de dépistage et de confirmation du VIH 2021-2026
   year: 2023
@@ -242,6 +362,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/strat%C3%A9gie%20d%C3%A9pistage%202021-2026.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/strategie-nationale-de-depistage-et-de-confirmation-du-vih-2.pdf
+  size: 1478529
+  sha256: 92e2252fbca7d09e6d920c30d49d3213710e42b38a40626f555dc2fe7a455055
+  archived: '2026-12-12'
 - id: rapport-national-sida-sante-25-10-2023-vf
   title: Rapport national sida santé 25-10-2023 VF
   year: 2023
@@ -250,6 +375,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/Rapport%20national%20sida%20sante%CC%81%2025-10-2023%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/rapport-national-sida-sante-25-10-2023-vf.pdf
+  size: 3091611
+  sha256: 1603289fdf91dba37bf7c2b4009e1afeaa179a9e79a853872cd6047ab0163822
+  archived: '2026-12-12'
 - id: plan-strategique-national-integre-de-lutte-contre-le-sida-le
   title: PLAN STRATÉGIQUE NATIONAL INTÉGRÉ DE LUTTE CONTRE LE SIDA LES HÉPATITES VIRALES ET LES INFECTIONS SEXUELLEMENT TRANSMISSIBLES
   year: 2023
@@ -258,6 +388,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/PSNI%202024-2030.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/plan-strategique-national-integre-de-lutte-contre-le-sida-le.pdf
+  size: 10123038
+  sha256: 7fac15b72f3efc72c40e2fed7e21f328ac3984abed71a0744738c264e4888257
+  archived: '2026-12-12'
 - id: strategie-nationale-sur-les-droits-humains-et-le-vih-tubercu
   title: STRATÉGIE NATIONALE SUR LES DROITS HUMAINS ET LE VIH, TUBERCULOSE ET HÉPATITES VIRALES
   year: 2023
@@ -266,6 +401,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/strat%C3%A9gie%20DH%202024-2030.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/strategie-nationale-sur-les-droits-humains-et-le-vih-tubercu.pdf
+  size: 6550623
+  sha256: 65b1b4d1527dde4f81086e84c325ef6ff9d4376b6159e18564d6e291b180f1e1
+  archived: '2026-12-12'
 - id: action-national-multisectoriel-de-prevention-et-de-controle
   title: Action National Multisectoriel de Prévention et de Contrôle des Maladies Non Transmissibles 2023-2024
   year: 2023
@@ -274,6 +414,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/PA%20multisectoriel%20MNT%20pour%20la%20p%C3%A9riode%2023-24.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mnt/action-national-multisectoriel-de-prevention-et-de-controle.pdf
+  size: 4592624
+  sha256: 54ef33b74477bf1f29fdd62f034897857b460eec7e1247c99ff75f464df599c3
+  archived: '2026-12-12'
 - id: referentiel-de-depistage-de-diagnostic-et-de-prise-en-charge
   title: Référentiel de dépistage, de diagnostic et de prise en charge du Trouble du Spectre de l’Autisme
   year: 2023
@@ -282,6 +427,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/R%C3%A9f%C3%A9rentiel%20de%20d%C3%A9pistage,%20de%20diagnostic%20et%20de%20prise%20en%20charge%20du%20Trouble%20du%20Spectre%20de%20l%E2%80%99Autisme.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mere-enfant/referentiel-de-depistage-de-diagnostic-et-de-prise-en-charge.pdf
+  size: 3357667
+  sha256: 6f7c8cd7103aff54a320d3603dfe28a992b05f456f1689402fa1499adfa214b9
+  archived: '2026-12-12'
 - id: guide-des-evictions-scolaires
   title: Guide des évictions scolaires
   year: 2023
@@ -290,6 +440,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/Guide%20des%20%C3%A9victions%20scolaires.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mere-enfant/guide-des-evictions-scolaires.pdf
+  size: 7818967
+  sha256: 8a7009d25a69a2b1efd26e353bd96182656864d7df36602a85c23ecb7ec51870
+  archived: '2026-12-12'
 - id: plan-strategique-national-pour-la-prevention-et-le-controle
   title: Plan Stratégique National pour la Prévention et le Contrôle de la Tuberculose au Maroc
   year: 2023
@@ -298,6 +452,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/Plan%20strate%C3%ACgique%20National%20TB%202024-2030.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/plan-strategique-national-pour-la-prevention-et-le-controle.pdf
+  size: 4436412
+  sha256: 2de1dacd2b5ffa759c7ff954b2942f53754a7dcb7cbf760ad6e80d394717421e
+  archived: '2026-12-12'
 - id: guide-de-planification-familiale
   title: Guide de Planification Familiale
   year: 2023
@@ -306,6 +464,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2023/Crit%C3%A8res%20recevabilt%C3%A9%20PF%202019.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mere-enfant/guide-de-planification-familiale.pdf
+  size: 2232448
+  sha256: c809f80770b8a01927bd50ac35b485c598b1cde70f17efa1ec6acc19a7668a02
+  archived: '2026-12-12'
 - id: prise-en-charge-de-l-infertilite-du-couple
   title: Prise en Charge de l'Infertilité du Couple
   year: 2023
@@ -314,6 +477,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2023/Guide%20Infertilit%C3%A9%20.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mere-enfant/prise-en-charge-de-l-infertilite-du-couple.pdf
+  size: 2070424
+  sha256: 0f7c50b7cd5b667cef9efa60579e32f1d0d5e76db919eae9a3ee0214743800b9
+  archived: '2026-12-12'
 - id: strategie-nationale-de-la-sante-sexuelle-et-reproductive-202
   title: Stratégie Nationale de la Santé Sexuelle et Reproductive 2021-2030
   year: 2023
@@ -322,6 +489,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/04/SNSSR%202021-2030.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mere-enfant/strategie-nationale-de-la-sante-sexuelle-et-reproductive-202.pdf
+  size: 1753492
+  sha256: ebf64cd20c6d0e713e91b44e00161650620457d5ec9d99ffe05c9ad6a9a4071b
+  archived: '2026-12-12'
 - id: guide-de-la-lutte-antilepreuse
   title: GUIDE DE LA LUTTE ANTILEPREUSE
   year: 2023
@@ -330,6 +502,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/04/Guide%20lutte%20ANTI-LEPREUSE%202014.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/guide-de-la-lutte-antilepreuse.pdf
+  size: 3412369
+  sha256: 79dc699d27b3cd82378c9406b73b21aa459acc79928375816a4d7588ca0e2356
+  archived: '2026-12-12'
 - id: droits-humains-et-lutte-contre-le-vih-sida-au-maroc
   title: DROITS HUMAINS ET LUTTE CONTRE LE VIH/SIDA AU MAROC
   year: 2023
@@ -338,6 +515,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/04/Bonnes%20Pratiques%20Droits%20Humains%20et%20lutte%20contre%20le%20VIH_sida%20au%20Maroc.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/droits-humains-et-lutte-contre-le-vih-sida-au-maroc.pdf
+  size: 1305833
+  sha256: ae21fa7f6f54df73d489cfa71b7e8652f559f87cd28a0fd77b6beaf2de749b82
+  archived: '2026-12-12'
 - id: guide-national-de-prise-en-charge-de-lhepatite-virale-c
   title: Guide national de prise en charge de l’hépatite virale C
   year: 2023
@@ -346,6 +528,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/04/Guide%20de%20prise%20en%20charge%20HVC.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/guide-national-de-prise-en-charge-de-lhepatite-virale-c.pdf
+  size: 6631285
+  sha256: 409baee9741e23b278e4648e40d898d70c7dd425bf70645270aa57785a8a8fa1
+  archived: '2026-12-12'
 - id: programme-dappui-a-lacces-inclusif-aux-infrastructures-de-sa
   title: PROGRAMME D’APPUI A L’ACCES INCLUSIF AUX INFRASTRUCTURES DE SANTE (PAAIIS)
   year: 2023
@@ -354,6 +540,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/PAAIIS-ESES-versmars2023-compact.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/organisation/programme-dappui-a-lacces-inclusif-aux-infrastructures-de-sa.pdf
+  size: 1546818
+  sha256: ff6e3b446ea90e095eec076bcaaa20990930842b1a6b43e5e91e53f759b4e2b7
+  archived: '2026-12-12'
 - id: gestion-du-risque-cardiovasculaire
   title: Gestion du Risque Cardiovasculaire
   year: 2023
@@ -362,6 +552,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/fiche%20A4%20calculateur%20logigramme%20de%20PEC.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mnt/gestion-du-risque-cardiovasculaire.pdf
+  size: 1956601
+  sha256: ee3c5a11db48b0b1b62fb659a909e1002b4b5a05ad937c6510dd2910b1856a80
+  archived: '2026-12-12'
 - id: guide-devaluation-et-de-prise-en-charge-du-risque-cardiovasc
   title: GUIDE D’EVALUATION ET DE PRISE EN CHARGE DU RISQUE CARDIOVASCULAIRE
   year: 2023
@@ -370,6 +565,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/Guide%20risque%20cardiovasculaire%20VF%20%20AZ%2008%20juillet%202019.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/guide-devaluation-et-de-prise-en-charge-du-risque-cardiovasc.pdf
+  size: 3378295
+  sha256: da6a8cd0ac008a3c8d0dda2f309e06156b50fdc6894f86337372c77befc8fe7b
+  archived: '2026-12-12'
 - id: modes-de-vie-sains-chez-les-patients-souffrant-d-hypertensio
   title: Modes de vie sains Chez les patients souffrant d'hypertension artérielle
   year: 2023
@@ -378,6 +577,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/HTA%20et%20modes%20de%20vie%20sains%20VF%20janv%202020.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/modes-de-vie-sains-chez-les-patients-souffrant-d-hypertensio.pdf
+  size: 1443694
+  sha256: 30b379ba85d4344775e92a633c612bf74eec1eca7b8316e9229c420d5ef45ad5
+  archived: '2026-12-12'
 - id: la-prevention-des-complications-chez-les-patients-souffrant
   title: La prévention des Complications Chez les patients souffrant d'hypertension artérielle
   year: 2023
@@ -386,6 +589,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/HTA%20et%20pr%C3%A9vention%20des%20complications%20VF%20janv%202020.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/la-prevention-des-complications-chez-les-patients-souffrant.pdf
+  size: 1220727
+  sha256: d4eea1f1298572814f76cd3c1210aae2ddef0b88ea64bf36db0a8e3ffd5e8457
+  archived: '2026-12-12'
 - id: filieres-de-soins-et-protocoles-therapeutiques-des-urgences
   title: Filières de soins et protocoles thérapeutiques des Urgences Neuro-Cardiovasculaires (SCA et AVC)
   year: 2023
@@ -394,6 +601,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/11/guide%20Fili%C3%A8res%20DE%20SOINS%20UNCV%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/filieres-de-soins-et-protocoles-therapeutiques-des-urgences.pdf
+  size: 7730062
+  sha256: 4ddfaa20f35360c6f2989a2e58c1e69d2fa08f2c4eada582b3fd7daaa74b9804
+  archived: '2026-12-12'
 - id: avc-orientation-et-prise-en-charge
   title: 'AVC: Orientation et prise en charge'
   year: 2023
@@ -402,6 +613,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20AVC.png
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/avc-orientation-et-prise-en-charge.png
+  size: 271181
+  sha256: 306ed645b217672dbebc7016ddd2f896d6f0236958d9fd42068458133a2cea1e
+  archived: '2026-12-12'
 - id: logigramme-filieres-de-soins-avc
   title: Logigramme filières de soins AVC
   year: 2023
@@ -410,6 +625,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20fili%C3%A8res%20de%20soins%20AVC.png
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/logigramme-filieres-de-soins-avc.png
+  size: 272571
+  sha256: 9aa77ca557bc9a112cf4d53ca08cdf246fbf80274926d25bfaf08e71b344249c
+  archived: '2026-12-12'
 - id: logigramme-filieres-de-soins-sca
   title: Logigramme filières de soins SCA
   year: 2023
@@ -418,6 +637,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20fili%C3%A8res%20de%20soins%20SCA.png
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/logigramme-filieres-de-soins-sca.png
+  size: 293257
+  sha256: 4950e6b3313723d1ca088d6b2b7028ad7f2c945d7c4dedad0c90fce845bcff7b
+  archived: '2026-12-12'
 - id: logigramme-sca-st-negatif
   title: Logigramme SCA ST négatif
   year: 2023
@@ -426,6 +649,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20SCA%20ST%20n%C3%A9gatif.png
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/logigramme-sca-st-negatif.png
+  size: 295157
+  sha256: 081c7ee7ec0ebdf9a978ca19447aef24f23c07f8efa40ce20e000bbe8e3099bf
+  archived: '2026-12-12'
 - id: logigramme-sca-st-positif
   title: Logigramme SCA ST positif
   year: 2023
@@ -434,6 +661,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20SCA%20ST%20positif.png
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/logigramme-sca-st-positif.png
+  size: 270614
+  sha256: b42c7b666b5981f6adc8a9c9ca721cce49d7ae8b952c56945e64644e8d8ba45b
+  archived: '2026-12-12'
 - id: referentiel-de-depistage-et-de-prise-en-charge-de-la-surdite
   title: Référentiel de Dépistage et de Prise en Charge de la Surdité Chez l’Enfant
   year: 2022
@@ -442,6 +673,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2022/Re%C4%9Bfe%C4%9Brnetiel%20de%C4%9Bpistage%20n%C3%A9onatal%20de%20la%20surdit%C3%A9%20chez%20l'enfant%20publi%C3%A9.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mere-enfant/referentiel-de-depistage-et-de-prise-en-charge-de-la-surdite.pdf
+  size: 1941486
+  sha256: 0a63fd2909742711976148a5bcc3f0a73b21982605b22b1997337d6326502c27
+  archived: '2026-12-12'
 - id: covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de
   title: COVID-19 et infection au SARS-CoV-2 Manuel de procédures de veille et de riposte
   year: 2023
@@ -450,6 +685,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/Manuel-Proc%C3%A9dures_version%20MARS23.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de.pdf
+  size: 1910486
+  sha256: 42a48deb9c39c72a4e1cd3860accc2c31906679aad4dad57df55dbfbed5ce5fb
+  archived: '2026-12-12'
 - id: protocole-national-therapeutique-covid-19
   title: Protocole National therapeutique Covid-19
   year: 2023
@@ -458,6 +697,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2023/03/Affiche%20Protocole%20Covid-19.jpg
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/protocole-national-therapeutique-covid-19.jpg
+  size: 264536
+  sha256: 2948fa62814bcac779be9f33820f0f540388d9158ab9155845525992ad99159e
+  archived: '2026-12-12'
 - id: calendrier-national-de-vaccination
   title: Calendrier National de Vaccination
   year: 2018
@@ -466,6 +709,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/PublishingImages/2018/04/calendrier%20national%20de%20vaccination-%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/calendrier-national-de-vaccination.pdf
+  size: 735189
+  sha256: 648cb6b2b750a1dedb207bccb3c7f9aa16dd3aca317ae21e4d4a11e6de5077a2
+  archived: '2026-12-12'
 - id: carnet-de-sante-de-l-enfant
   title: Carnet de Santé de l'Enfant
   year: 2018
@@ -474,6 +721,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2018/CS_Enfant_A5_Deux_Couleur_Depot_Leg_Fev2017%20(2).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mere-enfant/carnet-de-sante-de-l-enfant.pdf
+  size: 1535055
+  sha256: 5b9a8f7eb676072fbab3ec9b8847d1ff6e910d11d6fced8cdac2cc10926488cf
+  archived: '2026-12-12'
 - id: covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de-2
   title: COVID-19 et infection au SARS-CoV-2 Manuel de procédures de Veille et de Riposte 3ème mise à jour Version Janvier 2022
   year: 2022
@@ -482,6 +733,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/PublishingImages/2022/Manuel-Proc%C3%A9dures_version%20prefinale.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de-2.pdf
+  size: 2717570
+  sha256: cccc8253e0ad3ac555866e9c75e9b3cf8d9bf04e4cfbd40509909c4806bcd706
+  archived: '2026-12-12'
 - id: psnsi-2021-2025-delm
   title: PSNSI 2021-2025 (DELM)
   year: 2021
@@ -490,6 +745,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/PSNSI%202021-2025%20(DELM).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/organisation/psnsi-2021-2025-delm.pdf
+  size: 16736465
+  sha256: 4af5e5318dbe919917fdc728adc57a657c98b6be67b29bd26da95c9b577ec4cd
+  archived: '2026-12-12'
 - id: guide-de-suivi-et-evaluation-de-la-riposte-nationale-au-vih
   title: Guide de Suivi et Evaluation de la Riposte Nationale au VIH/Sida (2020-2023)
   year: 2021
@@ -498,6 +757,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2021/09/Guide%20de%20Suivi%20et%20Evaluation%20%202020-2023%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/guide-de-suivi-et-evaluation-de-la-riposte-nationale-au-vih.pdf
+  size: 1558353
+  sha256: 26ca212eaa3b72474b07a35a1f6b27dfd39be7b0e5139bee678075ea1b19af1f
+  archived: '2026-12-12'
 - id: guide-national-de-prise-en-charge-vih
   title: Guide National de Prise en Charge VIH
   year: 2021
@@ -514,6 +778,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Manuel%20proc%C3%A9dures%20Programme%20Fonds%20mondial%20VF%202021.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/organisation/programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced.pdf
+  size: 1893071
+  sha256: cc5cd1e233824e29e287c98f308b654ac75efe0f21389ad4db6245bba6cee1cf
+  archived: '2026-12-12'
 - id: plan-national-de-prevention-et-de-controle-du-cancer-2020-20
   title: Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VF
   year: 2021
@@ -522,6 +791,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2021/03/Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/plan-national-de-prevention-et-de-controle-du-cancer-2020-20.pdf
+  size: 855401
+  sha256: 0a86ffdefcd8589ebe473897b2aba55026078ec2ede06fff63c15dd6f1af5622
+  archived: '2026-12-12'
 - id: plan-strategique-national-de-lutte-contre-le-sida-plan-dexte
   title: Plan Stratégique National de Lutte contre le SIDA (Plan d’extension 2023)
   year: 2021
@@ -530,6 +803,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/PSNL%20SIDA_EXE%20Edit%C3%A9.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/plan-strategique-national-de-lutte-contre-le-sida-plan-dexte.pdf
+  size: 2407328
+  sha256: 872bd583f76886b817e1f4f0398727b5ae4e72f1fbce041c80d74c0c5b7ed7a1
+  archived: '2026-12-12'
 - id: rapport-final-odis-1
   title: Rapport final_ODIS-1
   year: 2021
@@ -538,6 +816,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Rapport%20final_ODIS-1.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/organisation/rapport-final-odis-1.pdf
+  size: 1302305
+  sha256: 5506ff18fc71b905a401bb7b978ae1d3cec929b7180f2b4c435c8edebaf2d802
+  archived: '2026-12-12'
 - id: covid-19-infection-au-sars-cov-2-manuel-de-procedures-de-vei
   title: 'Covid-19 : infection au SARS-CoV-2, Manuel de procédures de veille et de riposte ( janvier 2021)'
   year: 2021
@@ -546,6 +828,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Manuel-Proc%C3%A9dures_VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/covid-19-infection-au-sars-cov-2-manuel-de-procedures-de-vei.pdf
+  size: 1547675
+  sha256: 27ed835316d59d63a7a05c4a2f6491b9392e1520c5ab9b061aaa71e3101f0dc7
+  archived: '2026-12-12'
 - id: covid-19-infection-au-sars-cov-2-manuel-de-procedures-de-vei-2
   title: 'Covid-19 : infection au SARS-CoV-2, Manuel de procédures de veille et de riposte ( Novembre 2020)'
   year: 2021
@@ -554,6 +840,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Covid-19%20infection%20au%20SARS-CoV-2%20Manuel%20de%20proc%C3%A9dures%20de%20veille%20et%20de%20riposte.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/covid-19-infection-au-sars-cov-2-manuel-de-procedures-de-vei-2.pdf
+  size: 1453672
+  sha256: eaa8bf8d1532eff421a0dee5531a7afc587a2faff57fcd78aa911e97590f81f6
+  archived: '2026-12-12'
 - id: nutrition-durant-la-pandemie-de-covid-19-guide-de-questions
   title: 'Nutrition durant la pandémie de COVID-19: Guide de questions réponses A l’usage des professionnels de santé'
   year: 2020
@@ -562,6 +852,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/GUIDE%20DE%20NUTRITION%20DURANT%20LA%20PANDEMIE%20DE%20COVID%2019.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/nutrition-durant-la-pandemie-de-covid-19-guide-de-questions.pdf
+  size: 2385257
+  sha256: f4618d2bf87dd9ee674981620315fdb7d1714171f1fb1b95fc84e1239651436c
+  archived: '2026-12-12'
 - id: cadre-referentiel-structures-des-urgences
   title: Cadre Référentiel Structures des Urgences
   year: 2020
@@ -570,6 +864,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/CADRE%20REFERENTIEL%20STRUCTURES%20DES%20URGENCES.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/urgences/cadre-referentiel-structures-des-urgences.pdf
+  size: 5701514
+  sha256: 697bc65a02dba9c65ab535ac37304fbf1df5d770aed1c80c1fb10a7552dc37bc
+  archived: '2026-12-12'
 - id: evaluation-des-systemes-environnementaux-et-sociaux
   title: évaluation des systèmes environnementaux et sociaux
   year: 2020
@@ -578,6 +876,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/%C3%A9valuation%20des%20syst%C3%A8mes%20environnementaux%20et%20sociaux.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/organisation/evaluation-des-systemes-environnementaux-et-sociaux.pdf
+  size: 4069329
+  sha256: 0cc1bc2d5ed0f6cfc43f76c7d95872dde4bc18c1d3ca6be44dacbef21efeecc2
+  archived: '2026-12-12'
 - id: politique-nationale-integree-de-la-sante-de-l-enfant
   title: Politique nationale intégrée de la santé de l'enfant
   year: 2020
@@ -586,6 +888,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Politique%20nationale%20int%C3%A9gr%C3%A9e%20de%20la%20sant%C3%A9%20de%20l'enfant.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mere-enfant/politique-nationale-integree-de-la-sante-de-l-enfant.pdf
+  size: 795386
+  sha256: aca898073225ee6fe64243a010d4e2b70eb5e3543929516c8f2ea5c3a00df1a8
+  archived: '2026-12-12'
 - id: strategie-nationale-sur-les-droits-humains-et-le-vih-sida-20
   title: Stratégie Nationale sur les Droits Humains et le VIH_sida 2018-2021
   year: 2020
@@ -594,6 +900,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Strat%C3%A9gie%20Nationale%20sur%20les%20Droits%20Humains%20et%20le%20VIH_sida%202018-2021%20(4)%20final%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/strategie-nationale-sur-les-droits-humains-et-le-vih-sida-20.pdf
+  size: 1306938
+  sha256: 8d56ff97211d812fcd0248aa1ccb72232459eac0849d6b716d4ae769a5fc6e9c
+  archived: '2026-12-12'
 - id: covid-19-l-organisation-et-la-prise-en-charge-de-la-grossess
   title: 'Covid-19: l''organisation et la prise en charge de la grossesse de l''accouchement et du post partum'
   year: 2020
@@ -602,6 +912,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/PLAN%20GUIDE%20COVID-19%20GROSSESSE.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/covid-19-l-organisation-et-la-prise-en-charge-de-la-grossess.pdf
+  size: 2860848
+  sha256: 0b76fed29269431b61752a9f84a69d220272828e49165a9c41f37b1750a7ce48
+  archived: '2026-12-12'
 - id: guide-national-du-depistage-a-visee-diagnostique-de-l-infect
   title: Guide National Du Dépistage à visée Diagnostique de L'infection à VIH
   year: 2020
@@ -610,6 +924,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Guide%20DAD%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/guide-national-du-depistage-a-visee-diagnostique-de-l-infect.pdf
+  size: 3945158
+  sha256: 19dea60d816eca3633a319c3de45f33af7f20be722a209bbfadd1868fb9161c0
+  archived: '2026-12-12'
 - id: guide-des-prelevementsbiologiques-pour-l-investigation-des-m
   title: Guide des PrélèvementsBiologiques pour L'investigation des Maladies à Caractère épidémique
   year: 2020
@@ -618,6 +936,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Guide%20des%20pr%C3%A9l%C3%A9vements.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/guide-des-prelevementsbiologiques-pour-l-investigation-des-m.pdf
+  size: 1969470
+  sha256: fcb9581e8a903af1af99162d2217bc0c17a87efc8577f7871fa5d43495fb3010
+  archived: '2026-12-12'
 - id: le-paquet-minimum-des-analyses-de-biologie-medicale-par-nive
   title: Le Paquet Minimum des Analyses de Biologie Médicale par niveau de Laboratoire Hospitalier
   year: 2020
@@ -626,6 +949,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/LE%20paquet%20Minumum.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/organisation/le-paquet-minimum-des-analyses-de-biologie-medicale-par-nive.pdf
+  size: 2740095
+  sha256: 0c7e9e120c7f6f30d91ad105bbd968e321c1897b376a3116240b3323636b3f95
+  archived: '2026-12-12'
 - id: depistage-non-medicalise-a-base-communautaire-de-l-infection
   title: Dépistage non médicalisé à base communautaire de l'infection à VIH au Maroc
   year: 2019
@@ -634,6 +961,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2019/4.%20Cahier%20des%20charges%20d%C3%A9pistage%20communautaire%20de%20l'infection%20%C3%A0%20VIH_V_25_Avril_2018%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/depistage-non-medicalise-a-base-communautaire-de-l-infection.pdf
+  size: 997091
+  sha256: 7198118d658d227f604916f7ef2a28b1966adbe79bd702662fd72974d7f3ef35
+  archived: '2026-12-12'
 - id: paquet-minimum-de-services-en-addictologie
   title: Paquet Minimum de Services en Addictologie
   year: 2019
@@ -642,6 +973,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2019/10/PAQUET%20MINIMUM%20DE%20SERVICES%20EN%20%20ADDICTOLOGIE.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/addictologie-sante-mentale/paquet-minimum-de-services-en-addictologie.pdf
+  size: 2560999
+  sha256: d6034d2568deae2289d252ea18851634e356a51d9c4d80bacc878da227058cea
+  archived: '2026-12-12'
 - id: protocole-national-de-prevention-et-de-gestion-des-overdoses
   title: Protocole National de Prévention et de Gestion des Overdoses chez les Consommateurs de Drogues au MAROC
   year: 2019
@@ -650,6 +985,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2019/10/Protocole%20National%20et%20Kit%20de%20_Pr%C3%A9vention%20et%20de%20gestion%20des%20Overdoses%20Chez%20les%20PUD_.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/addictologie-sante-mentale/protocole-national-de-prevention-et-de-gestion-des-overdoses.pdf
+  size: 2447176
+  sha256: c6087f0b6520f005016f655aed5eacf13d18224d6c0ac01a2b3698a68ede130f
+  archived: '2026-12-12'
 - id: plan-strategique-national-de-prevention-et-de-prise-en-charg
   title: Plan Stratégique National de Prévention et de Prise en Charge des Troubles Addictifs
   year: 2019
@@ -658,6 +997,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2019/10/PLAN%20STRATEGIQUE%20NATIONAL%20DE%20PREVENTION%20ET%20DE%20PRISE%20EN%20CHARGE%20DES%20TROUBLES%20ADDICTIFS.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/addictologie-sante-mentale/plan-strategique-national-de-prevention-et-de-prise-en-charg.pdf
+  size: 1944642
+  sha256: e93cea8e505a32c1d42e5d644fa8c39076d399cc9d21f0b1c00bab6edbebb215
+  archived: '2026-12-12'
 - id: programme-national-de-nutrition
   title: Programme National de Nutrition
   year: 2019
@@ -666,6 +1010,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2019/06/Programme%20National%20de%20Nutrition.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/nutrition/programme-national-de-nutrition.pdf
+  size: 3193259
+  sha256: 59ac8d0294beb08bc234376efaec089566f68a3e0d5e08bbd756e56baeba0f97
+  archived: '2026-12-12'
 - id: programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced-2
   title: 'Programme d''Appui du Fonds Mondial au Maroc : MANUEL DE PROCEDURES'
   year: 2019
@@ -674,6 +1022,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2019/05/Manuel%20des%20procA%CC%83%C2%A9dures%20Janvier%202019%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/organisation/programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced-2.pdf
+  size: 3139196
+  sha256: 903e7c4fcc9f2be8467dfc2232c5c0e2517f036450b15c836a0c0ffb9ec076ef
+  archived: '2026-12-12'
 - id: guide-des-urgences-pediatriques
   title: Guide des URGENCES PÉDIATRIQUES
   year: 2019
@@ -682,6 +1034,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2019/02/Guide%20des%20Urgences%20P%C3%A9diatriques.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mere-enfant/guide-des-urgences-pediatriques.pdf
+  size: 3444825
+  sha256: 022809dcdf7da50b2f4175ace153ec60f53a70c95ae7512ec6d6b0936f61e793
+  archived: '2026-12-12'
 - id: guide-national-de-reference
   title: Guide National de Référence
   year: 2018
@@ -690,6 +1047,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/10/Guide%20national%20de%20reference%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/organisation/guide-national-de-reference.pdf
+  size: 1354933
+  sha256: dfb876fde7fc26e870198ffea60f59c9bad2d7f6595bb0dd3bfa73e303252854
+  archived: '2026-12-12'
 - id: guide-de-reglementation-de-la-methadone-2018
   title: GUIDE de REGLEMENTATION de la METHADONE 2018
   year: 2018
@@ -698,6 +1060,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/10/GUIDE%20REGLEMENTATION%20METHADONE%202018%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/addictologie-sante-mentale/guide-de-reglementation-de-la-methadone-2018.pdf
+  size: 3616891
+  sha256: 9a7c2a789983e8d5b0c9e7db0288271c8fff99f0dc310b3dab8545a3b1f1aad7
+  archived: '2026-12-12'
 - id: cadre-de-reference-des-centres-d-hemodialyse
   title: Cadre de référence des Centres d'hémodialyse -
   year: 2018
@@ -706,6 +1072,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/09/Cadre%20r%C3%A9f%C3%A9rentiel%20%C3%A9quipements%20dialyse.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/cadre-de-reference-des-centres-d-hemodialyse.pdf
+  size: 1300267
+  sha256: 9338f592cddf3e9706bb225f739681c7058240f60718652fb4cfe08587098898
+  archived: '2026-12-12'
 - id: circulaire-783-centres-hemodialyse
   title: Circulaire 783 centres hemodialyse
   year: 2018
@@ -714,6 +1084,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/09/Circulaire%20783%20centres%20hemodialyse%20.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/circulaire-783-centres-hemodialyse.pdf
+  size: 1003837
+  sha256: 10b1d6d811738e457cd1b2d43503381cd42efbab976bea001310f46285d5d8c6
+  archived: '2026-12-12'
 - id: guide-de-la-couverture-sanitaire-des-pelerins-aux-lieux-sain
   title: Guide de la couverture sanitaire des pèlerins aux Lieux Saints de l'Islam
   year: 2018
@@ -722,6 +1096,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/06/Guide%20de%20la%20couverture%20sanitaire.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/organisation/guide-de-la-couverture-sanitaire-des-pelerins-aux-lieux-sain.pdf
+  size: 6540363
+  sha256: 7f3b2ad2c8cf178ac658bfc953286780f5e41f58387c3a319c83bf7f5d7b6e1b
+  archived: '2026-12-12'
 - id: guide-de-la-sante-du-haj
   title: Guide de la Santé du HAJ
   year: 2018
@@ -730,6 +1108,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/06/Guide%20sante%CC%81%20Haj.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/organisation/guide-de-la-sante-du-haj.pdf
+  size: 420324
+  sha256: a516912a3ac2f04459ada3a5ee8661633d7aab139a54c81ea966f84eaebd3a56
+  archived: '2026-12-12'
 - id: examen-systematique-de-surveillance-du-developpement-de-lenf
   title: EXAMEN SYSTEMATIQUE DE SURVEILLANCE DU DEVELOPPEMENT DE L’ENFANT DE MOINS DE 5 ANS
   year: 2018
@@ -738,6 +1121,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2018/01/Guid_Couv_PCIE_Enf_Sain_FINAL_OK_27%20dec17.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mere-enfant/examen-systematique-de-surveillance-du-developpement-de-lenf.pdf
+  size: 3501983
+  sha256: 56d39fc1ad9e7c1d36a100fc2ec82ca7139811cc541377abc5cc6ab4f7a8a90d
+  archived: '2026-12-12'
 - id: prise-en-charge-integree-des-problemes-du-nouveau-ne
   title: PRISE EN CHARGE INTEGREE DES PROBLÈMES DU NOUVEAU-NÉ
   year: 2018
@@ -746,6 +1134,11 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2018/01/Guid_PEC_NNE_Hopital_11Nov17.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  compressed: true
+  file: archive/mere-enfant/prise-en-charge-integree-des-problemes-du-nouveau-ne.pdf
+  size: 8210358
+  sha256: 3dff9f485a5179a69b5e3acb172473765d21bc871ffa8761b8160798a79f5c14
+  archived: '2026-12-12'
 - id: prise-en-charge-integree-de-lenfant
   title: PRISE EN CHARGE INTEGREE DE L’ENFANT
   year: null
@@ -754,6 +1147,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/Guid_COUV_Protocol_PCIE_EM_RG_Nov17-1.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mere-enfant/prise-en-charge-integree-de-lenfant.pdf
+  size: 73241756
+  sha256: f7bb124946fd9b82f52486e2b26577fe7aa0bae96fb93a9060a96e9b4a8c7a50
+  archived: '2026-12-12'
 - id: guide-daide-au-sevrage-tabagique
   title: Guide d’aide au sevrage tabagique
   year: 2018
@@ -762,6 +1159,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/02/Guide%20tabac%20complet.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/guide-daide-au-sevrage-tabagique.pdf
+  size: 1848793
+  sha256: b197f5e26fef24b466de2eaa8b81d8b82ff0e9e9da05037059183da4bc64152e
+  archived: '2026-12-12'
 - id: programme-national-de-detection-precocedes-cancers-du-sein-e
   title: Programme National de Détection Précocedes Cancers du Sein et du Col de l’utérus
   year: 2018
@@ -770,6 +1171,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/02/Guide_Pratique_v3.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/programme-national-de-detection-precocedes-cancers-du-sein-e.pdf
+  size: 4315346
+  sha256: 554d0a9e3865dcf6ac9eecb7eef26a34612480a005116c283b038ba882975b92
+  archived: '2026-12-12'
 - id: guide-de-detection-precoce-des-cancers-du-sein-et-du-col-de
   title: GUIDE DE DÉTECTION PRÉCOCE DES CANCERS DU SEIN ET DU COL DE L’UTÉRUS
   year: 2018
@@ -778,6 +1183,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/02/strat%C3%A9gie%20de%20com%20et%20couseling%20DPCSC%20MAROC.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/mnt/guide-de-detection-precoce-des-cancers-du-sein-et-du-col-de.pdf
+  size: 2707570
+  sha256: 5e094109af5e339a563fd376e4630ad44dc32f5468401508f9c60d75394c1251
+  archived: '2026-12-12'
 - id: rapport-snfs-vd-avril-2021
   title: rapport_SNFS VD avril 2021
   year: 2021
@@ -786,6 +1195,11 @@ documents:
   source: Documents Stratégiques
   url: https://www.sante.gov.ma/Documents/2021/rapport_SNFS%20VD%20avril%202021.pdf
   source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+  compressed: true
+  file: archive/organisation/rapport-snfs-vd-avril-2021.pdf
+  size: 2654917
+  sha256: e98bdea698c4df587382f1d3a66f377a772f28478499d65109f60062c39cf75a
+  archived: '2026-12-12'
 - id: rapport-cooperation-internationale-en-sante-2024
   title: Rapport- Coopération internationale en santé 2024
   year: 2026
@@ -794,6 +1208,10 @@ documents:
   source: Documents Stratégiques
   url: https://www.sante.gov.ma/Documents/2026/07/rapport%20DPRF%202024.pdf
   source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+  file: archive/organisation/rapport-cooperation-internationale-en-sante-2024.pdf
+  size: 1702160
+  sha256: fe18525dfc5073efa7658f881e4f0d8367eb965c19a80c612a99fb0f3789eddd
+  archived: '2026-12-12'
 - id: plan-strategique-national-pour-la-prevention-et-le-controle-2
   title: PLAN STRATÉGIQUE NATIONAL POUR LA PRÉVENTION ET LE CONTRÔLE DE LA TUBERCULOSE AU MAROC
   year: 2022
@@ -802,6 +1220,10 @@ documents:
   source: Documents Stratégiques
   url: https://www.sante.gov.ma/Documents/2022/03/Guide%20PEC%20TB%20enfant%20et%20adolescent%20VF%20r%C3%A9ctifi%C3%A9e%2029%20nov%202020.pdf
   source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+  file: archive/infectieux/plan-strategique-national-pour-la-prevention-et-le-controle-2.pdf
+  size: 1283152
+  sha256: 20e6880593fbd1a3a06d4951e6b668c1a71a9173d350c52b557ebbf3aa764ab5
+  archived: '2026-12-12'
 - id: cooperation-internationale-en-sante-2020
   title: COOPERATION INTERNATIONALE EN SANTE 2020
   year: 2022
@@ -810,6 +1232,11 @@ documents:
   source: Documents Stratégiques
   url: https://www.sante.gov.ma/Documents/2022/03/coop%C3%A9ration%20en%20sant%C3%A9%202020.pdf
   source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+  compressed: true
+  file: archive/organisation/cooperation-internationale-en-sante-2020.pdf
+  size: 3366614
+  sha256: 4526d0c8d774485bdaddacee76dcbd72d9d8478c5557915baaf6520b17b81952
+  archived: '2026-12-12'
 - id: strategie-sectorielle-2012-2016
   title: Stratégie Sectorielle 2012-2016
   year: 2016
@@ -818,6 +1245,10 @@ documents:
   source: Documents Stratégiques
   url: https://www.sante.gov.ma/Docs/Documents/secteur%20sant%C3%A9.pdf
   source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+  file: archive/organisation/strategie-sectorielle-2012-2016.pdf
+  size: 2977081
+  sha256: df5a12eb246a84e455ac85da1cef0e20046c5b522f239b1dddb06e8fe2b87cbf
+  archived: '2026-12-12'
 - id: politique-nationale-integree-de-la-sante-de-l-enfant-2
   title: Politique Nationale Intégrée de la Santé de l'Enfant
   year: 2020
@@ -826,6 +1257,10 @@ documents:
   source: Documents Stratégiques
   url: https://www.sante.gov.ma/Documents/2020/12/Politique%20nationale%20int%C3%A9gr%C3%A9e%20de%20la%20sant%C3%A9%20de%20l'enfant.pdf
   source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+  file: archive/mere-enfant/politique-nationale-integree-de-la-sante-de-l-enfant-2.pdf
+  size: 795386
+  sha256: aca898073225ee6fe64243a010d4e2b70eb5e3543929516c8f2ea5c3a00df1a8
+  archived: '2026-12-12'
 - id: rapport-national-sur-la-mise-en-oeuvre-de-lodd-3-2024
   title: Rapport national sur la mise en oeuvre de l’ODD-3 2024
   year: 2025
@@ -834,6 +1269,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2025/07/Rapport%20National%20sur%20la%20Mise%20en%20%C5%92uvre%20de%20l%E2%80%99ODD-3%20au%20titre%20de%20l'ann%C3%A9e%202024.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/organisation/rapport-national-sur-la-mise-en-oeuvre-de-lodd-3-2024.pdf
+  size: 3753436
+  sha256: ea4d9467e7512a00809a1840d98ad214f3b4b88d0a07d718b0c7c29800a8a769
+  archived: '2026-12-12'
 - id: rapport-national-sur-la-mise-en-oeuvre-de-l-odd-3-2022
   title: Rapport national sur la mise en oeuvre de L'ODD-3 2022
   year: 2025
@@ -842,6 +1281,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2025/07/Rapport%20National%20sur%20la%20mev%20de%20l'ODD%203%20%20au%20titre%20de%20l'ann%C3%A9e%202022.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/rapport-national-sur-la-mise-en-oeuvre-de-l-odd-3-2022.pdf
+  size: 2362013
+  sha256: 7b1a1693245f651feb7aa23eebb0ed07c3eb55529fde9b5cecae7db7e5c64968
+  archived: '2026-12-12'
 - id: comptes-nationaux-de-la-sante-2022
   title: Comptes nationaux de la santé 2022
   year: 2025
@@ -850,6 +1293,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2025/Comptes%20Nationaux%20de%20la%20Sant%C3%A9%20-2022.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/comptes-nationaux-de-la-sante-2022.pdf
+  size: 2651049
+  sha256: c5a31aca49461641be4f839ce152de9af734d15e1afe9e9e11828acc785f48c5
+  archived: '2026-12-12'
 - id: premiere-enquete-nationale-sur-la-securite-alimentaire-des-p
   title: PREMIERE ENQUETE NATIONALE SUR LA SECURITE ALIMENTAIRE DES PERSONNES VIVANT AVEC LE VIH AU MAROC
   year: 2023
@@ -858,6 +1305,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2023/04/Nutrition%20et%20PVVIH-2021.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/infectieux/premiere-enquete-nationale-sur-la-securite-alimentaire-des-p.pdf
+  size: 664588
+  sha256: d04d2de27f37db4447797333256b61b0db23f1652467179eef0d09b0515a675d
+  archived: '2026-12-12'
 - id: deuxieme-enquete-nationale-sur-la-stigmatisation-et-la-discr
   title: DEUXIEME ENQUETE NATIONALE SUR LA STIGMATISATION ET LA DISCRIMINATION DES PERSONNES VIVANT AVEC LE VIH AU MAROC (ETUDE STIGMA INDEX 2.0)
   year: 2023
@@ -866,6 +1317,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2023/04/Etude%20Stigma-index%202.0_%202022.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/infectieux/deuxieme-enquete-nationale-sur-la-stigmatisation-et-la-discr.pdf
+  size: 709556
+  sha256: bf8a396ae38530ba0eaf257b3e040c75406cbfa90d37671cafbb19e863b702fb
+  archived: '2026-12-12'
 - id: resultats-d-une-enquete-de-surveillance-comportementale-et-b
   title: Résultats d'une enquête de surveillance comportementale et biologique intégrée du VIH, 2020
   year: 2023
@@ -874,6 +1329,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2023/04/Etude%20biocomportementale%20HSH_2020.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/infectieux/resultats-d-une-enquete-de-surveillance-comportementale-et-b.pdf
+  size: 1267716
+  sha256: e70721f3ca755a6beab8a4a90a9cdc724f2f076065e31b4446d16b7fe6bb0238
+  archived: '2026-12-12'
 - id: etude-sur-la-sante-des-migrants-au-maroc-en-2022
   title: ETUDE SUR LA SANTE DES MIGRANTS AU MAROC EN 2022
   year: 2023
@@ -882,6 +1341,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2023/04/Etude%20Sant%C3%A9%20Migrants-2022.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/organisation/etude-sur-la-sante-des-migrants-au-maroc-en-2022.pdf
+  size: 668914
+  sha256: f9feffbac21ee377f3af009340c80a137062a8d6eace2257143286a66414d20a
+  archived: '2026-12-12'
 - id: evaluation-rapide-des-besoins-des-personnes-vivant-avec-le-v
   title: Evaluation rapide des besoins des personnes vivant avec LE VIH DANS LE CONTEXTE DE LA COVID-19 – AVRIL 2020
   year: 2023
@@ -890,6 +1353,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2023/04/pvvih%20et%20covid%2019.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/infectieux/evaluation-rapide-des-besoins-des-personnes-vivant-avec-le-v.pdf
+  size: 377220
+  sha256: 8ac7454101d134ca8f34becbe0a0f4bf517b521911114aee7c65e5d26908b260
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-la-nutrition-enn-2019-2020
   title: ENQUETE NATIONALE SUR LA NUTRITION(ENN 2019-2020)
   year: 2022
@@ -898,6 +1366,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2022/07/rapport%20ENN%202019-2020%20ajout%20preface%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/nutrition/enquete-nationale-sur-la-nutrition-enn-2019-2020.pdf
+  size: 9322530
+  sha256: 8f1e026f0a56379b6ffbc2319bd23937c7062dc24213bcdf278975077968ac5b
+  archived: '2026-12-12'
 - id: enpsf-2018-composante-personne-agees
   title: ENPSF 2018 - Composante personne âgées
   year: 2022
@@ -906,6 +1379,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2022/06/Enqu%C3%AAte%20Nationale%20sur%20la%20Population%20et%20la%20Sant%C3%A9%20de%20la%20Famille%20(ENPSF%202018)%20-%20Personnes%20%C3%82g%C3%A9es.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enpsf-2018-composante-personne-agees.pdf
+  size: 6671904
+  sha256: 309583c6f1509b1c035950a35b05df303ae952929f0f277a9c453ad3926a6b1e
+  archived: '2026-12-12'
 - id: enpsf-2018-composante-sante-de-la-reproduction
   title: ENPSF 2018 - Composante Santé de la Reproduction
   year: 2022
@@ -914,6 +1391,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2022/06/Enqu%C3%AAte%20Nationale%20sur%20la%20Population%20et%20la%20Sant%C3%A9%20de%20la%20Famille%20(ENPSF%202018)%20-%20Sant%C3%A9%20de%20la%20Reproduction.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/enpsf-2018-composante-sante-de-la-reproduction.pdf
+  size: 1634598
+  sha256: 46cf1035d0c0082de432defb54e1f2c1e27711a321567014e504be46839b8f8a
+  archived: '2026-12-12'
 - id: enpsf-2018-composante-sante-de-l-enfant
   title: ENPSF 2018 - Composante Santé de l'Enfant
   year: 2022
@@ -922,6 +1404,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2022/06/Enqu%C3%AAte%20Nationale%20sur%20la%20Population%20et%20la%20Sant%C3%A9%20de%20la%20Famille%20(ENPSF%202018)%20-%20Sant%C3%A9%20de%20l'Enfant.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/enpsf-2018-composante-sante-de-l-enfant.pdf
+  size: 2078241
+  sha256: 3401a0398f34f1b37e1206a30fe42ccc93a9087eab6407dbf4a4655d9d45e80a
+  archived: '2026-12-12'
 - id: rapport-de-l-analyse-des-iniquites-en-sante-au-maroc
   title: Rapport de l'analyse des iniquités en santé au Maroc
   year: 2022
@@ -930,6 +1417,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2022/Rapport%20Analyse%20iniquit%C3%A9s%20en%20sant%C3%A9%20au%20Maroc%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/rapport-de-l-analyse-des-iniquites-en-sante-au-maroc.pdf
+  size: 3930418
+  sha256: e3aee8cb541ab10cdbd5cce72f88ca9c141828bb0881f7c86de27e83745d2e48
+  archived: '2026-12-12'
 - id: enquete-nationale-de-seroprevalence-des-hepatites-virales-20
   title: Enquête Nationale de séroprévalence des hépatites virales 2019 Principaux résultats
   year: 2022
@@ -938,6 +1430,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2022/Brochure_Etude-HV_VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/infectieux/enquete-nationale-de-seroprevalence-des-hepatites-virales-20.pdf
+  size: 1208727
+  sha256: d3d0db3d63a42057ecc54f2157190ef895e099b7962bf7a02f6aa570f5773b50
+  archived: '2026-12-12'
 - id: comptes-nationaux-de-la-sante-2018
   title: Comptes nationaux de la santé 2018
   year: 2021
@@ -946,6 +1442,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2021/CNS-2018.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/comptes-nationaux-de-la-sante-2018.pdf
+  size: 2933468
+  sha256: 64ea6ea1f81b1d90e92686499bdd7e2b3acf6381e112275df14f879ac0857076
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-20
   title: Enquête Nationale sur la Population et la Santé Familiale 2018 (édition Mars 2020)(version Arabe)
   year: 2021
@@ -962,6 +1462,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2020/03/Rapport%20ENPSF%202018%202i%C3%A8me%20%C3%A9dition.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-familiale-en.pdf
+  size: 9416737
+  sha256: 322c8d9717909088d0cdddf06324ed09917f35925ef8213ebeccd11ac80bb669
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-les-facteurs-de-risque-communs-des-mal
   title: Enquête Nationale sur les Facteurs de Risque communs des Maladies Non Transmissibles 2017-2018
   year: 2019
@@ -970,6 +1474,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2019/05/Rapport%20de%20l%20enqu%C3%AAte%20Stepwise.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/mnt/enquete-nationale-sur-les-facteurs-de-risque-communs-des-mal.pdf
+  size: 2614648
+  sha256: a4ec1f843793c35a813b3ecca85941bdef7fcebde93d30c7d739fb0f2430453b
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-2
   title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018 (RAPPORT PRÉLIMINAIRE)
   year: 2019
@@ -994,6 +1502,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2019/03/Brochure_Fran%C3%A7ais_ENPSF-2018.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-familiale-en-4.pdf
+  size: 5698213
+  sha256: 1c5e5d53c4e21780226735b9c58cc2ff293dc9b6367af77271059ad86277725a
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-5
   title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018(Résumé desprincipaux indicateurs Arabe)
   year: 2019
@@ -1010,6 +1522,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2026/05/Note%20M%C3%A9thodologique%202026%20version%20finale.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/population-cibles-des-programmes-de-sante-pour-la-periode-20.pdf
+  size: 1943326
+  sha256: 6582a421a571bfd76b0d393b32873e624632c6462251cd9bd589e60d6b229736
+  archived: '2026-12-12'
 - id: fichier-excel
   title: / Fichier Excel
   year: 2026
