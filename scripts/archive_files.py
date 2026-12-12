@@ -45,11 +45,14 @@ def compress_pdf(src, dst):
     """Ghostscript at 200 dpi images. Returns True if dst was written and is >= 25 % smaller."""
     if not shutil.which("gs"):
         return False
-    r = subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-dSAFER", "-sDEVICE=pdfwrite",
+    try:
+        r = subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-dSAFER", "-sDEVICE=pdfwrite",
                         "-dCompatibilityLevel=1.6", "-dPDFSETTINGS=/ebook",
                         "-dColorImageResolution=200", "-dGrayImageResolution=200", "-dMonoImageResolution=400",
                         "-dDetectDuplicateImages=true", f"-sOutputFile={dst}", str(src)],
                        capture_output=True, timeout=900)
+    except subprocess.TimeoutExpired:  # very heavy PDF: keep the original rather than fail
+        return False
     return r.returncode == 0 and dst.exists() and dst.stat().st_size <= 0.75 * src.stat().st_size
 
 def ext_for(url, ctype):
@@ -63,6 +66,7 @@ def archive_one(d, compress):
     with tempfile.TemporaryDirectory() as td:
         raw = Path(td) / "raw"
         ctype = download(d["url"], raw)
+        original_sha = sha256(raw)  # before compression: lets import_local.py spot identical personal copies
         if ctype == "application/pdf" and raw.read_bytes()[:5] != b"%PDF-":
             raise RuntimeError("not a real PDF (HTML error page?)")
         ext = ext_for(d["url"], ctype)
@@ -76,7 +80,7 @@ def archive_one(d, compress):
         rel = Path("archive") / d["theme"] / f"{d['id']}.{ext}"
         (ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.move(str(out), ROOT / rel)
-        return dict(extra, file=rel.as_posix(), size=(ROOT / rel).stat().st_size,
+        return dict(extra, original_sha256=original_sha, file=rel.as_posix(), size=(ROOT / rel).stat().st_size,
                     sha256=sha256(ROOT / rel), archived=datetime.date.today().isoformat())
 
 def main():

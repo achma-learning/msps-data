@@ -770,6 +770,10 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/Guide%20National%20%20de%20prise%20en%20charge%20VF%20M.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  file: archive/infectieux/guide-national-de-prise-en-charge-vih.pdf
+  size: 8143252
+  sha256: bfa5b8db9f81e5d1e7edf2c1280ef208f549f2386a2c9704fa0ba9956ff4ad98
+  archived: '2026-12-12'
 - id: programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced
   title: Programme d'appui du Fonds Mondial au Maroc :Manuel de procédures (2021)
   year: 2021
@@ -1454,6 +1458,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2021/05/Enqu%C3%AAte%20Nationale%20sur%20la%20Population%20et%20la%20Sant%C3%A9%20Familiale%202018%20(%C3%A9dition%20Mars%202020)(version%20Arabe).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-familiale-20.pdf
+  size: 4807741
+  sha256: be22c5a1c53cc1ac747895a501d694edc44aa1d46598d98da2c41653f9b1f4ab
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en
   title: Enquête Nationale sur la Population et la Santé Familiale(ENPSF 2018)(2ème édition)
   year: 2020
@@ -1486,6 +1495,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2019/03/Rapport%20pr%C3%A9liminaire_ENPSF-2018.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-familiale-en-2.pdf
+  size: 9515335
+  sha256: 366981ae018a7381ea354cecc9b2b67cc55c7db5dab123c248240f434c97a80b
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-3
   title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018(Principaux Indicateurs Régionaux)
   year: 2019
@@ -1494,6 +1507,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2019/03/Principaux%20Indicateurs%20r%C3%A9gionaux_ENPSF-2018.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-familiale-en-3.pdf
+  size: 7432940
+  sha256: 367d0a435beb8ae7636b116542944f34997376af64d51a791f648652dfe2207e
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-4
   title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018(Résumé desprincipaux indicateurs français)
   year: 2019
@@ -1514,6 +1531,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2019/03/Brochure_Arabe_ENPSF-2018.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-familiale-en-5.pdf
+  size: 3831148
+  sha256: 3a169b2733c864d045e2c4f9a4d259f5e59877a8675512dbbe744036ca569adf
+  archived: '2026-12-12'
 - id: population-cibles-des-programmes-de-sante-pour-la-periode-20
   title: 'Population cibles des programmes de santé pour la période 2024-2034 : Note méthodologique'
   year: 2026
@@ -1534,6 +1555,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2026/05/Populations_Cibles_Programmes%20Sanitaires%202024-2034.xlsx
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/fichier-excel.xlsx
+  size: 551976
+  sha256: b13f201ecdd2ae8a9a927c547f67cd587146cafa14f9ea0624059bc4dd74675c
+  archived: '2026-12-12'
 - id: programme-pour-resultats-damelioration-de-la-sante-primaire
   title: PROGRAMME POUR RESULTATS D’AMELIORATION DE LA SANTE PRIMAIRE DANS LES ZONES RURALES Évaluation des systèmes de gestion environnementale et sociale
   year: null
@@ -1542,6 +1567,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ESSA%20Report%20final%20April%208.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/addictologie-sante-mentale/programme-pour-resultats-damelioration-de-la-sante-primaire.pdf
+  size: 1886206
+  sha256: 5cabcf6900a6e90627bf3320380a05427870c0abe237d0bc8ca2889988e575ac
+  archived: '2026-12-12'
 - id: principaux-indicateurs-regionaux-enpsf-2011
   title: Principaux indicateurs régionaux (ENPSF-2011)
   year: 2011
@@ -1550,6 +1579,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Indicateurs%20regionaux_ENPSF-2011.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/principaux-indicateurs-regionaux-enpsf-2011.pdf
+  size: 818459
+  sha256: 64c5284a9913f189253328aff1a4e047405e29b4df628ff7468bc3e7d5fb464a
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-6
   title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF-2011)
   year: 2011
@@ -1558,6 +1591,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/Enqu%C3%AAte%20.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-familiale-en-6.pdf
+  size: 6785991
+  sha256: 825e4e0a3624c9c2394ead0d97654b7e4619bf06db2c527956df95a76b1f2977
+  archived: '2026-12-12'
 - id: comptes-nationaux-de-la-sante-rapport-2015
   title: Comptes Nationaux de la Santé Rapport 2015
   year: 2015
@@ -1566,6 +1604,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Comptes%20Nationaux%20de%20la%20Sant%C3%A9%20Rapport%202015.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/comptes-nationaux-de-la-sante-rapport-2015.pdf
+  size: 2588012
+  sha256: f660457a60784279aac7bffa2677e634832800f4850528a4c7b79ff62a398701
+  archived: '2026-12-12'
 - id: comptes-nationaux-de-la-sante-2010
   title: Comptes nationaux de la santé 2010
   year: 2010
@@ -1574,6 +1616,7 @@ documents:
   source: Etudes & Enquêtes
   url: http://conference2013.sante.gov.ma/DocumentsConf/COMPTESSANTE2010.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  archive_error: 'curl: (22) The requested URL returned error: 503'
 - id: comptes-nationaux-de-la-sante-2006
   title: Comptes nationaux de la santé 2006
   year: 2006
@@ -1582,6 +1625,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Comptes_Nationaux_de_la_Sant%C3%A9_2006.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/comptes-nationaux-de-la-sante-2006.pdf
+  size: 3444373
+  sha256: f6a2d777e4669488e656fde33dcc411b1a70da6212fb7aceafa3ed770ce77b38
+  archived: '2026-12-12'
 - id: comptes-nationaux-de-la-sante-2001
   title: Comptes nationaux de la santé 2001
   year: 2001
@@ -1590,6 +1638,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Comptes%20nationaux2001.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/comptes-nationaux-de-la-sante-2001.pdf
+  size: 3504512
+  sha256: e3ba80986a1ffcaf4ff2a002a9c3b51d75c5397bfd36d6de980302213e450b6e
+  archived: '2026-12-12'
 - id: enquete-sur-la-population-et-la-sante-familiale-2003-2004
   title: Enquête sur la Population et la Santé Familiale 2003-2004
   year: 2021
@@ -1598,6 +1651,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2021/ENPSF%202003-2004.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/organisation/enquete-sur-la-population-et-la-sante-familiale-2003-2004.pdf
+  size: 1980311
+  sha256: 57e9d46ebf0bb18ee00a52e439c453cd4002337025721d594f2c3199d2307970
+  archived: '2026-12-12'
 - id: enquete-nationale-a-indicateurs-multiples-et-sante-des-jeune
   title: Enquête Nationale à Indicateurs Multiples et Santé des Jeunes 2006-2007 (Rapport final)
   year: 2007
@@ -1606,6 +1663,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ENIMSJ_%20Rapport%20final.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enquete-nationale-a-indicateurs-multiples-et-sante-des-jeune.pdf
+  size: 1527646
+  sha256: a5869d03dcfc40d202abddc764afce48a46c5f1e9a2d6b8a4fd497acc988f2df
+  archived: '2026-12-12'
 - id: enquete-sur-la-sante-et-la-reactivite-du-systeme-de-sante-ma
   title: Enquête sur la Santé et la Réactivité du Système de Santé-Maroc 2003
   year: 2003
@@ -1614,6 +1675,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ESRSSM2003.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/organisation/enquete-sur-la-sante-et-la-reactivite-du-systeme-de-sante-ma.pdf
+  size: 890766
+  sha256: 859f5c9094ebb8907a8a7e59b1a27f0df8557cf4fa79f024336dfd6eb556a557
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-la-sante-de-la-mere-et-de-l-enfant-199
   title: Enquête Nationale sur la Santé de la Mère et de l'Enfant 1997
   year: 1997
@@ -1622,6 +1687,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/PAPCHILD1997.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enquete-nationale-sur-la-sante-de-la-mere-et-de-l-enfant-199.pdf
+  size: 699185
+  sha256: 83e14cb12ec44ab1d34a4fe00f373a021720eb7599606dd290648c47ff95a853
+  archived: '2026-12-12'
 - id: enquete-de-panel-sur-la-population-et-la-sante-1995
   title: Enquête de Panel sur la Population et la Santé 1995
   year: 1995
@@ -1630,6 +1699,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/EPPS-1995.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enquete-de-panel-sur-la-population-et-la-sante-1995.pdf
+  size: 8591764
+  sha256: 8c4e134be3c1e3053d1b49a309509ec84ac28df7bcd37e12b2bea2f02277ec1a
+  archived: '2026-12-12'
 - id: enquete-de-panel-sur-la-population-et-la-sante-1992
   title: Enquête de Panel sur la Population et la Santé 1992
   year: 1992
@@ -1638,6 +1711,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ENPS-II92.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enquete-de-panel-sur-la-population-et-la-sante-1992.pdf
+  size: 9446988
+  sha256: 885d33f32b9b7998cf6cadc5eabbb5c1cc964fe8cd6c19791b51761ffd86d069
+  archived: '2026-12-12'
 - id: enquete-nationale-sur-la-population-et-la-sante-1987
   title: Enquête Nationale sur la Population et la Santé 1987
   year: 1987
@@ -1646,6 +1723,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/ENPS87.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/enquete-nationale-sur-la-population-et-la-sante-1987.pdf
+  size: 7211722
+  sha256: 6a02ece8fdd3020a2413a39446fdb1da8b07b49849f3718338d5a4b078bcd828
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2024-nouveau
   title: Santé en Chiffres 2024 (Nouveau)
   year: 2026
@@ -1654,6 +1735,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2026/06/Sante%20en%20chiffre%202024%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2024-nouveau.pdf
+  size: 8750690
+  sha256: b52081f7f3f79a03ef0f196d1f07f2eb3ee497b61f931814791d628c0c997369
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2023
   title: Santé en Chiffres 2023
   year: 2025
@@ -1662,6 +1748,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2025/03/Sante%20en%20chiffre%202023%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2023.pdf
+  size: 8227221
+  sha256: ed403cea75c0f21e7210eda13f4899cbefdd603e5e5cf78114d51af186506e68
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2022
   title: Santé en Chiffres 2022
   year: 2025
@@ -1670,6 +1761,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2025/01/Sante%20en%20chiffre%202022%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2022.pdf
+  size: 8246029
+  sha256: 96f5aacc609e8823bf1eaf321108e9181897c8c0819a6dd3db7704f1170d254d
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2021
   title: Santé en Chiffres 2021
   year: 2024
@@ -1678,6 +1774,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2024/04/Sante%20en%20chiffre%202021%20VF%20(2).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2021.pdf
+  size: 8047964
+  sha256: 03686910dc7e8cabbd84e3e81916345d5c5fcf540866aa7fef6422349eefdace
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2020
   title: Santé en Chiffres 2020
   year: 2024
@@ -1686,6 +1787,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2024/04/Sante%20en%20chiffre%202020%20VF%20(2).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2020.pdf
+  size: 7975848
+  sha256: 7ce26eb2e1eec108f09982f26c29f558c6fd37f9f7a6600ace766f154ffb603d
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2019
   title: Santé en Chiffres 2019
   year: 2023
@@ -1694,6 +1800,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2023/03/Sante%20en%20chiffre%202019%20VF%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2019.pdf
+  size: 8680507
+  sha256: 1d47b824bdda32f8c4355c383cf241cd2c316f3a29cda1143b9ebaac504e77a9
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2018
   title: Santé en Chiffres 2018
   year: 2021
@@ -1702,6 +1813,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2021/12/Sant%C3%A9%20en%20chiffres%202018%20.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2018.pdf
+  size: 6925458
+  sha256: b0702553e53a927bc6eec82705d41a630ac0764afbaedaec6b921d4fb9a20c5e
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2017
   title: Santé en Chiffres 2017
   year: 2023
@@ -1710,6 +1826,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2023/sante%20en%20chiffres%202017%20VF%20.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2017.pdf
+  size: 8282678
+  sha256: 2e9c6691464754117203e5e70231197d10d5557508b5cc666bfb00924d27825a
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2016
   title: Santé en Chiffres 2016
   year: 2019
@@ -1718,6 +1839,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2019/11/Sant%C3%A9%20en%20chiffres%202016.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2016.pdf
+  size: 2967282
+  sha256: 67880faf4f65de194828536c935253e5edfe60a0526696f416cba6b7cf32ca29
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2015-edition-2016
   title: santé en chiffres 2015 Edition 2016
   year: 2016
@@ -1726,6 +1852,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202015%20Edition%202016.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2015-edition-2016.pdf
+  size: 1944746
+  sha256: 5185d51e04ca8ff468b7acce14256f163afe2abf0ff50ae0d3359ba13092698e
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2014-edition-2015
   title: santé en chiffres 2014 Edition 2015
   year: 2015
@@ -1734,6 +1864,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202014%20Edition%202015.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2014-edition-2015.pdf
+  size: 1514698
+  sha256: 9c34da608b370358260e6e65dc29ba7540f5d46a1aaecfc157caff8e632396fc
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2013-edition-2014
   title: santé en chiffres 2013 Edition 2014
   year: 2014
@@ -1742,6 +1877,11 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202013%20Edition%202014%20(version%20rectifi%C3%A9e%20).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  compressed: true
+  file: archive/statistiques/sante-en-chiffres-2013-edition-2014.pdf
+  size: 1533652
+  sha256: ae0c26ec6607cf3b39bbb7dd4a9af7285d3cec74fb05794779a8787562dd7771
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2012-edition-2013
   title: santé en chiffres 2012 Edition 2013
   year: 2013
@@ -1750,6 +1890,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202012%20Edition%202013%20(version%20rectifi%C3%A9e).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2012-edition-2013.pdf
+  size: 2915938
+  sha256: 1fca3a983012f854b13fc7c025aef4170b57250fec57c8593c93ab8121bd8876
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2011-edition-2012
   title: santé en chiffres 2011 Edition 2012
   year: 2012
@@ -1758,6 +1902,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202011%20Edition%202012%20(version%20rectifi%C3%A9e%20).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2011-edition-2012.pdf
+  size: 2286178
+  sha256: 3d90e382c82164282844f04c929e7f99b98dad453642dae29417175efae2fb9d
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2010-edition-2011
   title: Santé en chiffres 2010 Edition 2011
   year: 2011
@@ -1766,6 +1914,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202010%20Edition%202011%20(version%20rectifi%C3%A9e%20).pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2010-edition-2011.pdf
+  size: 2973821
+  sha256: 9f2ba1eeefb1559dde3ce6cf936ffdc5fd95b945d3ca58e011e63ef55b54c244
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2009-edition-2010
   title: Santé en chiffres 2009 Edition 2010
   year: 2010
@@ -1774,6 +1926,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202009%20Edition%202010.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2009-edition-2010.pdf
+  size: 2263389
+  sha256: f211dedf2ca8b679d5a91c399d233ee9833cf682aefbfa1dc21f7035ce108c62
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2008-edition-2009
   title: Santé en chiffres 2008 Edition 2009
   year: 2009
@@ -1782,6 +1938,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/04-2016/SANTE%20EN%20CHIFFRES%202008%20Edition%202009.PDF
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2008-edition-2009.pdf
+  size: 2630683
+  sha256: a38922e5a23ec4e7fb760d5952696adfdb201fc3a81d9ee25d506ff99c54b133
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2007-edition-2008
   title: Santé en chiffres 2007 Edition 2008
   year: 2021
@@ -1790,6 +1950,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2021/05/SANTE%20EN%20CHIFFRES%202007%20%C3%A9dition%202008.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2007-edition-2008.pdf
+  size: 3755895
+  sha256: cf3cd92b3b307059b020a80ca930b54f3b78438a563e18f9112aaca94d7ce72d
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2006-edition-2007
   title: Santé en chiffres 2006 Edition 2007
   year: 2007
@@ -1798,6 +1962,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/SanteEnChiffre2007.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2006-edition-2007.pdf
+  size: 4174989
+  sha256: 61c06a47d9ea3a4b1aa8bf486186942a8d7755f80c2b637f0bdbc94f3b0833f2
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2005-edition-2006
   title: Santé en chiffres 2005 Edition 2006
   year: 2006
@@ -1806,6 +1974,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/SanteEnchiffre2006.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2005-edition-2006.pdf
+  size: 4373884
+  sha256: 70f456da486e7abb1dc81381e09fa0c4fa89236d5a74cf41a488a5899298c473
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2004-edition-2005
   title: Santé en chiffres 2004 Edition 2005
   year: 2021
@@ -1814,6 +1986,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Documents/2021/05/SANTE%20EN%20CHIFFRES%202004%20%C3%A9dition%202005.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2004-edition-2005.pdf
+  size: 11887483
+  sha256: 2a3ea670ab71914795754e92ec287430df7d09f020004672f56b18648fb27c58
+  archived: '2026-12-12'
 - id: sante-en-chiffres-2003-edition-2004
   title: Santé en chiffres 2003 Edition 2004
   year: 2004
@@ -1822,6 +1998,10 @@ documents:
   source: Etudes & Enquêtes
   url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Santeenchiffre2004.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  file: archive/statistiques/sante-en-chiffres-2003-edition-2004.pdf
+  size: 11892462
+  sha256: d3a4558dc9a2484d9ae005b37756a6a42a2f890fd3ba38a9c26be2924f3bd508
+  archived: '2026-12-12'
 - id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-4-ma
   title: Bulletin de l’Urgence de Santé Publique liée au COVID-19 4 mars 2020
   year: 2020
@@ -1830,6 +2010,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20de%20l%E2%80%99Urgence%20de%20Sant%C3%A9%20Publique%20li%C3%A9e%20au%20COVID-19%204%20mars%202020.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-4-ma.pdf
+  size: 508791
+  sha256: 98de48d6b6aa8c15a4e8f6ecef9a957f73ed5f248a73e29b914e1dcadc14fcfe
+  archived: '2026-12-12'
 - id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-14-f
   title: Bulletin de l’urgence de Santé Publique liée au COVID-19 14 février 2020
   year: 2020
@@ -1838,6 +2022,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20de%20l%E2%80%99urgence%20de%20Sant%C3%A9%20Publique%20li%C3%A9e%20au%20COVID-19%2014%20f%C3%A9vrier%202020.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-14-f.pdf
+  size: 244072
+  sha256: 207463110de7377a940d23d203608d4ec0e226c60223b331b04296d83e636d24
+  archived: '2026-12-12'
 - id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-16-f
   title: Bulletin de l’urgence de Santé Publique liée au COVID-19 16 février 2020
   year: 2020
@@ -1846,6 +2034,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20de%20l%E2%80%99urgence%20de%20Sant%C3%A9%20Publique%20li%C3%A9e%20au%20COVID-19%2016%20f%C3%A9vrier%202020.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-16-f.pdf
+  size: 307086
+  sha256: ba434eb2f9a8a4761409a639544e75318c8edbb3585df32f89ae2a984bf84707
+  archived: '2026-12-12'
 - id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-26-f
   title: Bulletin de l’urgence de Santé Publique liée au COVID-19 26 février 2020
   year: 2020
@@ -1854,6 +2046,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20de%20l%E2%80%99urgence%20de%20Sant%C3%A9%20Publique%20li%C3%A9e%20au%20COVID-19%2026%20f%C3%A9vrier%202020.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-26-f.pdf
+  size: 554832
+  sha256: d9cf0524433e45f62f907c831eeec56faf099454e97e41d413a95afb50b2d177
+  archived: '2026-12-12'
 - id: covid-19-rapport-detape-au-31-mars-2020
   title: COVID-19 Rapport d’étape au 31 mars 2020
   year: 2020
@@ -1862,6 +2058,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/COVID-19%20Rapport%20d%E2%80%99%C3%A9tape%20au%2031%20mars%202020.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/covid-19-rapport-detape-au-31-mars-2020.pdf
+  size: 702350
+  sha256: 6005407c643ca29669da9f74b99524d92f8c4de2eb144bd2d95d55591fc44f42
+  archived: '2026-12-12'
 - id: covid-19-situation-epidemiologique-au-03-avril-2020
   title: COVID-19 Situation épidémiologique au 03 avril 2020
   year: 2020
@@ -1870,6 +2070,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20COVID-19%20Situation%20%C3%A9pid%C3%A9miologique%20au%2003%20avril%202020.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/covid-19-situation-epidemiologique-au-03-avril-2020.pdf
+  size: 401990
+  sha256: 93d9f28c4182df8b70bb6ad16e7591545821f1961ed0fbdd359cb7b1a415ad3f
+  archived: '2026-12-12'
 - id: bulletin-hebdomadaire-covid-19
   title: Bulletin hebdomadaire COVID 19
   year: null
@@ -1878,6 +2082,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20hebdomadaire%20COVID%2019.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-hebdomadaire-covid-19.pdf
+  size: 563751
+  sha256: e06e0fdb521b9207af2ffdf285a75c557b656f358bad77fb4fa1da40bb91b3dd
+  archived: '2026-12-12'
 - id: bulletin-covid-19-chez-l-enfant-au-maroc
   title: Bulletin COVID-19 Chez l'Enfant au Maroc
   year: null
@@ -1886,6 +2094,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20COVID-19%20CHEZ%20L%E2%80%99ENFANT%20AU%20MAROC.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-covid-19-chez-l-enfant-au-maroc.pdf
+  size: 1003997
+  sha256: 9fd0fddf83f76abacad90e16fad072ac225ba13bafdd7a90fe5632ca4c4888c1
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-hebdomadaire-n5-covid-19-11-mai-202
   title: 'bulletin épidémiologique hebdomadaire N°5: COVID-19 11 Mai 2020'
   year: 2020
@@ -1894,6 +2106,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20%20bulletin%20%C3%A9pid%C3%A9miologique%20hebdomadaire%20N%C2%B05.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-hebdomadaire-n5-covid-19-11-mai-202.pdf
+  size: 541154
+  sha256: 53f227a825efdea3e83a6fe84e386bf50baa351323beb33b6e4b05c80e7a378a
+  archived: '2026-12-12'
 - id: bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-17-j
   title: Bulletin de l’urgence de Santé Publique liée au COVID-19 17- juin -2020
   year: 2020
@@ -1902,6 +2118,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20de%20l%E2%80%99urgence%20de%20Sant%C3%A9%20Publique%20li%C3%A9e%20au%20COVID-19.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-de-lurgence-de-sante-publique-liee-au-covid-19-17-j.pdf
+  size: 1586120
+  sha256: 60dbb5dc4b75f68304f8e70d11dd111b46fed5369a7b476873b834035a414216
+  archived: '2026-12-12'
 - id: 3-covid-19-bulletin-epidemiologique-30-06-2020
   title: 3-COVID-19 Bulletin épidémiologique (30-06-2020)
   year: 2020
@@ -1910,6 +2130,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/3-COVID-19%20%20Bulletin%20%C3%A9pid%C3%A9miologique%20(30-06-2020).pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/3-covid-19-bulletin-epidemiologique-30-06-2020.pdf
+  size: 1823127
+  sha256: cbfc3f16c0ce7bd3dcceaa3e9c79387237086d4a7e18b6218f7277694dd3c9ff
+  archived: '2026-12-12'
 - id: 2-bulletin-epidemiologique-numero-9-du-06-08-2020
   title: 2-Bulletin épidémiologique Numéro 9 du 06/08/2020
   year: 2020
@@ -1918,6 +2142,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/2-Bulletin%20%C3%A9pid%C3%A9miologique%20Num%C3%A9ro%209.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/2-bulletin-epidemiologique-numero-9-du-06-08-2020.pdf
+  size: 808224
+  sha256: 9efe065cc2500e3db70460c79d3ff8dc7c55ee672d6f18f102c3f6c8012ced14
+  archived: '2026-12-12'
 - id: 1-bulletin-epidemiologique-n-9-du-06-08-2020
   title: 1-Bulletin Epidémiologique N 9 du 06-08-2020
   year: 2020
@@ -1926,6 +2154,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/1-BE-Covid-Num%C3%A9ro%209%20du%2006-08-2020.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/1-bulletin-epidemiologique-n-9-du-06-08-2020.pdf
+  size: 750249
+  sha256: 2cb00d4cea2930358e9274f82e468ece36bc163271c45d67bf289af4fc51bf56
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-grippe-et-infections-respiratoires
   title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères (06-Mars-2020)
   year: 2020
@@ -1934,6 +2166,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe_%2006%20MARS%2020.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-grippe-et-infections-respiratoires.pdf
+  size: 814483
+  sha256: 5217d6a75180c79cd876a2cdcf03479b7220b44f470afb75903d018ebbf4834e
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-grippe-et-infections-respiratoires-2
   title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères (17-janvier-2021)
   year: 2021
@@ -1942,6 +2178,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe_17%20JAN%2021.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-grippe-et-infections-respiratoires-2.pdf
+  size: 606932
+  sha256: d70d6e1f16bc06243b6dc8433384b150af42a995deac7e39bac89226747a9979
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-grippe-et-infections-respiratoires-3
   title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères ( 07 fèvrier 2021 )
   year: 2021
@@ -1950,6 +2190,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe_%2007%20FEV%202021.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-grippe-et-infections-respiratoires-3.pdf
+  size: 664441
+  sha256: 9760b3beb1123498a33c4fd3899743eb25cf423a25dbaa6793d63fd9f75ad2c3
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-de-sante-publique-2020
   title: Bulletin épidémiologique de santé publique 2020
   year: 2020
@@ -1958,6 +2202,11 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BESP%2078%20DELM.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  compressed: true
+  file: archive/infectieux/bulletin-epidemiologique-de-sante-publique-2020.pdf
+  size: 14316691
+  sha256: c4ed401bea566dc64467be9ea5e3c9a7d70c7ba50b2c837000750649af6da4c7
+  archived: '2026-12-12'
 - id: bulletin-d-epidemiologie-et-de-sante-publique-n79-delm
   title: Bulletin d'épidémiologie et de santé publique N°79 _ DELM
   year: null
@@ -1966,6 +2215,11 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BESP%20N%C2%B0%2079%20-%20DELM.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  compressed: true
+  file: archive/infectieux/bulletin-d-epidemiologie-et-de-sante-publique-n79-delm.pdf
+  size: 16290047
+  sha256: 72efff79a900c985e3e4ec7567c70594183c576b3d77ec9a049b37048742e932
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-de-la-grippe-et-des-iras-delm
   title: BULLETIN EPIDEMIOLOGIQUE DE LA GRIPPE ET DES IRAS - DELM
   year: null
@@ -1974,6 +2228,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BULLETIN%20EPIDEMIOLOGIQUE%20DE%20LA%20GRIPPE%20ET%20DES%20IRAS%20-%20N3-22.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-de-la-grippe-et-des-iras-delm.pdf
+  size: 1198523
+  sha256: 759d39bb8182175d1c1ef4bb36431639119724e6138f053267a6d5879cf0c1c6
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-grippe-et-infections-respiratoires-4
   title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères N°1 saison 2022-23
   year: 2022
@@ -1982,6 +2240,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%20N%C2%B01%2026%20d%C3%A9cembre%202022V1.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-grippe-et-infections-respiratoires-4.pdf
+  size: 1429427
+  sha256: cb3214e0b0d52e34cfdc603ad4310793ca7a397c56cd4ca3082a1422b731ee94
+  archived: '2026-12-12'
 - id: bulletin-depidemiologie-et-de-sante-publique-volume-64-n-80
   title: Bulletin d’Epidémiologie et de Santé Publique, Volume 64, N° 80
   year: null
@@ -1990,6 +2252,11 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BESP%2080%20-%20DELM%20.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  compressed: true
+  file: archive/infectieux/bulletin-depidemiologie-et-de-sante-publique-volume-64-n-80.pdf
+  size: 26407704
+  sha256: c075d007fe7b73a7baf3dc1a34dd604ee8ab533e8b27b0cc1cda740ac781ed45
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-grippe-et-infections-respiratoires-5
   title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères
   year: 2023
@@ -1998,6 +2265,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%20N%C2%B02%2028%20Mars%202023.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-grippe-et-infections-respiratoires-5.pdf
+  size: 1465091
+  sha256: 76eea49e93cccda770cb75dc1aa900aab3346a3202fb4d3bd10a7fa78da9415e
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-grippe-et-infections-respiratoires-6
   title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères saison 2023-24
   year: 2023
@@ -2006,6 +2277,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%2030%20Nov%202023_ym%20(2).pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-grippe-et-infections-respiratoires-6.pdf
+  size: 1215700
+  sha256: 8a886d97c1c6862f8ccf8ed8f7ca6adb2a24bb9d03f0dd9a60359cb170bee54f
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-grippe-et-infections-respiratoires-7
   title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères saison 2023-24
   year: 2023
@@ -2014,6 +2289,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin%20%C3%A9pid%C3%A9miologique%20%20Grippe%20et%20IRA.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-grippe-et-infections-respiratoires-7.pdf
+  size: 1315839
+  sha256: 257fe7e6dc152b71caef99bd7e3523a68e71050bcffd0900506c9877d0c4bd39
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-grippe-et-infections-respiratoires-8
   title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères saison 2023-24
   year: 2024
@@ -2022,6 +2301,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%20f%C3%A9v%202024_vf.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-grippe-et-infections-respiratoires-8.pdf
+  size: 1307014
+  sha256: c658f05662bda078392367d2b611e290e26a4dbe71ec50f0f34c1d6a161f0aaf
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-grippe-et-infections-respiratoires-9
   title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères saison 2023-24
   year: 2024
@@ -2030,6 +2313,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%20avril%202024.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-grippe-et-infections-respiratoires-9.pdf
+  size: 1251862
+  sha256: b08abc65f46b0487529a8d2ea779af03cdd6570cc0a588dd02f8174df785e832
+  archived: '2026-12-12'
 - id: bulletin-d-epidemiologie-et-de-sante-publique-n81-delm
   title: Bulletin d'épidémiologie et de santé publique N°81 _ DELM
   year: 2024
@@ -2038,6 +2325,11 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEG%20d%C3%A9cembre%202024.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  compressed: true
+  file: archive/infectieux/bulletin-d-epidemiologie-et-de-sante-publique-n81-delm.pdf
+  size: 28617744
+  sha256: 6d9c4239b9f9f2cffbdad800514a0e3bbeed6df1832cf397b85ef986f873a9f9
+  archived: '2026-12-12'
 - id: saison-de-la-grippe-et-des-ira-maroc-2024-2025
   title: Saison de la grippe et des IRA, Maroc 2024-2025
   year: 2025
@@ -2046,6 +2338,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_18avril2025%20VFY.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/saison-de-la-grippe-et-des-ira-maroc-2024-2025.pdf
+  size: 1072042
+  sha256: 2b113485f5427e6898249f2612476a234fe27f801c5cb0c909ff06cb09f96200
+  archived: '2026-12-12'
 - id: saison-de-la-grippe-et-des-ira-maroc-2024-2025-au-19-mai-202
   title: Saison de la grippe et des IRA, Maroc 2024-2025 au 19 mai 2025
   year: 2025
@@ -2054,6 +2350,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Situation%20%C3%A9pid%C3%A9miologique%20au%2019%20mai%202025.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/saison-de-la-grippe-et-des-ira-maroc-2024-2025-au-19-mai-202.pdf
+  size: 856235
+  sha256: 75f54a696d90037e413c64c3973e37abb4ac2a0e874087ef6c2c9dd2637a183b
+  archived: '2026-12-12'
 - id: surveillance-de-la-grippe-et-des-ira-au-maroc-4-novembre-202
   title: Surveillance de la grippe et des IRA au Maroc 4 Novembre 2025
   year: 2025
@@ -2062,6 +2362,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_04novembre%202025vf.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/surveillance-de-la-grippe-et-des-ira-au-maroc-4-novembre-202.pdf
+  size: 527367
+  sha256: f7f7fe3051a2b91fe05db46c56d101cdc92c33e9754738170b514c28bfd8346d
+  archived: '2026-12-12'
 - id: surveillance-de-la-grippe-et-des-ira-au-maroc-15-decembre-20
   title: Surveillance de la grippe et des IRA au Maroc 15 décembre 2025
   year: 2025
@@ -2070,6 +2374,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE_Grippe-IRA_15d%C3%A9c2025.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/surveillance-de-la-grippe-et-des-ira-au-maroc-15-decembre-20.pdf
+  size: 279405
+  sha256: 6f2c5f0010ef9c202d30ffb9e2e4dd01a8bb2598cbb8ef41179af5e9ee23aa01
+  archived: '2026-12-12'
 - id: bulletin-epidemiologique-grippe-et-infections-respiratoires-10
   title: Bulletin Epidémiologique Grippe et Infections Respiratoires Aigües Sévères saison 2025-26
   year: 2025
@@ -2078,6 +2386,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_23d%C3%A9c2025_vf.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-epidemiologique-grippe-et-infections-respiratoires-10.pdf
+  size: 1072839
+  sha256: 731b3f11cb770f4dc8d8eb431d1781b9f6433e336a0433b5ef509bf7e24a79f4
+  archived: '2026-12-12'
 - id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid
   title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 30 décembre 2025
   year: 2025
@@ -2086,6 +2398,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_30d%C3%A9c2025.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid.pdf
+  size: 308937
+  sha256: bcc5952c8bf59ae9d3843a366a322f961a0cdf5db99f3a4cc469408c4c62ee3d
+  archived: '2026-12-12'
 - id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-2
   title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 06 janvier 2026
   year: 2026
@@ -2094,6 +2410,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_06janv2026_vf.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-2.pdf
+  size: 779464
+  sha256: 343465fc3aa8201a242c727f37a38e721ca809d5d0159b5179e961e77fd62014
+  archived: '2026-12-12'
 - id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-3
   title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 13 janvier2026
   year: 2026
@@ -2102,6 +2422,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/Bulletin_Grippe-IRA_13%20janvier2026.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-3.pdf
+  size: 781145
+  sha256: 9dbc9db47eefec4d88895e38204dc0921f6b1ab27b4d1de521c880f337d85e4c
+  archived: '2026-12-12'
 - id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-4
   title: Bulletin hebdomadaire de la grippe et des IRA-Situation épidémiologique au 20 janvier 2026
   year: 2026
@@ -2110,6 +2434,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE_G&IRA%20%2020%20janvier%202026-2.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-4.pdf
+  size: 799489
+  sha256: d2bc3d9fdebfae7f84301a2e63856724656c5d65a4438e76f58b55eb9456e413
+  archived: '2026-12-12'
 - id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-5
   title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 27 janvier 2026
   year: 2026
@@ -2118,6 +2446,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_27%20janv2026.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-5.pdf
+  size: 793595
+  sha256: 0b839154f6e5940fddc0d78e844caf77e4c463e890ee8d15e2ff07afcdcb7866
+  archived: '2026-12-12'
 - id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-6
   title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 03 février 2026
   year: 2026
@@ -2126,6 +2458,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_03f%C3%A9vrier%202026.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-6.pdf
+  size: 741231
+  sha256: 9f4c0af0a7bc72149b38fd022ab2bcab840d2b9805326182671325c56d2cb751
+  archived: '2026-12-12'
 - id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-7
   title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 10 février 2026
   year: 2026
@@ -2134,6 +2470,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_10%20f%C3%A9vrier%202026.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-7.pdf
+  size: 716912
+  sha256: 6f50bea9b1b7f4768c40b90ffdc21a417469a818816f468e1cafe2e89e92159e
+  archived: '2026-12-12'
 - id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-8
   title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 24 février 2026
   year: 2026
@@ -2142,6 +2482,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA__24%20f%C3%A9vrier%202026.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-8.pdf
+  size: 549602
+  sha256: 37558cc26906e48f47f0c5ad68b88105ca66e8e647adeb9c25b0ae3108bfbc46
+  archived: '2026-12-12'
 - id: bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-9
   title: Bulletin hebdomadaire de la grippe et des IRA Situation épidémiologique au 10 mars 2026
   year: 2026
@@ -2150,6 +2494,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEH-G&IRA_10mars2026_DELM.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-hebdomadaire-de-la-grippe-et-des-ira-situation-epid-9.pdf
+  size: 601496
+  sha256: 6b7c2d6848c9cddeec7947e65e2b5c681ae92d6b8b33207761516fe9fb8408b2
+  archived: '2026-12-12'
 - id: beh-g-ira-25mars2026-ubr-vf
   title: BEH-G&IRA_25mars2026_UBr VF
   year: 2026
@@ -2158,6 +2506,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEH-G&IRA_25mars2026_UBr%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/beh-g-ira-25mars2026-ubr-vf.pdf
+  size: 675840
+  sha256: 15533484aecb8644315da70b03659f1681591574aa37854c953c30397f988e7a
+  archived: '2026-12-12'
 - id: bulletin-de-la-grippe-et-des-ira-situation-epidemiologique-a
   title: Bulletin de la grippe et des IRA Situation épidémiologique au 23 avril 2026
   year: 2026
@@ -2166,6 +2518,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_23avril2026.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-de-la-grippe-et-des-ira-situation-epidemiologique-a.pdf
+  size: 892153
+  sha256: 2e5802442de91f11b5e55a5097acf18f64439b2479d6b169631c66695d376bb9
+  archived: '2026-12-12'
 - id: bulletin-de-la-grippe-et-des-ira-situation-epidemiologique-a-2
   title: Bulletin de la grippe et des IRA Situation épidémiologique au 22 Mai 2026
   year: 2026
@@ -2174,6 +2530,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_22mai2026.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-de-la-grippe-et-des-ira-situation-epidemiologique-a-2.pdf
+  size: 504227
+  sha256: 4435090f553af72bf92925d50fc9772f006f7eb04ae0d9dbe2a1c5e17753366e
+  archived: '2026-12-12'
 - id: bulletin-de-la-grippe-et-des-ira-situation-epidemiologique-a-3
   title: Bulletin de la grippe et des IRA Situation épidémiologique au 26 Juin 2026
   year: 2026
@@ -2182,6 +2542,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_26juin2026.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/bulletin-de-la-grippe-et-des-ira-situation-epidemiologique-a-3.pdf
+  size: 411017
+  sha256: 8d18ad8ef98f983fc2758220899325cd8986a0c998bf1ec0843c0e26edd60db0
+  archived: '2026-12-12'
 - id: grippe-et-infections-respiratoires-aigues-bulletin-epidemiol
   title: Grippe et Infections Respiratoires Aigues Bulletin épidémiologique Période de 22 juin au 26 juillet 2026
   year: 2026
@@ -2190,6 +2554,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_26juillet2026.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/grippe-et-infections-respiratoires-aigues-bulletin-epidemiol.pdf
+  size: 451495
+  sha256: 2a3f8cd6e9792dcc80f0e32c922aac7d60f9dabdfc5f250db24f0504d50d3d4d
+  archived: '2026-12-12'
 - id: grippe-et-infections-respiratoires-aigues-periode-de-31-aout
   title: Grippe et Infections Respiratoires Aigues Période de 31 août au 27 septembre 2026
   year: 2026
@@ -2198,6 +2566,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_%20Septembre%202026%20%20vf.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/grippe-et-infections-respiratoires-aigues-periode-de-31-aout.pdf
+  size: 410043
+  sha256: d0d67136c2b2aecc033627b52ec4cc48432244540246706195bfe6e3c48f61c9
+  archived: '2026-12-12'
 - id: grippe-et-infections-respiratoires-aigues-bulletin-epidemiol-2
   title: Grippe et Infections Respiratoires Aiguës Bulletin épidémiologique Période de 26 octobre au 29 novembre 2026
   year: 2026
@@ -2206,6 +2578,10 @@ documents:
   source: Surveillance Epidémiologique
   url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BE-G&IRA_30%20nov2026.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  file: archive/infectieux/grippe-et-infections-respiratoires-aigues-bulletin-epidemiol-2.pdf
+  size: 428977
+  sha256: f3743b46072a7d47ebf080879d0201eac746ac6637d87d381c4bb1c13811388b
+  archived: '2026-12-12'
 - id: surveillance-de-la-resistance-aux-antimicrobiens-rapport-ann
   title: Surveillance de la Résistance aux Antimicrobiens Rapport annuel N°3, données de surveillance de l’année 2024
   year: 2026
@@ -2214,6 +2590,10 @@ documents:
   source: Rapports
   url: https://www.sante.gov.ma/Documents/2026/05/Rapport%20final%20RAM_2024%20mai%202026.%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+  file: archive/infectieux/surveillance-de-la-resistance-aux-antimicrobiens-rapport-ann.pdf
+  size: 2679981
+  sha256: 1ac9e782f6f226d90eb4eb82bfd97f15781db331392eae0f081933069065c3e0
+  archived: '2026-12-12'
 - id: rapport-evaluation-sp-maroc-atlantes-oms
   title: rapport evaluation SP _ Maroc Atlantes_OMS
   year: 2025
@@ -2222,6 +2602,10 @@ documents:
   source: Rapports
   url: https://www.sante.gov.ma/Documents/2025/01/rapport%20evaluation%20SP%20_%20Maroc%20Atlantes_OMS.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+  file: archive/organisation/rapport-evaluation-sp-maroc-atlantes-oms.pdf
+  size: 10795183
+  sha256: 0e6795295562b881d4bf9b31506f1bfb36ed4f2ad958e288bf04e83ec935842b
+  archived: '2026-12-12'
 - id: rapport-national-sida-2024
   title: Rapport National SIDA 2024
   year: 2024
@@ -2230,6 +2614,10 @@ documents:
   source: Rapports
   url: https://www.sante.gov.ma/Documents/2024/11/Rapport%20SIDA%202024%20VF%20.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+  file: archive/infectieux/rapport-national-sida-2024.pdf
+  size: 22185666
+  sha256: 6fdfa9bd2be6cff5edb7166dfc8dfe93b5c88da4e1ab2d8ee19b0959b74b23cf
+  archived: '2026-12-12'
 - id: rapport-final-devaluation-du-systeme-de-pharmacovigilance-de
   title: Rapport Final d’Évaluation du Système de Pharmacovigilance des Centres Hospitaliers Universitaires (CHU)
   year: 2024
@@ -2238,6 +2626,11 @@ documents:
   source: Rapports
   url: https://www.sante.gov.ma/Documents/2024/04/VF%20Rapport%20final%20d'evaluation.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+  compressed: true
+  file: archive/organisation/rapport-final-devaluation-du-systeme-de-pharmacovigilance-de.pdf
+  size: 5635458
+  sha256: b3023889b58b019c868443c8e6de0447bb7a12782facfe7b0be93985c77dc3b9
+  archived: '2026-12-12'
 - id: rapport-cooperation-internationale-en-sante-2022
   title: Rapport- Coopération internationale en santé 2022
   year: 2024
@@ -2246,6 +2639,10 @@ documents:
   source: Rapports
   url: https://www.sante.gov.ma/Documents/2024/03/Rapport-%20Coop%C3%A9ration%20internationale%20en%20sant%C3%A9%202022.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+  file: archive/organisation/rapport-cooperation-internationale-en-sante-2022.pdf
+  size: 2488739
+  sha256: 414cbf81922316a4ab40f76f6b3fe3d159245fdbee836312234e251c628b9f27
+  archived: '2026-12-12'
 - id: rapport-cooperation-internationale-en-sante-2021
   title: Rapport Coopération Internationale en Santé 2021
   year: 2023
@@ -2254,6 +2651,10 @@ documents:
   source: Rapports
   url: https://www.sante.gov.ma/Documents/2023/09/Rapport%20de%20coope%C4%9Bration%20vf.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+  file: archive/organisation/rapport-cooperation-internationale-en-sante-2021.pdf
+  size: 4017869
+  sha256: 584ad700d1be4804ae1314ab3602f4ff4ff0ac458711da7013878aa4cc5be144
+  archived: '2026-12-12'
 - id: rapport-national-de-lutte-contre-le-sida-pnls
   title: Rapport National de Lutte Contre le Sida (PNLS)
   year: 2021
@@ -2262,3 +2663,5 @@ documents:
   source: Rapports
   url: https://www.sante.gov.ma/Documents/2021/09/Rapport%20National%20Sida%202021%20VF.pdf
   source_page: https://www.sante.gov.ma/Publications/Pages/Rapports.aspx
+  archive_error: Command '['gs', '-q', '-dNOPAUSE', '-dBATCH', '-dSAFER', '-sDEVICE=pdfwrite', '-dCompatibilityLevel=1.6', '-dPDFSETTINGS=/ebook', '-dColorImageResolution=200', '-dGrayImageResolution=200',
+    '-dMonoImag

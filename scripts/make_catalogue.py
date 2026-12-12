@@ -73,6 +73,9 @@ def main():
                  "theme": guess(THEMES, hay, "organisation"),
                  "type": guess(TYPES, x["title"], "Document"),
                  "source": x["source"], "url": x["url"], "source_page": x["source_page"]}
+            for k in ("note", "publisher"):
+                if x.get(k):
+                    d[k] = x[k]
             docs.append(d); by_url[x["url"]] = d; added += 1
     CAT.parent.mkdir(exist_ok=True)
     CAT.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=200), encoding="utf-8")

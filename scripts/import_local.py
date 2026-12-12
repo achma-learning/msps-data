@@ -46,6 +46,8 @@ def main():
     docs = data["documents"]
     by_id = {d["id"]: d for d in docs}
     src_sha_seen = set()
+    # bytes already archived (official downloads keep their pre-compression hash)
+    archived_sha = {d.get("original_sha256") or d.get("sha256"): d["id"] for d in docs if d.get("file")}
     today = datetime.date.today().isoformat()
     added = attached = skipped = 0
     for it in items:
@@ -59,6 +61,8 @@ def main():
         if h_src in src_sha_seen:
             print(f"dup     {it['src']}"); skipped += 1; continue
         src_sha_seen.add(h_src)
+        if h_src in archived_sha:
+            print(f"same    {it['src']} == {archived_sha[h_src]} (already archived)"); skipped += 1; continue
         if "attach_to" in it:
             d = by_id[it["attach_to"]]
             if d.get("file"):
