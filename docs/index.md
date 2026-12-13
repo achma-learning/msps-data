@@ -25,6 +25,8 @@ Les guides, protocoles, stratégies, enquêtes et bulletins publiés par le **Mi
 - :material-chart-bar: [Statistiques & enquêtes](themes/statistiques.md) — Santé en chiffres, ENPSF, comptes nationaux
 - :material-domain: [Organisation & stratégie](themes/organisation.md)
 - :material-pill: [Médicaments & pharmacie](themes/pharmacie.md) — politique pharmaceutique, médicaments remboursables, pharmacie hospitalière
+- :material-bottle-tonic-skull-outline: [Toxicologie & intoxications (CAPM)](themes/toxicologie.md) — conduites à tenir, *Revue Toxicologie Maroc* (N°1 à 55), toxicovigilance
+- :material-scale-balance: [Textes juridiques & réglementation](themes/reglementation.md) — lois, décrets, arrêtés, circulaires (tag *Texte juridique*)
 - :material-account-tie: [Ressources humaines](themes/ressources-humaines.md) — Guide des Actes DRH, procédures GRH
 
 </div>

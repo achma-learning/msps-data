@@ -18,7 +18,11 @@ def norm(s):  # lowercase, no accents
     return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
 
 # first match wins — order matters (specific before generic)
+LEGAL_TYPES = [("Loi / Dahir", r"^(la )?loi|^dahir|loi-cadre|^loi "), ("Décret", r"^decret"), ("Arrêté", r"^arrete"),
+               ("Décision", r"^decision"), ("Circulaire", r"^circulaire"), ("Procédure", r"^procedure")]
+
 THEMES = [
+    ("toxicologie", r"intoxic|toxico|toxi-infection|morsure|piqure|serpent|scorpion|anti ?poison|pharmacovigilance|produits chimiques|monoxyde|تسمم|الزئبق|الرصاص|الفطريات"),
     ("statistiques", r"chiffres|comptes nationaux|enpsf|\bodd|population cible|iniquit|panel|fichier excel|enquete nationale sur la (population|sante)|indicateurs (regionaux|multiples)"),
     ("infectieux", r"vih|sida|tubercul|\btb\b|hepatit|hvc|covid|sars|dipht|rougeole|vallee du rift|lepr|syphilis|aes\b|exposition au sang|antiretro|antimicrob|epidem|prelevement|grippe|\bira\b|vaccin|bulletin|veille"),
     ("mere-enfant", r"enfant|nouveau-ne|grossesse|planification familiale|infertilit|reproducti|adolescent|jeunes|circoncision|psychomoteur|scolaire|pediatr|maternel|naissance|autisme|surdite|femmes"),
@@ -27,10 +31,14 @@ THEMES = [
     ("urgences", r"urgence"),
     ("nutrition", r"nutrition|alimentaire"),
     ("pharmacie", r"medicament|pharmac|remboursab|officine"),
+    ("infectieux", r"corona|monkeypox|variole"),
     ("organisation", r"referen|strategie sectorielle|cooperation|infrastructure|construction|environnement|fonds mondial|laboratoire|biologie|haj|pelerin|migrants|genre|droits humains|rapport|ressources humaines|actes"),
 ]
 TYPES = [
-    ("Logigramme", r"logigramme|algorithme|calculateur|affiche"),
+    ("Revue", r"^revue toxicologie maroc"),
+    ("Affiche / Dépliant", r"affiche|depliant|roll ?up|banderole|brochure|ملصق|مطوية"),
+    ("FAQ", r"\bfaq|questions?[- ]et[- ]reponses|tout savoir"),
+    ("Logigramme", r"logigramme|algorithme|calculateur"),
     ("Bulletin", r"bulletin|situation epidemiologique|grippe|\bbeh\b|surveillance de la"),
     ("Protocole", r"protocole|gestion des contacts|circulaire"),
     ("Statistiques", r"chiffres|comptes nationaux|fichier excel"),
@@ -73,6 +81,10 @@ def main():
                  "theme": guess(THEMES, hay, "organisation"),
                  "type": guess(TYPES, x["title"], "Document"),
                  "source": x["source"], "url": x["url"], "source_page": x["source_page"]}
+            if x.get("legal"):  # from a legal-texts source (relevant-website.txt extra=legal)
+                d["legal"] = True
+                d["theme"] = "reglementation"
+                d["type"] = guess(LEGAL_TYPES, x["title"], "Texte juridique")
             for k in ("note", "publisher"):
                 if x.get(k):
                     d[k] = x[k]

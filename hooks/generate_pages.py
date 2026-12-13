@@ -28,8 +28,12 @@ THEMES = {
     "statistiques": ("Statistiques & enquêtes nationales", ":material-chart-bar:"),
     "organisation": ("Organisation, stratégie & coopération", ":material-domain:"),
     "pharmacie": ("Médicaments & pharmacie", ":material-pill:"),
+    "toxicologie": ("Toxicologie & intoxications (CAPM)", ":material-bottle-tonic-skull-outline:"),
+    "reglementation": ("Textes juridiques & réglementation", ":material-scale-balance:"),
     "ressources-humaines": ("Ressources humaines & administratif", ":material-account-tie:"),
 }
+
+LANGS = {"fr": "Français", "ar": "العربية (arabe)", "en": "English", "fr+ar": "Bilingue fr/ar"}
 
 REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"}  # set from mkdocs.yml in on_config
 
@@ -76,6 +80,10 @@ def _table(docs, rel, show_theme=False):
 def _doc_page(d):
     label, icon = THEMES[d["theme"]]
     tags = [_year(d), d["type"], label] + ([d["publisher"]] if d.get("publisher") not in (None, "MSPS") else [])
+    if d.get("legal"):
+        tags.append("Texte juridique")
+    if d.get("lang"):
+        tags.append(LANGS.get(d["lang"], d["lang"]))
     fm = yaml.safe_dump({"title": d["title"], "tags": tags, "hide": ["toc"]}, allow_unicode=True, width=1000)
     lines = [f"---\n{fm}---\n", f"# {d['title']}\n"]
     if d.get("note"):
@@ -85,6 +93,10 @@ def _doc_page(d):
     lines.append(f"| **Type** | {d['type']} |")
     lines.append(f"| **Thème** | {icon} [{label}](../themes/{d['theme']}.md) |")
     lines.append(f"| **Rubrique d'origine** | {d['source']} |")
+    if d.get("lang"):
+        lines.append(f"| **Langue** | {LANGS.get(d['lang'], d['lang'])} |")
+    if d.get("legal"):
+        lines.append("| **Nature** | :material-scale-balance: Texte juridique |")
     if d.get("pages"):
         lines.append(f"| **Pages** | {d['pages']} |")
     lines.append("")
@@ -98,6 +110,8 @@ def _doc_page(d):
         lines.append(f"[:material-web: Version en ligne MSPS]({d['url']}){{ .md-button }}")
     if d.get("source_page") and d["source_page"].startswith("http"):
         lines.append(f"[:material-open-in-new: Page source]({d['source_page']}){{ .md-button }}")
+    for m in d.get("mirrors") or []:
+        lines.append(f"[:material-content-copy: {m['label']}]({m['url']}){{ .md-button }}")
     notes = []
     if d.get("file"):
         notes.append(f"Copie de sauvegarde archivée le {d.get('archived', '?')} dans le dépôt GitHub (`{d['file']}`), au cas où le fichier disparaîtrait de sante.gov.ma.")

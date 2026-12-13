@@ -1,6 +1,6 @@
 # msps-data
 
-> Every guide, protocol and report from Morocco's Ministry of Health (MSPS), in one searchable wiki, sorted by theme and year, one click from the PDF.
+> Every guide, protocol, report and legal text from Morocco's Ministry of Health (MSPS), in one searchable wiki, sorted by theme, year and language, one click from the PDF.
 
 **Quick start:** 1. `pip install -r requirements.txt` · 2. `mkdocs serve` · 3. open http://127.0.0.1:8000/msps-data/ and type in the filter box.
 
@@ -8,9 +8,9 @@
 
 ## What it is
 
-A MkDocs Material wiki listing 347 MSPS documents: national guides, treatment protocols, strategies, circulars, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins and reports. Each one has its own page with year, type and theme tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
+A MkDocs Material wiki listing 693 MSPS documents: national guides, treatment protocols, strategies, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins, 253 legal texts (laws, décrets, arrêtés, circulaires), the poison centre's (CAPM) conduites à tenir and all 53 issues of *Revue Toxicologie Maroc*, and Sehati health leaflets. Mostly French, 83 in Arabic, 37 bilingual. Each one has its own page with year, type, theme and language tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
 
-What makes it different: **every PDF is backed up in this repo** (`archive/<theme>/`, 1.1 GB), so nothing is lost when sante.gov.ma moves or deletes a file. The whole site comes from one YAML file (`data/documents.yml`), and every official link has the broken `auth-` prefix removed.
+What makes it different: **every PDF is backed up in this repo** (`archive/<theme>/`, 1.4 GB), so nothing is lost when sante.gov.ma moves or deletes a file. The whole site comes from one YAML file (`data/documents.yml`), and every official link has the broken `auth-` prefix removed.
 
 ## Install & run
 
@@ -38,14 +38,20 @@ To build the static site into `site/`:
 mkdocs build --strict
 ```
 
-Clone size: about 1.1 GB because of `archive/`. Pushing to `main` deploys to GitHub Pages through `.github/workflows/pages.yml` (set Settings → Pages → Source to "GitHub Actions" once).
+Clone size: about 1.4 GB because of `archive/`. Pushing to `main` deploys to GitHub Pages through `.github/workflows/pages.yml` (set Settings → Pages → Source to "GitHub Actions" once).
 
 ## Usage
 
 - **Find a document:** search bar at the top, or **Documents → Tous les documents** and type words in any order (`tuberculose 2024 guide`). Accents don't matter.
 - **Browse:** by **Thème** (infectious diseases, mother & child, NCDs, statistics…), **Par année**, or **Par tag**.
 - **Add one document:** append an entry to `data/documents.yml` (`id`, `title`, `year`, `theme`, `type`, `source`, `url`). The site rebuilds itself.
-- **Add a whole sante.gov.ma page at once:**
+- **Check every source site for new documents:** the sites are listed in [`relevant-website.txt`](./relevant-website.txt). This re-crawls the ones not checked for 6 months (`--all` for every site):
+
+```bash
+python3 scripts/crawl_sources.py
+```
+
+- **Add one sante.gov.ma page by hand:**
 
 ```bash
 curl -sL "https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx" -o page.html
@@ -60,6 +66,10 @@ python3 scripts/archive_files.py
 ```
 
 ```bash
+python3 scripts/detect_lang.py
+```
+
+```bash
 python3 scripts/add_bookmarks.py --write --catalogue
 ```
 
@@ -69,7 +79,7 @@ Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` an
 
 ## What's new
 
-**Backups:** 346 of 347 documents now have a copy in the repo, 102 more documents were found by AI search agents, your zip of personal PDFs was imported (duplicates skipped by checksum), and 85 PDFs got clickable bookmarks.
+**Legal texts, CAPM and Sehati:** 253 legal texts (tag *Texte juridique*), 71 CAPM documents including the whole *Revue Toxicologie Maroc*, and 30 Sehati leaflets were added, all backed up (691 of 693). Every page now shows its language. Source sites live in `relevant-website.txt` and are re-checked every 6 months. The site is now MSPS-only.
 
 ## Why I built this
 
@@ -77,7 +87,7 @@ The Ministry publishes great material, but it's spread over a dozen SharePoint p
 
 ## License
 
-_No license file yet._ The documents belong to the Ministère de la Santé et de la Protection Sociale (and the other bodies named on each page: ANAM, OMS, HAS…). This repo keeps backup copies so they stay available. It is not an official site.
+_No license file yet._ The documents belong to the Ministère de la Santé et de la Protection Sociale (and its bodies named on each page: CAPM, Sehati…). This repo keeps backup copies so they stay available. It is not an official site.
 
 ## See also
 

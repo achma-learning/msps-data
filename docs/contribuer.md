@@ -14,8 +14,9 @@ Ajoutez une entrée dans `data/documents.yml` :
 - id: guide-xyz-2025            # unique, minuscules-tirets → URL de la page
   title: Guide national de …
   year: 2025                    # année de publication (dossier /Documents/AAAA/)
-  theme: infectieux             # infectieux | mere-enfant | mnt | urgences | addictologie-sante-mentale | nutrition | statistiques | organisation | pharmacie | ressources-humaines
-  type: Guide                   # Guide | Protocole | Manuel | Référentiel | Stratégie / Plan | Rapport | Enquête / Étude | Statistiques | Bulletin | Logigramme | Fiche programme
+  theme: infectieux             # infectieux | mere-enfant | mnt | urgences | addictologie-sante-mentale | nutrition | statistiques | organisation | pharmacie | toxicologie | reglementation | ressources-humaines
+  type: Guide                   # Guide | Protocole | Manuel | Référentiel | Stratégie / Plan | Rapport | Enquête / Étude | Statistiques | Bulletin | Logigramme | Fiche programme | Revue | Affiche / Dépliant | FAQ | Conduite à tenir | textes juridiques : Loi / Dahir, Décret, Arrêté, Décision, Circulaire, Procédure, Texte juridique
+  lang: fr                      # fr | ar | fr+ar | en (rempli par scripts/detect_lang.py)
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2025/…pdf   # sans "auth-" !
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
@@ -56,9 +57,21 @@ python3 scripts/import_local.py manifest.yml --root /chemin/du/dossier
   year: 2024
   theme: mnt
   type: Guide
-  publisher: MSPS                         # ou ANAM, OMS…
+  publisher: MSPS                         # ou CAPM (MSPS), MSPS (Sehati), ANAM… — documents MSPS uniquement
 - skip: doublon.pdf
   reason: doublon exact
 ```
 
 Jamais de PDF à la racine du dépôt : tout va dans `archive/<thème>/`.
+
+## Revérifier les sites sources (tous les 6 mois)
+
+La liste des sites à surveiller est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt) (sante.gov.ma, Réglementation, CAPM, Sehati…). Chaque ligne garde la date du dernier passage (`last_checked`).
+
+```bash
+python3 scripts/crawl_sources.py          # sites non vérifiés depuis plus de 6 mois
+python3 scripts/crawl_sources.py --all    # tout revérifier maintenant
+python3 scripts/archive_files.py && python3 scripts/detect_lang.py && python3 scripts/add_bookmarks.py --write --catalogue
+```
+
+Seuls les documents du MSPS (et de ses structures : CAPM, Sehati, DRH…) sont gardés. Les textes juridiques reçoivent le tag **Texte juridique**.

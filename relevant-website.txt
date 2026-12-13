@@ -1,0 +1,39 @@
+# Relevant websites for msps-data — sources to (re)check for new MSPS documents.
+#
+# Refresh rule: re-crawl when `last_checked` is older than 6 months, or whenever the owner asks.
+#   python3 scripts/crawl_sources.py            # crawls every `crawl=yes` line that is due (> 6 months)
+#   python3 scripts/crawl_sources.py --all      # crawl everything now (owner's request)
+# It writes new links to data/new_links.jsonl, merges them, and updates `last_checked` below.
+# Then: python3 scripts/archive_files.py && python3 scripts/add_bookmarks.py --write --catalogue
+#
+# Format (one site per line, fields separated by " | "):
+#   URL | name | crawl=yes/no | follow=<regex of sub-pages to visit, or -> | source=<label used in documents.yml> | extra=<options> | last_checked=YYYY-MM-DD
+# extra: legal (tag every document as a legal text) · titles=capm (title in div.TitreConduite or div.TitreRevue; the journal issue number "N°55-2023" is prefixed) · titles=sehati (title in div.name before the link) · publisher=<name> · note=<free text>
+# Several options: separate them with commas (extra=titles=capm,publisher=CAPM (MSPS)).
+
+# --- sante.gov.ma : Publications ---
+https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx | Guides & Manuels | crawl=yes | follow=- | source=Guides & Manuels | extra=- | last_checked=2026-12-13
+https://www.sante.gov.ma/Pages/Dossiers.aspx | Documents Stratégiques | crawl=yes | follow=- | source=Documents Stratégiques | extra=- | last_checked=2026-12-13
+https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx | Études & Enquêtes | crawl=yes | follow=- | source=Etudes & Enquêtes | extra=- | last_checked=2026-12-13
+https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx | Bulletin épidémiologique (the real bulletin list) | crawl=yes | follow=- | source=Surveillance Epidémiologique | extra=- | last_checked=2026-12-13
+https://www.sante.gov.ma/Publications/Pages/Rapports.aspx | Rapports | crawl=yes | follow=- | source=Rapports | extra=- | last_checked=2026-12-13
+https://www.sante.gov.ma/Publications/Bulletins/Pages/default.aspx | Surveillance Epidémiologique (menu page, no PDF links — real list is Bullten_Épidémiologique) | crawl=no | follow=- | source=Surveillance Epidémiologique | extra=- | last_checked=2026-12-12
+https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx | Guides et Procédures (no PDF links found) | crawl=no | follow=- | source=Guides et Procédures | extra=- | last_checked=2026-12-12
+
+# --- sante.gov.ma : programmes, médicaments, réglementation ---
+https://www.sante.gov.ma/Programmes/Pages/default.aspx | Programmes de santé (fiches programmes) | crawl=yes | follow=- | source=Programmes de santé | extra=- | last_checked=2026-12-13
+https://www.sante.gov.ma/Medicaments/Pages/Guides.aspx | Médicaments — Guides | crawl=yes | follow=- | source=Médicaments | extra=- | last_checked=2026-12-13
+https://www.sante.gov.ma/Reglementation/Pages/Accueil.aspx | Réglementation (lois, décrets, arrêtés, circulaires) | crawl=yes | follow=/Reglementation/Pages/[^"#?]+\.aspx | source=Réglementation | extra=legal | last_checked=2026-12-13
+https://www.sante.gov.ma/revuepresse/dossiersante/Pages/default.aspx | Dossiers santé (revue de presse) | crawl=yes | follow=- | source=Dossiers santé | extra=- | last_checked=2026-12-13
+
+# --- other MSPS sites ---
+https://www.capm-sante.ma/conduites | CAPM — Conduites à tenir (Centre Anti Poison et de Pharmacovigilance du Maroc) | crawl=yes | follow=- | source=CAPM — Conduites à tenir | extra=titles=capm | last_checked=2026-12-13
+https://www.capm-sante.ma/manuel | CAPM — Manuels & Guides | crawl=yes | follow=- | source=CAPM — Manuels & Guides | extra=titles=capm | last_checked=2026-12-13
+https://www.capm-sante.ma/revue/1 | CAPM — Revue Toxicologie Maroc (numéros, pages /revue/1 à /revue/7 en déc. 2026 ; nouvelles pages suivies automatiquement) | crawl=yes | follow=/revue/\d+ | source=CAPM — Revue Toxicologie Maroc | extra=titles=capm,publisher=CAPM (MSPS) | last_checked=2026-12-13
+https://sehati.gov.ma/support/index | صحتي Sehati — portail grand public du MSPS : page « Support » (affiches, dépliants, FAQ, guides) | crawl=yes | follow=- | source=Sehati | extra=titles=sehati,publisher=MSPS (Sehati) | last_checked=2026-12-13
+https://drh.sante.gov.ma/ | DRH — circulaires et procédures RH | crawl=no | follow=- | source=DRH | extra=note=unreachable from the cloud sandbox (2026-12-12) — try from a home connection | last_checked=never
+https://portal.sante.gov.ma/irj/portal | Portail RH (suivi de la situation administrative) | crawl=no | follow=- | source=- | extra=note=login portal, nothing to crawl | last_checked=-
+
+# --- discovery helpers (not crawled) ---
+https://linktr.ee/msps_gov_ma | Linktree officiel MSPS (réseaux sociaux) | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-12
+https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links | Userscript: fix auth- broken links on sante.gov.ma | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-12
