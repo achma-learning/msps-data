@@ -2,6 +2,10 @@
 
 Tout le wiki est généré depuis **un seul fichier** : [`data/documents.yml`](https://github.com/achma-learning/msps-data/blob/main/data/documents.yml).
 
+!!! abstract "Règle : chaque document a une copie de sauvegarde dans le dépôt"
+    Le site du Ministère déplace et supprime des fichiers. Chaque document est donc **archivé dans le dépôt GitHub** (`archive/<thème>/<id>.pdf`), et sa page propose deux boutons :
+    **Télécharger la copie GitHub** (notre sauvegarde) et **Version en ligne MSPS** (le lien officiel).
+
 ## Un document du site officiel
 
 Ajoutez une entrée dans `data/documents.yml` :
@@ -10,11 +14,19 @@ Ajoutez une entrée dans `data/documents.yml` :
 - id: guide-xyz-2025            # unique, minuscules-tirets → URL de la page
   title: Guide national de …
   year: 2025                    # année de publication (dossier /Documents/AAAA/)
-  theme: infectieux             # infectieux | mere-enfant | mnt | urgences | addictologie-sante-mentale | nutrition | statistiques | organisation | ressources-humaines
-  type: Guide                   # Guide | Protocole | Manuel | Référentiel | Stratégie / Plan | Rapport | Enquête / Étude | Statistiques | Bulletin | Logigramme
+  theme: infectieux             # infectieux | mere-enfant | mnt | urgences | addictologie-sante-mentale | nutrition | statistiques | organisation | pharmacie | toxicologie | reglementation | ressources-humaines
+  type: Guide                   # Guide | Protocole | Manuel | Référentiel | Stratégie / Plan | Rapport | Enquête / Étude | Statistiques | Bulletin | Logigramme | Fiche programme | Revue | Affiche / Dépliant | FAQ | Conduite à tenir | textes juridiques : Loi / Dahir, Décret, Arrêté, Décision, Circulaire, Procédure, Texte juridique
+  lang: fr                      # fr | ar | fr+ar | en (rempli par scripts/detect_lang.py)
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Documents/2025/…pdf   # sans "auth-" !
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+```
+
+Puis créez la copie de sauvegarde :
+
+```bash
+python3 scripts/archive_files.py            # télécharge tout ce qui n'a pas encore de copie
+python3 scripts/add_bookmarks.py --write --catalogue   # ajoute des signets aux PDF qui n'en ont pas
 ```
 
 ## Toute une page du site (en masse)
@@ -23,12 +35,43 @@ Ajoutez une entrée dans `data/documents.yml` :
 curl -sL "https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx" -o page.html
 python3 scripts/extract_links.py page.html --source "Guides & Manuels" --page-url "https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx" > links.jsonl
 python3 scripts/make_catalogue.py links.jsonl   # n'ajoute que les nouvelles URL, ne touche pas aux entrées existantes
+python3 scripts/archive_files.py
 ```
 
 Vérifiez ensuite les `theme` / `type` devinés automatiquement.
 
-## Un PDF que vous avez (fichier local)
+## Des PDF que vous avez (clé USB, WhatsApp, zip…)
 
-1. Placez-le dans `docs/files/<theme>/<nom-court>.pdf` (jamais à la racine du dépôt).
-2. Ajoutez l'entrée avec `file: files/<theme>/<nom-court>.pdf` et `url: null`.
-3. S'il n'a pas de signets, ajoutez-en (voir TRAJECTORY.md).
+Écrivez un petit manifeste (`manifest.yml`) puis :
+
+```bash
+python3 scripts/import_local.py manifest.yml --root /chemin/du/dossier
+```
+
+```yaml
+- src: sous-dossier/fichier.pdf          # même document qu'une entrée officielle existante
+  attach_to: guide-des-evictions-scolaires
+- src: Guide machin.pdf                   # nouveau document
+  id: guide-machin-2024
+  title: Guide machin
+  year: 2024
+  theme: mnt
+  type: Guide
+  publisher: MSPS                         # ou CAPM (MSPS), MSPS (Sehati), ANAM… — documents MSPS uniquement
+- skip: doublon.pdf
+  reason: doublon exact
+```
+
+Jamais de PDF à la racine du dépôt : tout va dans `archive/<thème>/`.
+
+## Revérifier les sites sources (tous les 6 mois)
+
+La liste des sites à surveiller est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt) (sante.gov.ma, Réglementation, CAPM, Sehati…). Chaque ligne garde la date du dernier passage (`last_checked`).
+
+```bash
+python3 scripts/crawl_sources.py          # sites non vérifiés depuis plus de 6 mois
+python3 scripts/crawl_sources.py --all    # tout revérifier maintenant
+python3 scripts/archive_files.py && python3 scripts/detect_lang.py && python3 scripts/add_bookmarks.py --write --catalogue
+```
+
+Seuls les documents du MSPS (et de ses structures : CAPM, Sehati, DRH…) sont gardés. Les textes juridiques reçoivent le tag **Texte juridique**.

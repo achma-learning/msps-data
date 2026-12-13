@@ -24,7 +24,20 @@ Ce sont les pages d'où viennent les documents du wiki (colonne *Rubrique d'orig
 | Guides & Manuels | [Guides-Manuels](https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx) | oui |
 | Surveillance Epidémiologique | [Bulletins](https://www.sante.gov.ma/Publications/Bulletins/Pages/default.aspx) → [Bulletin épidémiologique](https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx) | oui |
 | Rapports | [Rapports.aspx](https://www.sante.gov.ma/Publications/Pages/Rapports.aspx) | oui |
+| Dossiers santé (revue de presse) | [revuepresse/dossiersante](https://www.sante.gov.ma/revuepresse/dossiersante/Pages/default.aspx) | non (fiches programmes importées depuis un dossier personnel) |
 | Guides et Procédures | [Guideetprocedure.aspx](https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx) | aucun lien de document trouvé dans la page |
+| Réglementation | [Reglementation](https://www.sante.gov.ma/Reglementation/Pages/Accueil.aspx) (+ sous-pages) | oui — tag *Texte juridique* |
+
+## Autres sites du MSPS
+
+| Site | Page | Documents extraits |
+|---|---|---|
+| CAPM — Conduites à tenir | [capm-sante.ma/conduites](https://www.capm-sante.ma/conduites) | oui |
+| CAPM — Manuels | [capm-sante.ma/manuel](https://www.capm-sante.ma/manuel) | oui |
+| CAPM — *Revue Toxicologie Maroc* | [capm-sante.ma/revue/1](https://www.capm-sante.ma/revue/1) … [/revue/7](https://www.capm-sante.ma/revue/7) | oui (53 numéros) |
+| صحتي Sehati — Support | [sehati.gov.ma/support/index](https://sehati.gov.ma/support/index) | oui (affiches, dépliants, FAQ) |
+
+La liste complète des sites surveillés (revérifiés tous les 6 mois) est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt).
 
 ## Outil : corriger les liens `auth-`
 

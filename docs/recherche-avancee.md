@@ -28,3 +28,4 @@ Astuces :
 - `site:sante.gov.ma/Documents/2026/` limite aux dépôts d'une année (le dossier = année de publication).
 - Un résultat en `auth-www.sante.gov.ma` → remplacez par `www.sante.gov.ma`.
 - Trouvé un document absent du wiki ? Voir [Contribuer](contribuer.md).
+
