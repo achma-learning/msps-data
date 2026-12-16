@@ -1,10 +1,10 @@
 # msps-data — AI Context File
-_Last synced: 2026-12-13 @ 77d0ebd (+ uncommitted: legal texts, CAPM, Sehati, revue, lang, MSPS-only cleanup)_
+_Last synced: 2026-12-16 @ e4ed6e8 (+ uncommitted: CAPM vigilances/alertes, Sehati articles as PDF snapshots, Wayback tools, death-certificate uploads)_
 
 ## 1. What This Is (Plain English)
-- **In one sentence:** a searchable wiki of every guide, protocol, strategy, survey, bulletin, legal text and health leaflet published by Morocco's Ministry of Health (MSPS) and its bodies (CAPM poison centre, Sehati portal), sorted by theme, type, year and language, with a download link for each.
+- **In one sentence:** a searchable wiki of every guide, protocol, strategy, survey, bulletin, legal text, poster, leaflet, safety alert and health article published by Morocco's Ministry of Health (MSPS) and its bodies (CAPM poison centre, Sehati portal), sorted by theme, type, year and language, with a download link for each.
 - **Why it exists:** the official sites scatter PDFs across many SharePoint pages, and many links are broken (`auth-www.sante.gov.ma`). This puts them all in one clean place.
-- **Goal:** save **all** MSPS guides and guidelines. Mostly French, also Arabic, rarely English.
+- **Goal:** save **all** relevant MSPS data, **even if it is not a PDF**: posters and images, and web pages (saved as PDF snapshots). Mostly French, also Arabic, rarely English.
 - **Backup rule (non-negotiable):** every document gets a copy **inside this GitHub repo** (`archive/<theme>/<id>.<ext>`), so we keep the data even if MSPS deletes the file. Each document page shows a **"Télécharger la copie GitHub"** button (our backup) **and** a **"Version en ligne MSPS"** button (official URL), plus extra buttons for other copies (`mirrors`).
 - **Scope:** **MSPS-only** (owner's decision, 2026-12-13). MSPS bodies count (CAPM, Sehati, DRH, DELM…). OMS/HAS/CDC/ANAM-type documents are not added.
 - **Legal texts are in** (owner's decision): laws, décrets, arrêtés, circulaires from `/Reglementation/`, tagged **"Texte juridique"**.
@@ -21,8 +21,9 @@ _Last synced: 2026-12-13 @ 77d0ebd (+ uncommitted: legal texts, CAPM, Sehati, re
 - **Check the source sites for new documents** (every 6 months, or whenever the owner asks):
   - `python3 scripts/crawl_sources.py` re-crawls only sites whose `last_checked` in `relevant-website.txt` is more than 6 months old.
   - Add `--all` to force every site, `--only capm` for some of them, `--dry-run` to only list.
-  - Then run `python3 scripts/archive_files.py && python3 scripts/detect_lang.py && python3 scripts/add_bookmarks.py --write --catalogue`.
+  - Then run `python3 scripts/archive_files.py && python3 scripts/snapshot_pages.py && python3 scripts/detect_lang.py && python3 scripts/add_bookmarks.py --write --catalogue`.
   - Then refresh §7 of this file.
+- **Internet Archive (Wayback Machine):** `python3 scripts/wayback_harvest.py` lists every file the Wayback Machine saved on the MSPS domains that the catalogue lacks → `data/wayback_candidates.jsonl` (with a keep/maybe/junk guess). Review it, then `--import data/wayback_candidates.jsonl --verdict keep`. `archive_files.py` falls back to the Wayback copy (`mirrors`) when the official link is dead. **web.archive.org is blocked from Claude's cloud sandbox**: run it on your own computer or on GitHub's servers.
 - **Import PDFs found elsewhere:** `python3 scripts/import_local.py manifest.yml --root <folder>` (format in `docs/contribuer.md`).
 - **Required env vars:** none. Set `NO_MKDOCS_2_WARNING=1` to silence the Material end-of-life banner.
 
@@ -41,15 +42,17 @@ _Last synced: 2026-12-13 @ 77d0ebd (+ uncommitted: legal texts, CAPM, Sehati, re
 - `data/documents.yml` — **the single source of truth.** One entry per document.
   - Core fields: `id, title, year, theme, type, source, url, source_page`.
   - Backup fields: `file`, `size`, `sha256`, `original_sha256`, `archived`, `compressed`, `bookmarks_added`, `archive_error`.
-  - Optional fields: `lang` (fr/ar/fr+ar/en), `legal: true`, `publisher` (default MSPS; shown + tagged when set), `mirrors` (list of `{url,label}` → extra buttons), `note`, `pages`.
+  - Optional fields: `lang` (fr/ar/fr+ar/en), `legal: true`, `publisher` (default MSPS; shown + tagged when set), `mirrors` (list of `{url,label}` → extra buttons; Wayback mirrors are also a download fallback), `snapshot: true` (the url is a web page; the backup is a PDF capture), `from_wayback` (the backup came from the Internet Archive), `note`, `pages`.
   - Edit by hand freely.
 - `relevant-website.txt` — **the list of source sites** (one per line: `URL | name | crawl=yes/no | follow=<sub-page regex> | source=… | extra=… | last_checked=…`). Add new sites here.
 - `archive/<theme>/<id>.<ext>` — **the backups.** Outside `docs/` on purpose: GitHub Pages caps sites at 1 GB and the archive is bigger. Pages link to the GitHub raw/blob URL instead.
 - `scripts/crawl_sources.py` — reads `relevant-website.txt`, visits due sites (+ sub-pages matching `follow=`), extracts document links (pdf/doc/xls/ppt/png/jpg), skips known URLs, merges via `make_catalogue.py`, updates `last_checked`.
   - Title modes: `titles=capm` and `titles=sehati`.
-  - Options: `legal`, `publisher=…`.
+  - Options: `legal`, `publisher=…`, `pages=<regex>` (web pages matching it are catalogued with `snapshot: true`).
 - `scripts/make_catalogue.py` — merges JSONL into the YAML. It only appends new URLs and never overwrites. It guesses `theme`/`type` by regex (`THEMES`, `TYPES`, `LEGAL_TYPES`); `legal` → theme `reglementation`.
 - `scripts/archive_files.py` — downloads in parallel and checks the file's magic bytes. It gs-compresses PDFs over 3 MB (kept only if ≥ 25 % smaller, 200 dpi, falls back to the original on a gs timeout) and writes the backup fields. Idempotent.
+- `scripts/snapshot_pages.py` — saves `snapshot: true` entries (CAPM alerts, Sehati articles) as PDF with headless Chromium (Playwright), menus hidden. `archive_files.py` skips these entries.
+- `scripts/wayback_harvest.py` — Wayback CDX query for the MSPS domains → candidate list; `--import` merges the chosen ones with a Wayback mirror.
 - `scripts/detect_lang.py` — fills `lang` from the share of Arabic vs Latin letters (text layer → OCR of pages 1–2 → title).
 - `scripts/add_bookmarks.py` — adds a PDF outline from the PDF's own "Sommaire/Table des matières" (offset auto-detected).
 - `scripts/import_local.py` — imports personal PDFs from a manifest (`attach_to`, new entry, or `skip`). Skips sha256 duplicates.
@@ -61,6 +64,7 @@ _Last synced: 2026-12-13 @ 77d0ebd (+ uncommitted: legal texts, CAPM, Sehati, re
 ## 5. Rules For Editing This Code
 - **Root stays clean:** PDFs go in `archive/<theme>/`, never at the repo root, never in `docs/`.
 - **Every document must have a backup in `archive/`** and keep both buttons. Never delete a backup because the official link died: that is exactly when it's needed.
+- **Posters, images and web pages count** (owner, 2026-12-16): collect them too. Web pages get `snapshot: true`; never save raw HTML as a backup.
 - **MSPS-only.** Before adding a document, check that MSPS or one of its bodies is the author. Set `publisher` for bodies other than the ministry itself: `CAPM (MSPS)`, `MSPS (Sehati)`.
 - **Legal texts** get `legal: true`, theme `reglementation`, and a type from `LEGAL_TYPES`. The page shows the tag "Texte juridique".
 - **Same document, two URLs:** keep one entry and put the other URL in `mirrors`. Byte-identical copies are dropped automatically by `original_sha256`. Same content with different bytes needs a manual check (page count + text).
@@ -77,12 +81,15 @@ _Last synced: 2026-12-13 @ 77d0ebd (+ uncommitted: legal texts, CAPM, Sehati, re
 - **HTML scraping:** links are found by regex on `<a href>`. The page layouts:
   - sante.gov.ma = SharePoint. `Guideetprocedure.aspx` and `Bulletins/Pages/default.aspx` have no document links; the bulletins live on `Publications/Pages/Bullten_Épidémiologique.aspx`.
   - `/Reglementation/` has sub-pages (`follow=` regex).
+  - capm-sante.ma alerts (`/alerte/details/N`) are web pages, some with an attached PDF poster. Vigilance pages (`/pv-*`, `/vsn`, `/labo-*`, `/dossiercos`) hold forms, bulletins (BIP) and fiches; `/vsn` also hosts WHO manuals (excluded).
+  - sehati.gov.ma articles (`/article/…`, `/InfosPratique/show/…`) are found from `/theme/*` and `/infos_pratiques`; `/ar/` has the same files as the French support page.
   - capm-sante.ma: files are named by number (`/uploads/documents/97.pdf`), so titles come from `div.TitreConduite`/`div.TitreRevue`. The journal `/revue/1…7` lists issue numbers in `div.dateRevue`. New `/revue/N` pages are followed automatically.
   - sehati.gov.ma/support: titles in `div.name`; files at `/uploads/<name>`.
 - **Unreachable from the agent sandbox:**
   - `drh.sante.gov.ma` (no response).
   - SharePoint list views (401).
-  - `web.archive.org` downloads (the proxy drops them). The 2010 accounts link to their Wayback copy instead.
+  - `web.archive.org` — every request (CDX index and downloads) is reset, from curl and from WebFetch. The network policy is unrestricted, so it is the far side. `archive.org` itself (item search, `/download/`, `/wayback/available`) works.
+  - Search archive.org items: `https://archive.org/advancedsearch.php?q=...&output=json` (found the 2001 PAL guide).
 - **Search engines:** the `site:` operator is ignored by the agent's WebSearch; `allowed_domains=["sante.gov.ma"]` works.
 - **Odd but real URLs:** `/Publications/Bullten_pidmiologique/…` is the site's own spelling. Keep URLs containing `&`.
 - **URL encoding:** `quote(unquote(url))` prevents the same file being listed twice. Don't remove it.
@@ -95,19 +102,15 @@ _Last synced: 2026-12-13 @ 77d0ebd (+ uncommitted: legal texts, CAPM, Sehati, re
 - **Material for MkDocs is EOL on 2027-05-05** (successor: Zensical). Versions are pinned.
 
 ## 7. Current State
-- **693 documents, 691 backed up in `archive/` (1.4 GB).** Languages: 573 fr, 83 ar, 37 fr+ar.
-  - 253 legal texts (`/Reglementation/` + sub-pages).
-  - 217 from the sante.gov.ma Publications pages.
-  - 102 found by AI search agents.
-  - 71 CAPM: 53 issues of *Revue Toxicologie Maroc* N°1-2009 → N°55-2023, 15 conduites à tenir, 3 manuels.
-  - 30 Sehati posters/leaflets/FAQ. 4 more were the same as existing entries and became `mirrors`.
-  - 20 from the owner's uploads (the certification-of-death guide upload was already archived).
-- **Removed (MSPS-only):** 8 OMS/HAS/CDC/RecoMédicales documents.
-- **Gaps:**
-  - `comptes-nationaux-de-la-sante-2010`: 503; Wayback link on its page, manual download needed.
-  - `catalogue-des-analyses` (CAPM): 404 at the source.
-- **Working on now:** committing and pushing this batch, then PR #1 review/merge and enabling Pages.
-- **Next up:** see `TRAJECTORY.md`.
+- **991 documents, 990 backed up in `archive/` (1.4 GB).** Languages: 862 fr, 85 ar, 42 fr+ar, 2 en.
+  - 269 web pages saved as PDF: 249 Sehati health articles and practical-info sheets, 20 CAPM safety alerts (+2 alert posters).
+  - 254 legal texts (`/Reglementation/` + sub-pages, + 1 CAPM circular).
+  - 217 from the sante.gov.ma Publications pages; 102 found by AI search agents.
+  - 116 CAPM: 53 issues of *Revue Toxicologie Maroc*, conduites à tenir, manuels, vigilance forms and bulletins, lab fiches, alerts.
+  - 30 Sehati posters/leaflets/FAQ; 23 from the owner's uploads (incl. the death-certificate form, its instructions leaflet, the 2019 certification guide, and the CAPM analysis catalogue recovered from the Wayback Machine); 1 from archive.org.
+- **Only gap:** `comptes-nationaux-de-la-sante-2010` (503; Wayback link on its page — needs a run where web.archive.org is reachable).
+- **Working on now:** PR https://github.com/achma-learning/msps-data/pull/2 (PR #1 merged only the first commit).
+- **Next up:** run `wayback_harvest.py` where web.archive.org is reachable; see `TRAJECTORY.md`.
 
 ## Finding more documents (search operators + agents)
 **How to use agents:**

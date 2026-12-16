@@ -85,7 +85,7 @@ def main():
                 d["legal"] = True
                 d["theme"] = "reglementation"
                 d["type"] = guess(LEGAL_TYPES, x["title"], "Texte juridique")
-            for k in ("note", "publisher"):
+            for k in ("note", "publisher", "mirrors", "snapshot"):
                 if x.get(k):
                     d[k] = x[k]
             docs.append(d); by_url[x["url"]] = d; added += 1

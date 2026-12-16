@@ -35,7 +35,10 @@ Ce sont les pages d'où viennent les documents du wiki (colonne *Rubrique d'orig
 | CAPM — Conduites à tenir | [capm-sante.ma/conduites](https://www.capm-sante.ma/conduites) | oui |
 | CAPM — Manuels | [capm-sante.ma/manuel](https://www.capm-sante.ma/manuel) | oui |
 | CAPM — *Revue Toxicologie Maroc* | [capm-sante.ma/revue/1](https://www.capm-sante.ma/revue/1) … [/revue/7](https://www.capm-sante.ma/revue/7) | oui (53 numéros) |
+| CAPM — Alertes | [capm-sante.ma/alerte](https://www.capm-sante.ma/alerte) | oui (pages sauvegardées en PDF + affiches) |
+| CAPM — Vigilances, vaccins, laboratoire | [pv-pharmacovigilance](https://www.capm-sante.ma/pv-pharmacovigilance), [vsn](https://www.capm-sante.ma/vsn), [labo-fiche](https://www.capm-sante.ma/labo-fiche) | oui (formulaires, bulletins, fiches) |
 | صحتي Sehati — Support | [sehati.gov.ma/support/index](https://sehati.gov.ma/support/index) | oui (affiches, dépliants, FAQ) |
+| صحتي Sehati — Articles et infos pratiques | [sehati.gov.ma/thematiques](https://sehati.gov.ma/thematiques) | oui (249 pages sauvegardées en PDF) |
 
 La liste complète des sites surveillés (revérifiés tous les 6 mois) est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt).
 

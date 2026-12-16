@@ -8,7 +8,8 @@
 #
 # Format (one site per line, fields separated by " | "):
 #   URL | name | crawl=yes/no | follow=<regex of sub-pages to visit, or -> | source=<label used in documents.yml> | extra=<options> | last_checked=YYYY-MM-DD
-# extra: legal (tag every document as a legal text) · titles=capm (title in div.TitreConduite or div.TitreRevue; the journal issue number "N°55-2023" is prefixed) · titles=sehati (title in div.name before the link) · publisher=<name> · note=<free text>
+# extra: pages=<regex> (links to web pages whose path matches are catalogued too, then saved as PDF by
+#   scripts/snapshot_pages.py; no commas in the regex) · legal (tag every document as a legal text) · titles=capm (title in div.TitreConduite or div.TitreRevue; the journal issue number "N°55-2023" is prefixed) · titles=sehati (title in div.name before the link) · publisher=<name> · note=<free text>
 # Several options: separate them with commas (extra=titles=capm,publisher=CAPM (MSPS)).
 
 # --- sante.gov.ma : Publications ---
@@ -30,6 +31,9 @@ https://www.sante.gov.ma/revuepresse/dossiersante/Pages/default.aspx | Dossiers 
 https://www.capm-sante.ma/conduites | CAPM — Conduites à tenir (Centre Anti Poison et de Pharmacovigilance du Maroc) | crawl=yes | follow=- | source=CAPM — Conduites à tenir | extra=titles=capm | last_checked=2026-12-13
 https://www.capm-sante.ma/manuel | CAPM — Manuels & Guides | crawl=yes | follow=- | source=CAPM — Manuels & Guides | extra=titles=capm | last_checked=2026-12-13
 https://www.capm-sante.ma/revue/1 | CAPM — Revue Toxicologie Maroc (numéros, pages /revue/1 à /revue/7 en déc. 2026 ; nouvelles pages suivies automatiquement) | crawl=yes | follow=/revue/\d+ | source=CAPM — Revue Toxicologie Maroc | extra=titles=capm,publisher=CAPM (MSPS) | last_checked=2026-12-13
+https://www.capm-sante.ma/alerte | CAPM — Alertes (pages web, sauvegardées en PDF) | crawl=yes | follow=/alerte/details/\d+ | source=CAPM — Alertes | extra=pages=^/alerte/details/\d+$,publisher=CAPM (MSPS) | last_checked=2026-12-13
+https://www.capm-sante.ma/pv-pharmacovigilance | CAPM — Vigilances (pharmaco-, matério-, cosméto-, tératovigilance…), vaccins (vsn), laboratoire, dossiers cosmétiques | crawl=yes | follow=/(?:pv-[a-z]+|vsn|labo-[a-z]+|dossiercos) | source=CAPM — Vigilances & laboratoire | extra=publisher=CAPM (MSPS) | last_checked=2026-12-13
+https://sehati.gov.ma/thematiques | صحتي Sehati — articles et infos pratiques (pages web, sauvegardées en PDF) | crawl=yes | follow=/(?:theme/[a-z_]+|infos_pratiques) | source=Sehati — articles | extra=pages=^/(?:article|InfosPratique/show)/,publisher=MSPS (Sehati) | last_checked=2026-12-13
 https://sehati.gov.ma/support/index | صحتي Sehati — portail grand public du MSPS : page « Support » (affiches, dépliants, FAQ, guides) | crawl=yes | follow=- | source=Sehati | extra=titles=sehati,publisher=MSPS (Sehati) | last_checked=2026-12-13
 https://drh.sante.gov.ma/ | DRH — circulaires et procédures RH | crawl=no | follow=- | source=DRH | extra=note=unreachable from the cloud sandbox (2026-12-12) — try from a home connection | last_checked=never
 https://portal.sante.gov.ma/irj/portal | Portail RH (suivi de la situation administrative) | crawl=no | follow=- | source=- | extra=note=login portal, nothing to crawl | last_checked=-
