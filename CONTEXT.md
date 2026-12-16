@@ -1,5 +1,5 @@
 # msps-data — AI Context File
-_Last synced: 2026-12-16 @ e4ed6e8 (+ uncommitted: CAPM vigilances/alertes, Sehati articles as PDF snapshots, Wayback tools, death-certificate uploads)_
+_Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, new uploads)_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** a searchable wiki of every guide, protocol, strategy, survey, bulletin, legal text, poster, leaflet, safety alert and health article published by Morocco's Ministry of Health (MSPS) and its bodies (CAPM poison centre, Sehati portal), sorted by theme, type, year and language, with a download link for each.
@@ -42,6 +42,7 @@ _Last synced: 2026-12-16 @ e4ed6e8 (+ uncommitted: CAPM vigilances/alertes, Seha
 - `data/documents.yml` — **the single source of truth.** One entry per document.
   - Core fields: `id, title, year, theme, type, source, url, source_page`.
   - Backup fields: `file`, `size`, `sha256`, `original_sha256`, `archived`, `compressed`, `bookmarks_added`, `archive_error`.
+  - Version fields: `superseded_by: <id>` on an older edition; `duplicate_of: <id>` on a merged duplicate (see §5).
   - Optional fields: `lang` (fr/ar/fr+ar/en), `legal: true`, `publisher` (default MSPS; shown + tagged when set), `mirrors` (list of `{url,label}` → extra buttons; Wayback mirrors are also a download fallback), `snapshot: true` (the url is a web page; the backup is a PDF capture), `from_wayback` (the backup came from the Internet Archive), `note`, `pages`.
   - Edit by hand freely.
 - `relevant-website.txt` — **the list of source sites** (one per line: `URL | name | crawl=yes/no | follow=<sub-page regex> | source=… | extra=… | last_checked=…`). Add new sites here.
@@ -67,7 +68,10 @@ _Last synced: 2026-12-16 @ e4ed6e8 (+ uncommitted: CAPM vigilances/alertes, Seha
 - **Posters, images and web pages count** (owner, 2026-12-16): collect them too. Web pages get `snapshot: true`; never save raw HTML as a backup.
 - **MSPS-only.** Before adding a document, check that MSPS or one of its bodies is the author. Set `publisher` for bodies other than the ministry itself: `CAPM (MSPS)`, `MSPS (Sehati)`.
 - **Legal texts** get `legal: true`, theme `reglementation`, and a type from `LEGAL_TYPES`. The page shows the tag "Texte juridique".
-- **Same document, two URLs:** keep one entry and put the other URL in `mirrors`. Byte-identical copies are dropped automatically by `original_sha256`. Same content with different bytes needs a manual check (page count + text).
+- **No duplicate files (owner's rule, 2026-12-16).** Same document twice (same `original_sha256`, or same pages and text) → keep one entry, put the other URL in `mirrors`, delete the other file, and turn the other entry into `duplicate_of: <kept id>` (keeps `id, title, year, theme, type, source, url` only). Its page then just redirects to the kept one (links already shared keep working), it is left out of every list, and the scripts skip it. `import_local.py` already drops byte-identical uploads.
+- **New version of a document → keep every version (owner's rule).** Add the new edition as its own entry and set `superseded_by: <new id>` on the previous one (chains allowed: 2014 → 2018 → 2023 → 2025). At build time the newest gets the tag **Dernière version** and a "Versions de ce document" table; every older one gets **Ancienne version**, a warning box with a link to the newest, and "(ancienne version)" after its title in all lists. Never delete an old version.
+  - A version = the same document re-issued (new edition, corrected file, updated calendar). Not a version: yearly series (Santé en chiffres, comptes nationaux, toxicovigilance reports, bulletins), separate volumes (ENPSF), other formats of the same edition (A5 vs full) — those stay separate entries without `superseded_by`.
+  - Same title in two entries is the hint: compare checksum, page count, creation/modification dates and text (a corrected file can differ on one page only, e.g. the child-TB guide, p. 50).
 - Files must stay < 95 MB (GitHub hard limit 100 MB). Push big batches in several pushes (GitHub limit: 2 GB per push).
 - **All official URLs without `auth-`.** `https://auth-www.sante.gov.ma/…` → `https://www.sante.gov.ma/…`.
 - Don't add generated pages to git: they come from the hook.
@@ -102,14 +106,15 @@ _Last synced: 2026-12-16 @ e4ed6e8 (+ uncommitted: CAPM vigilances/alertes, Seha
 - **Material for MkDocs is EOL on 2027-05-05** (successor: Zensical). Versions are pinned.
 
 ## 7. Current State
-- **991 documents, 990 backed up in `archive/` (1.4 GB).** Languages: 862 fr, 85 ar, 42 fr+ar, 2 en.
+- **984 documents, 983 backed up in `archive/` (1.4 GB)** after merging 10 duplicates; 9 entries are marked as old versions. Languages: 856 fr, 83 ar, 43 fr+ar, 2 en.
   - 269 web pages saved as PDF: 249 Sehati health articles and practical-info sheets, 20 CAPM safety alerts (+2 alert posters).
   - 254 legal texts (`/Reglementation/` + sub-pages, + 1 CAPM circular).
   - 217 from the sante.gov.ma Publications pages; 102 found by AI search agents.
   - 116 CAPM: 53 issues of *Revue Toxicologie Maroc*, conduites à tenir, manuels, vigilance forms and bulletins, lab fiches, alerts.
   - 30 Sehati posters/leaflets/FAQ; 23 from the owner's uploads (incl. the death-certificate form, its instructions leaflet, the 2019 certification guide, and the CAPM analysis catalogue recovered from the Wayback Machine); 1 from archive.org.
 - **Only gap:** `comptes-nationaux-de-la-sante-2010` (503; Wayback link on its page — needs a run where web.archive.org is reachable).
-- **Working on now:** PR https://github.com/achma-learning/msps-data/pull/2 (PR #1 merged only the first commit).
+- **Version groups so far:** vaccination calendar 2014 → 2018 → 2023 → 2025; certification guide 2019 → 2021; death-certificate form → A4 text version; paediatric emergency guide 2018 → 2019; child-TB guide July 2020 → Nov 2020 (rectified); Global Fund procedures 2019 → 2021; COVID procedures Nov 2020 → Jan 2021.
+- **Working on now:** merged PRs #1–#4; this batch goes in the next PR.
 - **Next up:** run `wayback_harvest.py` where web.archive.org is reachable; see `TRAJECTORY.md`.
 
 ## Finding more documents (search operators + agents)

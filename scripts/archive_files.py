@@ -106,7 +106,7 @@ def main():
     ap.add_argument("--retry-failed", action="store_true", help="also retry entries that already have an archive_error")
     a = ap.parse_args()
     data = yaml.safe_load(CAT.read_text(encoding="utf-8"))
-    todo = [d for d in data["documents"] if d.get("url") and not d.get("file") and not d.get("snapshot")
+    todo = [d for d in data["documents"] if d.get("url") and not d.get("file") and not d.get("snapshot") and not d.get("duplicate_of")
             and (not a.only or d["id"] in a.only)
             and (a.only or a.retry_failed or not d.get("archive_error"))]
     todo = todo[:a.limit] if a.limit else todo

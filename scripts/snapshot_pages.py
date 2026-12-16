@@ -59,7 +59,7 @@ async def main():
     ap.add_argument("--jobs", type=int, default=4)
     a = ap.parse_args()
     data = yaml.safe_load(CAT.read_text(encoding="utf-8"))
-    todo = [d for d in data["documents"] if d.get("snapshot") and not d.get("file")
+    todo = [d for d in data["documents"] if d.get("snapshot") and not d.get("file") and not d.get("duplicate_of")
             and (not a.only or d["id"] in a.only)]
     print(f"{len(todo)} page(s) to save")
     sem = asyncio.Semaphore(a.jobs)

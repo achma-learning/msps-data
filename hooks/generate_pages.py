@@ -8,6 +8,12 @@ Generated:
   themes/<theme>.md   table per theme
   annees.md           documents grouped by release year
   tous.md             every document in one filterable table
+
+Versions: an older edition has `superseded_by: <id of the newer edition>` (chains allowed).
+The newest gets the tag "Dernière version" and the list of older ones; each older one gets
+"Ancienne version", a warning box linking to the newest, and "(ancienne version)" in tables.
+Duplicates: an entry with `duplicate_of: <id>` has no file and is left out of every list; its
+page only redirects to the kept entry, so links that were already shared keep working.
 """
 from collections import defaultdict
 from pathlib import Path
@@ -34,6 +40,9 @@ THEMES = {
 }
 
 LANGS = {"fr": "Français", "ar": "العربية (arabe)", "en": "English", "fr+ar": "Bilingue fr/ar"}
+
+VERSIONS = {}   # id -> {"latest": id, "group": [ids, newest first]} — filled in on_files
+BY_ID = {}
 
 REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"}  # set from mkdocs.yml in on_config
 
@@ -68,13 +77,43 @@ def _year(d):
 def _anchor(y):
     return y if y.isdigit() else "annee-inconnue"
 
+def _vlabel(d):
+    v = VERSIONS.get(d["id"])
+    if not v:
+        return ""
+    return " *(dernière version)*" if v["latest"] == d["id"] else " *(ancienne version)*"
+
+def _resolve_versions(docs):
+    """Follow superseded_by chains; returns {id: {"latest", "group"}} for every id that has versions."""
+    by = {d["id"]: d for d in docs}
+    latest = {}
+    for d in docs:
+        seen, cur = [d["id"]], d
+        while cur.get("superseded_by"):
+            nxt = cur["superseded_by"]
+            assert nxt in by, f"{cur['id']}: superseded_by {nxt!r} is not an id in documents.yml"
+            assert nxt not in seen, f"superseded_by loop: {' -> '.join(seen + [nxt])}"
+            seen.append(nxt)
+            cur = by[nxt]
+        if len(seen) > 1:
+            latest[d["id"]] = cur["id"]
+    groups = defaultdict(list)
+    for old, new in latest.items():
+        groups[new].append(old)
+    out = {}
+    for new, olds in groups.items():
+        group = [new] + sorted(olds, key=lambda i: (-(by[i].get("year") or 0), i))
+        for i in group:
+            out[i] = {"latest": new, "group": group}
+    return out
+
 def _table(docs, rel, show_theme=False):
     head = "| Année | Titre | Type | " + ("Thème | " if show_theme else "") + "Fichier |\n"
     head += "|---|---|---|" + ("---|" if show_theme else "") + "---|\n"
     rows = []
     for d in sorted(docs, key=lambda x: (-(x.get("year") or 0), x["title"].lower())):
         theme = f"[{THEMES[d['theme']][0]}]({rel}themes/{d['theme']}.md) | " if show_theme else ""
-        rows.append(f"| {_year(d)} | [{_md(d['title'])}]({rel}documents/{d['id']}.md) | {d['type']} | {theme}{_download(d, rel)} |")
+        rows.append(f"| {_year(d)} | [{_md(d['title'])}]({rel}documents/{d['id']}.md){_vlabel(d)} | {d['type']} | {theme}{_download(d, rel)} |")
     return head + "\n".join(rows) + "\n"
 
 def _doc_page(d):
@@ -84,8 +123,15 @@ def _doc_page(d):
         tags.append("Texte juridique")
     if d.get("lang"):
         tags.append(LANGS.get(d["lang"], d["lang"]))
+    v = VERSIONS.get(d["id"])
+    if v:
+        tags.append("Dernière version" if v["latest"] == d["id"] else "Ancienne version")
     fm = yaml.safe_dump({"title": d["title"], "tags": tags, "hide": ["toc"]}, allow_unicode=True, width=1000)
     lines = [f"---\n{fm}---\n", f"# {d['title']}\n"]
+    if v and v["latest"] != d["id"]:
+        n = BY_ID[v["latest"]]
+        lines.append(f"!!! warning \"Ancienne version\"\n    Une version plus récente existe : **[{_md(n['title'])}]({n['id']}.md)** ({_year(n)}). "
+                     "Cette ancienne version reste archivée pour référence.\n")
     if d.get("note"):
         lines.append(f"{d['note']}\n")
     lines.append("| Champ | Valeur |\n|---|---|")
@@ -112,6 +158,14 @@ def _doc_page(d):
         lines.append(f"[:material-open-in-new: Page source]({d['source_page']}){{ .md-button }}")
     for m in d.get("mirrors") or []:
         lines.append(f"[:material-content-copy: {m['label']}]({m['url']}){{ .md-button }}")
+    if v:
+        rows = []
+        for i in v["group"]:
+            o = BY_ID[i]
+            mark = "dernière version" if i == v["latest"] else "ancienne version"
+            here = " ← cette page" if i == d["id"] else ""
+            rows.append(f"| {_year(o)} | [{_md(o['title'])}]({i}.md) | {mark}{here} |")
+        lines.append("\n## Versions de ce document\n\n| Année | Titre | Statut |\n|---|---|---|\n" + "\n".join(rows) + "\n")
     notes = []
     if d.get("file"):
         notes.append(f"Copie de sauvegarde archivée le {d.get('archived', '?')} dans le dépôt GitHub (`{d['file']}`), au cas où le fichier disparaîtrait de sante.gov.ma.")
@@ -129,8 +183,22 @@ def _doc_page(d):
         lines.append("\n!!! info \"Sauvegarde\"\n" + "\n".join(f"    {n}\n" for n in notes))
     return "\n".join(lines) + "\n"
 
+def _dup_page(d):
+    k = BY_ID[d["duplicate_of"]]
+    return (f"---\ntitle: {yaml.safe_dump(d['title'], allow_unicode=True, width=1000).splitlines()[0]}\nsearch:\n  exclude: true\n---\n"
+            f'<meta http-equiv="refresh" content="0; url=../{k["id"]}/">\n\n# {d["title"]}\n\n'
+            f"Ce document était listé deux fois. Il est maintenant ici : **[{_md(k['title'])}]({k['id']}.md)**.\n")
+
 def on_files(files, config):
-    docs = _load(config)
+    alldocs = _load(config)
+    BY_ID.clear(); BY_ID.update({d["id"]: d for d in alldocs})
+    for d in alldocs:
+        if d.get("duplicate_of"):
+            assert d["duplicate_of"] in BY_ID and not BY_ID[d["duplicate_of"]].get("duplicate_of"), \
+                f"{d['id']}: duplicate_of must name a kept entry"
+            files.append(File.generated(config, f"documents/{d['id']}.md", content=_dup_page(d)))
+    docs = [d for d in alldocs if not d.get("duplicate_of")]
+    VERSIONS.clear(); VERSIONS.update(_resolve_versions(docs))
     by_theme, by_year = defaultdict(list), defaultdict(list)
     for d in docs:
         assert d["theme"] in THEMES, f"unknown theme {d['theme']!r} in {d['id']} — add it to hooks/generate_pages.py"

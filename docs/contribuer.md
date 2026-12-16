@@ -87,3 +87,8 @@ python3 scripts/archive_files.py --retry-failed                      # lien offi
 Nécessite l'accès à web.archive.org (bloqué depuis l'environnement cloud de Claude).
 
 Seuls les documents du MSPS (et de ses structures : CAPM, Sehati, DRH…) sont gardés, y compris les affiches, images et pages web. Les textes juridiques reçoivent le tag **Texte juridique**.
+
+## Nouvelle version d'un document, doublons
+
+- **Nouvelle édition** : ajoutez-la comme une nouvelle entrée, puis mettez `superseded_by: <id de la nouvelle>` sur l'ancienne. L'ancienne reste archivée, marquée *Ancienne version* avec un lien vers la dernière ; la plus récente est marquée *Dernière version*.
+- **Doublon** (même fichier deux fois) : gardez une entrée, mettez l'autre lien dans `mirrors`, supprimez l'autre fichier et remplacez l'autre entrée par `duplicate_of: <id gardé>` — sa page redirige vers celle gardée.
