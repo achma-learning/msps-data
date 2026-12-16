@@ -13,7 +13,7 @@ Per entry it writes back: file, size, sha256, archived (date), and compressed: t
 Ghostscript shrank the PDF (only kept if it saves >= 25 %; original stays on sante.gov.ma).
 Needs: curl, gs (ghostscript). Idempotent: entries that already have `file` are skipped.
 """
-import argparse, concurrent.futures as cf, datetime, hashlib, shutil, subprocess, sys, tempfile
+import argparse, re, concurrent.futures as cf, datetime, hashlib, shutil, subprocess, sys, tempfile
 from pathlib import Path
 from urllib.parse import unquote
 import yaml
@@ -65,10 +65,22 @@ def archive_one(d, compress):
     """Download one entry into archive/<theme>/<id>.<ext>. Returns the fields to merge into the entry."""
     with tempfile.TemporaryDirectory() as td:
         raw = Path(td) / "raw"
-        ctype = download(d["url"], raw)
+        # official URL first; if it is dead, the Internet Archive copies listed in `mirrors`
+        wayback = [re.sub(r"(web\.archive\.org/web/\d+)/", r"\1id_/", m["url"]) for m in d.get("mirrors") or []
+                   if "web.archive.org/web/" in m["url"]]
+        errors, via = [], None
+        for src in [d["url"]] + wayback:
+            try:
+                ctype = download(src, raw)
+                if ctype == "application/pdf" and raw.read_bytes()[:5] != b"%PDF-":
+                    raise RuntimeError("not a real PDF (HTML error page?)")
+                via = src
+                break
+            except Exception as e:
+                errors.append(str(e))
+        if via is None:
+            raise RuntimeError(" / ".join(errors))
         original_sha = sha256(raw)  # before compression: lets import_local.py spot identical personal copies
-        if ctype == "application/pdf" and raw.read_bytes()[:5] != b"%PDF-":
-            raise RuntimeError("not a real PDF (HTML error page?)")
         ext = ext_for(d["url"], ctype)
         out, extra = raw, {}
         if ext == "pdf" and compress and raw.stat().st_size > COMPRESS_ABOVE:
@@ -80,6 +92,8 @@ def archive_one(d, compress):
         rel = Path("archive") / d["theme"] / f"{d['id']}.{ext}"
         (ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.move(str(out), ROOT / rel)
+        if via != d["url"]:
+            extra["from_wayback"] = via
         return dict(extra, original_sha256=original_sha, file=rel.as_posix(), size=(ROOT / rel).stat().st_size,
                     sha256=sha256(ROOT / rel), archived=datetime.date.today().isoformat())
 
@@ -88,10 +102,14 @@ def main():
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--no-compress", action="store_true")
     ap.add_argument("--jobs", type=int, default=6)
+    ap.add_argument("--limit", type=int, help="archive at most N entries (commit in batches)")
+    ap.add_argument("--retry-failed", action="store_true", help="also retry entries that already have an archive_error")
     a = ap.parse_args()
     data = yaml.safe_load(CAT.read_text(encoding="utf-8"))
-    todo = [d for d in data["documents"] if d.get("url") and not d.get("file")
-            and (not a.only or d["id"] in a.only)]
+    todo = [d for d in data["documents"] if d.get("url") and not d.get("file") and not d.get("snapshot")
+            and (not a.only or d["id"] in a.only)
+            and (a.only or a.retry_failed or not d.get("archive_error"))]
+    todo = todo[:a.limit] if a.limit else todo
     print(f"{len(todo)} to archive")
     ok = fail = 0
     with cf.ThreadPoolExecutor(a.jobs) as ex:   # download+gs in parallel; YAML written only here

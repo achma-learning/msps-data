@@ -50,14 +50,27 @@ def year_of(url, title):
     ys = re.findall(r"(?<!\d)(20[0-3]\d|19[5-9]\d)(?!\d)", title + " " + unquote(url.rsplit("/", 1)[-1]))
     return int(ys[-1]) if ys else None
 
-def links_in(page_html, page_url, capm_titles, sehati_titles=False):
+def links_in(page_html, page_url, capm_titles, sehati_titles=False, pages_re=None):
+    """(url, title, is_web_page) for every document link — and, with pages_re, every link to a
+    web page whose path matches it (saved later as a PDF by scripts/snapshot_pages.py)."""
     out = []
     for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', page_html, re.S):
         href, inner = m.group(1), m.group(2)
         url = norm_url(urljoin(page_url, html.unescape(href).strip()))
-        if not DOC.search(url):
+        web = bool(pages_re and re.search(pages_re, urlparse(url).path) and urlparse(url).netloc == urlparse(page_url).netloc)
+        if not (DOC.search(url) or web):
             continue
         title = clean(inner)
+        if web and GENERIC.match(title):  # CAPM alerts: image link, title in the next div.titreactelem
+            near = re.search(r'class="titreactelem">(.*?)</div>', page_html[m.end():m.end() + 800], re.S)
+            if near:
+                title = clean(near.group(1))
+            date = re.search(r'class="[^"]*dateact[^"]*">\s*<div>\s*(\d\d)-(\d\d)\s*</div>', page_html[m.end():m.end() + 800])
+            if date:
+                title += f" ({date.group(1)}/20{date.group(2)})"
+        if web:
+            out.append((url, title, True))
+            continue
         if capm_titles or GENERIC.match(title):
             near = re.search(r'class="[^"]*Titre(?:Conduite|Revue)[^"]*"[^>]*>(.*?)</div>', page_html[m.end():m.end() + 1500], re.S)
             if near:
@@ -72,7 +85,7 @@ def links_in(page_html, page_url, capm_titles, sehati_titles=False):
                 title = clean(names[-1])
         if GENERIC.match(title):
             title = unquote(url.rsplit("/", 1)[-1]).rsplit(".", 1)[0]
-        out.append((url, title))
+        out.append((url, title, False))
     return out
 
 def issue_year(title):
@@ -128,7 +141,9 @@ def main():
                     u = urljoin(p, html.unescape(sub))
                     if urlparse(u).netloc == host and u not in done:
                         pages.append(u)
-            for url, title in links_in(h, p, "titles=capm" in extra, "titles=sehati" in extra):
+            opts = extra.split(",")
+            pages_re = next((o.split("=", 1)[1] for o in opts if o.startswith("pages=")), None)
+            for url, title, web in links_in(h, p, "titles=capm" in extra, "titles=sehati" in extra, pages_re):
                 if url in seen:
                     continue
                 seen.add(url)
@@ -136,6 +151,8 @@ def main():
                 opts = extra.split(",")
                 if "legal" in opts:
                     rec["legal"] = True
+                if web:
+                    rec["snapshot"] = True
                 for o in opts:
                     if o.startswith("publisher="):
                         rec["publisher"] = o.split("=", 1)[1]

@@ -71,7 +71,19 @@ La liste des sites à surveiller est dans [`relevant-website.txt`](https://githu
 ```bash
 python3 scripts/crawl_sources.py          # sites non vérifiés depuis plus de 6 mois
 python3 scripts/crawl_sources.py --all    # tout revérifier maintenant
-python3 scripts/archive_files.py && python3 scripts/detect_lang.py && python3 scripts/add_bookmarks.py --write --catalogue
+python3 scripts/archive_files.py && python3 scripts/snapshot_pages.py && python3 scripts/detect_lang.py && python3 scripts/add_bookmarks.py --write --catalogue
 ```
 
-Seuls les documents du MSPS (et de ses structures : CAPM, Sehati, DRH…) sont gardés. Les textes juridiques reçoivent le tag **Texte juridique**.
+Les pages web utiles (alertes du CAPM, articles Sehati) sont aussi gardées : `snapshot_pages.py` en fait une copie PDF.
+
+## Récupérer des fichiers supprimés (Internet Archive)
+
+```bash
+python3 scripts/wayback_harvest.py                                   # liste → data/wayback_candidates.jsonl
+python3 scripts/wayback_harvest.py --import data/wayback_candidates.jsonl --verdict keep
+python3 scripts/archive_files.py --retry-failed                      # lien officiel mort → copie Wayback
+```
+
+Nécessite l'accès à web.archive.org (bloqué depuis l'environnement cloud de Claude).
+
+Seuls les documents du MSPS (et de ses structures : CAPM, Sehati, DRH…) sont gardés, y compris les affiches, images et pages web. Les textes juridiques reçoivent le tag **Texte juridique**.

@@ -119,6 +119,10 @@ def _doc_page(d):
         notes.append("La copie GitHub a été compressée (images à 200 dpi) ; l'original non modifié est sur le site du MSPS.")
     if d.get("bookmarks_added"):
         notes.append("Signets (table des matières) ajoutés à la copie GitHub.")
+    if d.get("snapshot"):
+        notes.append("Ce contenu est une page web (pas un fichier) : la copie GitHub est une capture PDF de la page, faite le jour de l'archivage.")
+    if d.get("from_wayback"):
+        notes.append("Le lien officiel ne répondait plus : la copie GitHub a été récupérée depuis l'Internet Archive (Wayback Machine).")
     if d.get("url") and not d.get("file"):
         notes.append("Pas encore de copie GitHub" + (f" ({d['archive_error']})" if d.get("archive_error") else "") + ".")
     if notes:

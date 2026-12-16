@@ -1,6 +1,6 @@
 # msps-data
 
-> Every guide, protocol, report and legal text from Morocco's Ministry of Health (MSPS), in one searchable wiki, sorted by theme, year and language, one click from the PDF.
+> Every guide, protocol, report, legal text, poster and health article from Morocco's Ministry of Health (MSPS), in one searchable wiki, sorted by theme, year and language, one click from the PDF.
 
 **Quick start:** 1. `pip install -r requirements.txt` · 2. `mkdocs serve` · 3. open http://127.0.0.1:8000/msps-data/ and type in the filter box.
 
@@ -8,7 +8,7 @@
 
 ## What it is
 
-A MkDocs Material wiki listing 693 MSPS documents: national guides, treatment protocols, strategies, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins, 253 legal texts (laws, décrets, arrêtés, circulaires), the poison centre's (CAPM) conduites à tenir and all 53 issues of *Revue Toxicologie Maroc*, and Sehati health leaflets. Mostly French, 83 in Arabic, 37 bilingual. Each one has its own page with year, type, theme and language tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
+A MkDocs Material wiki listing 991 MSPS documents: national guides, treatment protocols, strategies, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins, 253 legal texts (laws, décrets, arrêtés, circulaires), the poison centre's (CAPM) conduites à tenir and all 53 issues of *Revue Toxicologie Maroc*, CAPM safety alerts, vigilance forms and lab fiches, Sehati posters and leaflets, and 249 Sehati health articles. Web pages are saved as PDF snapshots, so even content that was never a file has a backup. Mostly French, 85 in Arabic, 42 bilingual. Each one has its own page with year, type, theme and language tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
 
 What makes it different: **every PDF is backed up in this repo** (`archive/<theme>/`, 1.4 GB), so nothing is lost when sante.gov.ma moves or deletes a file. The whole site comes from one YAML file (`data/documents.yml`), and every official link has the broken `auth-` prefix removed.
 
@@ -66,6 +66,10 @@ python3 scripts/archive_files.py
 ```
 
 ```bash
+python3 scripts/snapshot_pages.py
+```
+
+```bash
 python3 scripts/detect_lang.py
 ```
 
@@ -73,13 +77,14 @@ python3 scripts/detect_lang.py
 python3 scripts/add_bookmarks.py --write --catalogue
 ```
 
+- **Files the official sites deleted:** `python3 scripts/wayback_harvest.py` lists what the Internet Archive saved on the MSPS sites that the wiki lacks (needs access to web.archive.org).
 - **Your own PDFs:** list them in a small manifest and run `python3 scripts/import_local.py manifest.yml --root <folder>`. They land in `archive/<theme>/`, never at the repo root (format in `docs/contribuer.md`).
 
 Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` and die. Install the userscript [Sante.gov.ma – Fix auth- broken links](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) (Tampermonkey / Violentmonkey).
 
 ## What's new
 
-**Legal texts, CAPM and Sehati:** 253 legal texts (tag *Texte juridique*), 71 CAPM documents including the whole *Revue Toxicologie Maroc*, and 30 Sehati leaflets were added, all backed up (691 of 693). Every page now shows its language. Source sites live in `relevant-website.txt` and are re-checked every 6 months. The site is now MSPS-only.
+**Posters, alerts and articles:** CAPM safety alerts, vigilance forms and bulletins, and every Sehati health article are now in, saved as PDF when they were only web pages (991 documents, 990 backed up). The CAPM analysis catalogue, deleted upstream, came back from the Internet Archive. Earlier: 254 legal texts, the full *Revue Toxicologie Maroc*, language tags, and `relevant-website.txt` re-checked every 6 months.
 
 ## Why I built this
 
