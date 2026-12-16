@@ -46,6 +46,7 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
   - Optional fields: `lang` (fr/ar/fr+ar/en), `legal: true`, `publisher` (default MSPS; shown + tagged when set), `mirrors` (list of `{url,label}` → extra buttons; Wayback mirrors are also a download fallback), `snapshot: true` (the url is a web page; the backup is a PDF capture), `from_wayback` (the backup came from the Internet Archive), `affiche: true` (made to be printed — see §5), `note`, `pages`.
   - Edit by hand freely.
 - `relevant-website.txt` — **the list of source sites** (one per line: `URL | name | crawl=yes/no | follow=<sub-page regex> | source=… | extra=… | last_checked=…`). Add new sites here.
+- `manual-assistance.txt` — **files the owner must fetch by hand** (first line = Wayback / Internet Archive search guide; then TODO/DONE lines). See §5.
 - `archive/<theme>/<id>.<ext>` — **the backups.** Outside `docs/` on purpose: GitHub Pages caps sites at 1 GB and the archive is bigger. Pages link to the GitHub raw/blob URL instead.
 - `scripts/crawl_sources.py` — reads `relevant-website.txt`, visits due sites (+ sub-pages matching `follow=`), extracts document links (pdf/doc/xls/ppt/png/jpg), skips known URLs, merges via `make_catalogue.py`, updates `last_checked`.
   - Title modes: `titles=capm` and `titles=sehati`.
@@ -74,6 +75,7 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
   - Same title in two entries is the hint: compare checksum, page count, creation/modification dates and text (a corrected file can differ on one page only, e.g. the child-TB guide, p. 50).
 - **`affiche: true` = a document designed to be printed** (poster, leaflet, one-page sheet or flowchart to pin up or hand out). It adds the tag **Affiche**, a printer icon in every list, a "Format" row on the page, and the list page `affiches.md`. `make_catalogue.py` sets it on its own for the types "Affiche / Dépliant" and "Logigramme"; set it by hand on any other printable sheet (one-page CAT, protocol, calendar…). Not for: multi-page reports, regional lists/tables, web-page snapshots, legal texts.
 - **Image maps:** some sante.gov.ma pages link their files from a clickable map (`<area href>`, e.g. Centres-Antirabique.aspx). The crawler reads those too; check new titles, as the `title` attribute is sometimes wrong or the href broken.
+- **Need the owner's help → `manual-assistance.txt`.** When a file can't be fetched from here (dead server, web.archive.org blocked, login wall), add a `TODO | <id or task> | <what> | <url(s)>` line there instead of giving up; its first line is the how-to-search guide (Wayback Machine / Internet Archive) for the owner. When the owner uploads the file, back it up, then change the line to `DONE <date>`. Never delete lines.
 - Files must stay < 95 MB (GitHub hard limit 100 MB). Push big batches in several pushes (GitHub limit: 2 GB per push).
 - **All official URLs without `auth-`.** `https://auth-www.sante.gov.ma/…` → `https://www.sante.gov.ma/…`.
 - Don't add generated pages to git: they come from the hook.
@@ -108,17 +110,17 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
 - **Material for MkDocs is EOL on 2027-05-05** (successor: Zensical). Versions are pinned.
 
 ## 7. Current State
-- **995 documents, 994 backed up in `archive/` (1.4 GB)** after merging 11 duplicates; 9 entries are marked as old versions; 65 are labelled **Affiche** (to print). Languages: 867 fr, 83 ar, 43 fr+ar, 2 en.
+- **995 documents, all 995 backed up in `archive/` (1.4 GB)** after merging 11 duplicates; 9 entries are marked as old versions; 65 are labelled **Affiche** (to print). Languages: 867 fr, 83 ar, 43 fr+ar, 2 en.
   - 12 regional lists of rabies reference centres (2022), from the image map on `Pages/Centres-Antirabique.aspx`, next to the national rabies-centres map (2025).
   - 269 web pages saved as PDF: 249 Sehati health articles and practical-info sheets, 20 CAPM safety alerts (+2 alert posters).
   - 254 legal texts (`/Reglementation/` + sub-pages, + 1 CAPM circular).
   - 217 from the sante.gov.ma Publications pages; 102 found by AI search agents.
   - 116 CAPM: 53 issues of *Revue Toxicologie Maroc*, conduites à tenir, manuels, vigilance forms and bulletins, lab fiches, alerts.
   - 30 Sehati posters/leaflets/FAQ; 23 from the owner's uploads (incl. the death-certificate form, its instructions leaflet, the 2019 certification guide, and the CAPM analysis catalogue recovered from the Wayback Machine); 1 from archive.org.
-- **Only gap:** `comptes-nationaux-de-la-sante-2010` (503; Wayback link on its page — needs a run where web.archive.org is reachable).
+- **No gap left:** `comptes-nationaux-de-la-sante-2010` (official server dead, 503) was recovered by hand from the Wayback Machine (2018 capture) and uploaded by the owner.
 - **Version groups so far:** vaccination calendar 2014 → 2018 → 2023 → 2025; certification guide 2019 → 2021; death-certificate form → A4 text version; paediatric emergency guide 2018 → 2019; child-TB guide July 2020 → Nov 2020 (rectified); Global Fund procedures 2019 → 2021; COVID procedures Nov 2020 → Jan 2021.
-- **Working on now:** merged PRs #1–#5; the affiche label + rabies centres go in the next PR.
-- **Next up:** run `wayback_harvest.py` where web.archive.org is reachable; see `TRAJECTORY.md`.
+- **Working on now:** merged PRs #1–#6; the 2010 accounts backup + `manual-assistance.txt` go in the next PR.
+- **Next up:** the site-wide Wayback lists in `manual-assistance.txt` (owner uploads them, or run `wayback_harvest.py` where web.archive.org is reachable); see `TRAJECTORY.md`.
 
 ## Finding more documents (search operators + agents)
 **How to use agents:**

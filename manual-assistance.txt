@@ -1,0 +1,19 @@
+GUIDE — finding a file on the Wayback Machine / Internet Archive: (1) for a known address, open https://web.archive.org/web/*/<file address> to see every capture, click a date, and download the file; (2) for the raw file without the Wayback toolbar, use https://web.archive.org/web/<timestamp>id_/<original address>; (3) to list every PDF of a whole site, open https://web.archive.org/cdx/search/cdx?url=<site>&matchType=domain&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp,length&limit=5000 (use image/jpeg or image/png for posters) and save the page as .txt; (4) if Wayback has nothing, search https://archive.org/search?query=<title> (collections of uploaded documents); (5) upload what you found to Claude in the chat, with the address you got it from: Claude matches it to its entry, backs it up, and marks it done here.
+
+# msps-data — files that need a human to fetch them
+# Claude's cloud session cannot reach web.archive.org (connections are reset), so these are
+# left for the repo owner. Format: STATUS | catalogue id or task | what to fetch | address(es)
+# STATUS: TODO = waiting for you · DONE <date> = received and backed up (kept for history).
+
+## Missing documents (no backup in archive/)
+
+DONE 2026-12-16 | comptes-nationaux-de-la-sante-2010 | Comptes nationaux de la santé 2010 (PDF, 101 p.) | http://web.archive.org/web/20181221033413/http://conference2013.sante.gov.ma:80/DocumentsConf/COMPTESSANTE2010.pdf
+
+## Site-wide searches (documents that left the official sites)
+# Save each list as .txt and upload it: Claude keeps only the files the wiki doesn't have yet
+# and adds their direct Wayback links to this file as TODO lines.
+
+TODO | wayback_harvest sante.gov.ma (all sub-sites) | list of archived PDFs | https://web.archive.org/cdx/search/cdx?url=sante.gov.ma&matchType=domain&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp,length&limit=5000
+TODO | wayback_harvest capm-sante.ma | list of archived PDFs | https://web.archive.org/cdx/search/cdx?url=capm-sante.ma&matchType=domain&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp,length&limit=5000
+TODO | wayback_harvest sehati.gov.ma | list of archived PDFs | https://web.archive.org/cdx/search/cdx?url=sehati.gov.ma&matchType=domain&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp,length&limit=5000
+TODO | wayback_harvest posters (sante.gov.ma) | list of archived JPEG images | https://web.archive.org/cdx/search/cdx?url=sante.gov.ma&matchType=domain&filter=statuscode:200&filter=mimetype:image/jpeg&collapse=urlkey&fl=original,timestamp,length&limit=5000
