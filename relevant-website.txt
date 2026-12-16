@@ -24,7 +24,6 @@ https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx | Guides et Pr
 # --- sante.gov.ma : programmes, médicaments, réglementation ---
 https://www.sante.gov.ma/Programmes/Pages/default.aspx | Programmes de santé (fiches programmes) | crawl=yes | follow=- | source=Programmes de santé | extra=- | last_checked=2026-12-13
 https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx | Centres antirabiques — listes régionales des centres de vaccination antirabique (12 régions) | crawl=yes | follow=- | source=Centres antirabiques | extra=- | last_checked=2026-12-16
-https://www.sante.gov.ma/Medicaments/Pages/Guides.aspx | Médicaments — Guides | crawl=yes | follow=- | source=Médicaments | extra=- | last_checked=2026-12-13
 https://www.sante.gov.ma/Reglementation/Pages/Accueil.aspx | Réglementation (lois, décrets, arrêtés, circulaires) | crawl=yes | follow=/Reglementation/Pages/[^"#?]+\.aspx | source=Réglementation | extra=legal | last_checked=2026-12-13
 https://www.sante.gov.ma/revuepresse/dossiersante/Pages/default.aspx | Dossiers santé (revue de presse) | crawl=yes | follow=- | source=Dossiers santé | extra=- | last_checked=2026-12-13
 
@@ -42,3 +41,4 @@ https://portal.sante.gov.ma/irj/portal | Portail RH (suivi de la situation admin
 # --- discovery helpers (not crawled) ---
 https://linktr.ee/msps_gov_ma | Linktree officiel MSPS (réseaux sociaux) | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-12
 https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links | Userscript: fix auth- broken links on sante.gov.ma | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-12
+https://www.sante.gov.ma/Medicaments/Pages/default.aspx | Médicaments — guides, formulaire de fixation/homologation des prix | crawl=yes | follow=/Medicaments/Pages/[^"]+\.aspx | source=Médicaments | extra=- | last_checked=2026-12-16
