@@ -1836,12 +1836,19 @@ documents:
   source: Etudes & Enquêtes
   url: http://conference2013.sante.gov.ma/DocumentsConf/COMPTESSANTE2010.pdf
   source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
-  archive_error: 'curl: (22) The requested URL returned error: 503'
   mirrors:
   - url: http://web.archive.org/web/20181221033413/http://conference2013.sante.gov.ma:80/DocumentsConf/COMPTESSANTE2010.pdf
     label: Copie Internet Archive (Wayback Machine, 2018)
-  note: 'Le serveur conference2013.sante.gov.ma ne répond plus (503). Une copie existe sur l''Internet Archive, mais notre proxy n''a pas pu la télécharger : à récupérer à la main.'
+  note: Le serveur conference2013.sante.gov.ma ne répond plus (503). Copie de sauvegarde récupérée à la main depuis l'Internet Archive (capture du 21/12/2018) et fournie par le propriétaire du dépôt.
   lang: fr
+  file: archive/statistiques/comptes-nationaux-de-la-sante-2010.pdf
+  size: 9952204
+  sha256: 800ce0f49a0bc5208d51ff7e1afe520d08756d6bf96f8c12bd88b2d71f078119
+  archived: '2026-12-16'
+  pages: 101
+  from_wayback: true
+  original_sha256: 75050eca13ad665b86202ad26e82975168cda474d868fe3e5abe8ab14d571dd3
+  bookmarks_added: true
 - id: comptes-nationaux-de-la-sante-2006
   title: Comptes nationaux de la santé 2006
   year: 2006
