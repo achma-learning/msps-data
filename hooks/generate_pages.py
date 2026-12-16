@@ -9,6 +9,10 @@ Generated:
   annees.md           documents grouped by release year
   tous.md             every document in one filterable table
   affiches.md         documents made to be printed (`affiche: true`), by theme
+  documents.json      the whole catalogue for machines / AI agents (one clean record per document)
+  catalogue/<theme>.json  the same records, one file per theme (smaller reads for AI agents)
+  documents.csv       the same, as a spreadsheet
+  llms.txt            short entry guide for AI tools (llmstxt.org format)
 
 Versions: an older edition has `superseded_by: <id of the newer edition>` (chains allowed).
 The newest gets the tag "Dernière version" and the list of older ones; each older one gets
@@ -17,6 +21,7 @@ Duplicates: an entry with `duplicate_of: <id>` has no file and is left out of ev
 page only redirects to the kept entry, so links that were already shared keep working.
 """
 from collections import defaultdict
+import csv, io, json
 from pathlib import Path
 import yaml
 from mkdocs.structure.files import File
@@ -242,4 +247,78 @@ def on_files(files, config):
         if items:
             body += f"## {icon} {label}\n\n" + _table(items, "") + "\n"
     files.append(File.generated(config, "affiches.md", content=body))
+    _exports(files, config, docs)
     return files
+
+EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche",
+                 "version", "latest_version", "official_url", "backup_url", "page_url", "source", "source_page",
+                 "pages", "size", "sha256", "snapshot", "from_wayback", "note"]
+
+def _record(d, site):
+    v = VERSIONS.get(d["id"])
+    return {
+        "id": d["id"], "title": d["title"], "year": d.get("year"), "theme": d["theme"],
+        "theme_label": THEMES[d["theme"]][0], "type": d.get("type"), "lang": d.get("lang"),
+        "publisher": d.get("publisher", "MSPS"), "legal": bool(d.get("legal")), "affiche": bool(d.get("affiche")),
+        "version": ("latest" if v["latest"] == d["id"] else "old") if v else None,
+        "latest_version": v["latest"] if v and v["latest"] != d["id"] else None,
+        "official_url": d.get("url"), "backup_url": _gh(d) if d.get("file") else None,
+        "page_url": f"{site}documents/{d['id']}/", "source": d.get("source"), "source_page": d.get("source_page"),
+        "pages": d.get("pages"), "size": d.get("size"), "sha256": d.get("sha256"),
+        "snapshot": bool(d.get("snapshot")), "from_wayback": bool(d.get("from_wayback")), "note": d.get("note"),
+    }
+
+def _exports(files, config, docs):
+    """Machine-readable copies of the catalogue, so an AI agent gets everything in one request
+    instead of crawling ~1000 HTML pages. Same records in JSON and CSV."""
+    site = (config.get("site_url") or "").rstrip("/") + "/"
+    recs = [_record(d, site) for d in docs]
+    meta = {"name": "msps-data", "description": "Documents du Ministère de la Santé et de la Protection Sociale (Maroc), "
+            "avec copie de sauvegarde sur GitHub", "site": site, "repo": REPO["url"], "count": len(recs),
+            "fields": EXPORT_FIELDS, "themes": {k: v[0] for k, v in THEMES.items()}}
+    dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
+    files.append(File.generated(config, "documents.json", content=dump({**meta, "documents": recs})))
+    for slug, (label, _) in THEMES.items():  # one file per theme: an AI fetches only what it needs
+        part = [r for r in recs if r["theme"] == slug]
+        files.append(File.generated(config, f"catalogue/{slug}.json",
+                                    content=dump({**meta, "theme": slug, "count": len(part), "documents": part})))
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=EXPORT_FIELDS, lineterminator="\n")
+    w.writeheader(); w.writerows(recs)
+    files.append(File.generated(config, "documents.csv", content="\ufeff" + buf.getvalue()))  # BOM: Excel opens UTF-8
+    counts = defaultdict(int)
+    for d in docs:
+        counts[d["theme"]] += 1
+    themes = "\n".join(f"- {v[0]}: {counts[k]} documents · [JSON]({site}catalogue/{k}.json) · [page]({site}themes/{k}/)"
+                       for k, v in THEMES.items())
+    llms = f"""# msps-data
+
+> Wiki of {len(recs)} public documents of Morocco's Ministry of Health (Ministère de la Santé et de la Protection
+> Sociale, MSPS) and its bodies (CAPM poison centre, Sehati): guides, protocols, strategies, surveys, statistics,
+> legal texts, posters. Mostly French, some Arabic. Each document has its official link and a backup copy on GitHub.
+
+Read the catalogue files instead of crawling the HTML pages. To save tokens, fetch only the theme you need
+(list below, one JSON file per theme); documents.json has everything (about 1 MB).
+
+## Catalogue (machine-readable)
+
+- [documents.json]({site}documents.json): all documents, one record each (fields: {", ".join(EXPORT_FIELDS)})
+- [documents.csv]({site}documents.csv): the same as CSV (UTF-8)
+- `backup_url` = the file itself (raw, on GitHub); `official_url` = the ministry's link (may be dead); `version` = "latest" / "old" when a document has several editions (use the latest)
+
+## By theme (JSON per theme, then the HTML page)
+
+{themes}
+
+## Browse
+
+- [Every document in one table]({site}tous/)
+- [By year]({site}annees/)
+- [Posters to print]({site}affiches/)
+
+## Optional
+
+- [Source repository]({REPO['url']}): data/documents.yml is the source of truth; CONTEXT.md explains how to update it
+- [Official MSPS links]({site}liens-officiels/)
+"""
+    files.append(File.generated(config, "llms.txt", content=llms))

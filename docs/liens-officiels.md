@@ -40,6 +40,20 @@ Ce sont les pages d'où viennent les documents du wiki (colonne *Rubrique d'orig
 | صحتي Sehati — Support | [sehati.gov.ma/support/index](https://sehati.gov.ma/support/index) | oui (affiches, dépliants, FAQ) |
 | صحتي Sehati — Articles et infos pratiques | [sehati.gov.ma/thematiques](https://sehati.gov.ma/thematiques) | oui (249 pages sauvegardées en PDF) |
 
+| Carte Sanitaire — situation de l'offre de soins | [cartesanitaire.sante.gov.ma](https://cartesanitaire.sante.gov.ma/) | non (application interactive : établissements, lits, personnel par région ; inaccessible depuis l'environnement cloud de Claude) |
+
+## Données officielles utiles hors MSPS
+
+Les indicateurs de santé (taux, couvertures, densités) ont besoin de chiffres de population. La source officielle est le **Haut-Commissariat au Plan (HCP)**. Les documents HCP du wiki portent l'éditeur *HCP*.
+
+| Source | Lien | Dans le wiki |
+|---|---|---|
+| HCP — site officiel | [hcp.ma](https://www.hcp.ma/) | — |
+| HCP — Population & démographie | [Population-demographie](https://www.hcp.ma/Population-demographie_r513.html) | — |
+| RGPH 2024 — population légale par région, province, préfecture et commune | [hcp.ma/…_a3974](https://www.hcp.ma/Population-legale-du-Royaume-du-Maroc-repartie-par-regions-provinces-et-prefectures-et-communes-selon-les-resultats-du_a3974.html) | oui (PDF + tableaux Excel) |
+| RGPH 2024 — caractéristiques démographiques et socio-économiques, rapport national (2026) | [hcp.ma/…_a4380](https://www.hcp.ma/Caracteristiques-demographiques-et-socio-economiques-de-la-population-selon-les-resultats-du-recensement-general-de-la_a4380.html) | oui |
+| RGPH 2024 — résultats interactifs | [resultats2024.rgphapps.ma](https://resultats2024.rgphapps.ma/) | non (application) |
+
 La liste complète des sites surveillés (revérifiés tous les 6 mois) est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt).
 
 ## Outil : corriger les liens `auth-`

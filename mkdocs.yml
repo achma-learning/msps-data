@@ -81,5 +81,6 @@ nav:
       - themes/reglementation.md
       - themes/ressources-humaines.md
   - Liens officiels: liens-officiels.md
+  - Données (JSON, CSV, IA): donnees.md
   - Chercher sur le web: recherche-avancee.md
   - Contribuer: contribuer.md

@@ -7,7 +7,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 **Done when:**
 - [ ] Every document from the sites in `relevant-website.txt` (sante.gov.ma Publications + Réglementation, CAPM, Sehati) is in `data/documents.yml` with a working (non-`auth-`) link
 - [x] Each document is browsable by theme, type and release year (tags 2024, 2025…), and findable by search
-- [x] Every document has a backup in `archive/<theme>/` and a page with "Copie GitHub" + "Version en ligne MSPS" buttons (996/996; the 2010 national health accounts were recovered from the Wayback Machine)
+- [x] Every document has a backup in `archive/<theme>/` and a page with "Copie GitHub" + "Version en ligne MSPS" buttons (999/999; the 2010 national health accounts were recovered from the Wayback Machine)
 - [ ] The site is live on GitHub Pages and rebuilds on push
 - [ ] Repo root holds only config + docs files (no loose PDFs)
 
@@ -32,6 +32,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] **T017** — Migrate from Material for MkDocs to Zensical · start when: before 2027-05-05 EOL · `(build warning)`
 
 ## ✔️ Done (latest 10)
+- [x] **T035** — Machine-readable catalogue (`documents.json`, `documents.csv`, `llms.txt`, page Données); HCP population data (RGPH 2024 legal population PDF + Excel, national report 2026); Carte Sanitaire link · `(chat)`
 - [x] **T034** — Label **Affiche** (`affiche: true`, documents made to be printed): 65 tagged, printer icon in lists, page "Affiches à imprimer"; 12 regional rabies-centre lists added from the Centres-Antirabique image map; 2016 vaccination manual de-duplicated · `(chat)`
 - [x] **T033** — No duplicate files + keep all versions: `superseded_by` / `duplicate_of`, 10 duplicates merged, 9 old versions labelled with a link to the newest · `(chat)`
 - [x] **T031** — Posters + web content: 20 CAPM alerts and 249 Sehati articles saved as PDF (`snapshot_pages.py`), CAPM vigilance forms/bulletins/fiches (23), alert posters (2) · `(chat)`
