@@ -14997,3 +14997,39 @@ documents:
   sha256: eb8375ca544de8909d693f6a1e3ff958cb2bbb3d4b0f67082ab012c3435a6e88
   archived: '2026-12-16'
   lang: fr
+- id: carte-sanitaire-chiffres-cles-offre-de-soins-2025
+  title: Carte Sanitaire — Chiffres clés de l'offre de soins de santé (situation décembre 2025)
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: Carte Sanitaire
+  url: https://cartesanitaire.sante.gov.ma/dashboard/pages2/index_2025.html
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Copie de la page d''accueil de la Carte Sanitaire (application interactive du ministère) : régions, provinces et circonscriptions sanitaires, ressources humaines du public, établissements de soins
+    de santé primaires et hôpitaux (lits, hémodialyse), secteur privé (médecins, cliniques, cabinets, officines). Page enregistrée par le propriétaire du dépôt, le site n''étant pas accessible depuis l''environnement
+    de Claude.'
+  file: archive/statistiques/carte-sanitaire-chiffres-cles-offre-de-soins-2025.pdf
+  size: 91759
+  sha256: 059d600983e8b88ca8f5977fb5dbbd6cf03b91da79782b82d90abaa240338661
+  archived: '2026-12-16'
+  pages: 1
+  snapshot: true
+  lang: fr
+- id: carte-sanitaire-decoupage-sanitaire
+  title: Carte Sanitaire — Découpage sanitaire (circonscriptions, provinces, régions, territoires inter-régionaux)
+  year: 2025
+  theme: organisation
+  type: Référentiel
+  source: Carte Sanitaire
+  url: https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Rubrique « Découpage Sanitaire » de la page « À propos » de la Carte Sanitaire : les 4 territoires sanitaires définis par le décret n° 2-14-562 (art. 10 à 20), pris pour l''application de la loi-cadre
+    n° 34-09. Texte copié de la page par le propriétaire du dépôt (le site n''est pas accessible depuis l''environnement de Claude). Les textes complets sont dans le wiki : décret 2-14-562 et loi-cadre
+    34-09 (thème Textes juridiques).'
+  file: archive/organisation/carte-sanitaire-decoupage-sanitaire.pdf
+  size: 28686
+  sha256: 507cb17182a462d1243ae6506bb6d5e60562af5ac3ff56165926289606318e9c
+  archived: '2026-12-16'
+  pages: 1
+  snapshot: true
+  lang: fr

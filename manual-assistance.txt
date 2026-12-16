@@ -15,7 +15,23 @@ TODO | ia-snapshot-2026-12 | upload the repo zip to archive.org, then paste its 
 
 ## Sites Claude cannot open
 
-TODO | carte-sanitaire | optional: Claude's connection is reset. If the site shows downloadable reports (PDF/Excel by region), upload them or paste their addresses | https://cartesanitaire.sante.gov.ma/
+DONE 2026-12-16 | carte-sanitaire-chiffres-cles-offre-de-soins-2025 | home page (key figures, Dec. 2025), from the owner's saved page | https://cartesanitaire.sante.gov.ma/dashboard/pages2/index_2025.html
+# The Carte Sanitaire pages fill their figures with JavaScript from web services under /ws/ (e.g. ws_chiffres_cles.ashx).
+# A page saved with Ctrl+S (complete) lets Claude find that page's web service; Ctrl+P → PDF keeps the figures as shown.
+TODO | carte-sanitaire raw data | key figures as JSON: open, then Ctrl+S | https://cartesanitaire.sante.gov.ma/ws/ws_chiffres_cles.ashx
+TODO | carte-sanitaire ds_reg_2025 | Fiches signalétiques — 12 régions sanitaires: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/ds_reg_2025.html
+TODO | carte-sanitaire ds_prov_2025 | Fiches signalétiques — 82 provinces sanitaires: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/ds_prov_2025.html
+TODO | carte-sanitaire indicateur_2025 | Principaux indicateurs: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/indicateur_2025.html
+TODO | carte-sanitaire rh_med_2025 | Ressources humaines — corps médical: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/rh_med_2025.html
+TODO | carte-sanitaire rh_paramed_2025 | Ressources humaines — corps paramédical: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/rh_paramed_2025.html
+TODO | carte-sanitaire etab_plat_tech_2025 | Établissements — plateau technique: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/etab_plat_tech_2025.html
+TODO | carte-sanitaire equip_biom_2025 | Équipements lourds publics: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/equip_biom_2025.html
+TODO | carte-sanitaire etab_ressp_2025 | Établissements de soins de santé primaires: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/etab_ressp_2025.html
+TODO | carte-sanitaire prive_clinique_2025 | Secteur privé — cliniques: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/prive_clinique_2025.html
+TODO | carte-sanitaire prive_medecin_2025 | Secteur privé — médecins: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/prive_medecin_2025.html
+TODO | carte-sanitaire agregat_2025 | Autres infrastructures: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/agregat_2025.html
+DONE 2026-12-16 | carte-sanitaire-decoupage-sanitaire | À propos → section « Découpage Sanitaire » only, from text the owner pasted | https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
+TODO | carte-sanitaire about_2025 | À propos, other sections (cadre juridique, référentiel): open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
 
 ## Site-wide searches (documents that left the official sites)
 # Save each list as .txt and upload it: Claude keeps only the files the wiki doesn't have yet

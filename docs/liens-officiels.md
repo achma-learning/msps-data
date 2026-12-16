@@ -40,7 +40,7 @@ Ce sont les pages d'où viennent les documents du wiki (colonne *Rubrique d'orig
 | صحتي Sehati — Support | [sehati.gov.ma/support/index](https://sehati.gov.ma/support/index) | oui (affiches, dépliants, FAQ) |
 | صحتي Sehati — Articles et infos pratiques | [sehati.gov.ma/thematiques](https://sehati.gov.ma/thematiques) | oui (249 pages sauvegardées en PDF) |
 
-| Carte Sanitaire — situation de l'offre de soins | [cartesanitaire.sante.gov.ma](https://cartesanitaire.sante.gov.ma/) | non (application interactive : établissements, lits, personnel par région ; inaccessible depuis l'environnement cloud de Claude) |
+| Carte Sanitaire — situation de l'offre de soins | [cartesanitaire.sante.gov.ma](https://cartesanitaire.sante.gov.ma/) | oui : chiffres clés (décembre 2025), copie fournie par le propriétaire ; les autres pages (fiches régions, provinces, indicateurs) restent à sauvegarder |
 
 ## Données officielles utiles hors MSPS
 
