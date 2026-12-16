@@ -14942,3 +14942,58 @@ documents:
   sha256: 5c03514f7f83c552f49b1db5531e9b0c4294301c5317b9dd61a8753329efb01c
   archived: '2026-12-16'
   lang: fr
+- id: hcp-population-legale-rgph-2024
+  title: Population légale du Royaume du Maroc par régions, provinces, préfectures et communes — RGPH 2024
+  year: 2024
+  theme: statistiques
+  type: Statistiques
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/242342/
+  source_page: https://www.hcp.ma/Population-legale-du-Royaume-du-Maroc-repartie-par-regions-provinces-et-prefectures-et-communes-selon-les-resultats-du_a3974.html
+  publisher: HCP
+  note: 'Données du Haut-Commissariat au Plan (HCP), hors MSPS : dénominateurs de population pour calculer les indicateurs de santé (taux, couvertures) par région, province et commune.'
+  mirrors:
+  - url: https://www.hcp.ma/file/242341/
+    label: Tableaux Excel (HCP)
+  - url: https://www.hcp.ma/file/242227/
+    label: Texte, version française (HCP, .docx)
+  - url: https://www.hcp.ma/file/242228/
+    label: Texte, version arabe (HCP, .docx)
+  original_sha256: 66149a1281afcdc2c5a2c14cbc44a4b87aa4e95217afec2634a4f5df9ccde69a
+  file: archive/statistiques/hcp-population-legale-rgph-2024.pdf
+  size: 2385476
+  sha256: 66149a1281afcdc2c5a2c14cbc44a4b87aa4e95217afec2634a4f5df9ccde69a
+  archived: '2026-12-16'
+  lang: fr+ar
+- id: hcp-population-legale-rgph-2024-excel
+  title: Population légale du Royaume du Maroc — RGPH 2024 (tableaux Excel)
+  year: 2024
+  theme: statistiques
+  type: Statistiques
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/242341/
+  source_page: https://www.hcp.ma/Population-legale-du-Royaume-du-Maroc-repartie-par-regions-provinces-et-prefectures-et-communes-selon-les-resultats-du_a3974.html
+  publisher: HCP
+  note: 'Mêmes chiffres que le PDF, en tableur : pratique pour les calculs (population par région, province, préfecture et commune).'
+  original_sha256: 7e9d3d402cc2fd0d9c4fc941c4f23c6a5e5ddcbefbba80b7540267f8e2728dca
+  file: archive/statistiques/hcp-population-legale-rgph-2024-excel.xlsx
+  size: 166693
+  sha256: 7e9d3d402cc2fd0d9c4fc941c4f23c6a5e5ddcbefbba80b7540267f8e2728dca
+  archived: '2026-12-16'
+  lang: fr+ar
+- id: hcp-caracteristiques-demographiques-rgph-2024-rapport-national
+  title: Caractéristiques démographiques et socio-économiques de la population — RGPH 2024, rapport national
+  year: 2026
+  theme: statistiques
+  type: Rapport
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/249781/
+  source_page: https://www.hcp.ma/Caracteristiques-demographiques-et-socio-economiques-de-la-population-selon-les-resultats-du-recensement-general-de-la_a4380.html
+  publisher: HCP
+  note: 'Rapport national du HCP : structure par âge et sexe, fécondité, mortalité, handicap, éducation, activité, conditions d''habitat.'
+  original_sha256: eb8375ca544de8909d693f6a1e3ff958cb2bbb3d4b0f67082ab012c3435a6e88
+  file: archive/statistiques/hcp-caracteristiques-demographiques-rgph-2024-rapport-national.pdf
+  size: 2956138
+  sha256: eb8375ca544de8909d693f6a1e3ff958cb2bbb3d4b0f67082ab012c3435a6e88
+  archived: '2026-12-16'
+  lang: fr

@@ -13,6 +13,10 @@ DONE 2026-12-16 | comptes-nationaux-de-la-sante-2010 | Comptes nationaux de la s
 
 TODO | ia-snapshot-2026-12 | upload the repo zip to archive.org, then paste its archive.org address here | https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip → https://archive.org/upload
 
+## Sites Claude cannot open
+
+TODO | carte-sanitaire | optional: Claude's connection is reset. If the site shows downloadable reports (PDF/Excel by region), upload them or paste their addresses | https://cartesanitaire.sante.gov.ma/
+
 ## Site-wide searches (documents that left the official sites)
 # Save each list as .txt and upload it: Claude keeps only the files the wiki doesn't have yet
 # and adds their direct Wayback links to this file as TODO lines.
