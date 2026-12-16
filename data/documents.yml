@@ -41,6 +41,7 @@ documents:
   sha256: d3db933a52f563f7db8d577647a6ec24ec1403cdf53fe54f5c9458bf19d16824
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: l-algorithme-de-veille-de-surveillance-et-de-gestion-d-un-ca
   title: L'algorithme de veille, de surveillance et de gestion d'un cas suspect de diphtérie
   year: 2026
@@ -54,6 +55,7 @@ documents:
   sha256: ba8afeaf987495d354706ce517150e539dacf29108273f6d07e437dcf3c5f887
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: gestion-des-contacts-dun-cas-de-diphterie
   title: GESTION DES CONTACTS D’UN CAS DE DIPHTÉRIE
   year: 2026
@@ -67,6 +69,7 @@ documents:
   sha256: 613944e3519240c915949e37c7b0cc66614f5b28d3c9e36ed56dccf2d579c456
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: plan-strategique-national-de-prevention-et-de-controle-du-rh
   title: Plan Stratégique National de Prévention et de Contrôle du Rhumatime Articulaire Aigu/ Maladies Cardiaques Rhumatismales 2026-2030
   year: 2026
@@ -707,6 +710,7 @@ documents:
   sha256: 306ed645b217672dbebc7016ddd2f896d6f0236958d9fd42068458133a2cea1e
   archived: '2026-12-12'
   lang: fr+ar
+  affiche: true
 - id: logigramme-filieres-de-soins-avc
   title: Logigramme filières de soins AVC
   year: 2023
@@ -720,6 +724,7 @@ documents:
   sha256: 9aa77ca557bc9a112cf4d53ca08cdf246fbf80274926d25bfaf08e71b344249c
   archived: '2026-12-12'
   lang: fr+ar
+  affiche: true
 - id: logigramme-filieres-de-soins-sca
   title: Logigramme filières de soins SCA
   year: 2023
@@ -733,6 +738,7 @@ documents:
   sha256: 4950e6b3313723d1ca088d6b2b7028ad7f2c945d7c4dedad0c90fce845bcff7b
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: logigramme-sca-st-negatif
   title: Logigramme SCA ST négatif
   year: 2023
@@ -746,6 +752,7 @@ documents:
   sha256: 081c7ee7ec0ebdf9a978ca19447aef24f23c07f8efa40ce20e000bbe8e3099bf
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: logigramme-sca-st-positif
   title: Logigramme SCA ST positif
   year: 2023
@@ -759,6 +766,7 @@ documents:
   sha256: b42c7b666b5981f6adc8a9c9ca721cce49d7ae8b952c56945e64644e8d8ba45b
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: referentiel-de-depistage-et-de-prise-en-charge-de-la-surdite
   title: Référentiel de Dépistage et de Prise en Charge de la Surdité Chez l’Enfant
   year: 2022
@@ -800,6 +808,7 @@ documents:
   sha256: 2948fa62814bcac779be9f33820f0f540388d9158ab9155845525992ad99159e
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: calendrier-national-de-vaccination
   title: Calendrier National de Vaccination
   year: 2018
@@ -814,6 +823,7 @@ documents:
   archived: '2026-12-12'
   lang: ar
   superseded_by: calendrier-national-de-vaccination-2023
+  affiche: true
 - id: carnet-de-sante-de-l-enfant
   title: Carnet de Santé de l'Enfant
   year: 2018
@@ -1474,7 +1484,7 @@ documents:
   archived: '2026-12-12'
   lang: fr
 - id: premiere-enquete-nationale-sur-la-securite-alimentaire-des-p
-  title: PREMIERE ENQUETE NATIONALE SUR LA SECURITE ALIMENTAIRE DES PERSONNES VIVANT AVEC LE VIH AU MAROC
+  title: PREMIERE ENQUETE NATIONALE SUR LA SECURITE ALIMENTAIRE DES PERSONNES VIVANT AVEC LE VIH AU MAROC — fiche de synthèse (1 page)
   year: 2023
   theme: infectieux
   type: Enquête / Étude
@@ -1486,8 +1496,9 @@ documents:
   sha256: d04d2de27f37db4447797333256b61b0db23f1652467179eef0d09b0515a675d
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: deuxieme-enquete-nationale-sur-la-stigmatisation-et-la-discr
-  title: DEUXIEME ENQUETE NATIONALE SUR LA STIGMATISATION ET LA DISCRIMINATION DES PERSONNES VIVANT AVEC LE VIH AU MAROC (ETUDE STIGMA INDEX 2.0)
+  title: DEUXIEME ENQUETE NATIONALE SUR LA STIGMATISATION ET LA DISCRIMINATION DES PERSONNES VIVANT AVEC LE VIH AU MAROC (ETUDE STIGMA INDEX 2.0) — fiche de synthèse (1 page)
   year: 2023
   theme: infectieux
   type: Enquête / Étude
@@ -1499,6 +1510,7 @@ documents:
   sha256: bf8a396ae38530ba0eaf257b3e040c75406cbfa90d37671cafbb19e863b702fb
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: resultats-d-une-enquete-de-surveillance-comportementale-et-b
   title: Résultats d'une enquête de surveillance comportementale et biologique intégrée du VIH, 2020
   year: 2023
@@ -1513,7 +1525,7 @@ documents:
   archived: '2026-12-12'
   lang: fr
 - id: etude-sur-la-sante-des-migrants-au-maroc-en-2022
-  title: ETUDE SUR LA SANTE DES MIGRANTS AU MAROC EN 2022
+  title: ETUDE SUR LA SANTE DES MIGRANTS AU MAROC EN 2022 — fiche de synthèse (1 page)
   year: 2023
   theme: organisation
   type: Enquête / Étude
@@ -1525,8 +1537,9 @@ documents:
   sha256: f9feffbac21ee377f3af009340c80a137062a8d6eace2257143286a66414d20a
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: evaluation-rapide-des-besoins-des-personnes-vivant-avec-le-v
-  title: Evaluation rapide des besoins des personnes vivant avec LE VIH DANS LE CONTEXTE DE LA COVID-19 – AVRIL 2020
+  title: Evaluation rapide des besoins des personnes vivant avec LE VIH DANS LE CONTEXTE DE LA COVID-19 – AVRIL 2020 — fiche de synthèse (1 page)
   year: 2023
   theme: infectieux
   type: Enquête / Étude
@@ -1539,6 +1552,7 @@ documents:
   sha256: 8ac7454101d134ca8f34becbe0a0f4bf517b521911114aee7c65e5d26908b260
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: enquete-nationale-sur-la-nutrition-enn-2019-2020
   title: ENQUETE NATIONALE SUR LA NUTRITION(ENN 2019-2020)
   year: 2022
@@ -2992,6 +3006,7 @@ documents:
   sha256: 5fd53bfe9b208245d8e0d2bd280e3b7cf341086ad66565a0a1f1ecd9b9514cdd
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: manuel-de-surveillance-et-de-riposte-a-l-epidemie-de-diphter
   title: Manuel de surveillance et de riposte à l'épidémie de diphtérie (version septembre 2026)
   year: 2026
@@ -3024,6 +3039,7 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  affiche: true
 - id: protocole-therapeutique-de-prise-en-charge-du-diabete-editio
   title: Protocole thérapeutique de prise en charge du diabète (édition 2023)
   year: 2024
@@ -3117,6 +3133,7 @@ documents:
   sha256: e070cb6171babe9639d189612bbc158316e1a2a04d691c521bcb0d6bc4e4e9f5
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: depliant-alimentation-du-patient-diabetique
   title: 'Dépliant : Alimentation du patient diabétique'
   year: 2024
@@ -3132,6 +3149,7 @@ documents:
   sha256: 0cde26f11093ec72ceeebb5f2fa199592b1561fa9c2d7975f37feaac7f31b247
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: recommandations-de-bonnes-pratiques-medicales-ald-14-l-hyper
   title: 'Recommandations de bonnes pratiques médicales – ALD 14 : L''hypertension artérielle de l''adulte'
   year: 2012
@@ -3307,6 +3325,7 @@ documents:
   archived: '2026-12-12'
   lang: fr
   superseded_by: calendrier-national-de-vaccination
+  affiche: true
 - id: le-secourisme-et-les-gestes-elementaires-de-survie
   title: Le secourisme et les gestes élémentaires de survie
   year: null
@@ -3401,6 +3420,7 @@ documents:
   sha256: 008d82a07a2b3bbe8044424c09e03497370a8b1f4e621a819155a0e428343aa9
   archived: '2026-12-12'
   lang: fr
+  affiche: true
 - id: accueil-et-orientation-des-usagers-des-hopitaux-publics
   title: Accueil et orientation des usagers des hôpitaux publics
   year: null
@@ -4715,6 +4735,7 @@ documents:
   archived: '2026-12-12'
   pages: 1
   lang: fr
+  affiche: true
 - id: calendrier-vaccination-maroc-tableau
   title: Calendrier de vaccination du Maroc (tableau par âge et antigène)
   year: null
@@ -4766,6 +4787,7 @@ documents:
   pages: 130
   bookmarks_added: true
   lang: fr
+  original_sha256: 8b6dc8cf41fc2f5f9e826b9ed1211638d76dc86a85e7f3fc5f12c03155499e7e
 - id: aide-memoire-eipv
   title: Événements indésirables post-vaccinaux (EIPV) — généralités et modalités pratiques de gestion (aide-mémoire)
   year: null
@@ -4780,14 +4802,15 @@ documents:
   archived: '2026-12-12'
   pages: 1
   lang: fr
+  affiche: true
 - id: manuel-pratique-vaccination-professionnels-2016
   title: Manuel pratique sur la vaccination à l'intention des professionnels de santé
   year: 2016
   theme: infectieux
   type: Manuel
-  source: Fichier personnel
-  url: null
-  source_page: null
+  source: CAPM — Vigilances & laboratoire
+  url: https://www.capm-sante.ma/uploads/documents/Ebook_manuel%20sur%20la%20vaccination%202016.pdf
+  source_page: https://www.capm-sante.ma/vsn
   compressed: true
   file: archive/infectieux/manuel-pratique-vaccination-professionnels-2016.pdf
   size: 3268325
@@ -4796,6 +4819,7 @@ documents:
   pages: 194
   bookmarks_added: true
   lang: fr
+  publisher: CAPM (MSPS)
 - id: surveillance-grossesse-post-partum-2011
   title: Surveillance de la grossesse et du post-partum — manuel à l'usage des professionnels de santé
   year: 2011
@@ -8734,6 +8758,7 @@ documents:
   sha256: 771e111c55fc6378bff90bc6daea785b2d602b57cd935d919c554a4b6355c252
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: conduite-a-tenir-devant-une-piqure-de-scorpion
   title: Conduite à tenir devant une piqûre de scorpion
   year: null
@@ -8749,6 +8774,7 @@ documents:
   sha256: 2065c7e3d7ce0b987b0dd6f5da622c80f62ed14ed00e97741111928b52bdd85f
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: conduite-a-tenir-devant-une-intoxication-aigue-au-monoxyde-d
   title: Conduite à tenir devant une intoxication aigûe au Monoxyde de Carbone
   year: null
@@ -8764,6 +8790,7 @@ documents:
   sha256: ab40a5564f28f9048320b536d0666b1256415c049c4ca2ecf5a73491f78801a9
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: conduite-a-tenir-devant-une-intoxication-et-ou-une-toxi-infe
   title: Conduite à tenir devant une intoxication et/ou une toxi-infection alimentaire
   year: null
@@ -8779,6 +8806,7 @@ documents:
   sha256: ed2c207bc4994a932b2cbc042847a46f9ce7f65fc33dabd8a3321c1a8782cf41
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: capm-depliant-ar-prevention-monoxyde-de-carbone
   title: الوقاية من التسمم بغاز أحادي أكسيد الكربون
   year: null
@@ -8794,6 +8822,7 @@ documents:
   sha256: 39bb0a1bb1bba5e5ef16053940a43c39b32fb71f3e597f3db39cdc1c25942cd7
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: capm-depliant-ar-prevention-insecticides
   title: الوقاية من التسمم بمبيدات الحشرات
   year: null
@@ -8809,6 +8838,7 @@ documents:
   sha256: b9368758ae71dceb8ac5a64f1cff8af58ab1e29fdb9206c6827beec3f95d1828
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: capm-depliant-ar-mercure-sante
   title: الزئبق وتأثيره على صحة الإنسان
   year: null
@@ -8824,6 +8854,7 @@ documents:
   sha256: 5ade0f05919f5a34c0f5e145398ff33d1672cce7940ee1dc2469d8274a651916
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: capm-depliant-ar-plomb-metal-toxique
   title: الرصاص معدن سام
   year: null
@@ -8839,6 +8870,7 @@ documents:
   sha256: a28d7a952d69be5708d22841bde29c338cc44e5856765bb8fe5a43180b1a671b
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: capm-depliant-ar-prevention-intoxications-alimentaires
   title: الوقاية من التسممات الغذائية
   year: null
@@ -8854,6 +8886,7 @@ documents:
   sha256: 79d600b105c8b24ebc266e0673d7783e89f0f90838540832b2f86a91a23e26ca
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: capm-depliant-ar-champignons-toxiques
   title: حذاري من الفطريات السامة
   year: null
@@ -8869,6 +8902,7 @@ documents:
   sha256: a49a7bd7e45a956d3117b7dd977517a651cbf85063052edeee52f42c70fa5763
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: guide-de-gestion-et-de-prevention-des-risques-lies-a-l-expos
   title: Guide de Gestion et de Prévention des Risques liés a l'Exposition aux Produits Chimiques
   year: null
@@ -8944,6 +8978,7 @@ documents:
   archived: '2026-12-13'
   lang: fr
   superseded_by: calendrier-national-de-vaccination-2025
+  affiche: true
 - id: guide-de-pelerinage-2023
   title: Guide de pèlerinage
   year: 2023
@@ -8989,6 +9024,7 @@ documents:
   sha256: 308652f292a1128205b145b491f9021982ff8d7e28c3efee833b788c03d628ca
   archived: '2026-12-13'
   lang: fr+ar
+  affiche: true
 - id: depliant-campagne-hepatite-c
   title: Dépliant Campagne nationale de sensibilisation et de dépistage de l'hépatite c
   year: null
@@ -9005,6 +9041,7 @@ documents:
   sha256: a3a9f318f8fb9741c2bd70be193fea1c5459c81813b6c03e71916329c548650b
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: affiche-campagne-hepatite-c
   title: Affiche Campagne nationale de sensibilisation et de dépistage de l'hépatite c
   year: null
@@ -9020,6 +9057,7 @@ documents:
   sha256: bc3283fb9f8124f82a8cc3fad32dc0bc3b33ac7420db33175e863411b822613b
   archived: '2026-12-13'
   lang: fr+ar
+  affiche: true
 - id: faq-monkeypox
   title: FAQ_Monkeypox
   year: 2022
@@ -9050,6 +9088,7 @@ documents:
   sha256: 96bc5c2fcbb59fe75bf76f69e196943dae000cea207fe129bf8bc59c318e6ebc
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: affiche-prevention-des-grossesses-non-desirees-2022
   title: Affiche prévention des grossesses non désirées 2022
   year: 2022
@@ -9065,6 +9104,7 @@ documents:
   sha256: 72d3470818b29d401cb8185a58bcd43158b888791c75db13d0d46ed209bcf347
   archived: '2026-12-13'
   lang: fr+ar
+  affiche: true
 - id: depliant-raa-2022
   title: Dépliant RAA 2022
   year: 2022
@@ -9080,6 +9120,7 @@ documents:
   sha256: 1e790d378e0b5e3a6e6f84a43b29dd80163497f2cc7ee0f08d32890cf7475de0
   archived: '2026-12-13'
   lang: fr+ar
+  affiche: true
 - id: affiche-raa-2022
   title: Affiche RAA 2022
   year: 2022
@@ -9095,6 +9136,7 @@ documents:
   sha256: 74f7955dc2db1f934fd427d26e66e97439e232e2b0487f90a558e14af65deea7
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: affiche-nutrition-mere-enfant-1000-jours
   title: ملصق الحملة الوطنية للتحسيس حول تغذية الأم والطفل
   year: null
@@ -9110,6 +9152,7 @@ documents:
   sha256: d08cf913c63e7faa11e69b9c2ab2d08fa577b7563ca3bc76d0d822ee7f57f265
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: affiche-vaccination-covid-19
   title: ملصق الحملة الوطنية للتلقيح ضد فيروس كورونا المستجد
   year: 2021
@@ -9125,6 +9168,7 @@ documents:
   sha256: 466c3f08d8eaeba3c20505223cc0dd5fa4aedaa3e0fe33bf57c1d57c89b593c5
   archived: '2026-12-13'
   lang: fr+ar
+  affiche: true
 - id: affiche-campagne-ist-sida
   title: Affiche campagne nationale de sensibilisation et de dépistage des IST-SIDA
   year: null
@@ -9140,6 +9184,7 @@ documents:
   sha256: 5f5883da83350e61c0cd821fe40d4079e3d476479c5db7947bfbb261875c6c2c
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: affiche-stigmatisation-malades-psychiques
   title: ملصق الحملة الوطنية لمكافحة وصم المرضى النفسيين
   year: 2021
@@ -9155,6 +9200,7 @@ documents:
   sha256: 440d2e6c51083d1fd389f36cad2c26015373966f02440b348083356c049885ea
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: affiche-cancer-2021
   title: Affiche cancer 2021
   year: 2021
@@ -9170,6 +9216,7 @@ documents:
   sha256: ca51ba3f5babacf1babbbb5d89c919d892b02255049069dc5da161b5b1515f14
   archived: '2026-12-13'
   lang: fr+ar
+  affiche: true
 - id: banderole-tabac-2021
   title: banderole tabac-2021
   year: 2021
@@ -9185,6 +9232,7 @@ documents:
   sha256: 8a58f850974a7b1741db9f001dd8e2b09432813f1e8977efb01588de08695ddf
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: roll-up-tabac-2021
   title: roll up tabac-2021
   year: 2021
@@ -9200,6 +9248,7 @@ documents:
   sha256: 85bb6a5da4b307fdef1ba93eff99d25b1672f5a662bc77cfe05dd1e6468c6572
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: depliant-campagne-grippe-saisonniere
   title: Dépliant la campagne nationale de prévention contre le virus grippal saisonnier
   year: null
@@ -9215,6 +9264,7 @@ documents:
   sha256: e5ddf4eeb6e385bafbfca35d25ff285dcca4ac63271c5d98ba7cc8da2e6fb053
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: affiche-campagne-grippe-saisonniere
   title: Affiche de la campagne nationale de prévention contre le virus grippal saisonnier
   year: null
@@ -9231,6 +9281,7 @@ documents:
   sha256: dde522719b7af82b19cf1309efd0cc2106173818fe8d03f448c40216176ca7f6
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: affiche-femme-enceinte-covid-19
   title: Affiche femme enceinte
   year: 2020
@@ -9246,6 +9297,7 @@ documents:
   sha256: 748a392fc962bdc0eac75217210f2b1f96ec738b6a41655e0d8e1756169117e9
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: affiche-allaitement-maternel-et-covid19
   title: Affiche allaitement maternel et covid19
   year: 2020
@@ -9261,6 +9313,7 @@ documents:
   sha256: 93c8c5db5e2ba94459f903f3295ce73eca85a2e8ac8c83c4c70fc90d812b6396
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: depliant-femme-enceinte-et-covid19-2
   title: Dépliant femme enceinte et covid19 -2
   year: 2020
@@ -9276,6 +9329,7 @@ documents:
   sha256: dba1a412bd064bfc87634f53107b2b30ace27c83792ab4f4ad9b04badee90263
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: depliant-femme-enceinte-et-maladie-covid19
   title: Dépliant femme enceinte et Maladie covid19
   year: 2020
@@ -9291,6 +9345,7 @@ documents:
   sha256: dbd5cd7cb23a76fe12df469ad2113c5eead265820145c39aa3d63e656f5255b3
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: depliant-refugies-migrants-et-le-covid-19-au-maroc
   title: Dépliant Réfugiés / Migrants et le COVID-19 au Maroc
   year: 2020
@@ -9307,6 +9362,7 @@ documents:
   sha256: ced74d320757cd7ec096a87366ad1dcad91a9c7233f1bf3e822a6c3661505291
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: depliant-maladie-chronique-et-coronavirus
   title: Dépliant maladie chronique et coronavirus
   year: 2020
@@ -9323,6 +9379,7 @@ documents:
   sha256: 61e804d6f8e4e9cd1161effef3d5f359a13e95ca12ab7d420ecb9212348acf5d
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: depliant-allaitement-mere-covid-19
   title: Dépliant L’allaitement maternel en cas d’une mère suspecte ou confirmée atteinte du virus Covid-19 -recto
   year: 2020
@@ -9338,6 +9395,7 @@ documents:
   sha256: f5f6449f403341382a9c35715a6f4421ef6eb004fbe48966110c51b685e5e5c0
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: tout-savoir-sur-le-coronavirus-2019-ncov
   title: Tout savoir sur le coronavirus 2019-nCoV
   year: 2020
@@ -9368,6 +9426,7 @@ documents:
   sha256: b3d4de8b49647d4423a5a11b9500ff2d401c4f9fa73f2e5039628f37270f3536
   archived: '2026-12-13'
   lang: fr+ar
+  affiche: true
 - id: revue-toxicologie-maroc-n55-2023-toxicovigilance-rapports-ge
   title: 'Revue Toxicologie Maroc N°55-2023 : Toxicovigilance, Rapports Général et Spécifiques année 2022'
   year: 2023
@@ -10280,6 +10339,7 @@ documents:
   sha256: a228d5cf6e33b1a3f4da1415b345a4fc047a7132910499fd4b1a10fb7efdefa7
   archived: '2026-12-13'
   lang: ar
+  affiche: true
 - id: capm-bip-2008-antihistaminiques-grossesse
   title: 'Bulletin d''information en pharmacovigilance 2008 : antihistaminiques et grossesse'
   year: 2008
@@ -10385,6 +10445,7 @@ documents:
   sha256: 425d9c2a7ef24a2a8a577fca3b8b30782018e5ade6b87e754b51e7316d9b3157
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: les-evenements-indesirables-post-vaccinaux
   title: 'Aide-mémoire : les événements indésirables post-vaccinaux (MAPI)'
   year: null
@@ -10400,16 +10461,7 @@ documents:
   type: Manuel
   source: CAPM — Vigilances & laboratoire
   url: https://www.capm-sante.ma/uploads/documents/Ebook_manuel%20sur%20la%20vaccination%202016.pdf
-  source_page: https://www.capm-sante.ma/vsn
-  publisher: CAPM (MSPS)
-  compressed: true
-  original_sha256: a798917878cbf1ad8a4c725d04147ffb6aa4050388905bf539e3bbb502d22d25
-  file: archive/infectieux/manuel-pratique-sur-la-vaccination-a-lintention-des-professi.pdf
-  size: 3268325
-  sha256: 82bea35f564b43ebadf31dd1e70ec75025d0a75157797eb8ad36bf44f28b6375
-  archived: '2026-12-13'
-  lang: fr
-  bookmarks_added: true
+  duplicate_of: manuel-pratique-vaccination-professionnels-2016
 - id: programme-national-dimmunisation-evolution-et-perspectives
   title: 'Programme national d’immunisation : Evolution et perspectives'
   year: 2016
@@ -10433,6 +10485,7 @@ documents:
   sha256: 18ebfdabb772263e9a924adbd9848dccc99c3babe3d171a2974008ff0f2dec00
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: modalites-de-prelevement-pour-le-dosage-des-antiepileptiques
   title: Modalités de prélèvement pour le dosage des antiépileptiques
   year: null
@@ -10448,6 +10501,7 @@ documents:
   sha256: 041ed6f14c2d92344481999f55aa012234170186740592e282d7bb6993e80f9c
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: modalites-de-prelevement-pour-le-dosage-des-antituberculeux
   title: Modalités de prélèvement pour le dosage des antituberculeux
   year: null
@@ -10463,6 +10517,7 @@ documents:
   sha256: 3a171ee1c946d661f8ad459bd27de3b82415ef5a6f47f974d616ebb2f59177e3
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: capm-fiche-prescription-analyses-toxicologiques
   title: Fiche de prescription d'analyses toxicologiques
   year: null
@@ -14543,6 +14598,7 @@ documents:
   sha256: e2d26fe340f7f272a2187f4e1fb50cbe5527d302b11bd2f53908ad09fc2aa6d4
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: capm-alerte-affiche-105
   title: 'Alerte CAPM (affiche PDF) : MÉSUSAGE ET DÉTOURNEMENT DES MÉDICAMENTS ANTITUSSIFS ET ANTIHISTAMINIQUES'
   year: 2026
@@ -14558,6 +14614,7 @@ documents:
   sha256: e257ce9fd8b86e010ebdcc79d186bd8b256ed6337067c2b6e3cacd58ef6294dc
   archived: '2026-12-13'
   lang: fr
+  affiche: true
 - id: certificat-de-deces-formulaire
   title: Certificat de décès — شهادة معاينة الوفاة (formulaire officiel)
   year: null
@@ -14589,6 +14646,7 @@ documents:
   archived: '2026-12-16'
   pages: 2
   lang: fr
+  affiche: true
 - id: guide-de-la-certification-des-causes-medicales-de-deces-2019
   title: Guide de la certification des causes médicales de décès (édition 2019, 86 p.)
   year: 2019
@@ -14670,3 +14728,195 @@ documents:
   archived: '2026-12-16'
   pages: 2
   lang: fr+ar
+- id: centres-antirabiques-tanger-tetouan-al-hoceima
+  title: Liste des centres de référence antirabique — Région Tanger-Tétouan-Al Hoceima
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/R%C3%A9gion%20de%20Tanger%20-%20T%C3%A9touan-%20Al%20Hoceima.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: b8965b78846145921be4d8f3cafaf6ba6d223dc74bcee9241008e84ebb11ed21
+  file: archive/organisation/centres-antirabiques-tanger-tetouan-al-hoceima.pdf
+  size: 206195
+  sha256: b8965b78846145921be4d8f3cafaf6ba6d223dc74bcee9241008e84ebb11ed21
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-l-oriental
+  title: Liste des centres de référence antirabique — Région l'Oriental
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/R%C3%A9gion%20de%20l'Oriental.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: cd5aea3c8e48ec2de04bece259a9117b80924f36db2b58ee66420532a6486ecb
+  file: archive/organisation/centres-antirabiques-l-oriental.pdf
+  size: 179829
+  sha256: cd5aea3c8e48ec2de04bece259a9117b80924f36db2b58ee66420532a6486ecb
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-fes-meknes
+  title: Liste des centres de référence antirabique — Région Fès-Meknès
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/R%C3%A9gion%20de%20F%C3%A8s-Mekn%C3%A8s.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: 12cf5717ef2f974f4387d4230029fe6a06940a13a535875fa4b364d83f3cdafc
+  file: archive/organisation/centres-antirabiques-fes-meknes.pdf
+  size: 203392
+  sha256: 12cf5717ef2f974f4387d4230029fe6a06940a13a535875fa4b364d83f3cdafc
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-rabat-sale-kenitra
+  title: Liste des centres de référence antirabique — Région Rabat-Salé-Kénitra
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/R%C3%A9gion%20de%20Rabat%20-%20Sal%C3%A9%20-%20K%C3%A9nitra.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: b22f95fb22b816632a7d25e65377c5f563c848f63cf5e5dcd4544c0af7449af8
+  file: archive/organisation/centres-antirabiques-rabat-sale-kenitra.pdf
+  size: 190026
+  sha256: b22f95fb22b816632a7d25e65377c5f563c848f63cf5e5dcd4544c0af7449af8
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-beni-mellal-khenifra
+  title: Liste des centres de référence antirabique — Région Beni Mellal-Khénifra
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/R%C3%A9gion%20de%20Beni%20Mellal%20-%20Kh%C3%A9nifra.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: 00c799594f13a07fad27d834900b64516402199ecb0a70c315da9214012adddf
+  file: archive/organisation/centres-antirabiques-beni-mellal-khenifra.pdf
+  size: 175286
+  sha256: 00c799594f13a07fad27d834900b64516402199ecb0a70c315da9214012adddf
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-casablanca-settat
+  title: Liste des centres de référence antirabique — Région Casablanca-Settat
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/R%C3%A9gion%20de%20Casablanca%20-%20Settat.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: 0a8549fa629332e7fcd5b6f9fd4182d35fd11e39bab797f7e85eeb7085a40223
+  file: archive/organisation/centres-antirabiques-casablanca-settat.pdf
+  size: 227417
+  sha256: 0a8549fa629332e7fcd5b6f9fd4182d35fd11e39bab797f7e85eeb7085a40223
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-marrakech-safi
+  title: Liste des centres de référence antirabique — Région Marrakech-Safi
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/R%C3%A9gion%20de%20Marrakech-Safi.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: 025c83e5c61c8e51db7ab61f470545e12221f41368542a8380c714e04852edc6
+  file: archive/organisation/centres-antirabiques-marrakech-safi.pdf
+  size: 185019
+  sha256: 025c83e5c61c8e51db7ab61f470545e12221f41368542a8380c714e04852edc6
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-draa-tafilalet
+  title: Liste des centres de référence antirabique — Région Drâa-Tafilalet
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/R%C3%A9gion%20du%20Dr%C3%A2a-Tafilalet.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: 875d60d368a6b5d5dd22b4e43a24b301a626ec7ce8df9911495f7baa39166621
+  file: archive/organisation/centres-antirabiques-draa-tafilalet.pdf
+  size: 184175
+  sha256: 875d60d368a6b5d5dd22b4e43a24b301a626ec7ce8df9911495f7baa39166621
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-souss-massa
+  title: Liste des centres de référence antirabique — Région Souss-Massa
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/R%C3%A9gion%20Souss-Massa.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: 49b3938311f8ac6c7d5ddb7b9528da441d428fdefeabb6daa19b994f8b1cbfd1
+  file: archive/organisation/centres-antirabiques-souss-massa.pdf
+  size: 196949
+  sha256: 49b3938311f8ac6c7d5ddb7b9528da441d428fdefeabb6daa19b994f8b1cbfd1
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-guelmim-oued-noun
+  title: Liste des centres de référence antirabique — Région Guelmim-Oued Noun
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/R%C3%A9gion%20Guelmim%20-%20Oued%20Noun.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: 2a067f199cebb56a44bc941e62da9e26bbdee5c3f2011a05306f13f4fb69a140
+  file: archive/organisation/centres-antirabiques-guelmim-oued-noun.pdf
+  size: 162634
+  sha256: 2a067f199cebb56a44bc941e62da9e26bbdee5c3f2011a05306f13f4fb69a140
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-laayoune-sakia-el-hamra
+  title: Liste des centres de référence antirabique — Région Laâyoune-Sakia El Hamra
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/La%C3%A2youne-Sakia%20El%20Hamra.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: 16a13605440609abfc45f8251514a8f7ba5cc6601502f21f71807977a2762eb6
+  file: archive/organisation/centres-antirabiques-laayoune-sakia-el-hamra.pdf
+  size: 140572
+  sha256: 16a13605440609abfc45f8251514a8f7ba5cc6601502f21f71807977a2762eb6
+  archived: '2026-12-16'
+  lang: fr
+- id: centres-antirabiques-dakhla-oued-eddahab
+  title: Liste des centres de référence antirabique — Région Dakhla Oued-Eddahab
+  year: 2022
+  theme: organisation
+  type: Référentiel
+  source: Centres antirabiques
+  url: https://www.sante.gov.ma/Documents/les%20centres/r%C3%A9gion%20de%20Dakhla%20Oued-Eddahab.pdf
+  source_page: https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx
+  note: Liste régionale des centres antirabiques (vaccination post-exposition contre la rage), publiée sur la page « Centres antirabiques ». Voir aussi la « Carte des centres de prise en charge de la rage
+    ».
+  original_sha256: 58fe300e2acbdc46a1c933b0456b547df197970890543726834a3490f78151de
+  file: archive/organisation/centres-antirabiques-dakhla-oued-eddahab.pdf
+  size: 155002
+  sha256: 58fe300e2acbdc46a1c933b0456b547df197970890543726834a3490f78151de
+  archived: '2026-12-16'
+  lang: fr

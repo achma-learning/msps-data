@@ -7,7 +7,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 **Done when:**
 - [ ] Every document from the sites in `relevant-website.txt` (sante.gov.ma Publications + Réglementation, CAPM, Sehati) is in `data/documents.yml` with a working (non-`auth-`) link
 - [x] Each document is browsable by theme, type and release year (tags 2024, 2025…), and findable by search
-- [x] Every document has a backup in `archive/<theme>/` and a page with "Copie GitHub" + "Version en ligne MSPS" buttons (983/984; the missing one is dead upstream)
+- [x] Every document has a backup in `archive/<theme>/` and a page with "Copie GitHub" + "Version en ligne MSPS" buttons (994/995; the missing one is dead upstream)
 - [ ] The site is live on GitHub Pages and rebuilds on push
 - [ ] Repo root holds only config + docs files (no loose PDFs)
 
@@ -32,6 +32,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] **T017** — Migrate from Material for MkDocs to Zensical · start when: before 2027-05-05 EOL · `(build warning)`
 
 ## ✔️ Done (latest 10)
+- [x] **T034** — Label **Affiche** (`affiche: true`, documents made to be printed): 65 tagged, printer icon in lists, page "Affiches à imprimer"; 12 regional rabies-centre lists added from the Centres-Antirabique image map; 2016 vaccination manual de-duplicated · `(chat)`
 - [x] **T033** — No duplicate files + keep all versions: `superseded_by` / `duplicate_of`, 10 duplicates merged, 9 old versions labelled with a link to the newest · `(chat)`
 - [x] **T031** — Posters + web content: 20 CAPM alerts and 249 Sehati articles saved as PDF (`snapshot_pages.py`), CAPM vigilance forms/bulletins/fiches (23), alert posters (2) · `(chat)`
 - [x] **T032** — Owner uploads: CAPM analysis catalogue (from Wayback), death-certificate form + instructions leaflet + 2019 certification guide; 2001 PAL guide found on archive.org · `(chat)`

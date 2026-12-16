@@ -8,6 +8,7 @@ Generated:
   themes/<theme>.md   table per theme
   annees.md           documents grouped by release year
   tous.md             every document in one filterable table
+  affiches.md         documents made to be printed (`affiche: true`), by theme
 
 Versions: an older edition has `superseded_by: <id of the newer edition>` (chains allowed).
 The newest gets the tag "Dernière version" and the list of older ones; each older one gets
@@ -113,7 +114,8 @@ def _table(docs, rel, show_theme=False):
     rows = []
     for d in sorted(docs, key=lambda x: (-(x.get("year") or 0), x["title"].lower())):
         theme = f"[{THEMES[d['theme']][0]}]({rel}themes/{d['theme']}.md) | " if show_theme else ""
-        rows.append(f"| {_year(d)} | [{_md(d['title'])}]({rel}documents/{d['id']}.md){_vlabel(d)} | {d['type']} | {theme}{_download(d, rel)} |")
+        pr = " :material-printer:{ title=\"Affiche (à imprimer)\" }" if d.get("affiche") else ""
+        rows.append(f"| {_year(d)} | [{_md(d['title'])}]({rel}documents/{d['id']}.md){pr}{_vlabel(d)} | {d['type']} | {theme}{_download(d, rel)} |")
     return head + "\n".join(rows) + "\n"
 
 def _doc_page(d):
@@ -121,6 +123,8 @@ def _doc_page(d):
     tags = [_year(d), d["type"], label] + ([d["publisher"]] if d.get("publisher") not in (None, "MSPS") else [])
     if d.get("legal"):
         tags.append("Texte juridique")
+    if d.get("affiche"):
+        tags.append("Affiche")
     if d.get("lang"):
         tags.append(LANGS.get(d["lang"], d["lang"]))
     v = VERSIONS.get(d["id"])
@@ -143,6 +147,8 @@ def _doc_page(d):
         lines.append(f"| **Langue** | {LANGS.get(d['lang'], d['lang'])} |")
     if d.get("legal"):
         lines.append("| **Nature** | :material-scale-balance: Texte juridique |")
+    if d.get("affiche"):
+        lines.append("| **Format** | :material-printer: Affiche — document conçu pour être imprimé et affiché ou distribué |")
     if d.get("pages"):
         lines.append(f"| **Pages** | {d['pages']} |")
     lines.append("")
@@ -225,4 +231,15 @@ def on_files(files, config):
             '<input id="doc-filter" class="doc-filter" type="search" placeholder="ex. tuberculose 2024 guide" autofocus>\n\n'
             + _table(docs, "", show_theme=True))
     files.append(File.generated(config, "tous.md", content=body))
+
+    aff = [d for d in docs if d.get("affiche")]
+    body = ("# :material-printer: Affiches à imprimer\n\n"
+            "Documents conçus pour être **imprimés** puis affichés ou distribués : affiches, dépliants, logigrammes, "
+            "calendriers, conduites à tenir et protocoles d'une page, fiches de synthèse. "
+            f"{len(aff)} document(s), classés par thème. Tous portent le tag **Affiche**.\n\n")
+    for slug, (label, icon) in THEMES.items():
+        items = [d for d in aff if d["theme"] == slug]
+        if items:
+            body += f"## {icon} {label}\n\n" + _table(items, "") + "\n"
+    files.append(File.generated(config, "affiches.md", content=body))
     return files
