@@ -30,7 +30,8 @@ TODO | carte-sanitaire etab_ressp_2025 | Établissements de soins de santé prim
 TODO | carte-sanitaire prive_clinique_2025 | Secteur privé — cliniques: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/prive_clinique_2025.html
 TODO | carte-sanitaire prive_medecin_2025 | Secteur privé — médecins: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/prive_medecin_2025.html
 TODO | carte-sanitaire agregat_2025 | Autres infrastructures: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/agregat_2025.html
-TODO | carte-sanitaire about_2025 | À propos (cadre juridique, référentiel): open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
+DONE 2026-12-16 | carte-sanitaire-decoupage-sanitaire | À propos → section « Découpage Sanitaire » only, from text the owner pasted | https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
+TODO | carte-sanitaire about_2025 | À propos, other sections (cadre juridique, référentiel): open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
 
 ## Site-wide searches (documents that left the official sites)
 # Save each list as .txt and upload it: Claude keeps only the files the wiki doesn't have yet

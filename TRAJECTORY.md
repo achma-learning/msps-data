@@ -7,7 +7,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 **Done when:**
 - [ ] Every document from the sites in `relevant-website.txt` (sante.gov.ma Publications + Réglementation, CAPM, Sehati) is in `data/documents.yml` with a working (non-`auth-`) link
 - [x] Each document is browsable by theme, type and release year (tags 2024, 2025…), and findable by search
-- [x] Every document has a backup in `archive/<theme>/` and a page with "Copie GitHub" + "Version en ligne MSPS" buttons (1000/1000; the 2010 national health accounts were recovered from the Wayback Machine)
+- [x] Every document has a backup in `archive/<theme>/` and a page with "Copie GitHub" + "Version en ligne MSPS" buttons (1001/1001; the 2010 national health accounts were recovered from the Wayback Machine)
 - [ ] The site is live on GitHub Pages and rebuilds on push
 - [ ] Repo root holds only config + docs files (no loose PDFs)
 

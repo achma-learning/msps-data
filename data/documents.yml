@@ -15015,3 +15015,21 @@ documents:
   pages: 1
   snapshot: true
   lang: fr
+- id: carte-sanitaire-decoupage-sanitaire
+  title: Carte Sanitaire — Découpage sanitaire (circonscriptions, provinces, régions, territoires inter-régionaux)
+  year: 2025
+  theme: organisation
+  type: Référentiel
+  source: Carte Sanitaire
+  url: https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Rubrique « Découpage Sanitaire » de la page « À propos » de la Carte Sanitaire : les 4 territoires sanitaires définis par le décret n° 2-14-562 (art. 10 à 20), pris pour l''application de la loi-cadre
+    n° 34-09. Texte copié de la page par le propriétaire du dépôt (le site n''est pas accessible depuis l''environnement de Claude). Les textes complets sont dans le wiki : décret 2-14-562 et loi-cadre
+    34-09 (thème Textes juridiques).'
+  file: archive/organisation/carte-sanitaire-decoupage-sanitaire.pdf
+  size: 28686
+  sha256: 507cb17182a462d1243ae6506bb6d5e60562af5ac3ff56165926289606318e9c
+  archived: '2026-12-16'
+  pages: 1
+  snapshot: true
+  lang: fr
