@@ -82,7 +82,21 @@ python3 scripts/add_bookmarks.py --write --catalogue
 
 Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` and die. Install the userscript [Sante.gov.ma – Fix auth- broken links](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) (Tampermonkey / Violentmonkey).
 
+## Second backup on the Internet Archive
+
+GitHub is one copy. From time to time (every 3 months, and after each big batch of new documents) the repo owner is asked to put a full snapshot on the Internet Archive, so the collection survives even if this repo disappears:
+
+1. Download the repo as a zip: **Code → Download ZIP** on GitHub, or https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip (about 1.4 GB).
+2. Rename it with the date, e.g. `msps-data-2026-12-16.zip`.
+3. Sign in at https://archive.org and open https://archive.org/upload.
+4. Upload the zip. Title: *MSPS Maroc — documents du Ministère de la Santé (snapshot 2026-12-16)*. Subjects: `Maroc; santé; Ministère de la Santé; MSPS; documents officiels`. Description: link to this repo and to the site. Same collection each time (Community texts).
+5. Note the archive.org address of the upload as a `DONE` line in [`manual-assistance.txt`](./manual-assistance.txt).
+
+When a snapshot is due, Claude adds a `TODO` line for it to `manual-assistance.txt`.
+
 ## What's new
+
+**Affiche label, rabies centres, nothing missing:** documents made to be printed carry the **Affiche** label and have their own page; the 12 regional lists of rabies centres are in; the 2010 national health accounts came back from the Wayback Machine, so all 995 documents now have a backup. Files that need a human to fetch them are listed in `manual-assistance.txt`.
 
 **Posters, alerts and articles:** CAPM safety alerts, vigilance forms and bulletins, and every Sehati health article are now in, saved as PDF when they were only web pages (991 documents, 990 backed up). The CAPM analysis catalogue, deleted upstream, came back from the Internet Archive. Earlier: 254 legal texts, the full *Revue Toxicologie Maroc*, language tags, and `relevant-website.txt` re-checked every 6 months.
 
