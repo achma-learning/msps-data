@@ -78,6 +78,7 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
 - **Need the owner's help → `manual-assistance.txt`.** When a file can't be fetched from here (dead server, web.archive.org blocked, login wall), add a `TODO | <id or task> | <what> | <url(s)>` line there instead of giving up; its first line is the how-to-search guide (Wayback Machine / Internet Archive) for the owner. When the owner uploads the file, back it up, then change the line to `DONE <date>`. Never delete lines.
 - **Internet Archive snapshot of the whole repo:** every 3 months, and after each big batch, add a `TODO | ia-snapshot-YYYY-MM | …` line to `manual-assistance.txt` and remind the owner (steps in README.md → "Second backup on the Internet Archive"). The last one is the newest `ia-snapshot` line there.
 - **Scope exception: official population data (HCP).** The owner asked for HCP data (hcp.ma) because health indicators need population denominators. HCP documents get `publisher: HCP`, theme `statistiques`. Add only data useful for health (census, projections, demography), not all of hcp.ma. HCP files are `/file/<n>/` links with no extension: if `archive_files.py` saves one as `.bin`, check it with `file` and rename it (e.g. `.xlsx`), then fix `file:` in the YAML.
+- **Carte Sanitaire (cartesanitaire.sante.gov.ma):** unreachable from the sandbox. It is a JavaScript dashboard: pages `dashboard/pages2/<name>_2025.html` (year in the name), figures loaded from web services `ws/*.ashx`. The owner saves pages (Ctrl+S zip or Ctrl+P PDF); turn a saved page into a PDF with Playwright **offline, JavaScript off** (`java_script_enabled=False`, `offline=True`, `wait_until="commit"` — "load" hangs), catalogue it with `snapshot: true` and the page's real URL. The list of pages to save is in `manual-assistance.txt`.
 - **Machine-readable exports:** the hook also writes `documents.json`, `catalogue/<theme>.json`, `documents.csv` and `llms.txt` at the site root (page `donnees.md` documents the fields). Add a field to `EXPORT_FIELDS` + `_record()` in `hooks/generate_pages.py` when a new catalogue field matters to readers.
 - Files must stay < 95 MB (GitHub hard limit 100 MB). Push big batches in several pushes (GitHub limit: 2 GB per push).
 - **All official URLs without `auth-`.** `https://auth-www.sante.gov.ma/…` → `https://www.sante.gov.ma/…`.
@@ -113,7 +114,7 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
 - **Material for MkDocs is EOL on 2027-05-05** (successor: Zensical). Versions are pinned.
 
 ## 7. Current State
-- **999 documents, all 999 backed up in `archive/` (1.4 GB)** after merging 11 duplicates; 9 entries are marked as old versions; 65 are labelled **Affiche** (to print). Languages: 869 fr, 83 ar, 45 fr+ar, 2 en.
+- **1000 documents, all 1000 backed up in `archive/` (1.4 GB)** after merging 11 duplicates; 9 entries are marked as old versions; 65 are labelled **Affiche** (to print). Languages: 870 fr, 83 ar, 45 fr+ar, 2 en.
   - 12 regional lists of rabies reference centres (2022), from the image map on `Pages/Centres-Antirabique.aspx`, next to the national rabies-centres map (2025).
   - 269 web pages saved as PDF: 249 Sehati health articles and practical-info sheets, 20 CAPM safety alerts (+2 alert posters).
   - 254 legal texts (`/Reglementation/` + sub-pages, + 1 CAPM circular).
@@ -122,7 +123,7 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
   - 30 Sehati posters/leaflets/FAQ; 23 from the owner's uploads (incl. the death-certificate form, its instructions leaflet, the 2019 certification guide, and the CAPM analysis catalogue recovered from the Wayback Machine); 1 from archive.org.
 - **No gap left:** `comptes-nationaux-de-la-sante-2010` (official server dead, 503) was recovered by hand from the Wayback Machine (2018 capture) and uploaded by the owner.
 - **Version groups so far:** vaccination calendar 2014 → 2018 → 2023 → 2025; certification guide 2019 → 2021; death-certificate form → A4 text version; paediatric emergency guide 2018 → 2019; child-TB guide July 2020 → Nov 2020 (rectified); Global Fund procedures 2019 → 2021; COVID procedures Nov 2020 → Jan 2021.
-- **Working on now:** merged PRs #1–#9; JSON/CSV/llms.txt exports + HCP population data + Carte Sanitaire link go in the next PR.
+- **Working on now:** merged PRs #1–#10; the Carte Sanitaire key figures go in the next PR.
 - **Next up:** the site-wide Wayback lists in `manual-assistance.txt` (owner uploads them, or run `wayback_harvest.py` where web.archive.org is reachable); see `TRAJECTORY.md`.
 
 ## Finding more documents (search operators + agents)

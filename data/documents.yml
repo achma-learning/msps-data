@@ -14997,3 +14997,21 @@ documents:
   sha256: eb8375ca544de8909d693f6a1e3ff958cb2bbb3d4b0f67082ab012c3435a6e88
   archived: '2026-12-16'
   lang: fr
+- id: carte-sanitaire-chiffres-cles-offre-de-soins-2025
+  title: Carte Sanitaire — Chiffres clés de l'offre de soins de santé (situation décembre 2025)
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: Carte Sanitaire
+  url: https://cartesanitaire.sante.gov.ma/dashboard/pages2/index_2025.html
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Copie de la page d''accueil de la Carte Sanitaire (application interactive du ministère) : régions, provinces et circonscriptions sanitaires, ressources humaines du public, établissements de soins
+    de santé primaires et hôpitaux (lits, hémodialyse), secteur privé (médecins, cliniques, cabinets, officines). Page enregistrée par le propriétaire du dépôt, le site n''étant pas accessible depuis l''environnement
+    de Claude.'
+  file: archive/statistiques/carte-sanitaire-chiffres-cles-offre-de-soins-2025.pdf
+  size: 91759
+  sha256: 059d600983e8b88ca8f5977fb5dbbd6cf03b91da79782b82d90abaa240338661
+  archived: '2026-12-16'
+  pages: 1
+  snapshot: true
+  lang: fr
