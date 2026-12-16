@@ -88,6 +88,8 @@ Nécessite l'accès à web.archive.org (bloqué depuis l'environnement cloud de 
 
 Seuls les documents du MSPS (et de ses structures : CAPM, Sehati, DRH…) sont gardés, y compris les affiches, images et pages web. Les textes juridiques reçoivent le tag **Texte juridique**.
 
+Un document **conçu pour être imprimé** (affiche, dépliant, fiche d'une page, logigramme) reçoit `affiche: true` : tag **Affiche**, icône d'imprimante dans les listes et page [Affiches à imprimer](affiches.md). Les types « Affiche / Dépliant » et « Logigramme » le reçoivent automatiquement.
+
 ## Nouvelle version d'un document, doublons
 
 - **Nouvelle édition** : ajoutez-la comme une nouvelle entrée, puis mettez `superseded_by: <id de la nouvelle>` sur l'ancienne. L'ancienne reste archivée, marquée *Ancienne version* avec un lien vers la dernière ; la plus récente est marquée *Dernière version*.

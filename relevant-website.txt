@@ -23,6 +23,7 @@ https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx | Guides et Pr
 
 # --- sante.gov.ma : programmes, médicaments, réglementation ---
 https://www.sante.gov.ma/Programmes/Pages/default.aspx | Programmes de santé (fiches programmes) | crawl=yes | follow=- | source=Programmes de santé | extra=- | last_checked=2026-12-13
+https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx | Centres antirabiques — listes régionales des centres de vaccination antirabique (12 régions) | crawl=yes | follow=- | source=Centres antirabiques | extra=- | last_checked=2026-12-16
 https://www.sante.gov.ma/Medicaments/Pages/Guides.aspx | Médicaments — Guides | crawl=yes | follow=- | source=Médicaments | extra=- | last_checked=2026-12-13
 https://www.sante.gov.ma/Reglementation/Pages/Accueil.aspx | Réglementation (lois, décrets, arrêtés, circulaires) | crawl=yes | follow=/Reglementation/Pages/[^"#?]+\.aspx | source=Réglementation | extra=legal | last_checked=2026-12-13
 https://www.sante.gov.ma/revuepresse/dossiersante/Pages/default.aspx | Dossiers santé (revue de presse) | crawl=yes | follow=- | source=Dossiers santé | extra=- | last_checked=2026-12-13

@@ -89,7 +89,7 @@ def main():
     for d in raw["documents"]:
         if d["id"] in res:
             d["lang"] = res[d["id"]]
-    CAT.write_text(yaml.safe_dump(raw, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
+    CAT.write_text(yaml.safe_dump(raw, allow_unicode=True, sort_keys=False, width=200), encoding="utf-8")
     print(f"{len(todo)} entries: {dict(Counter(res.values()))}", file=sys.stderr)
 
 

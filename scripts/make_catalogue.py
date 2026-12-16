@@ -85,7 +85,9 @@ def main():
                 d["legal"] = True
                 d["theme"] = "reglementation"
                 d["type"] = guess(LEGAL_TYPES, x["title"], "Texte juridique")
-            for k in ("note", "publisher", "mirrors", "snapshot"):
+            if d["type"] in ("Affiche / Dépliant", "Logigramme") or x.get("affiche"):
+                d["affiche"] = True  # made to be printed (tag "Affiche"); review short one-pagers by hand
+            for k in ("note", "publisher", "mirrors", "snapshot", "affiche"):
                 if x.get(k):
                     d[k] = x[k]
             docs.append(d); by_url[x["url"]] = d; added += 1

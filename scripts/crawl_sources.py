@@ -86,6 +86,17 @@ def links_in(page_html, page_url, capm_titles, sehati_titles=False, pages_re=Non
         if GENERIC.match(title):
             title = unquote(url.rsplit("/", 1)[-1]).rsplit(".", 1)[0]
         out.append((url, title, False))
+    # clickable image maps (e.g. the rabies-centres map of Morocco): <area href=… title=…>
+    for m in re.finditer(r"<area\b[^>]*>", page_html, re.I):
+        tag = m.group(0)
+        href = re.search(r'href="([^"]+)"', tag)
+        if not href:
+            continue
+        url = norm_url(urljoin(page_url, html.unescape(href.group(1)).strip()))
+        if DOC.search(url) and url not in {u for u, _, _ in out}:
+            t = re.search(r'(?:title|alt)="([^"]+)"', tag)
+            title = clean(t.group(1)) if t else unquote(url.rsplit("/", 1)[-1]).rsplit(".", 1)[0]
+            out.append((url, title, False))
     return out
 
 def issue_year(title):

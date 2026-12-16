@@ -75,7 +75,7 @@ async def main():
             print(f"ERR {d['id']}: {r}", file=sys.stderr)
         else:
             d.update(r); d.pop("archive_error", None); ok += 1
-    CAT.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
+    CAT.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=200), encoding="utf-8")
     print(f"done: {ok} saved, {fail} failed")
 
 

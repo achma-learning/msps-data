@@ -43,7 +43,7 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
   - Core fields: `id, title, year, theme, type, source, url, source_page`.
   - Backup fields: `file`, `size`, `sha256`, `original_sha256`, `archived`, `compressed`, `bookmarks_added`, `archive_error`.
   - Version fields: `superseded_by: <id>` on an older edition; `duplicate_of: <id>` on a merged duplicate (see §5).
-  - Optional fields: `lang` (fr/ar/fr+ar/en), `legal: true`, `publisher` (default MSPS; shown + tagged when set), `mirrors` (list of `{url,label}` → extra buttons; Wayback mirrors are also a download fallback), `snapshot: true` (the url is a web page; the backup is a PDF capture), `from_wayback` (the backup came from the Internet Archive), `note`, `pages`.
+  - Optional fields: `lang` (fr/ar/fr+ar/en), `legal: true`, `publisher` (default MSPS; shown + tagged when set), `mirrors` (list of `{url,label}` → extra buttons; Wayback mirrors are also a download fallback), `snapshot: true` (the url is a web page; the backup is a PDF capture), `from_wayback` (the backup came from the Internet Archive), `affiche: true` (made to be printed — see §5), `note`, `pages`.
   - Edit by hand freely.
 - `relevant-website.txt` — **the list of source sites** (one per line: `URL | name | crawl=yes/no | follow=<sub-page regex> | source=… | extra=… | last_checked=…`). Add new sites here.
 - `archive/<theme>/<id>.<ext>` — **the backups.** Outside `docs/` on purpose: GitHub Pages caps sites at 1 GB and the archive is bigger. Pages link to the GitHub raw/blob URL instead.
@@ -72,6 +72,8 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
 - **New version of a document → keep every version (owner's rule).** Add the new edition as its own entry and set `superseded_by: <new id>` on the previous one (chains allowed: 2014 → 2018 → 2023 → 2025). At build time the newest gets the tag **Dernière version** and a "Versions de ce document" table; every older one gets **Ancienne version**, a warning box with a link to the newest, and "(ancienne version)" after its title in all lists. Never delete an old version.
   - A version = the same document re-issued (new edition, corrected file, updated calendar). Not a version: yearly series (Santé en chiffres, comptes nationaux, toxicovigilance reports, bulletins), separate volumes (ENPSF), other formats of the same edition (A5 vs full) — those stay separate entries without `superseded_by`.
   - Same title in two entries is the hint: compare checksum, page count, creation/modification dates and text (a corrected file can differ on one page only, e.g. the child-TB guide, p. 50).
+- **`affiche: true` = a document designed to be printed** (poster, leaflet, one-page sheet or flowchart to pin up or hand out). It adds the tag **Affiche**, a printer icon in every list, a "Format" row on the page, and the list page `affiches.md`. `make_catalogue.py` sets it on its own for the types "Affiche / Dépliant" and "Logigramme"; set it by hand on any other printable sheet (one-page CAT, protocol, calendar…). Not for: multi-page reports, regional lists/tables, web-page snapshots, legal texts.
+- **Image maps:** some sante.gov.ma pages link their files from a clickable map (`<area href>`, e.g. Centres-Antirabique.aspx). The crawler reads those too; check new titles, as the `title` attribute is sometimes wrong or the href broken.
 - Files must stay < 95 MB (GitHub hard limit 100 MB). Push big batches in several pushes (GitHub limit: 2 GB per push).
 - **All official URLs without `auth-`.** `https://auth-www.sante.gov.ma/…` → `https://www.sante.gov.ma/…`.
 - Don't add generated pages to git: they come from the hook.
@@ -106,7 +108,8 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
 - **Material for MkDocs is EOL on 2027-05-05** (successor: Zensical). Versions are pinned.
 
 ## 7. Current State
-- **984 documents, 983 backed up in `archive/` (1.4 GB)** after merging 10 duplicates; 9 entries are marked as old versions. Languages: 856 fr, 83 ar, 43 fr+ar, 2 en.
+- **995 documents, 994 backed up in `archive/` (1.4 GB)** after merging 11 duplicates; 9 entries are marked as old versions; 65 are labelled **Affiche** (to print). Languages: 867 fr, 83 ar, 43 fr+ar, 2 en.
+  - 12 regional lists of rabies reference centres (2022), from the image map on `Pages/Centres-Antirabique.aspx`, next to the national rabies-centres map (2025).
   - 269 web pages saved as PDF: 249 Sehati health articles and practical-info sheets, 20 CAPM safety alerts (+2 alert posters).
   - 254 legal texts (`/Reglementation/` + sub-pages, + 1 CAPM circular).
   - 217 from the sante.gov.ma Publications pages; 102 found by AI search agents.
@@ -114,7 +117,7 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
   - 30 Sehati posters/leaflets/FAQ; 23 from the owner's uploads (incl. the death-certificate form, its instructions leaflet, the 2019 certification guide, and the CAPM analysis catalogue recovered from the Wayback Machine); 1 from archive.org.
 - **Only gap:** `comptes-nationaux-de-la-sante-2010` (503; Wayback link on its page — needs a run where web.archive.org is reachable).
 - **Version groups so far:** vaccination calendar 2014 → 2018 → 2023 → 2025; certification guide 2019 → 2021; death-certificate form → A4 text version; paediatric emergency guide 2018 → 2019; child-TB guide July 2020 → Nov 2020 (rectified); Global Fund procedures 2019 → 2021; COVID procedures Nov 2020 → Jan 2021.
-- **Working on now:** merged PRs #1–#4; this batch goes in the next PR.
+- **Working on now:** merged PRs #1–#5; the affiche label + rabies centres go in the next PR.
 - **Next up:** run `wayback_harvest.py` where web.archive.org is reachable; see `TRAJECTORY.md`.
 
 ## Finding more documents (search operators + agents)
