@@ -14927,3 +14927,18 @@ documents:
   sha256: 58fe300e2acbdc46a1c933b0456b547df197970890543726834a3490f78151de
   archived: '2026-12-16'
   lang: fr
+- id: formulaire-demande-fixation-homologation-prix-medicament
+  title: Formulaire de demande de fixation ou d'homologation de prix d'un médicament
+  year: 2014
+  theme: pharmacie
+  type: Formulaire
+  source: Médicaments
+  url: https://www.sante.gov.ma/Medicaments/Documents/FORMULAIRE.pdf
+  source_page: https://www.sante.gov.ma/Medicaments/Pages/homologation-de-prix-public.aspx
+  note: 'Formulaire à joindre au dossier de demande de fixation du prix public de vente (décret n° 2-13-852 et arrêté n° 3736-13). Page source : « Homologation de prix public ».'
+  original_sha256: 5c03514f7f83c552f49b1db5531e9b0c4294301c5317b9dd61a8753329efb01c
+  file: archive/pharmacie/formulaire-demande-fixation-homologation-prix-medicament.pdf
+  size: 263548
+  sha256: 5c03514f7f83c552f49b1db5531e9b0c4294301c5317b9dd61a8753329efb01c
+  archived: '2026-12-16'
+  lang: fr
