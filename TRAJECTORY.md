@@ -7,7 +7,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 **Done when:**
 - [ ] Every document from the sites in `relevant-website.txt` (sante.gov.ma Publications + Réglementation, CAPM, Sehati) is in `data/documents.yml` with a working (non-`auth-`) link
 - [x] Each document is browsable by theme, type and release year (tags 2024, 2025…), and findable by search
-- [x] Every document has a backup in `archive/<theme>/` and a page with "Copie GitHub" + "Version en ligne MSPS" buttons (990/991; the missing one is dead upstream)
+- [x] Every document has a backup in `archive/<theme>/` and a page with "Copie GitHub" + "Version en ligne MSPS" buttons (983/984; the missing one is dead upstream)
 - [ ] The site is live on GitHub Pages and rebuilds on push
 - [ ] Repo root holds only config + docs files (no loose PDFs)
 
@@ -21,7 +21,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 ### Next
 - [ ] **T018** — *Comptes nationaux de la santé 2010*: `archive_files.py --retry-failed` now falls back to its Wayback copy — run it where web.archive.org is reachable (or download by hand) · `(archive run)`
 - [ ] **T013b** — drh.sante.gov.ma (DRH circulars): unreachable from the sandbox — try from another network · `(chat, agents)`
-- [ ] **T019** — Check 2 suspected duplicates left: Guide urgences pédiatriques 2018 vs 2019, `/Documents/GuideFinal.pdf` (unidentified) · `(agents)`
+- [ ] **T019** — Identify `/Documents/GuideFinal.pdf` (unknown document left out by the agents) · `(agents)`
 - [ ] **T024** — Review auto-guessed types of the 253 legal texts (many "Texte juridique") · `(crawl)`
 - [ ] **T025** — Re-crawl `relevant-website.txt` sources on 2027-06-13 (6-month rule) or when asked: `python3 scripts/crawl_sources.py` · `(chat)`
 - [ ] **T014** — Link checker in CI: flag official URLs that die (the backup keeps the page useful) · `(chat)`
@@ -32,6 +32,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] **T017** — Migrate from Material for MkDocs to Zensical · start when: before 2027-05-05 EOL · `(build warning)`
 
 ## ✔️ Done (latest 10)
+- [x] **T033** — No duplicate files + keep all versions: `superseded_by` / `duplicate_of`, 10 duplicates merged, 9 old versions labelled with a link to the newest · `(chat)`
 - [x] **T031** — Posters + web content: 20 CAPM alerts and 249 Sehati articles saved as PDF (`snapshot_pages.py`), CAPM vigilance forms/bulletins/fiches (23), alert posters (2) · `(chat)`
 - [x] **T032** — Owner uploads: CAPM analysis catalogue (from Wayback), death-certificate form + instructions leaflet + 2019 certification guide; 2001 PAL guide found on archive.org · `(chat)`
 - [x] **T013** — Legal texts (253, tagged "Texte juridique"), CAPM conduites/manuels + *Revue Toxicologie Maroc* N°1→55 (53 issues), Sehati posters/leaflets (30) added and backed up · `(chat)`
@@ -41,7 +42,6 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [x] **T021** — Backup copy of every document in `archive/<theme>/` + "Copie GitHub" / "Voir sur GitHub" / "Version en ligne MSPS" buttons · `(ad43039, 9efcaff, bf6c022, chat)`
 - [x] **T012** — AI agents searched for more MSPS guides → 102 new verified documents · `(chat)`
 - [x] **T016** — Mirror PDFs locally (answered: yes, keep a backup in the repo) · `(chat)`
-- [x] **T022** — Imported the owner's zip (28 new, 67 byte-identical to official copies skipped, junk/duplicates skipped) · `(chat)`
 
 ## ❌ Won't Do
 - **T029** — Non-MSPS documents (OMS, HAS, CDC, RecoMédicales…) — why not: owner chose MSPS-only (2026-12-13) · `(chat)`

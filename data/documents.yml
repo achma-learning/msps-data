@@ -208,7 +208,7 @@ documents:
   archived: '2026-12-12'
   lang: fr
 - id: strategie-nationale-multisectorielle-de-nutrition-2024-2030-2
-  title: Stratégie nationale multisectorielle de nutrition 2024-2030
+  title: Stratégie nationale multisectorielle de nutrition 2024-2030 (format A5, 31 p.)
   year: 2024
   theme: nutrition
   type: Stratégie / Plan
@@ -220,6 +220,7 @@ documents:
   sha256: a1bcbd6927a37113709b5dc7283eb9d061003fe34430ceb0637c57a859c6f67d
   archived: '2026-12-12'
   lang: fr
+  note: 'Version courte au format A5 de la stratégie (la version complète de 60 pages est aussi dans le wiki) : même document, autre format, pas une nouvelle version.'
 - id: strategie-nationale-de-la-sante-des-personnes-agees-2024-203
   title: Stratégie Nationale de la Santé des Personnes Agées 2024-2030
   year: 2024
@@ -278,7 +279,7 @@ documents:
   lang: fr
 - id: guide-national-de-prise-en-charge-de-la-tuberculose-chez-l-e
   title: Guide national de prise en charge de la tuberculose chez l'enfant et l'adolescent
-  year: 2024
+  year: 2020
   theme: infectieux
   type: Guide
   source: Guides & Manuels
@@ -289,6 +290,8 @@ documents:
   sha256: 1a3758b65983f3cc60b5bc08ff0582a755022c5efd72879577e4ea43ccf31329
   archived: '2026-12-12'
   lang: fr
+  superseded_by: plan-strategique-national-pour-la-prevention-et-le-controle-2
+  note: Version de juillet 2020 (mise en ligne en 2024). La version rectifiée du 29 novembre 2020 corrige le tableau de la page 50 (monorésistance à l'isoniazide).
 - id: lignes-directrices-nationales-pour-le-diagnostic-et-la-prise
   title: Lignes directrices nationales pour le diagnostic et la prise en charge de la tuberculose extra pulmonaire
   year: 2024
@@ -810,6 +813,7 @@ documents:
   sha256: 648cb6b2b750a1dedb207bccb3c7f9aa16dd3aca317ae21e4d4a11e6de5077a2
   archived: '2026-12-12'
   lang: ar
+  superseded_by: calendrier-national-de-vaccination-2023
 - id: carnet-de-sante-de-l-enfant
   title: Carnet de Santé de l'Enfant
   year: 2018
@@ -960,6 +964,7 @@ documents:
   sha256: eaa8bf8d1532eff421a0dee5531a7afc587a2faff57fcd78aa911e97590f81f6
   archived: '2026-12-12'
   lang: fr
+  superseded_by: covid-19-infection-au-sars-cov-2-manuel-de-procedures-de-vei
 - id: nutrition-durant-la-pandemie-de-covid-19-guide-de-questions
   title: 'Nutrition durant la pandémie de COVID-19: Guide de questions réponses A l’usage des professionnels de santé'
   year: 2020
@@ -1016,6 +1021,9 @@ documents:
   sha256: aca898073225ee6fe64243a010d4e2b70eb5e3543929516c8f2ea5c3a00df1a8
   archived: '2026-12-12'
   lang: fr
+  mirrors:
+  - url: https://www.sante.gov.ma/Documents/2020/12/Politique%20nationale%20int%C3%A9gr%C3%A9e%20de%20la%20sant%C3%A9%20de%20l'enfant.pdf
+    label: Autre lien officiel (Documents Stratégiques)
 - id: strategie-nationale-sur-les-droits-humains-et-le-vih-sida-20
   title: Stratégie Nationale sur les Droits Humains et le VIH_sida 2018-2021
   year: 2020
@@ -1167,6 +1175,7 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  superseded_by: programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced
 - id: guide-des-urgences-pediatriques
   title: Guide des URGENCES PÉDIATRIQUES
   year: 2019
@@ -1181,6 +1190,7 @@ documents:
   sha256: 022809dcdf7da50b2f4175ace153ec60f53a70c95ae7512ec6d6b0936f61e793
   archived: '2026-12-12'
   lang: fr
+  original_sha256: ac51e225e795b4b437eef03a9a4f6d18568cc9593f7dbe3ba918cea7e579e4da
 - id: guide-national-de-reference
   title: Guide National de Référence
   year: 2018
@@ -1385,7 +1395,7 @@ documents:
   size: 1283152
   sha256: 20e6880593fbd1a3a06d4951e6b668c1a71a9173d350c52b557ebbf3aa764ab5
   archived: '2026-12-12'
-  note: 'Lien publié sur sante.gov.ma (Documents Stratégiques) sous un titre erroné de plan stratégique : c''est le guide TB enfant/adolescent 2020.'
+  note: 'Version rectifiée du 29 novembre 2020 (correction du tableau de la page 50 : monorésistance à l''isoniazide).'
   lang: fr
 - id: cooperation-internationale-en-sante-2020
   title: COOPERATION INTERNATIONALE EN SANTE 2020
@@ -1422,12 +1432,7 @@ documents:
   type: Stratégie / Plan
   source: Documents Stratégiques
   url: https://www.sante.gov.ma/Documents/2020/12/Politique%20nationale%20int%C3%A9gr%C3%A9e%20de%20la%20sant%C3%A9%20de%20l'enfant.pdf
-  source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
-  file: archive/mere-enfant/politique-nationale-integree-de-la-sante-de-l-enfant-2.pdf
-  size: 795386
-  sha256: aca898073225ee6fe64243a010d4e2b70eb5e3543929516c8f2ea5c3a00df1a8
-  archived: '2026-12-12'
-  lang: fr
+  duplicate_of: politique-nationale-integree-de-la-sante-de-l-enfant
 - id: rapport-national-sur-la-mise-en-oeuvre-de-lodd-3-2024
   title: Rapport national sur la mise en oeuvre de l’ODD-3 2024
   year: 2025
@@ -3301,6 +3306,7 @@ documents:
   sha256: 44166dbea54f097f8d2e4b7bd212991f75e4dcc2e936dd81fa37b69f31a00439
   archived: '2026-12-12'
   lang: fr
+  superseded_by: calendrier-national-de-vaccination
 - id: le-secourisme-et-les-gestes-elementaires-de-survie
   title: Le secourisme et les gestes élémentaires de survie
   year: null
@@ -4716,21 +4722,15 @@ documents:
   type: Référentiel
   source: Fichier personnel
   url: null
-  source_page: null
-  file: archive/infectieux/calendrier-vaccination-maroc-tableau.pdf
-  size: 197130
-  sha256: 425d9c2a7ef24a2a8a577fca3b8b30782018e5ade6b87e754b51e7316d9b3157
-  archived: '2026-12-12'
-  pages: 1
-  lang: fr
+  duplicate_of: calendrier-vaccination-maroc-capm
 - id: pni-evolution-et-perspectives-2016
   title: 'Programme National d''Immunisation : évolution et perspectives (présentation, 2016)'
   year: 2016
   theme: infectieux
   type: Rapport
   source: Fichier personnel
-  url: null
-  source_page: null
+  url: https://www.capm-sante.ma/uploads/documents/Ebook_PRT_CALENDRIER_PNI_2016.pdf
+  source_page: https://www.capm-sante.ma/vsn
   file: archive/infectieux/pni-evolution-et-perspectives-2016.pdf
   size: 1914569
   sha256: 098c99786e6691f1236d4f84deafe5527175bac5fcb2f8e3959b74ac015f71f4
@@ -4772,8 +4772,8 @@ documents:
   theme: infectieux
   type: Logigramme
   source: Fichier personnel
-  url: null
-  source_page: null
+  url: https://www.capm-sante.ma/uploads/documents/Aide-Memoire.pdf
+  source_page: https://www.capm-sante.ma/vsn
   file: archive/infectieux/aide-memoire-eipv.pdf
   size: 832236
   sha256: d0025d6e853d99f8bbf2a404416dcc0e15998b67c0d55ef91ad90cd10e72a568
@@ -4857,6 +4857,9 @@ documents:
   sha256: c313aef323edfe72428b00b5f9b9e35832d9595c7651a9259a9b97fadec62306
   archived: '2026-12-13'
   lang: ar
+  mirrors:
+  - url: https://www.sante.gov.ma/Reglementation/SYSTEMEDESANTEETOFFREDESOINS/Loi-cadre_06.22_Ar.pdf
+    label: Autre lien officiel (Réglementation)
 - id: arrete-du-ministre-de-la-sante-et-de-la-protection-sociale-n
   title: Arrêté du ministre de la santé et de la protection sociale n° 2808.23 publié le 28 Rabi al-Thani 1445 (13 novembre 2023) définissant la classification commune du travail médical
   year: 2023
@@ -4963,7 +4966,8 @@ documents:
   archived: '2026-12-13'
   lang: ar
 - id: decret-n-2-20-631-du-9-septembre-2020-portant-prorogation-de
-  title: Décret n° 2-20-631 du 9 septembre 2020 portant prorogation de la durée d'effet de l'état d'urgence sanitaire sur l'ensemble du territoire national pour faire face à la propagation de la Corona-virus (version arabe)
+  title: Décret n° 2-20-631 du 9 septembre 2020 portant prorogation de la durée d'effet de l'état d'urgence sanitaire sur l'ensemble du territoire national pour faire face à la propagation de la Corona-virus
+    (version arabe)
   year: 2020
   theme: reglementation
   type: Décret
@@ -4993,7 +4997,8 @@ documents:
   archived: '2026-12-13'
   lang: ar
 - id: decret-n-2-20-526-du-7-aout-2020-portant-prorogation-de-la-d
-  title: Décret n° 2-20-526 du 7 août 2020 portant prorogation de la durée d'effet de l'état d'urgence sanitaire sur l'ensemble du territoire national pour faire face à la propagation de la Corona-virus (version arabe)
+  title: Décret n° 2-20-526 du 7 août 2020 portant prorogation de la durée d'effet de l'état d'urgence sanitaire sur l'ensemble du territoire national pour faire face à la propagation de la Corona-virus
+    (version arabe)
   year: 2020
   theme: reglementation
   type: Décret
@@ -5023,7 +5028,8 @@ documents:
   archived: '2026-12-13'
   lang: ar
 - id: arrete-n-1841-20-du-14-juillet-2020-modifiant-et-completant
-  title: arrêté n° 1841-20 du 14 juillet 2020 modifiant et complétant l'arrêté n° 787-14 portant révision des prix publics de vente des médicaments princeps, génériques et bio-similaires commercialisés au Maroc (Version Arabe)
+  title: arrêté n° 1841-20 du 14 juillet 2020 modifiant et complétant l'arrêté n° 787-14 portant révision des prix publics de vente des médicaments princeps, génériques et bio-similaires commercialisés
+    au Maroc (Version Arabe)
   year: 2020
   theme: reglementation
   type: Arrêté
@@ -5038,7 +5044,8 @@ documents:
   archived: '2026-12-13'
   lang: fr+ar
 - id: arrete-n-1749-20-du-3-juillet-2020-modifiant-et-completant-l
-  title: arrêté n° 1749-20 du 3 juillet 2020 modifiant et complétant l'arrêté n° 787-14 portant révision des prix publics de vente des médicaments princeps, génériques et bio-similaires commercialisés au Maroc (Version Arabe)
+  title: arrêté n° 1749-20 du 3 juillet 2020 modifiant et complétant l'arrêté n° 787-14 portant révision des prix publics de vente des médicaments princeps, génériques et bio-similaires commercialisés au
+    Maroc (Version Arabe)
   year: 2020
   theme: reglementation
   type: Arrêté
@@ -5179,16 +5186,10 @@ documents:
   type: Loi / Dahir
   source: Réglementation
   url: https://www.sante.gov.ma/Reglementation/SYSTEMEDESANTEETOFFREDESOINS/Loi-cadre_06.22_Ar.pdf
-  source_page: https://www.sante.gov.ma/Reglementation/Pages/SYSTEME-DE-SANTE-ET-OFFRE-DE-SOINS.aspx
-  legal: true
-  original_sha256: c313aef323edfe72428b00b5f9b9e35832d9595c7651a9259a9b97fadec62306
-  file: archive/reglementation/loi-n06-22-relative-au-systeme-national-de-sante-2.pdf
-  size: 165475
-  sha256: c313aef323edfe72428b00b5f9b9e35832d9595c7651a9259a9b97fadec62306
-  archived: '2026-12-13'
-  lang: ar
+  duplicate_of: loi-n06-22-relative-au-systeme-national-de-sante
 - id: decret-n-2-14-562-du-24-juillet-2015-pris-pour-lapplication
-  title: Décret n° 2-14-562 du 24 juillet 2015 pris pour l’application de la loi-cadre n° 34-09 relative au système de santé et à l'offre de soins en ce qui concerne l'organisation de l'offre de soins , la carte sanitaire et les SROS( BO n 6388 du 20-08-2015)
+  title: Décret n° 2-14-562 du 24 juillet 2015 pris pour l’application de la loi-cadre n° 34-09 relative au système de santé et à l'offre de soins en ce qui concerne l'organisation de l'offre de soins ,
+    la carte sanitaire et les SROS( BO n 6388 du 20-08-2015)
   year: 2015
   theme: reglementation
   type: Loi / Dahir
@@ -5218,7 +5219,8 @@ documents:
   archived: '2026-12-13'
   lang: fr+ar
 - id: arrete-du-ministre-de-la-sante-n-3370-18-du-8-novembre-2018
-  title: arrété du ministre de la santé n° 3370-18 du 8 novembre 2018 modifiant et complétant l'arrêté n° 3272-15 déterminant la liste des établissements sanitaires constituant le réseau hospitalier relevant du ministère de la santé
+  title: arrété du ministre de la santé n° 3370-18 du 8 novembre 2018 modifiant et complétant l'arrêté n° 3272-15 déterminant la liste des établissements sanitaires constituant le réseau hospitalier relevant
+    du ministère de la santé
   year: 2018
   theme: reglementation
   type: Arrêté
@@ -5353,7 +5355,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: decret-n-2-22-811-du-2-rajab-1444-24-janvier-2022-modifiant
-  title: Décret n° 2.22.811 du 2 Rajab 1444 (24 janvier 2022) modifiant et complétant le décret n° 2.94.285 du 17 Jumada al-Akhira 1415 (21 novembre 1994) relatif aux compétences et à l'organisation du ministère de Santé publique.
+  title: Décret n° 2.22.811 du 2 Rajab 1444 (24 janvier 2022) modifiant et complétant le décret n° 2.94.285 du 17 Jumada al-Akhira 1415 (21 novembre 1994) relatif aux compétences et à l'organisation du
+    ministère de Santé publique.
   year: 1994
   theme: reglementation
   type: Décret
@@ -5367,6 +5370,9 @@ documents:
   sha256: 824fed5c935ef7bd78c0f0a179607d72eaf8557e1a4e7e62221346b87ea10f3b
   archived: '2026-12-13'
   lang: ar
+  mirrors:
+  - url: https://www.sante.gov.ma/Reglementation/ORGANISATIONETATTRIBUTIONSDUMINISTEREDELASANTE/BO_7168_Ar-1.pdf
+    label: Autre lien officiel (Réglementation)
 - id: decret-n-2-94-285-relatif-aux-attributions-et-a-l-organisati
   title: Décret n° 2-94-285 relatif aux attributions et à l'organisation du ministère de la santé publique
   year: null
@@ -5428,22 +5434,17 @@ documents:
   archived: '2026-12-13'
   lang: ar
 - id: decret-n-2-22-811-du-2-rajab-1444-24-janvier-2022-modifiant-2
-  title: Décret n° 2.22.811 du 2 Rajab 1444 (24 janvier 2022) modifiant et complétant le décret n° 2.94.285 du 17 Joumada Al-Thani 1415 (21 novembre 1994) relatif aux attributions et à l'organisation du ministère de la santé publique.
+  title: Décret n° 2.22.811 du 2 Rajab 1444 (24 janvier 2022) modifiant et complétant le décret n° 2.94.285 du 17 Joumada Al-Thani 1415 (21 novembre 1994) relatif aux attributions et à l'organisation du
+    ministère de la santé publique.
   year: 1994
   theme: reglementation
   type: Décret
   source: Réglementation
   url: https://www.sante.gov.ma/Reglementation/ORGANISATIONETATTRIBUTIONSDUMINISTEREDELASANTE/BO_7168_Ar-1.pdf
-  source_page: https://www.sante.gov.ma/Reglementation/Pages/ORGANISATION-ET-ATTRIBUTIONS-DU-MINISTERE-DE-LA-SANTE.aspx
-  legal: true
-  original_sha256: 824fed5c935ef7bd78c0f0a179607d72eaf8557e1a4e7e62221346b87ea10f3b
-  file: archive/reglementation/decret-n-2-22-811-du-2-rajab-1444-24-janvier-2022-modifiant-2.pdf
-  size: 2973322
-  sha256: 824fed5c935ef7bd78c0f0a179607d72eaf8557e1a4e7e62221346b87ea10f3b
-  archived: '2026-12-13'
-  lang: ar
+  duplicate_of: decret-n-2-22-811-du-2-rajab-1444-24-janvier-2022-modifiant
 - id: decision-du-ministre-de-la-sante-et-de-la-protection-sociale
-  title: Décision du ministre de la Santé et de la Protection sociale n° 2656.22 publiée le 7 Rabi' al-Awwal 1444 (4 octobre 2022) complétant la décision du ministre de la Santé n° 3272.15 publiée le 24 Dhul-Hijjah 1436 (8 octobre 2015). )
+  title: Décision du ministre de la Santé et de la Protection sociale n° 2656.22 publiée le 7 Rabi' al-Awwal 1444 (4 octobre 2022) complétant la décision du ministre de la Santé n° 3272.15 publiée le 24
+    Dhul-Hijjah 1436 (8 octobre 2015). )
   year: 2015
   theme: reglementation
   type: Décision
@@ -5607,6 +5608,9 @@ documents:
   sha256: 9fe52869003050c21188473b1da749d9cf9c4dbb4dc151c72b0e39f11e04f641
   archived: '2026-12-13'
   lang: fr
+  mirrors:
+  - url: https://www.sante.gov.ma/Reglementation/ETABLISSEMENTSSOUSTUTELLEDUMINISTEREDELASANTE/456-11.pdf
+    label: Autre lien officiel (Réglementation)
 - id: decret-n-2-05-768-du-30-chaoual-1429-30-octobre-2008-relatif
   title: Décret n° 2-05-768 du 30 chaoual 1429 ( 30 octobre 2008 ) relatif à la délégation de signature des ministres, secrétaires d’Etat et sous-secrétaires d’Etat
   year: 2008
@@ -6088,7 +6092,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-n-2151-18-du-29-06-2018-fixant-les-conditions-et-les
-  title: Arrêté n° 2151-18 du 29-06-2018 fixant les conditions et les modalités d'intégration des administrateurs relevant du ministère de la santé dans certains cadres et grades prévus au décret n° 2-17-535( version arabe)
+  title: Arrêté n° 2151-18 du 29-06-2018 fixant les conditions et les modalités d'intégration des administrateurs relevant du ministère de la santé dans certains cadres et grades prévus au décret n° 2-17-535(
+    version arabe)
   year: 2018
   theme: reglementation
   type: Arrêté
@@ -6103,7 +6108,8 @@ documents:
   archived: '2026-12-13'
   lang: ar
 - id: arrete-du-ministre-de-la-sante-et-de-la-protection-sociale-n-2
-  title: Arrête du ministre de la Santé et de la Protection sociale n° 2294.23 publiée le 3 Muharram 1445 (21 juillet 2023) modifiant la décision du ministre de la Santé et de la Protection sociale n° 260.22 du 16 Jumada al-Akhirah 1443 (19 janvier 2022). )
+  title: Arrête du ministre de la Santé et de la Protection sociale n° 2294.23 publiée le 3 Muharram 1445 (21 juillet 2023) modifiant la décision du ministre de la Santé et de la Protection sociale n° 260.22
+    du 16 Jumada al-Akhirah 1443 (19 janvier 2022). )
   year: 2022
   theme: reglementation
   type: Arrêté
@@ -6118,7 +6124,8 @@ documents:
   archived: '2026-12-13'
   lang: ar
 - id: arrete-du-ministre-de-la-sante-et-de-la-protection-sociale-n-3
-  title: Arrête du ministre de la Santé et de la Protection sociale n° 1644.23 publiée le 11 Shawwal 1444 (2 mai 2023) modifiant la décision du ministre de la Santé et de la Protection sociale n° 260.22 du 16 Jumada al-Akhirah 1443 (19 janvier 2022). )
+  title: Arrête du ministre de la Santé et de la Protection sociale n° 1644.23 publiée le 11 Shawwal 1444 (2 mai 2023) modifiant la décision du ministre de la Santé et de la Protection sociale n° 260.22
+    du 16 Jumada al-Akhirah 1443 (19 janvier 2022). )
   year: 2022
   theme: reglementation
   type: Arrêté
@@ -6164,7 +6171,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: dahir-n-1-11-46-du-2-juin-2011-portant-promulgation-de-la-lo
-  title: Dahir n° 1-11-46 du 2 juin 2011 portant promulgation de la loi n° 19-11 modifiant l’article 44 de la loi n° 65-00 portant code de la couverture médicale de base, promulguée par le dahir n° 1-02-296 du 3 octobre 2002
+  title: Dahir n° 1-11-46 du 2 juin 2011 portant promulgation de la loi n° 19-11 modifiant l’article 44 de la loi n° 65-00 portant code de la couverture médicale de base, promulguée par le dahir n° 1-02-296
+    du 3 octobre 2002
   year: 2002
   theme: reglementation
   type: Loi / Dahir
@@ -6209,7 +6217,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: dahir-n-1-17-15-du-23-juin-2017-portant-promulgation-de-la-l
-  title: Dahir n° 1-17-15 du 23 juin 2017 portant promulgation de la loi n° 98-15 relative au régime de l’AMO de base pour les catégories des professionnels, des travailleurs indépendants et des personnes non salariées exerçant une activité libérale
+  title: Dahir n° 1-17-15 du 23 juin 2017 portant promulgation de la loi n° 98-15 relative au régime de l’AMO de base pour les catégories des professionnels, des travailleurs indépendants et des personnes
+    non salariées exerçant une activité libérale
   year: 2017
   theme: reglementation
   type: Loi / Dahir
@@ -6404,7 +6413,8 @@ documents:
   archived: '2026-12-13'
   lang: ar
 - id: arrete-du-ministre-de-la-sante-n-3127-15-du-21-septembre-201
-  title: Arrêté du ministre de la santé n° 3127-15 du 21 septembre 2015 étendant l’application des dispositions de certains arrêtés du ministre de la santé au régime de l’assurance maladie obligatoire de base des étudiants
+  title: Arrêté du ministre de la santé n° 3127-15 du 21 septembre 2015 étendant l’application des dispositions de certains arrêtés du ministre de la santé au régime de l’assurance maladie obligatoire de
+    base des étudiants
   year: 2015
   theme: reglementation
   type: Arrêté
@@ -6419,7 +6429,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-n-3128-15-du-21-septembre-2015-fixant-la-liste-des-et
-  title: Arrêté n° 3128-15 du 21 septembre 2015 fixant la liste des établissements de l’enseignement supérieur et de la formation professionnelle publics et privés dont les étudiants sont soumis au régime de l’AMO des étudiants
+  title: Arrêté n° 3128-15 du 21 septembre 2015 fixant la liste des établissements de l’enseignement supérieur et de la formation professionnelle publics et privés dont les étudiants sont soumis au régime
+    de l’AMO des étudiants
   year: 2015
   theme: reglementation
   type: Arrêté
@@ -6434,7 +6445,8 @@ documents:
   archived: '2026-12-13'
   lang: fr+ar
 - id: arrete-du-ministre-de-la-sante-n-3129-15-du-21-septembre-201
-  title: Arrêté du ministre de la santé n° 3129-15 du 21 septembre 2015 fixant le modèle de la déclaration produite par l’étudiant sur sa couverture médicale ainsi que la forme et le contenu de la demande d’immatriculation auprès de la CNOPS
+  title: Arrêté du ministre de la santé n° 3129-15 du 21 septembre 2015 fixant le modèle de la déclaration produite par l’étudiant sur sa couverture médicale ainsi que la forme et le contenu de la demande
+    d’immatriculation auprès de la CNOPS
   year: 2015
   theme: reglementation
   type: Arrêté
@@ -6449,7 +6461,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-3130-15-du-21-septembre-201
-  title: Arrêté du ministre de la santé n° 3130-15 du 21 septembre 2015 fixant la forme et le contenu des listes des adhérents, des assurés et de leurs ayants droit à produire à l’Agence nationale de l’assurance maladie ainsi que les modalités de leur envoi
+  title: Arrêté du ministre de la santé n° 3130-15 du 21 septembre 2015 fixant la forme et le contenu des listes des adhérents, des assurés et de leurs ayants droit à produire à l’Agence nationale de l’assurance
+    maladie ainsi que les modalités de leur envoi
   year: 2015
   theme: reglementation
   type: Arrêté
@@ -6464,7 +6477,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-3131-15-du-21-septembre-201
-  title: Arrêté du ministre de la santé n° 3131-15 du 21 septembre 2015 fixant la convention-cadre prévue à l’article 19 de la loi n° 116-12 relative au régime de l’assurance maladie obligatoire de base des étudiants
+  title: Arrêté du ministre de la santé n° 3131-15 du 21 septembre 2015 fixant la convention-cadre prévue à l’article 19 de la loi n° 116-12 relative au régime de l’assurance maladie obligatoire de base
+    des étudiants
   year: 2015
   theme: reglementation
   type: Arrêté
@@ -6494,7 +6508,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-1961-06-du-4-aout-2006-port
-  title: Arrêté du ministre de la santé n° 1961-06 du 4 aout 2006 portant approbation de la convention nationale conclue entre les organismes gestionnaires de l'assurance maladie obligatoire et les médecins et les établissements de soins du secteur privé
+  title: Arrêté du ministre de la santé n° 1961-06 du 4 aout 2006 portant approbation de la convention nationale conclue entre les organismes gestionnaires de l'assurance maladie obligatoire et les médecins
+    et les établissements de soins du secteur privé
   year: 1961
   theme: reglementation
   type: Arrêté
@@ -6509,7 +6524,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-239-07-du-6-mars-2007-porta
-  title: Arrêté du ministre de la santé n° 239-07 du 6 mars 2007 portant approbation de l’avenant n° 1 à la convention nationale conclue entre les organismes gestionnaires de l’assurance maladie obligatoire et les médecins et les établissements de soins
+  title: Arrêté du ministre de la santé n° 239-07 du 6 mars 2007 portant approbation de l’avenant n° 1 à la convention nationale conclue entre les organismes gestionnaires de l’assurance maladie obligatoire
+    et les médecins et les établissements de soins
   year: 2007
   theme: reglementation
   type: Arrêté
@@ -6524,7 +6540,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-2284-05-du-7-novembre-2005
-  title: Arrêté du ministre de la santé n° 2284-05 du 7 novembre 2005 fixant la liste des maladies donnant lieu à exonération de la rémunération des services et prestations rendus par les hôpitaux et services relevant du ministère de la santé
+  title: Arrêté du ministre de la santé n° 2284-05 du 7 novembre 2005 fixant la liste des maladies donnant lieu à exonération de la rémunération des services et prestations rendus par les hôpitaux et services
+    relevant du ministère de la santé
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -6539,7 +6556,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-n-2516-05-du-5-septembre-2005-fixant-la-liste-des-app
-  title: Arrêté n° 2516-05 du 5 septembre 2005 fixant la liste des appareils de prothèse et d'orthèse médicales, des dispositifs médicaux et implants admis au remboursement ou à la prise en charge au titre de l'AMO et implants....
+  title: Arrêté n° 2516-05 du 5 septembre 2005 fixant la liste des appareils de prothèse et d'orthèse médicales, des dispositifs médicaux et implants admis au remboursement ou à la prise en charge au titre
+    de l'AMO et implants....
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -6599,7 +6617,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-la-sante-n-1645-19-du-21-mai-2019-modifia
-  title: Arrêté du ministre la santé n° 1645-19 du 21 mai 2019 modifiant l’arrêté du ministre de la santé n° 366-16 portant désignation des représentants du personnel dans les commissions administratives paritaires centrales du ministère de la santé (Arabe)
+  title: Arrêté du ministre la santé n° 1645-19 du 21 mai 2019 modifiant l’arrêté du ministre de la santé n° 366-16 portant désignation des représentants du personnel dans les commissions administratives
+    paritaires centrales du ministère de la santé (Arabe)
   year: 2019
   theme: reglementation
   type: Arrêté
@@ -6643,6 +6662,9 @@ documents:
   sha256: 8dd73c99ad56a08cea8fa3f98b82d9ee2aae6353dfdf45872255ca67e079972d
   archived: '2026-12-13'
   lang: fr
+  mirrors:
+  - url: https://www.sante.gov.ma/Reglementation/PRATIQUEDESMETIERSDESANTEDANSLESECTEURPRIVE/loi%20n%C2%B0%2017-04%20(fr).pdf
+    label: Autre lien officiel (Réglementation)
 - id: decret-n-2-99-80-fixant-les-modalites-de-remuneration-des-se
   title: Décret n° 2-99-80 fixant les modalités de rémunération des services et prestations rendus par les hôpitaux et services relevant du ministère chargé de la santé
   year: null
@@ -6734,7 +6756,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-conjoint-du-ministre-de-la-sante-et-du-ministre-des-f
-  title: Arrêté conjoint du ministre de la santé et du ministre des finances et de la privatisation n° 10-04 fixant les tarifs des services et prestations rendus par les hôpitaux et services relevant du ministère de la santé
+  title: Arrêté conjoint du ministre de la santé et du ministre des finances et de la privatisation n° 10-04 fixant les tarifs des services et prestations rendus par les hôpitaux et services relevant du
+    ministère de la santé
   year: null
   theme: reglementation
   type: Arrêté
@@ -6794,7 +6817,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-2076-14-du-7-chaabane-1435
-  title: Arrêté du ministre de la santé n° 2076-14 du 7 chaabane 1435 ( 5 juin 2014 ) fixant les prix publics de vente de certains médicaments princeps et homologuant les prix publics de vente de certains médicaments génériques
+  title: Arrêté du ministre de la santé n° 2076-14 du 7 chaabane 1435 ( 5 juin 2014 ) fixant les prix publics de vente de certains médicaments princeps et homologuant les prix publics de vente de certains
+    médicaments génériques
   year: 2014
   theme: reglementation
   type: Arrêté
@@ -6809,7 +6833,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-2077-14-du-5-juin-2014-modi
-  title: Arrêté du ministre de la santé n° 2077-14 du 5 juin 2014 modifiant l’arrêté n° 787-14 du 7 joumada II 1435 (7 avril 2014 ) portant révision des prix publics de vente des médicaments princeps, génériques et bio-similaires commercialisés au maroc
+  title: Arrêté du ministre de la santé n° 2077-14 du 5 juin 2014 modifiant l’arrêté n° 787-14 du 7 joumada II 1435 (7 avril 2014 ) portant révision des prix publics de vente des médicaments princeps, génériques
+    et bio-similaires commercialisés au maroc
   year: 2014
   theme: reglementation
   type: Arrêté
@@ -7049,7 +7074,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-conjoint-du-ministre-de-la-justice-et-du-ministre-de
-  title: Arrêté conjoint du ministre de la justice et du ministre de la santé n° 1317-04 du 29 juillet 2004 portant application des articles 10, 14 et 15 de la loi n° 16-98 relative au don, au prélèvement et à la transplantation d’organes
+  title: Arrêté conjoint du ministre de la justice et du ministre de la santé n° 1317-04 du 29 juillet 2004 portant application des articles 10, 14 et 15 de la loi n° 16-98 relative au don, au prélèvement
+    et à la transplantation d’organes
   year: 2004
   theme: reglementation
   type: Arrêté
@@ -7064,7 +7090,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-1318-04-du-29-juillet-2004
-  title: Arrêté du ministre de la santé n° 1318-04 du 29 juillet 2004 portant application de l’article 17 de la loi n° 16-98 relative au don, au prélèvement et à la transplantation d’organes et de tissus humains
+  title: Arrêté du ministre de la santé n° 1318-04 du 29 juillet 2004 portant application de l’article 17 de la loi n° 16-98 relative au don, au prélèvement et à la transplantation d’organes et de tissus
+    humains
   year: 2004
   theme: reglementation
   type: Arrêté
@@ -7079,7 +7106,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-conjoint-du-ministre-de-la-justice-et-du-ministre-de-2
-  title: Arrêté conjoint du ministre de la justice et du ministre de la santé n° 1319-04 du 29 juillet 2004 portant application de l’article 24 de la loi n° 16-98 relative au don, au prélèvement et à la transplantation d’organes et de tissus humains
+  title: Arrêté conjoint du ministre de la justice et du ministre de la santé n° 1319-04 du 29 juillet 2004 portant application de l’article 24 de la loi n° 16-98 relative au don, au prélèvement et à la
+    transplantation d’organes et de tissus humains
   year: 2004
   theme: reglementation
   type: Arrêté
@@ -7109,7 +7137,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-162-11-du-18-janvier-2011-m
-  title: Arrêté du ministre de la santé n° 162-11 du 18 janvier 2011 modifiant l’arrêté du ministre de la santé n° 1641-03 du 15 ramadan 1424 ( 10 novembre 2003 fixant les signes cliniques et para-cliniques concordant pour le constat de la mort cérébrale
+  title: Arrêté du ministre de la santé n° 162-11 du 18 janvier 2011 modifiant l’arrêté du ministre de la santé n° 1641-03 du 15 ramadan 1424 ( 10 novembre 2003 fixant les signes cliniques et para-cliniques
+    concordant pour le constat de la mort cérébrale
   year: 2011
   theme: reglementation
   type: Arrêté
@@ -7259,7 +7288,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-1715-00-du-30-11-2000-compl
-  title: Arrêté du ministre de la santé n° 1715-00 du 30-11-2000 complétant l'arrêté n° 683-95 fixant les modalités d'application du décret royal portant loi rendant obligatoire la déclaration de certaines maladies
+  title: Arrêté du ministre de la santé n° 1715-00 du 30-11-2000 complétant l'arrêté n° 683-95 fixant les modalités d'application du décret royal portant loi rendant obligatoire la déclaration de certaines
+    maladies
   year: 2000
   theme: reglementation
   type: Arrêté
@@ -7274,7 +7304,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-1020-03-du-23-mai-2003-comp
-  title: Arrêté du ministre de la santé n° 1020-03 du 23 mai 2003 complétant l'arrêté n° 683-95 fixant les modalités d'application du décret royal portant loi rendant obligatoire la déclaration de certaines maladies
+  title: Arrêté du ministre de la santé n° 1020-03 du 23 mai 2003 complétant l'arrêté n° 683-95 fixant les modalités d'application du décret royal portant loi rendant obligatoire la déclaration de certaines
+    maladies
   year: 2003
   theme: reglementation
   type: Arrêté
@@ -7289,7 +7320,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-2380-09-du-07-09-2009-compl
-  title: Arrêté du ministre de la santé n° 2380-09 du 07-09-2009 complétant l'arrêté n° 683-95 fixant les modalités d'application du décret royal portant loi rendant obligatoire la déclaration de certaines maladies
+  title: Arrêté du ministre de la santé n° 2380-09 du 07-09-2009 complétant l'arrêté n° 683-95 fixant les modalités d'application du décret royal portant loi rendant obligatoire la déclaration de certaines
+    maladies
   year: 2009
   theme: reglementation
   type: Arrêté
@@ -7304,7 +7336,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-conjoint-du-ministre-de-lagriculture-de-la-peche-mari
-  title: arrêté conjoint du ministre de l’agriculture, de la pêche maritime, .. et du ministre de la santé n°293-19 du 15 février 2019 fixant la liste et les limites des critères microbiologiques autorisées dans les produits alimentaires-(Version Arabe)
+  title: arrêté conjoint du ministre de l’agriculture, de la pêche maritime, .. et du ministre de la santé n°293-19 du 15 février 2019 fixant la liste et les limites des critères microbiologiques autorisées
+    dans les produits alimentaires-(Version Arabe)
   year: 2019
   theme: reglementation
   type: Arrêté
@@ -7364,7 +7397,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-publique-n-1341-77-du-2-mohar
-  title: Arrêté du ministre de la santé publique n° 1341-77 du 2 moharrem 1398 ( 13 décembre 1977 ) fixant la nomenclature générale des actes professionnelle des médecins, chirurgiens-dentistes, sages-femmes et auxiliaires médicaux
+  title: Arrêté du ministre de la santé publique n° 1341-77 du 2 moharrem 1398 ( 13 décembre 1977 ) fixant la nomenclature générale des actes professionnelle des médecins, chirurgiens-dentistes, sages-femmes
+    et auxiliaires médicaux
   year: 1977
   theme: reglementation
   type: Arrêté
@@ -7379,7 +7413,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-des-finances-et-de-la-privatisation-n-167
-  title: Arrêté du ministre des finances et de la privatisation n° 1670-03 du 20 joumada II 1424 ( 19 août 2003 ) fixant la nomenclature des pièces justificatives des propositions d'engagement des dépenses de l'Etat
+  title: Arrêté du ministre des finances et de la privatisation n° 1670-03 du 20 joumada II 1424 ( 19 août 2003 ) fixant la nomenclature des pièces justificatives des propositions d'engagement des dépenses
+    de l'Etat
   year: 2003
   theme: reglementation
   type: Arrêté
@@ -7454,7 +7489,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: dahir-portant-loi-n-1-73-282-du-28-rebia-ii-1394-21-mai-1974
-  title: Dahir portant loi n° 1-73-282 du 28 rebia II 1394 ( 21 mai 1974 ) relatif à la répression de la toxicomanie et la prévention des toxicomanes et modifiant le dahir du 12 rebia II 1341 ( 2 décembre 1922 )
+  title: Dahir portant loi n° 1-73-282 du 28 rebia II 1394 ( 21 mai 1974 ) relatif à la répression de la toxicomanie et la prévention des toxicomanes et modifiant le dahir du 12 rebia II 1341 ( 2 décembre
+    1922 )
   year: 1974
   theme: reglementation
   type: Loi / Dahir
@@ -7784,7 +7820,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-des-finances-et-des-investissements-exter
-  title: Arrêté du ministre des finances et des investissements extérieurs n° 1542-96 du 5 rabii I 1417 ( 22 juillet 1996 ) excluant du champ d'application du Régime collectif d'allocation de retraite, une catégorie du personnel du centre hospitalier Ibn Sina
+  title: Arrêté du ministre des finances et des investissements extérieurs n° 1542-96 du 5 rabii I 1417 ( 22 juillet 1996 ) excluant du champ d'application du Régime collectif d'allocation de retraite,
+    une catégorie du personnel du centre hospitalier Ibn Sina
   year: 1996
   theme: reglementation
   type: Arrêté
@@ -7820,14 +7857,7 @@ documents:
   type: Arrêté
   source: Réglementation
   url: https://www.sante.gov.ma/Reglementation/ETABLISSEMENTSSOUSTUTELLEDUMINISTEREDELASANTE/456-11.pdf
-  source_page: https://www.sante.gov.ma/Reglementation/Pages/ETABLISSEMENTS-SOUS-TUTELLE-DU-MINISTERE-DE-LA-SANTE.aspx
-  legal: true
-  original_sha256: 9fe52869003050c21188473b1da749d9cf9c4dbb4dc151c72b0e39f11e04f641
-  file: archive/reglementation/arrete-de-la-ministre-de-la-sante-n-456-11-portant-reglement.pdf
-  size: 1192200
-  sha256: 9fe52869003050c21188473b1da749d9cf9c4dbb4dc151c72b0e39f11e04f641
-  archived: '2026-12-13'
-  lang: fr
+  duplicate_of: arrete-de-la-ministre-de-la-sante-n-456-11-du-06-07-2010-por
 - id: la-loi-n-01-00-portant-organisation-de-l-enseignement-superi
   title: La loi n° 01-00 portant organisation de l'enseignement supérieur
   year: null
@@ -7964,7 +7994,8 @@ documents:
   archived: '2026-12-13'
   lang: ar
 - id: decret-n-1895-21-du-ministre-de-la-sante-en-date-du-4-dhul-h
-  title: Décret n° 1895.21 du ministre de la santé en date du 4 Dhul Hijjah 1442 (15 juillet 2021) complétant le décret n° 2146.14 du ministre de la santé en date du 8 Shaaban 1435 (6 juin 2014) fixant le siège et les annexes des instituts supérieurs
+  title: Décret n° 1895.21 du ministre de la santé en date du 4 Dhul Hijjah 1442 (15 juillet 2021) complétant le décret n° 2146.14 du ministre de la santé en date du 8 Shaaban 1435 (6 juin 2014) fixant
+    le siège et les annexes des instituts supérieurs
   year: 2014
   theme: reglementation
   type: Décret
@@ -7994,7 +8025,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-conjoint-n-3082-14-fixant-les-filieres-de-formation-l
-  title: Arrêté conjoint n° 3082-14 fixant les filières de formation, les conditions d’accès, le régime des études et des évaluations du cycle de spécialisation en santé publique et en management de la santé à l’Ecole nationale de santé publique
+  title: Arrêté conjoint n° 3082-14 fixant les filières de formation, les conditions d’accès, le régime des études et des évaluations du cycle de spécialisation en santé publique et en management de la
+    santé à l’Ecole nationale de santé publique
   year: null
   theme: reglementation
   type: Arrêté
@@ -8024,7 +8056,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: dahir-n-1-99-126-du-15-safar-1421-19-mai-2000-portant-public
-  title: Dahir n° 1-99-126 du 15 safar 1421 ( 19 mai 2000 ) portant publication de la convention commune sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs faite à Vienne le 29 septembre 1997
+  title: Dahir n° 1-99-126 du 15 safar 1421 ( 19 mai 2000 ) portant publication de la convention commune sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs
+    faite à Vienne le 29 septembre 1997
   year: 1997
   theme: reglementation
   type: Loi / Dahir
@@ -8039,7 +8072,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: dahir-n-1-96-92-du-24-novembre-2000-portant-publication-de-l
-  title: Dahir n° 1-96-92 du 24 novembre 2000 portant publication de la convention de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination faite à Bâle le 22 mars 1989
+  title: Dahir n° 1-96-92 du 24 novembre 2000 portant publication de la convention de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination faite à Bâle le 22 mars
+    1989
   year: 1989
   theme: reglementation
   type: Loi / Dahir
@@ -8159,7 +8193,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: decret-n-2-84-31-du-21-janvier-1985-pris-pour-l-application
-  title: Décret n° 2-84-31 du 21 janvier 1985 pris pour l'application de la loi n° 22-82 relative au Laboratoire officiel d'analyses et de recherches chimiques de Casablanca, promulguée par dahir n° 1-83-179 du 5 octobre 1984.
+  title: Décret n° 2-84-31 du 21 janvier 1985 pris pour l'application de la loi n° 22-82 relative au Laboratoire officiel d'analyses et de recherches chimiques de Casablanca, promulguée par dahir n° 1-83-179
+    du 5 octobre 1984.
   year: 1984
   theme: reglementation
   type: Décret
@@ -8414,7 +8449,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: decret-n-2-99-734-du-9-octobre-2002-pris-pour-l-application
-  title: Décret n° 2-99-734 du 9 octobre 2002 pris pour l'application de l'article premier du dahir n° 1-59-367 portant réglementation de l'exercice des professions de pharmacien, chirurgien-dentiste, herboriste et sage-femme
+  title: Décret n° 2-99-734 du 9 octobre 2002 pris pour l'application de l'article premier du dahir n° 1-59-367 portant réglementation de l'exercice des professions de pharmacien, chirurgien-dentiste, herboriste
+    et sage-femme
   year: 2002
   theme: reglementation
   type: Décret
@@ -8480,14 +8516,7 @@ documents:
   type: Loi / Dahir
   source: Réglementation
   url: https://www.sante.gov.ma/Reglementation/PRATIQUEDESMETIERSDESANTEDANSLESECTEURPRIVE/loi%20n%C2%B0%2017-04%20(fr).pdf
-  source_page: https://www.sante.gov.ma/Reglementation/Pages/Affaires%20Professionnelles_Pharma.aspx
-  legal: true
-  original_sha256: 8dd73c99ad56a08cea8fa3f98b82d9ee2aae6353dfdf45872255ca67e079972d
-  file: archive/reglementation/la-loi-n-17-04-portant-code-du-medicament-et-de-la-pharmacie-2.pdf
-  size: 439902
-  sha256: 8dd73c99ad56a08cea8fa3f98b82d9ee2aae6353dfdf45872255ca67e079972d
-  archived: '2026-12-13'
-  lang: fr
+  duplicate_of: loi-n-17-04-portant-code-du-medicament-et-de-la-pharmacie-pr
 - id: dahir-n-1-59-367-du-19-fevrier-1960-portant-reglementation-d
   title: Dahir n° 1-59-367 du 19 février 1960 portant réglementation de l'exercice des professions de médecin, pharmacien, chirurgien dentiste, herboriste et sage-femme(particulièrement article 9)
   year: 1960
@@ -8534,7 +8563,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-902-08-du-21-juillet-2008-f
-  title: Arrêté du ministre de la santé n° 902-08 du 21 juillet 2008 fixant les normes techniques d’installation, de salubrité et de surface relatives au local devant abriter une officine de pharmacie ainsi que les normes techniques relatives aux
+  title: Arrêté du ministre de la santé n° 902-08 du 21 juillet 2008 fixant les normes techniques d’installation, de salubrité et de surface relatives au local devant abriter une officine de pharmacie ainsi
+    que les normes techniques relatives aux
   year: 2008
   theme: reglementation
   type: Arrêté
@@ -8862,14 +8892,8 @@ documents:
   type: Manuel
   source: CAPM — Manuels & Guides
   url: https://www.capm-sante.ma/uploads/documents/78.jpeg
-  source_page: https://www.capm-sante.ma/manuel
-  publisher: CAPM (MSPS)
-  original_sha256: e210e29468db1042e842b684610f33eecd8515146d7685ed8ff0a4e2c8d6215d
-  file: archive/toxicologie/le-manuel-des-bonnes-pratiques-de-pharmacovigilance-2.jpg
-  size: 63249
-  sha256: e210e29468db1042e842b684610f33eecd8515146d7685ed8ff0a4e2c8d6215d
-  archived: '2026-12-13'
-  lang: fr
+  duplicate_of: le-manuel-des-bonnes-pratiques-de-pharmacovigilance
+  note: Image décorative (pas un document), retirée.
 - id: le-manuel-des-bonnes-pratiques-de-pharmacovigilance
   title: Le Manuel des Bonnes Pratiques de Pharmacovigilance
   year: null
@@ -8886,6 +8910,9 @@ documents:
   archived: '2026-12-13'
   lang: fr
   bookmarks_added: true
+  mirrors:
+  - url: https://www.capm-sante.ma/uploads/documents/BPPV.pdf
+    label: Autre lien officiel (CAPM — Vigilances & laboratoire)
 - id: questions-et-reponses-sur-la-sante-mentale
   title: Questions et Réponses sur la Santé Mentale
   year: null
@@ -8916,6 +8943,7 @@ documents:
   sha256: bd6d1f33d13ee445c1c269d085c7bca108639ddc233534b634689949c31b6361
   archived: '2026-12-13'
   lang: fr
+  superseded_by: calendrier-national-de-vaccination-2025
 - id: guide-de-pelerinage-2023
   title: Guide de pèlerinage
   year: 2023
@@ -10144,15 +10172,7 @@ documents:
   type: Manuel
   source: CAPM — Vigilances & laboratoire
   url: https://www.capm-sante.ma/uploads/documents/BPPV.pdf
-  source_page: https://www.capm-sante.ma/pv-pharmacovigilance
-  publisher: CAPM (MSPS)
-  original_sha256: 172a7db0cf6321140b4e5bb56ade3011814506bd92182c9e73dfddedf790391b
-  file: archive/toxicologie/manuel-de-bonnes-pratiques-de-pharmacovigilance.pdf
-  size: 1285882
-  sha256: 6aed438efa885a5981c6ff4d2f385b2ef517386ba5dffbad8b00dcd90c764c50
-  archived: '2026-12-13'
-  lang: fr
-  bookmarks_added: true
+  duplicate_of: le-manuel-des-bonnes-pratiques-de-pharmacovigilance
 - id: capm-procedure-depot-produit-cosmetique
   title: Procédure de dépôt du produit cosmétique
   year: null
@@ -10351,7 +10371,7 @@ documents:
   archived: '2026-12-13'
   lang: en
 - id: calendrier-vaccination-maroc-capm
-  title: Calendrier Vaccination Maroc
+  title: Calendrier de vaccination du Maroc (tableau par âge et antigène)
   year: null
   theme: infectieux
   type: Référentiel
@@ -10372,14 +10392,7 @@ documents:
   type: Référentiel
   source: CAPM — Vigilances & laboratoire
   url: https://www.capm-sante.ma/uploads/documents/Aide-Memoire.pdf
-  source_page: https://www.capm-sante.ma/vsn
-  publisher: CAPM (MSPS)
-  original_sha256: d0025d6e853d99f8bbf2a404416dcc0e15998b67c0d55ef91ad90cd10e72a568
-  file: archive/infectieux/les-evenements-indesirables-post-vaccinaux.pdf
-  size: 832236
-  sha256: d0025d6e853d99f8bbf2a404416dcc0e15998b67c0d55ef91ad90cd10e72a568
-  archived: '2026-12-13'
-  lang: fr
+  duplicate_of: aide-memoire-eipv
 - id: manuel-pratique-sur-la-vaccination-a-lintention-des-professi
   title: Manuel Pratique sur la vaccination à l’intention des Professionnels de Santé
   year: 2016
@@ -10404,14 +10417,7 @@ documents:
   type: Rapport
   source: CAPM — Vigilances & laboratoire
   url: https://www.capm-sante.ma/uploads/documents/Ebook_PRT_CALENDRIER_PNI_2016.pdf
-  source_page: https://www.capm-sante.ma/vsn
-  publisher: CAPM (MSPS)
-  original_sha256: 098c99786e6691f1236d4f84deafe5527175bac5fcb2f8e3959b74ac015f71f4
-  file: archive/infectieux/programme-national-dimmunisation-evolution-et-perspectives.pdf
-  size: 1914569
-  sha256: 098c99786e6691f1236d4f84deafe5527175bac5fcb2f8e3959b74ac015f71f4
-  archived: '2026-12-13'
-  lang: fr
+  duplicate_of: pni-evolution-et-perspectives-2016
 - id: modalites-de-prelevements-pour-analyses-toxicologiques
   title: Modalités de prélèvements pour analyses toxicologiques
   year: null
@@ -14560,13 +14566,15 @@ documents:
   source: Fichier personnel
   url: null
   source_page: null
-  note: Modèle officiel du certificat de décès (partie administrative et partie médicale sur les causes du décès). Version mise à jour fournie par le propriétaire du wiki ; à utiliser avec le guide de la certification des causes médicales de décès.
+  note: Modèle officiel du certificat de décès (partie administrative et partie médicale sur les causes du décès). Version mise à jour fournie par le propriétaire du wiki ; à utiliser avec le guide de la
+    certification des causes médicales de décès.
   file: archive/organisation/certificat-de-deces-formulaire.pdf
   size: 719888
   sha256: a62192031f00674ca942e050e36008e5228c7e8835063c9c93df3eb21f95908b
   archived: '2026-12-16'
   pages: 2
   lang: fr+ar
+  superseded_by: certificat-de-deces-formulaire-a4-texte
 - id: depliant-instructions-certificat-de-deces
   title: Dépliant des instructions pour remplir le certificat de décès
   year: 2021
@@ -14596,6 +14604,7 @@ documents:
   archived: '2026-12-16'
   pages: 86
   lang: fr
+  superseded_by: guide-de-la-certification-des-causes-medicales-de-deces
 - id: guide-pratique-symptomes-respiratoires-pal-2001-centres-de-sante
   title: Guide pratique pour la prise en charge des malades ayant des symptômes respiratoires dans les formations sanitaires de base au Maroc (approche PAL) — volume formations sanitaires de base (WHO/CDS/TB/2002.298a)
   year: 2001
@@ -14604,10 +14613,60 @@ documents:
   source: Internet Archive (archive.org)
   url: https://archive.org/download/manualzilla-id-6464495/6464495.pdf
   source_page: https://archive.org/details/manualzilla-id-6464495
-  note: Ministère de la Santé, Direction de l'Épidémiologie et de Lutte contre les Maladies, décembre 2001 (avec l'OMS et l'UICTMR, réf. WHO/CDS/TB/2002.298a). Plus en ligne sur sante.gov.ma ; copie trouvée sur archive.org.
+  note: Ministère de la Santé, Direction de l'Épidémiologie et de Lutte contre les Maladies, décembre 2001 (avec l'OMS et l'UICTMR, réf. WHO/CDS/TB/2002.298a). Plus en ligne sur sante.gov.ma ; copie trouvée
+    sur archive.org.
   original_sha256: 802eb2c72f56f788b4726889630c4d37b7c2e575a24bfca1af3955e11d092c46
   file: archive/infectieux/guide-pratique-symptomes-respiratoires-pal-2001-centres-de-sante.pdf
-  size: 408576
-  sha256: 802eb2c72f56f788b4726889630c4d37b7c2e575a24bfca1af3955e11d092c46
+  size: 397120
+  sha256: 8076c681b803f8e08d2cb94a9dd6914c3df070944fcd0ced0ec202bf4154e851
   archived: '2026-12-16'
   lang: fr
+  bookmarks_added: true
+- id: guide-national-prise-en-charge-vih-enfant-2021
+  title: Guide national de prise en charge de l'infection à VIH chez l'enfant, à l'usage des professionnels de la santé
+  year: 2021
+  theme: infectieux
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  file: archive/infectieux/guide-national-prise-en-charge-vih-enfant-2021.pdf
+  size: 8267097
+  sha256: 549aa866a661945269a3b2ae15a1683d6eb4ca407f85331adf2df8975b70509b
+  archived: '2026-12-16'
+  pages: 97
+  lang: fr
+  bookmarks_added: true
+- id: guide-des-urgences-pediatriques-edition-2018
+  title: Guide des urgences pédiatriques — édition 2018 (128 p.)
+  year: 2018
+  theme: mere-enfant
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  note: Première édition (fichier de décembre 2017, 128 pages, conduites à tenir de A à Z). Remplacée par l'édition complète de 336 pages publiée en 2019.
+  compressed: true
+  file: archive/mere-enfant/guide-des-urgences-pediatriques-edition-2018.pdf
+  size: 1838985
+  sha256: ff67c4b0a96e45244be5dc2151eec282402d8176e208d08021ecea0095a2f59a
+  archived: '2026-12-16'
+  pages: 128
+  superseded_by: guide-des-urgences-pediatriques
+  lang: fr
+- id: certificat-de-deces-formulaire-a4-texte
+  title: Certificat de décès — شهادة معاينة الوفاة (formulaire officiel, A4, version texte avec instructions)
+  year: null
+  theme: organisation
+  type: Formulaire
+  source: Fichier personnel
+  url: null
+  source_page: null
+  note: 'Modèle officiel du certificat de décès refait en texte (OCR), format A4 : page 1 = formulaire, page 2 = instructions pour remplir la deuxième partie (causes du décès). Le texte français est sélectionnable
+    et cherchable ; l''extraction du texte arabe est imparfaite. Version fournie par le propriétaire du wiki (décembre 2026).'
+  file: archive/organisation/certificat-de-deces-formulaire-a4-texte.pdf
+  size: 368808
+  sha256: 0143a8a46e88976e7b227012e697717c6570f1015af4a9a05d607a7b72e4182e
+  archived: '2026-12-16'
+  pages: 2
+  lang: fr+ar

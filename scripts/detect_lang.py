@@ -83,7 +83,7 @@ def main():
     ap.add_argument("--jobs", type=int, default=6)
     a = ap.parse_args()
     raw = yaml.safe_load(CAT.read_text(encoding="utf-8"))
-    todo = [d for d in raw["documents"] if a.all or not d.get("lang")]
+    todo = [d for d in raw["documents"] if not d.get("duplicate_of") and (a.all or not d.get("lang"))]
     with ThreadPoolExecutor(a.jobs) as ex:
         res = dict(ex.map(detect, todo))
     for d in raw["documents"]:
