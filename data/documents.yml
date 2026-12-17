@@ -1202,15 +1202,16 @@ documents:
   lang: fr
   original_sha256: ac51e225e795b4b437eef03a9a4f6d18568cc9593f7dbe3ba918cea7e579e4da
 - id: guide-national-de-reference
-  title: Guide National de Référence
+  title: Guide national de référence – Guide pratique de la thérapie de maintenance à la méthadone au Maroc (traitement de substitution aux opiacés)
   year: 2018
-  theme: organisation
-  type: Référentiel
+  theme: addictologie-sante-mentale
+  type: Guide
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/10/Guide%20national%20de%20reference%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  note: 'DELM, Programme national de lutte contre les addictions : inclusion, évaluation initiale, induction et suivi du traitement à la méthadone. Volet clinique ; le volet réglementaire est le « Guide de réglementation de la méthadone 2018 ».'
   compressed: true
-  file: archive/organisation/guide-national-de-reference.pdf
+  file: archive/addictologie-sante-mentale/guide-national-de-reference.pdf
   size: 1301272
   sha256: e1823310fd8f083705f527a2cb60f68f0a87c5969a64f88c1e972937236be87f
   archived: '2026-12-12'
