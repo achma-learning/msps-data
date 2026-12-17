@@ -114,16 +114,17 @@ _Last synced: 2026-12-16 @ ad8da68 (+ uncommitted: versions & duplicates rule, n
 - **Material for MkDocs is EOL on 2027-05-05** (successor: Zensical). Versions are pinned.
 
 ## 7. Current State
-- **1001 documents, all 1001 backed up in `archive/` (1.4 GB)** after merging 11 duplicates; 9 entries are marked as old versions; 65 are labelled **Affiche** (to print). Languages: 871 fr, 83 ar, 45 fr+ar, 2 en.
+- **1002 documents, all 1002 backed up in `archive/` (1.4 GB)** after merging 11 duplicates; 10 entries are marked as old versions; 65 are labelled **Affiche** (to print). Languages: 872 fr, 83 ar, 45 fr+ar, 2 en.
   - 12 regional lists of rabies reference centres (2022), from the image map on `Pages/Centres-Antirabique.aspx`, next to the national rabies-centres map (2025).
   - 269 web pages saved as PDF: 249 Sehati health articles and practical-info sheets, 20 CAPM safety alerts (+2 alert posters).
   - 254 legal texts (`/Reglementation/` + sub-pages, + 1 CAPM circular).
   - 217 from the sante.gov.ma Publications pages; 102 found by AI search agents.
   - 116 CAPM: 53 issues of *Revue Toxicologie Maroc*, conduites à tenir, manuels, vigilance forms and bulletins, lab fiches, alerts.
-  - 30 Sehati posters/leaflets/FAQ; 23 from the owner's uploads (incl. the death-certificate form, its instructions leaflet, the 2019 certification guide, and the CAPM analysis catalogue recovered from the Wayback Machine); 1 from archive.org.
+  - 30 Sehati posters/leaflets/FAQ; 24 from the owner's uploads (incl. the 2017 essential-medicines list, the death-certificate form, its instructions leaflet, the 2019 certification guide, and the CAPM analysis catalogue recovered from the Wayback Machine); 1 from archive.org.
 - **No gap left:** `comptes-nationaux-de-la-sante-2010` (official server dead, 503) was recovered by hand from the Wayback Machine (2018 capture) and uploaded by the owner.
-- **Version groups so far:** vaccination calendar 2014 → 2018 → 2023 → 2025; certification guide 2019 → 2021; death-certificate form → A4 text version; paediatric emergency guide 2018 → 2019; child-TB guide July 2020 → Nov 2020 (rectified); Global Fund procedures 2019 → 2021; COVID procedures Nov 2020 → Jan 2021.
+- **Version groups so far:** vaccination calendar 2014 → 2018 → 2023 → 2025; certification guide 2019 → 2021; death-certificate form → A4 text version; paediatric emergency guide 2018 → 2019; child-TB guide July 2020 → Nov 2020 (rectified); Global Fund procedures 2019 → 2021; COVID procedures Nov 2020 → Jan 2021; essential-medicines list (LNME) 2017 → 2019.
 - **Working on now:** merged PRs #1–#10; the Carte Sanitaire key figures go in the next PR.
+- **Owner uploads checked 2026-12-17:** `by sante.gov.ma.zip` (10 documents) and `sehati.gov.ma.zip` (34 documents). All but two were already catalogued: same sha256, or same page count and text (our copy is the gs-compressed one). New: `nomenclature-nationale-medicaments-essentiels-2017` (404 on sante.gov.ma). Skipped: `courbe de croissance cdc.pdf` (US CDC, out of scope).
 - **Next up:** the site-wide Wayback lists in `manual-assistance.txt` (owner uploads them, or run `wayback_harvest.py` where web.archive.org is reachable); see `TRAJECTORY.md`.
 
 ## Finding more documents (search operators + agents)

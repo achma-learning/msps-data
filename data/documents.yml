@@ -15033,3 +15033,21 @@ documents:
   pages: 1
   snapshot: true
   lang: fr
+- id: nomenclature-nationale-medicaments-essentiels-2017
+  title: Nomenclature nationale des médicaments essentiels pour les établissements de santé relevant du MS – V.1/2017 (5e édition de la LNME)
+  year: 2017
+  theme: pharmacie
+  type: Protocole
+  source: Fichier personnel
+  url: null
+  source_page: null
+  publisher: MSPS
+  note: Liste annexée à la circulaire du 23 juin 2017 (version intégrale, 24 pages, cachet de la Direction des Hôpitaux et des Soins Ambulatoires). La lettre circulaire elle-même manque dans ce fichier.
+    Fichier retiré de sante.gov.ma ; copie fournie par le propriétaire du dépôt.
+  file: archive/pharmacie/nomenclature-nationale-medicaments-essentiels-2017.pdf
+  size: 7459813
+  sha256: 95dc5498df5178ef4517b231d2c982954408418f73e1f2a0eb1769950f715147
+  archived: '2026-12-17'
+  pages: 24
+  lang: fr
+  superseded_by: nomenclature-nationale-des-medicaments-et-dispositifs-medica
