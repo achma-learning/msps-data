@@ -8,7 +8,7 @@
 
 ## What it is
 
-A MkDocs Material wiki listing 1578 MSPS documents: national guides, treatment protocols, strategies, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins (back to 1990), 358 legal texts (laws, décrets, arrêtés, circulaires), the poison centre's (CAPM) conduites à tenir and all 53 issues of *Revue Toxicologie Maroc*, CAPM safety alerts, vigilance forms and lab fiches, Sehati posters and leaflets, the regional lists of rabies centres, and 249 Sehati health articles. Web pages are saved as PDF snapshots, so even content that was never a file has a backup. Mostly French, 225 in Arabic, 104 bilingual. No duplicates: when a document has several editions, all are kept, the newest is labelled *Dernière version* and older ones point to it. Documents made to be printed (posters, leaflets, one-page sheets) carry the **Affiche** label and are gathered on one page. The guides a GP in a *centre de santé* keeps at hand carry the **Guides2print** label and have their own page too. Each one has its own page with year, type, theme and language tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
+A MkDocs Material wiki listing 1696 MSPS documents: national guides, treatment protocols, strategies, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins (back to 1990), 469 legal texts (laws, décrets, arrêtés, circulaires, many also in their Arabic version), the poison centre's (CAPM) conduites à tenir and all 53 issues of *Revue Toxicologie Maroc*, CAPM safety alerts, vigilance forms and lab fiches, Sehati posters and leaflets, the regional lists of rabies centres, and 249 Sehati health articles. Web pages are saved as PDF snapshots, so even content that was never a file has a backup. Mostly French, 273 in Arabic, 104 bilingual. No duplicates: when a document has several editions, all are kept, the newest is labelled *Dernière version* and older ones point to it. Documents made to be printed (posters, leaflets, one-page sheets) carry the **Affiche** label and are gathered on one page. The guides a GP in a *centre de santé* keeps at hand carry the **Guides2print** label and have their own page too. Each one has its own page with year, type, theme and language tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
 
 What makes it different: **every PDF is backed up in this repo** (`archive/<theme>/`, 2.5 GB), so nothing is lost when sante.gov.ma moves or deletes a file. The whole site comes from one YAML file (`data/documents.yml`), and every official link has the broken `auth-` prefix removed.
 
@@ -75,9 +75,7 @@ python3 scripts/snapshot_pages.py
 python3 scripts/detect_lang.py
 ```
 
-```bash
-python3 scripts/add_bookmarks.py --write --catalogue
-```
+Backups are kept exactly as MSPS published them: no compression, and no bookmarks written into them. An interactive copy with OCR and bookmarks is planned, see [`to-do.md`](./to-do.md).
 
 - **Files the official sites deleted:** `python3 scripts/wayback_harvest.py` lists what the Internet Archive saved on the MSPS sites that the wiki lacks (needs access to web.archive.org).
 - **Your own PDFs:** list them in a small manifest and run `python3 scripts/import_local.py manifest.yml --root <folder>`. They land in `archive/<theme>/`, never at the repo root (format in `docs/contribuer.md`).
@@ -86,7 +84,11 @@ Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` an
 
 ## Second backup on the Internet Archive
 
-GitHub is one copy. From time to time (every 3 months, and after each big batch of new documents) the repo owner is asked to put a full snapshot on the Internet Archive, so the collection survives even if this repo disappears:
+GitHub is one copy. Every 3 months, and after each big batch of new documents, a full snapshot goes to the Internet Archive, so the collection survives even if this repo disappears.
+
+**Automatic (recommended):** the workflow `.github/workflows/ia-snapshot.yml` zips the repo, uploads it to archive.org as the item `msps-data-maroc-snapshot-<date>`, and asks the Wayback Machine to save the wiki's main pages. It runs on 1 January, April, July and October, or by hand: **Actions → Snapshot to the Internet Archive → Run workflow**. One-time setup by the owner: create free archive.org keys at https://archive.org/account/s3.php and add them as repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (**Settings → Secrets and variables → Actions**). The keys never appear in the repo. (The Wayback Machine itself saves web pages; a zip goes to an archive.org item.)
+
+**By hand**, if the workflow can't be used:
 
 1. Download the repo as a zip: **Code → Download ZIP** on GitHub, or https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip (about 2.5 GB).
 2. Rename it with the date, e.g. `msps-data-2026-12-16.zip`.
@@ -97,6 +99,15 @@ GitHub is one copy. From time to time (every 3 months, and after each big batch 
 When a snapshot is due, Claude adds a `TODO` line for it to `manual-assistance.txt`.
 
 ## What's new
+
+**118 more documents from the 215 sub-sites we had missed, and a page for the GP in a health centre.** sante.gov.ma has 226 sub-sites, not 11: a second SharePoint method lists them all. Their 1,232 unknown files gave 118 new documents, stored exactly as MSPS published them:
+- 111 legal texts, among them the **Arabic versions** of the AMO, RAMED, organ-donation and blood-donation texts (titled in Arabic with a French gloss)
+- **arrêté 2519-05** on pregnancy follow-up (4 prenatal visits, 3 after delivery), in French and Arabic
+- the national **pharmacovigilance form** (adverse drug reaction report, now in Guides2print)
+- texts on training institutes, health professions (1953–1996), hospital waste, blood transfusion, water and environment
+- the 2008–2012 sector strategy, the Carte sanitaire definitions, an AMO FAQ for professionals
+
+222 other addresses of known files became extra download buttons; 807 files were left out with a reason. The new page **Le centre de santé en pratique** lists, activity by activity (vaccination, pregnancy, chronic diseases, TB, notifiable diseases…), the documents a GP uses, with the key rules. It was built from what a real level-1 centre uses (an internship report, not published). Arrêté 683-95 (list of notifiable diseases) joined Guides2print (now 84).
 
 **572 more documents from the whole sante.gov.ma file store.** sante.gov.ma's SharePoint answers anonymous API requests, so we listed every file in every library (6,809 files), not only those linked from a page. After removing tenders, CVs, speeches, duplicates and non-MSPS files, 572 were new:
 - 107 legal texts, with their full official titles
@@ -129,6 +140,14 @@ They sit on one page, **Documents → Guides2print**, sorted by theme with page 
 
 **Posters, alerts and articles:** CAPM safety alerts, vigilance forms and bulletins, and every Sehati health article are now in, saved as PDF when they were only web pages (991 documents, 990 backed up). The CAPM analysis catalogue, deleted upstream, came back from the Internet Archive. Earlier: 254 legal texts, the full *Revue Toxicologie Maroc*, language tags, and `relevant-website.txt` re-checked every 6 months.
 
+## Later
+
+Planned, not started (details in [`to-do.md`](./to-do.md)):
+- **Originals always kept.** Some large PDFs were compressed and some got bookmarks written into them, so they are no longer byte-identical to what MSPS published. Their originals will be put back.
+- **An interactive copy of every PDF,** next to the original: searchable text (OCR, also for scans) and clickable bookmarks built from the document's table of contents.
+- Large files also hosted on the Internet Archive.
+- AI search over the whole collection (RAG, issue #15).
+
 ## Why I built this
 
 The Ministry publishes great material, but it's spread over a dozen SharePoint pages, half the links are broken, and finding "that 2024 TB guide" takes ten minutes. I wanted every MSPS PDF I find in one place, sorted, searchable and downloadable.
@@ -142,3 +161,4 @@ _No license file yet._ The documents belong to the Ministère de la Santé et de
 - [`CONTEXT.md`](./CONTEXT.md): for AI assistants joining the project
 - [`TRAJECTORY.md`](./TRAJECTORY.md): the final goal and the to-do list
 - [`search.md`](./search.md): how the documents were found, and how to search again
+- [`to-do.md`](./to-do.md): later work, starting with the most important rule: every original file is kept untouched, next to an interactive copy with OCR and bookmarks

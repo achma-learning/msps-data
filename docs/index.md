@@ -11,6 +11,7 @@ Les guides, protocoles, stratégies, enquêtes et bulletins publiés par le **Mi
     - Barre de recherche en haut (touche ++s++ ou ++f++) — cherche dans tous les titres.
     - [Tous les documents](tous.md) — un seul tableau filtrable (ex. `tuberculose 2024 guide`).
     - [Par année](annees.md) · [Par tag](tags.md) — retrouver les nouveautés 2024, 2025, 2026…
+    - Médecin généraliste en centre de santé : [Le centre de santé en pratique](centre-de-sante.md) (documents par activité) · [Guides2print](guides2print.md) (guides à imprimer).
 
 ## Thèmes
 

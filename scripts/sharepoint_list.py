@@ -6,11 +6,14 @@ REST API lists every library and every file in it (6,809 files on 2026-12-19). T
 batch (572 documents) was found. See search.md, method 3.
 
 Usage:
-  python3 scripts/sharepoint_list.py                  # -> data/sharepoint_candidates.jsonl
+  python3 scripts/sharepoint_list.py                  # every sub-site -> data/sharepoint_candidates.jsonl
   python3 scripts/sharepoint_list.py --webs "" Reglementation   # only these sub-sites
+  python3 scripts/sharepoint_list.py --list-webs      # only print the sub-site tree
 
 What it does:
-  1. For each sub-site ("web"), GET /<web>/_api/web/lists → document libraries (BaseTemplate 101/109).
+  0. Finds every sub-site ("web") with GET /<web>/_api/web/GetSubwebsFilteredForCurrentUser(...), recursively
+     (226 webs on 2026-12-19; /_api/web/webs itself is refused).
+  1. For each web, GET /<web>/_api/web/lists → document libraries (BaseTemplate 101/109).
   2. For each library, GET .../GetList('<root>')/items?$select=FileRef,Title,Created&$top=500, following odata.nextLink.
      `Title` is the description typed by the site's editors: often a far better title than the file name
      (legal texts: "Arrêté du ministre de la santé n° 2518-05 du 5 septembre 2005 fixant …").
@@ -19,8 +22,8 @@ What it does:
 Then review the candidates by hand (scope: MSPS documents for readers, not tenders/CVs/speeches/press
 releases), download, de-duplicate (sha256, then page count + text), and add them to the catalogue.
 
-Known limits (2026-12-19): /_api/web/webs → 401 (sub-sites must be listed by hand, see WEBS),
-/sites/Ar/_api → 401 (Arabic site), /_api/search/query → 500, robots.txt and sitemap.xml → 404.
+Known limits (2026-12-19): /_api/web/webs → 401 (but GetSubwebsFilteredForCurrentUser answers; WEBS is the
+fallback), /sites/Ar/_api → 401 (Arabic site), /_api/search/query → 500, robots.txt and sitemap.xml → 404.
 """
 import argparse, json, sys, time, urllib.parse, urllib.request
 from pathlib import Path
@@ -28,7 +31,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 H = "https://www.sante.gov.ma"
-# sub-sites that answered on 2026-12-19 ("" = root site)
+# fallback if sub-site discovery fails: the sub-sites of the first run ("" = root site)
 WEBS = ["", "Reglementation", "Publications", "Publications/Guides-Manuels", "Publications/Etudes_enquete",
         "Publications/Bulletins", "Medicaments", "Programmes", "revuepresse/dossiersante", "Docs", "Ministere"]
 SKIP_LIBS = ("Style Library", "FormServerTemplates", "SiteCollectionImages", "_catalogs", "Translation Packages")
@@ -43,15 +46,36 @@ def get(url, tries=3):
             err = e; time.sleep(3 * (i + 1))
     raise err
 
+def discover():
+    """Every sub-site of www.sante.gov.ma, breadth first, as paths without the leading slash."""
+    seen, queue = [""], [""]
+    while queue:
+        web = queue.pop(0)
+        try:
+            j = get(f"{H}/{urllib.parse.quote(web)}".rstrip("/") + "/_api/web/GetSubwebsFilteredForCurrentUser(nWebTemplateFilter=-1,nConfigurationFilter=0)?$select=ServerRelativeUrl")
+        except Exception as e:
+            print(f"subwebs of {web!r}: {e}", file=sys.stderr); continue
+        for w in j["value"]:
+            w = w["ServerRelativeUrl"].strip("/")
+            if w not in seen:
+                seen.append(w); queue.append(w)
+    return seen if len(seen) > 1 else WEBS
+
 def key(u):
     p = urllib.parse.urlparse(u.replace("auth-www", "www"))
     return urllib.parse.unquote(p.path).lower()
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--webs", nargs="*", default=WEBS)
+    ap.add_argument("--webs", nargs="*", default=None, help="default: discover every sub-site")
+    ap.add_argument("--list-webs", action="store_true")
     ap.add_argument("--out", default=str(ROOT / "data" / "sharepoint_candidates.jsonl"))
     a = ap.parse_args()
+    if a.webs is None:
+        a.webs = discover()
+        print(f"{len(a.webs)} sub-sites", file=sys.stderr)
+    if a.list_webs:
+        print("\n".join("/" + w for w in a.webs)); return
     docs = yaml.safe_load((ROOT / "data" / "documents.yml").read_text(encoding="utf-8"))["documents"]
     known = {key(u) for d in docs for u in [d.get("url")] + [m["url"] for m in d.get("mirrors") or []] if u and "sante.gov.ma" in u}
     skipped_file = ROOT / "data" / "sharepoint_skipped.txt"
@@ -60,7 +84,7 @@ def main():
     total = new = 0
     with open(a.out, "w", encoding="utf-8") as out:
         for web in a.webs:
-            base = f"{H}/{web}".rstrip("/")
+            base = f"{H}/{urllib.parse.quote(web)}".rstrip("/")  # some sub-sites have spaces or accents
             try:
                 lists = get(base + "/_api/web/lists?$select=Title,ItemCount,BaseTemplate,RootFolder/ServerRelativeUrl&$expand=RootFolder")["value"]
             except Exception as e:
