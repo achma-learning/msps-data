@@ -86,7 +86,7 @@ Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` an
 
 | Version | For | Where |
 |---|---|---|
-| **Original**, byte for byte as MSPS published it | printing | `archive/<theme>/` in this repo, and the **Copie GitHub** button |
+| **Original**, byte for byte as MSPS published it | printing | `archive/<theme>/` in this repo (**Copie GitHub** button) **and** one Internet Archive item per document (**Original sur l'Internet Archive** button). For the 224 older backups that were compressed or got bookmarks, the original is on the Internet Archive only, so git does not grow. |
 | **Compressed copy**, same pages, fewer bytes | a local backup on your computer | `compact-<theme>.zip` in the [Releases](https://github.com/achma-learning/msps-data/releases) |
 | **Interactive copy**: bookmarks from the table of contents, a top bookmark *Accueil*, a **« Accueil » button on every page** (shown on screen, not printed), searchable text (OCR of scans) | reading on screen, and later AI search (RAG) | `interactive-<theme>.zip` in the [Releases](https://github.com/achma-learning/msps-data/releases) |
 
@@ -102,11 +102,21 @@ python3 scripts/enhance_pdf.py --catalogue --theme mere-enfant
 
 They write into `build/` (needs `pip install pymupdf pikepdf numpy pyyaml ocrmypdf`, plus `ghostscript` and `tesseract-ocr-fra`/`-ara`).
 
-## Second backup on the Internet Archive
+## Second home on the Internet Archive
 
-GitHub is one copy. Every 3 months, and after each big batch of new documents, a full snapshot goes to the Internet Archive, so the collection survives even if this repo disappears.
+GitHub is one copy. The Internet Archive (archive.org, a non-profit library) holds a second, independent one, so the collection survives even if this repo disappears. The two fail for different reasons (a company's policy versus a non-profit's lawsuits or outages), so losing both at once is much less likely than losing either.
 
-**Automatic (recommended):** the workflow `.github/workflows/ia-snapshot.yml` zips the repo, uploads it to archive.org as the item `msps-data-maroc-snapshot-<date>`, and asks the Wayback Machine to save the wiki's main pages. It runs on 1 January, April, July and October, or by hand: **Actions → Snapshot to the Internet Archive → Run workflow**. It uses free archive.org keys (https://archive.org/account/s3.php) stored as the repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (**Settings → Secrets and variables → Actions**; added 2026-12-19). The keys never appear in the repo. (The Wayback Machine itself saves web pages; a zip goes to an archive.org item.)
+**1. Every original, one item per document (daily, automatic).** The workflow `.github/workflows/ia-originals.yml` runs every day at 02:41 UTC and on demand (**Actions → Internet Archive: originals and Wayback captures → Run workflow**):
+- it uploads each document's original to its own archive.org item `msps-maroc-<id>`, with its title, year, language, theme and official address (`scripts/ia_upload.py`). One item per document: a complaint disables a whole item, so it would hide one document, not a whole theme;
+- for the 224 modified backups it downloads the original again from the official address and checks its checksum first;
+- it makes sure the Wayback Machine has a capture of each document's official MSPS address (`scripts/wayback_save.py`). That capture proves where and when MSPS published the file, which an upload alone cannot;
+- it saves its progress in `data/ia_items.tsv` and `data/wayback_saved.tsv` and redeploys the wiki, so each document page gets its **Internet Archive** and **Wayback Machine** buttons.
+
+Each run works for up to about 5 hours; the first full upload takes a few days of daily runs. After that a run finds nothing new and ends in a minute; new documents go up the next day.
+
+**Privacy:** archive.org shows the email address of the uploading account in each item's public metadata. To keep your personal email out of it, upload from a separate archive.org account (for example one made with a project email) and put its keys in the two secrets.
+
+**2. A zip of the whole repo (every 3 months).** The workflow `.github/workflows/ia-snapshot.yml` zips the repo, uploads it to archive.org as the item `msps-data-maroc-snapshot-<date>`, and asks the Wayback Machine to save the wiki's main pages. It runs on 1 January, April, July and October, or by hand: **Actions → Snapshot to the Internet Archive → Run workflow**. It uses free archive.org keys (https://archive.org/account/s3.php) stored as the repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (**Settings → Secrets and variables → Actions**; added 2026-12-19). The keys never appear in the repo. (The Wayback Machine itself saves web pages; a zip goes to an archive.org item.)
 
 **By hand**, if the workflow can't be used:
 
@@ -119,6 +129,8 @@ GitHub is one copy. Every 3 months, and after each big batch of new documents, a
 When a snapshot is due, Claude adds a `TODO` line for it to `manual-assistance.txt`.
 
 ## What's new
+
+**A second home for every original, on the Internet Archive.** A daily workflow gives each document its own archive.org item, plus a Wayback Machine capture of its official address as proof of publication. For 213 of the 224 older backups that were compressed or got bookmarks, the original is downloaded again and checked, and lives there instead of growing the repo by 1.85 GB. Each document page gets the buttons *Original sur l'Internet Archive* and *Capture Wayback Machine*.
 
 **Three versions of each document.** The original stays in the repo for printing; a compressed copy (local backup) and an interactive copy (bookmarks from the table of contents, an « Accueil » button on every page, OCR of scans) are built on GitHub's servers into a Release. See *Three versions of each document* above.
 

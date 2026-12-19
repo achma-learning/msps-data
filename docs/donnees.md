@@ -21,6 +21,8 @@ Tout le catalogue existe aussi en **un seul fichier**, mis à jour à chaque pub
 | `version`, `latest_version` | `latest` ou `old` quand il existe plusieurs éditions ; pour une ancienne, l'`id` de la dernière |
 | `official_url` | Lien officiel (peut être mort) |
 | `backup_url` | **Le fichier lui-même**, copie de sauvegarde sur GitHub |
+| `ia_url`, `ia_original` | Deuxième copie, sur l'Internet Archive (un élément archive.org par document) ; `true` si c'est le fichier original |
+| `wayback_url` | Capture de l'adresse officielle par la Wayback Machine (preuve de publication) |
 | `page_url` | Page du document sur ce site |
 | `source`, `source_page` | Rubrique et page d'où vient le document |
 | `pages`, `size`, `sha256` | Nombre de pages, taille en octets, empreinte du fichier sauvegardé |

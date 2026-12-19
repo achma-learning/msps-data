@@ -1,0 +1,91 @@
+# Second home for the originals, independent of GitHub: one archive.org item per document
+# (msps-maroc-<id>), plus a Wayback Machine capture of each document's official MSPS address.
+# Runs every day and on demand (Actions → "Internet Archive: originals and Wayback captures" → Run workflow).
+# Each run works up to ~5 h, saves its progress in data/ia_items.tsv and data/wayback_saved.tsv (committed
+# to main by the bot), then redeploys the wiki so the new "Internet Archive" buttons show. Once everything
+# is archived, a run finds nothing to do and ends in a minute; new documents are picked up the next day.
+# Needs the repository secrets IA_ACCESS_KEY and IA_SECRET_KEY (https://archive.org/account/s3.php).
+# archive.org shows the email of the account that owns these keys in each item's public metadata.
+name: "Internet Archive: originals and Wayback captures"
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Upload at most this many documents (0 = all). Try 5 for a first test."
+        default: "0"
+  schedule:
+    - cron: "41 2 * * *"   # every day at 02:41 UTC
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: ia-originals, cancel-in-progress: false }
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    outputs: { changed: "${{ steps.save.outputs.changed }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            data
+            scripts
+            hooks
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet internetarchive pymupdf pyyaml requests
+      - name: Anything to upload?
+        id: todo
+        run: echo "n=$(python3 scripts/ia_upload.py --count)" | tee -a "$GITHUB_OUTPUT"
+      - name: Get the files (only when there is work)
+        if: steps.todo.outputs.n != '0'
+        run: git sparse-checkout disable
+      - name: Upload the originals to archive.org
+        if: steps.todo.outputs.n != '0'
+        env:
+          IA_ACCESS_KEY: "${{ secrets.IA_ACCESS_KEY }}"
+          IA_SECRET_KEY: "${{ secrets.IA_SECRET_KEY }}"
+          LIMIT: "${{ inputs.limit || '0' }}"
+        run: python3 scripts/ia_upload.py --budget 290 --limit "$LIMIT"
+      - name: Save the list of items
+        id: save
+        if: always() && steps.todo.outputs.n != '0'
+        run: |
+          bash scripts/commit_state.sh data/ia_items.tsv "Internet Archive: update the list of uploaded originals"
+  wayback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    outputs: { changed: "${{ steps.save.outputs.changed }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            data
+            scripts
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet pyyaml requests
+      - name: Anything to capture?
+        id: todo
+        run: echo "n=$(python3 scripts/wayback_save.py --count)" | tee -a "$GITHUB_OUTPUT"
+      - name: Capture the official addresses
+        if: steps.todo.outputs.n != '0'
+        env: { IA_ACCESS_KEY: "${{ secrets.IA_ACCESS_KEY }}", IA_SECRET_KEY: "${{ secrets.IA_SECRET_KEY }}" }
+        run: python3 scripts/wayback_save.py --budget 290
+      - name: Save the list of captures
+        id: save
+        if: always() && steps.todo.outputs.n != '0'
+        run: |
+          bash scripts/commit_state.sh data/wayback_saved.tsv "Wayback Machine: update the list of captures"
+  publish:
+    needs: [upload, wayback]
+    if: always() && (needs.upload.outputs.changed == '1' || needs.wayback.outputs.changed == '1')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Redeploy the wiki
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
