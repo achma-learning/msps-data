@@ -1,5 +1,5 @@
 # TRAJECTORY
-_Last synced: 2026-12-19 @ 96f1f5c (+ Guides2print label, Dec. 2026 search) · built from: my requests (chat) + README · GitHub issues: none open or closed_
+_Last synced: 2026-12-19 @ dd01893 (+ SharePoint API batch, search.md) · built from: my requests (chat) + README + GitHub issues · GitHub issues: 1 open (#15), 0 closed_
 
 ## 🎯 Final Goal
 A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goal: **save all MSPS guides and guidelines** (French mainly, also Arabic, rarely English; MSPS-only; legal texts included; posters, images and web pages too): every MSPS guide and PDF in one place, with the option to categorise them, a search page and an option to download. **We must keep a backup in the GitHub repo, so we have the data even if MSPS deletes a file.** Each page links to our GitHub copy and keeps a button for the MSPS online version. Files organised into folders/sub-folders with a clean root, links fixed (no `auth-`), PDFs given bookmarks when they lack them.
@@ -28,10 +28,12 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] **T015** — Bookmarks for the ~550 PDFs without (mostly scanned legal texts and CAPM issues) a readable table of contents (fonts-based headings, or OCR for scans) · `(README)`
 
 ### Later
-- [ ] **T020** — If the repo grows past ~2 GB: move `archive/` to Git LFS or GitHub Release assets · start when: archive > 2 GB · `(GitHub limits)`
+- [ ] **T020** — Move the bulkiest backups to GitHub Release assets (free, no size or bandwidth cap; links in the hook change) · start when: the repo nears 4–5 GB · decided 2026-12-19: keep plain git until then, never Git LFS · `(chat, GitHub limits)`
+- [ ] **T038** — RAG search over the database (ask a question → passage + document), Fandom-style wiki for the GP stays the core · start when: the owner says so (not now) · `(chat, #15)`
 - [ ] **T017** — Migrate from Material for MkDocs to Zensical · start when: before 2027-05-05 EOL · `(build warning)`
 
 ## ✔️ Done (latest 10)
+- [x] **T037** — Whole sante.gov.ma file store read through the anonymous SharePoint REST API (`scripts/sharepoint_list.py`): 6,809 files → 572 new documents (107 legal texts, PNLAT registers, PCIME modules, Bulletin épidémiologique 1990–2003, 2023 rabies-centre lists, 2025 vaccination-centre lists…) + 153 extra addresses as `mirrors`; 1,150 reviewed files left out in `data/sharepoint_skipped.txt`; [`search.md`](search.md) documents every search method · `(chat)`
 - [x] **T036** — **Guides2print** label (`guides2print: true`): 76 guides for the GP in a centre de santé, own page with page counts; new search: 4 new documents (TB algorithms final 2020, PNPCC 2010-2019 summary, 2 circulars), 2 extra official addresses · `(chat)`
 - [x] **T035** — Machine-readable catalogue (`documents.json`, `documents.csv`, `llms.txt`, page Données); HCP population data (RGPH 2024 legal population PDF + Excel, national report 2026); Carte Sanitaire link · `(chat)`
 - [x] **T034** — Label **Affiche** (`affiche: true`, documents made to be printed): 65 tagged, printer icon in lists, page "Affiches à imprimer"; 12 regional rabies-centre lists added from the Centres-Antirabique image map; 2016 vaccination manual de-duplicated · `(chat)`
@@ -41,10 +43,6 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [x] **T013** — Legal texts (253, tagged "Texte juridique"), CAPM conduites/manuels + *Revue Toxicologie Maroc* N°1→55 (53 issues), Sehati posters/leaflets (30) added and backed up · `(chat)`
 - [x] **T026** — `relevant-website.txt` + `scripts/crawl_sources.py`: source list with 6-month refresh rule · `(chat)`
 - [x] **T027** — `lang` field (fr/ar/fr+ar/en) on every document, with OCR for scans · `(chat)`
-- [x] **T028** — MSPS-only: 8 OMS/HAS/CDC/RecoMédicales documents removed · `(chat)`
-- [x] **T021** — Backup copy of every document in `archive/<theme>/` + "Copie GitHub" / "Voir sur GitHub" / "Version en ligne MSPS" buttons · `(ad43039, 9efcaff, bf6c022, chat)`
-- [x] **T012** — AI agents searched for more MSPS guides → 102 new verified documents · `(chat)`
-- [x] **T016** — Mirror PDFs locally (answered: yes, keep a backup in the repo) · `(chat)`
 
 ## ❌ Won't Do
 - **T029** — Non-MSPS documents (OMS, HAS, CDC, RecoMédicales…) — why not: owner chose MSPS-only (2026-12-13) · `(chat)`

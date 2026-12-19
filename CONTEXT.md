@@ -1,5 +1,5 @@
 # msps-data — AI Context File
-_Last synced: 2026-12-19 @ 96f1f5c (+ Guides2print label, new documents from the Dec. 2026 search)_
+_Last synced: 2026-12-19 @ dd01893 (+ SharePoint API batch of 572 documents, search.md)_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** a searchable wiki of every guide, protocol, strategy, survey, bulletin, legal text, poster, leaflet, safety alert and health article published by Morocco's Ministry of Health (MSPS) and its bodies (CAPM poison centre, Sehati portal), sorted by theme, type, year and language, with a download link for each.
@@ -9,6 +9,8 @@ _Last synced: 2026-12-19 @ 96f1f5c (+ Guides2print label, new documents from the
 - **Scope:** **MSPS-only** (owner's decision, 2026-12-13). MSPS bodies count (CAPM, Sehati, DRH, DELM…). OMS/HAS/CDC/ANAM-type documents are not added.
 - **Legal texts are in** (owner's decision): laws, décrets, arrêtés, circulaires from `/Reglementation/`, tagged **"Texte juridique"**.
 - **Who uses it:** the owner (medical student/doctor in Morocco) and, once on GitHub Pages, anyone. So links must stay correct, and the site must say it is not official.
+- **Design philosophy (owner, 2026-12-19): a Fandom-style wiki for MSPS data.** One page per document, dense cross-links (theme, type, year, versions, mirrors, tags), list pages anyone can browse, and it grows by small curated additions. **Target reader: the médecin généraliste in a centre de santé (ESSP).** When choosing what to add, label or show first, ask "does a GP at a health centre need this?" (the **Guides2print** label is that question made concrete).
+- **Later, not now:** RAG search over the whole database (ask a question, get the passage + the document). Tracked in issue #15 (https://github.com/achma-learning/msps-data/issues/15). Don't build it until the owner says so; the exports (`documents.json`, `llms.txt`) and the text layers/OCR are the groundwork.
 - **Vibe:** polished personal tool. Data-first: one YAML file drives everything.
 
 ## 2. How To Run It
@@ -18,9 +20,11 @@ _Last synced: 2026-12-19 @ 96f1f5c (+ Guides2print label, new documents from the
 - **Build / deploy:** `mkdocs build --strict` → `site/` (gitignored).
   - Push to `main` → `.github/workflows/pages.yml` deploys to GitHub Pages.
   - Pages source must be "GitHub Actions" in repo settings (_not yet confirmed done_).
+- **How we found the documents, and how to search again: [`search.md`](search.md)** (methods ranked by yield, dead ends, checklist). Read it before any new search, and add a dated line to it after.
 - **Check the source sites for new documents** (every 6 months, or whenever the owner asks):
   - `python3 scripts/crawl_sources.py` re-crawls only sites whose `last_checked` in `relevant-website.txt` is more than 6 months old.
   - Add `--all` to force every site, `--only capm` for some of them, `--dry-run` to only list.
+  - Then `python3 scripts/sharepoint_list.py` (every file of the sante.gov.ma SharePoint libraries that the catalogue lacks → `data/sharepoint_candidates.jsonl`; review it, see `search.md` §2).
   - Then run `python3 scripts/archive_files.py && python3 scripts/snapshot_pages.py && python3 scripts/detect_lang.py && python3 scripts/add_bookmarks.py --write --catalogue`.
   - Then refresh §7 of this file.
 - **Internet Archive (Wayback Machine):** `python3 scripts/wayback_harvest.py` lists every file the Wayback Machine saved on the MSPS domains that the catalogue lacks → `data/wayback_candidates.jsonl` (with a keep/maybe/junk guess). Review it, then `--import data/wayback_candidates.jsonl --verdict keep`. `archive_files.py` falls back to the Wayback copy (`mirrors`) when the official link is dead. **web.archive.org is blocked from Claude's cloud sandbox**: run it on your own computer or on GitHub's servers.
@@ -54,6 +58,8 @@ _Last synced: 2026-12-19 @ 96f1f5c (+ Guides2print label, new documents from the
 - `scripts/make_catalogue.py` — merges JSONL into the YAML. It only appends new URLs and never overwrites. It guesses `theme`/`type` by regex (`THEMES`, `TYPES`, `LEGAL_TYPES`); `legal` → theme `reglementation`.
 - `scripts/archive_files.py` — downloads in parallel and checks the file's magic bytes. It gs-compresses PDFs over 3 MB (kept only if ≥ 25 % smaller, 200 dpi, falls back to the original on a gs timeout) and writes the backup fields. Idempotent.
 - `scripts/snapshot_pages.py` — saves `snapshot: true` entries (CAPM alerts, Sehati articles) as PDF with headless Chromium (Playwright), menus hidden. `archive_files.py` skips these entries.
+- `scripts/sharepoint_list.py` — lists every file in the sante.gov.ma document libraries through the anonymous SharePoint REST API (`/_api/web/GetList(...)/items`), keeps documents that are not a `url`/`mirrors` of the catalogue nor in `data/sharepoint_skipped.txt` (`url | reason`, the files reviewed and left out). The library `Title` field gives real titles (full official titles for legal texts).
+- `search.md` — the search methods, their yield, dead ends, and the checklist for the next search.
 - `scripts/wayback_harvest.py` — Wayback CDX query for the MSPS domains → candidate list; `--import` merges the chosen ones with a Wayback mirror.
 - `scripts/detect_lang.py` — fills `lang` from the share of Arabic vs Latin letters (text layer → OCR of pages 1–2 → title).
 - `scripts/add_bookmarks.py` — adds a PDF outline from the PDF's own "Sommaire/Table des matières" (offset auto-detected).
@@ -100,7 +106,7 @@ _Last synced: 2026-12-19 @ 96f1f5c (+ Guides2print label, new documents from the
   - sehati.gov.ma/support: titles in `div.name`; files at `/uploads/<name>`.
 - **Unreachable from the agent sandbox:**
   - `drh.sante.gov.ma` (no response).
-  - SharePoint list views (401).
+  - SharePoint list views (`AllItems.aspx`) and `/_api/web/webs`, `/sites/Ar/_api` (401), `/_api/search/query` (500). The REST API per library works without login (`search.md` §2).
   - `web.archive.org` — every request (CDX index and downloads) is reset, from curl and from WebFetch. The network policy is unrestricted, so it is the far side. `archive.org` itself (item search, `/download/`, `/wayback/available`) works.
   - Search archive.org items: `https://archive.org/advancedsearch.php?q=...&output=json` (found the 2001 PAL guide).
 - **Search engines:** the `site:` operator is ignored by the agent's WebSearch; `allowed_domains=["sante.gov.ma"]` works.
@@ -111,43 +117,23 @@ _Last synced: 2026-12-19 @ 96f1f5c (+ Guides2print label, new documents from the
 - **Backup links point to `main`** (`REPO` in the hook). Before merge, the GitHub-copy buttons 404. That's normal.
 - **Compression is lossy** (200 dpi). Use `--no-compress` where image quality matters.
 - **Bookmarks** are right ~90 % of the time. Scans and the CAPM journal mostly get none (no readable TOC).
-- **Repo size:** the archive is 1.4 GB. Past ~2 GB, consider Git LFS or Release assets (TRAJECTORY T020).
+- **Repo size:** the archive is **2.5 GB** (2026-12-19), **Owner's decision (2026-12-19): the safest free option = keep the backups in plain git.** No quota, no bandwidth cap, and every clone is a full copy. **Never Git LFS:** its free 10 GB/month bandwidth would break the download buttons once used up, and the files would leave the git history. When the repo nears 4–5 GB, move the bulkiest files to GitHub Release assets (free, no total-size or bandwidth limit; TRAJECTORY T020). A push is capped at 2 GB: push big batches in several pushes (e.g. one per theme).
+- **Ghostscript and tesseract must be installed** before `archive_files.py` / `detect_lang.py`: without `gs` nothing is compressed (silently), without tesseract scans fall back to the title's script.
 - **Material for MkDocs is EOL on 2027-05-05** (successor: Zensical). Versions are pinned.
 
 ## 7. Current State
-- **1006 documents, all 1006 backed up in `archive/` (1.4 GB)** after merging 11 duplicates; 11 entries are marked as old versions; 65 are labelled **Affiche** (to print); 76 are labelled **Guides2print** (GP's desk set, ~4,500 pages). Languages: 876 fr, 83 ar, 45 fr+ar, 2 en.
-  - 12 regional lists of rabies reference centres (2022), from the image map on `Pages/Centres-Antirabique.aspx`, next to the national rabies-centres map (2025).
-  - 269 web pages saved as PDF: 249 Sehati health articles and practical-info sheets, 20 CAPM safety alerts (+2 alert posters).
-  - 254 legal texts (`/Reglementation/` + sub-pages, + 1 CAPM circular).
-  - 217 from the sante.gov.ma Publications pages; 102 found by AI search agents.
-  - 116 CAPM: 53 issues of *Revue Toxicologie Maroc*, conduites à tenir, manuels, vigilance forms and bulletins, lab fiches, alerts.
-  - 30 Sehati posters/leaflets/FAQ; 24 from the owner's uploads (incl. the 2017 essential-medicines list, the death-certificate form, its instructions leaflet, the 2019 certification guide, and the CAPM analysis catalogue recovered from the Wayback Machine); 1 from archive.org.
-- **No gap left:** `comptes-nationaux-de-la-sante-2010` (official server dead, 503) was recovered by hand from the Wayback Machine (2018 capture) and uploaded by the owner.
-- **Search of 2026-12-19:** crawl of every site + web search for GP guides on sante.gov.ma. New: TB algorithms & POS final version (13 Jan 2020, p. 16 corrected; supersedes the undated file), PNPCC 2010-2019 summary, 2 circulars from 2016 (ENSP entrance exam, Spanish scholarships). Same documents at another address went into `mirrors`/`url` (HCV guide under `/ActivitesImages/`, the 2018 paediatric emergency guide). Left out: terms of reference (TDR) for consultancies. The 4 Sehati `/uploads/` mirrors of the leprosy, human rights/HIV, HCV and COVID-nutrition guides now return an HTML page, not the PDF (our backups are from sante.gov.ma).
-- **Version groups so far:** TB algorithms (undated → Jan 2020 final); vaccination calendar 2014 → 2018 → 2023 → 2025; certification guide 2019 → 2021; death-certificate form → A4 text version; paediatric emergency guide 2018 → 2019; child-TB guide July 2020 → Nov 2020 (rectified); Global Fund procedures 2019 → 2021; COVID procedures Nov 2020 → Jan 2021; essential-medicines list (LNME) 2017 → 2019.
-- **Working on now:** merged PRs #1–#10; the Carte Sanitaire key figures go in the next PR.
-- **Owner uploads checked 2026-12-17:** `by sante.gov.ma.zip` (10 documents) and `sehati.gov.ma.zip` (34 documents). All but two were already catalogued: same sha256, or same page count and text (our copy is the gs-compressed one). New: `nomenclature-nationale-medicaments-essentiels-2017` (404 on sante.gov.ma). Skipped: `courbe de croissance cdc.pdf` (US CDC, out of scope).
-- **Next up:** the site-wide Wayback lists in `manual-assistance.txt` (owner uploads them, or run `wayback_harvest.py` where web.archive.org is reachable); see `TRAJECTORY.md`.
+- **1578 documents (1589 entries, 11 merged duplicates), all backed up in `archive/` (2.5 GB)**; 37 are marked as old versions; 133 are labelled **Affiche**; 82 are labelled **Guides2print** (~4,700 pages); 358 legal texts; 169 extra addresses in `mirrors`. Languages: 1245 fr, 225 ar, 104 fr+ar, 4 en.
+  - By method (details in `search.md`): ≈ 880 from the crawl of `relevant-website.txt`, 572 from the SharePoint REST API, 104 from AI web search, 26 owner uploads, 2 from the Internet Archive, 5 HCP/Carte Sanitaire.
+  - 271 web pages saved as PDF: 249 Sehati articles and practical-info sheets, 20 CAPM alerts, 2 Carte Sanitaire pages.
+  - 116 CAPM documents (53 issues of *Revue Toxicologie Maroc*, conduites à tenir, vigilance forms, alerts).
+- **SharePoint batch (2026-12-19):** the whole sante.gov.ma file store (6,809 files) read via the REST API → 572 new: 107 legal texts (titles from the library `Title` field), PNLAT TB registers and forms, PCIME modules 1–7 + algorithms 2008–2009, *Bulletin épidémiologique* n° 1–56 (1990–2003), INH bulletins 1–7, ENPSF 2011/2018 reports, epidemic procedures (Ebola, H1N1, Zika, COVID, Mpox), Hajj leaflets 2023–2026, the 2026 death-certificate model, 2025 measles weekly reports. 6 new Guides2print (PCIE algorithms, micronutrients manual, death-certificate pocket sheet 2019 and model 2026, COVID ambulatory protocol 2021). The 1,150 files reviewed and left out are in `data/sharepoint_skipped.txt`.
+- **Version groups so far:** rabies-centre lists 2022 → 2023 (12 regions); vaccination-centre lists (Jan. 2025, several uploads); vaccination manual 2015 → 2016; ENPSF 2018 main report 2019 → 2nd edition; Santé en chiffres 2021 (two files); MERS poster → updated procedure; TB algorithms (undated → Jan 2020 final); vaccination calendar 2014 → 2018 → 2023 → 2025; certification guide 2019 → 2021; death-certificate form → A4 text version; paediatric emergency guide 2018 → 2019; child-TB guide July → Nov 2020; Global Fund procedures 2019 → 2021; COVID procedures Nov 2020 → Jan 2021; LNME 2017 → 2019.
+- **Unchecked guesses:** the 2025 "Centre de santé de vaccination" lists are titled neutrally (purpose not confirmed); theme/type of SharePoint entries were set by hand from the first page, but titles of scans come from OCR.
+- **Working on now:** merged PRs #1–#14; the SharePoint batch is the next PR (big: push in batches). Issue #15 (RAG search, later).
+- **Next up:** the Wayback lists in `manual-assistance.txt`; see `TRAJECTORY.md`.
 
-## Finding more documents (search operators + agents)
-**How to use agents:**
-- Give AI agents `known_urls` (all `url` values in the YAML).
-- Ask for JSONL `{title,url,year,source,source_page,note}`, verified with `curl -I` (200 + right content type), `auth-` stripped, **MSPS authorship only**.
-- Merge with `make_catalogue.py`, then run `archive_files.py`.
-
-**Search operators** (Google/Bing; in agent WebSearch use `allowed_domains` instead of `site:`):
-- `guide site:sante.gov.ma/Documents/ filetype:pdf`
-- `* site:sante.gov.ma/ filetype:pdf` where `*` ∈ `guide`, `CAT`, `PEC`, `"prise en charge"`, `référentiel`, `protocole`, `"professionnels de santé"`, `"à l'usage des professionnels de la santé"`
-- Narrow by year: `site:sante.gov.ma/Documents/2025/`
-- Arabic: `دليل site:sante.gov.ma filetype:pdf`, `مذكرة وزارية`
-
-**What earlier agents found useful:**
-- the `/Publications/Programmes/` fiches;
-- `/Documents/AAAA/MM/` folders;
-- `/Medicaments/Guides/`;
-- the DELM and DPRF pages.
-
-Every new source site goes into `relevant-website.txt`.
+## Finding more documents
+→ **[`search.md`](search.md)**: the six methods (crawl, SharePoint REST API, agent web search, owner files, Internet Archive, other official sites) with their yield, the search operators, the unreachable targets and the checklist. Every new source site still goes into `relevant-website.txt`.
 
 ## 8. Update Protocol (Verbatim)
 > **For the AI Assistant:** When asked to "Update CONTEXT.md":
