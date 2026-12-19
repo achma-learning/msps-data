@@ -100,7 +100,10 @@ def archive_one(d, compress):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", nargs="*")
-    ap.add_argument("--no-compress", action="store_true")
+    # Owner's rule (2026-12-19): the backup is the original, byte for byte. Compression is opt-in only
+    # (for a derived copy, never for archive/); --no-compress is kept for old command lines.
+    ap.add_argument("--compress", action="store_true", help="gs-compress PDFs over 3 MB (lossy; not for archive/, see to-do.md)")
+    ap.add_argument("--no-compress", action="store_true", help="default, kept for compatibility")
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--limit", type=int, help="archive at most N entries (commit in batches)")
     ap.add_argument("--retry-failed", action="store_true", help="also retry entries that already have an archive_error")
@@ -113,7 +116,7 @@ def main():
     print(f"{len(todo)} to archive")
     ok = fail = 0
     with cf.ThreadPoolExecutor(a.jobs) as ex:   # download+gs in parallel; YAML written only here
-        futs = {ex.submit(archive_one, d, not a.no_compress): d for d in todo}
+        futs = {ex.submit(archive_one, d, a.compress and not a.no_compress): d for d in todo}
         for i, fut in enumerate(cf.as_completed(futs), 1):
             d = futs[fut]
             try:

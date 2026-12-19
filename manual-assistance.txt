@@ -11,7 +11,7 @@ DONE 2026-12-16 | comptes-nationaux-de-la-sante-2010 | Comptes nationaux de la s
 
 ## Full snapshot of the repo on the Internet Archive (every 3 months + after big batches; steps in README.md)
 
-TODO | ia-snapshot-2026-12 | upload the repo zip to archive.org, then paste its archive.org address here | https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip → https://archive.org/upload
+TODO | ia-snapshot-2026-12 | easiest: add the secrets IA_ACCESS_KEY + IA_SECRET_KEY (archive.org/account/s3.php) and run Actions → "Snapshot to the Internet Archive"; or upload the repo zip by hand; then paste the archive.org address here | https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip → https://archive.org/upload
 
 ## Sites Claude cannot open
 

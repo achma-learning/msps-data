@@ -26,7 +26,7 @@ Puis créez la copie de sauvegarde :
 
 ```bash
 python3 scripts/archive_files.py            # télécharge tout ce qui n'a pas encore de copie
-python3 scripts/add_bookmarks.py --write --catalogue   # ajoute des signets aux PDF qui n'en ont pas
+python3 scripts/add_bookmarks.py --catalogue           # liste les signets possibles (sans modifier : la copie reste l'original)
 ```
 
 ## Toute une page du site (en masse)
@@ -71,7 +71,7 @@ La liste des sites à surveiller est dans [`relevant-website.txt`](https://githu
 ```bash
 python3 scripts/crawl_sources.py          # sites non vérifiés depuis plus de 6 mois
 python3 scripts/crawl_sources.py --all    # tout revérifier maintenant
-python3 scripts/archive_files.py && python3 scripts/snapshot_pages.py && python3 scripts/detect_lang.py && python3 scripts/add_bookmarks.py --write --catalogue
+python3 scripts/archive_files.py && python3 scripts/snapshot_pages.py && python3 scripts/detect_lang.py
 ```
 
 Les pages web utiles (alertes du CAPM, articles Sehati) sont aussi gardées : `snapshot_pages.py` en fait une copie PDF.
