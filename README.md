@@ -8,9 +8,9 @@
 
 ## What it is
 
-A MkDocs Material wiki listing 1006 MSPS documents: national guides, treatment protocols, strategies, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins, 255 legal texts (laws, décrets, arrêtés, circulaires), the poison centre's (CAPM) conduites à tenir and all 53 issues of *Revue Toxicologie Maroc*, CAPM safety alerts, vigilance forms and lab fiches, Sehati posters and leaflets, the regional lists of rabies centres, and 249 Sehati health articles. Web pages are saved as PDF snapshots, so even content that was never a file has a backup. Mostly French, 83 in Arabic, 43 bilingual. No duplicates: when a document has several editions, all are kept, the newest is labelled *Dernière version* and older ones point to it. Documents made to be printed (posters, leaflets, one-page sheets) carry the **Affiche** label and are gathered on one page. The guides a GP in a *centre de santé* keeps at hand carry the **Guides2print** label and have their own page too. Each one has its own page with year, type, theme and language tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
+A MkDocs Material wiki listing 1578 MSPS documents: national guides, treatment protocols, strategies, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins (back to 1990), 358 legal texts (laws, décrets, arrêtés, circulaires), the poison centre's (CAPM) conduites à tenir and all 53 issues of *Revue Toxicologie Maroc*, CAPM safety alerts, vigilance forms and lab fiches, Sehati posters and leaflets, the regional lists of rabies centres, and 249 Sehati health articles. Web pages are saved as PDF snapshots, so even content that was never a file has a backup. Mostly French, 225 in Arabic, 104 bilingual. No duplicates: when a document has several editions, all are kept, the newest is labelled *Dernière version* and older ones point to it. Documents made to be printed (posters, leaflets, one-page sheets) carry the **Affiche** label and are gathered on one page. The guides a GP in a *centre de santé* keeps at hand carry the **Guides2print** label and have their own page too. Each one has its own page with year, type, theme and language tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
 
-What makes it different: **every PDF is backed up in this repo** (`archive/<theme>/`, 1.4 GB), so nothing is lost when sante.gov.ma moves or deletes a file. The whole site comes from one YAML file (`data/documents.yml`), and every official link has the broken `auth-` prefix removed.
+What makes it different: **every PDF is backed up in this repo** (`archive/<theme>/`, 2.5 GB), so nothing is lost when sante.gov.ma moves or deletes a file. The whole site comes from one YAML file (`data/documents.yml`), and every official link has the broken `auth-` prefix removed.
 
 ## Install & run
 
@@ -38,13 +38,15 @@ To build the static site into `site/`:
 mkdocs build --strict
 ```
 
-Clone size: about 1.4 GB because of `archive/`. Pushing to `main` deploys to GitHub Pages through `.github/workflows/pages.yml` (set Settings → Pages → Source to "GitHub Actions" once).
+Clone size: about 5 GB because of `archive/` (2.5 GB of files, and git keeps its own copy). Pushing to `main` deploys to GitHub Pages through `.github/workflows/pages.yml` (set Settings → Pages → Source to "GitHub Actions" once).
 
 ## Usage
 
 - **Find a document:** search bar at the top, or **Documents → Tous les documents** and type words in any order (`tuberculose 2024 guide`). Accents don't matter.
 - **Browse:** by **Thème** (infectious diseases, mother & child, NCDs, statistics…), **Par année**, or **Par tag**.
 - **Add one document:** append an entry to `data/documents.yml` (`id`, `title`, `year`, `theme`, `type`, `source`, `url`). The site rebuilds itself.
+- **How the documents were found, and how to search again:** see [`search.md`](./search.md) (methods ranked by yield, dead ends, checklist).
+- **List every file on sante.gov.ma that the wiki lacks** (through its public SharePoint API): `python3 scripts/sharepoint_list.py` → `data/sharepoint_candidates.jsonl`.
 - **Check every source site for new documents:** the sites are listed in [`relevant-website.txt`](./relevant-website.txt). This re-crawls the ones not checked for 6 months (`--all` for every site):
 
 ```bash
@@ -86,7 +88,7 @@ Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` an
 
 GitHub is one copy. From time to time (every 3 months, and after each big batch of new documents) the repo owner is asked to put a full snapshot on the Internet Archive, so the collection survives even if this repo disappears:
 
-1. Download the repo as a zip: **Code → Download ZIP** on GitHub, or https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip (about 1.4 GB).
+1. Download the repo as a zip: **Code → Download ZIP** on GitHub, or https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip (about 2.5 GB).
 2. Rename it with the date, e.g. `msps-data-2026-12-16.zip`.
 3. Sign in at https://archive.org and open https://archive.org/upload.
 4. Upload the zip. Title: *MSPS Maroc — documents du Ministère de la Santé (snapshot 2026-12-16)*. Subjects: `Maroc; santé; Ministère de la Santé; MSPS; documents officiels`. Description: link to this repo and to the site. Same collection each time (Community texts).
@@ -95,6 +97,19 @@ GitHub is one copy. From time to time (every 3 months, and after each big batch 
 When a snapshot is due, Claude adds a `TODO` line for it to `manual-assistance.txt`.
 
 ## What's new
+
+**572 more documents from the whole sante.gov.ma file store.** sante.gov.ma's SharePoint answers anonymous API requests, so we listed every file in every library (6,809 files), not only those linked from a page. After removing tenders, CVs, speeches, duplicates and non-MSPS files, 572 were new:
+- 107 legal texts, with their full official titles
+- the TB programme's registers and forms
+- the PCIME modules and algorithms
+- the *Bulletin épidémiologique* from 1990 to 2003
+- the INH bulletins
+- the 2011 and 2018 ENPSF reports
+- the Ebola, H1N1, Zika, COVID and Mpox procedures
+- the 2023 rabies-centre lists and the 2025 vaccination-centre lists
+- the 2026 death-certificate model
+
+6 joined **Guides2print** (now 82), and 153 other addresses of known files were added as extra download buttons. Every search method we used is written up in [`search.md`](./search.md).
 
 **Guides2print, the GP's desk set:** a new label for the **76 guides a general practitioner in a *centre de santé*** (primary-care centre, ESSP) prints and keeps at hand. They cover:
 - consultation protocols (TB, HIV, hepatitis C, diabetes, hypertension and cardiovascular risk, the child's respiratory infections, rheumatic fever)
@@ -126,3 +141,4 @@ _No license file yet._ The documents belong to the Ministère de la Santé et de
 
 - [`CONTEXT.md`](./CONTEXT.md): for AI assistants joining the project
 - [`TRAJECTORY.md`](./TRAJECTORY.md): the final goal and the to-do list
+- [`search.md`](./search.md): how the documents were found, and how to search again
