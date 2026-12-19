@@ -14,7 +14,6 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 ## ✅ To Do
 
 ### Now
-- [ ] **T020** — The archive is now past 2 GB: decide Git LFS vs GitHub Release assets vs keep in git (GitHub warns at 5 GB per repo; a push is capped at 2 GB, so push in batches meanwhile) · `(SharePoint batch, GitHub limits)`
 - [ ] **T010** — Merge PR https://github.com/achma-learning/msps-data/pull/2 (PR #1 merged only the first commit) — "Copie GitHub" buttons point at `main` and 404 until then · `(chat, CONTEXT §7)`
 - [ ] **T030** — Run `scripts/wayback_harvest.py` where web.archive.org is reachable (own computer, or a GitHub Actions workflow — needs the owner's OK), review `data/wayback_candidates.jsonl`, import + archive · `(chat)`
 - [ ] **T011** — Review auto-guessed `theme` / `type` and agent-written titles in `data/documents.yml` (agent flagged 8 reconstructed titles) — guesses, some will be off · `(CONTEXT §6)`
@@ -29,6 +28,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] **T015** — Bookmarks for the ~550 PDFs without (mostly scanned legal texts and CAPM issues) a readable table of contents (fonts-based headings, or OCR for scans) · `(README)`
 
 ### Later
+- [ ] **T020** — Move the bulkiest backups to GitHub Release assets (free, no size or bandwidth cap; links in the hook change) · start when: the repo nears 4–5 GB · decided 2026-12-19: keep plain git until then, never Git LFS · `(chat, GitHub limits)`
 - [ ] **T038** — RAG search over the database (ask a question → passage + document), Fandom-style wiki for the GP stays the core · start when: the owner says so (not now) · `(chat, #15)`
 - [ ] **T017** — Migrate from Material for MkDocs to Zensical · start when: before 2027-05-05 EOL · `(build warning)`
 

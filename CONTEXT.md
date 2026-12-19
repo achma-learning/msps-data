@@ -117,7 +117,7 @@ _Last synced: 2026-12-19 @ dd01893 (+ SharePoint API batch of 572 documents, sea
 - **Backup links point to `main`** (`REPO` in the hook). Before merge, the GitHub-copy buttons 404. That's normal.
 - **Compression is lossy** (200 dpi). Use `--no-compress` where image quality matters.
 - **Bookmarks** are right ~90 % of the time. Scans and the CAPM journal mostly get none (no readable TOC).
-- **Repo size:** the archive is **2.5 GB** (2026-12-19), past the ~2 GB mark: decide Git LFS / Release assets (TRAJECTORY T020). A push is capped at 2 GB: push big batches in several commits/pushes (e.g. one per theme).
+- **Repo size:** the archive is **2.5 GB** (2026-12-19), **Owner's decision (2026-12-19): the safest free option = keep the backups in plain git.** No quota, no bandwidth cap, and every clone is a full copy. **Never Git LFS:** its free 10 GB/month bandwidth would break the download buttons once used up, and the files would leave the git history. When the repo nears 4–5 GB, move the bulkiest files to GitHub Release assets (free, no total-size or bandwidth limit; TRAJECTORY T020). A push is capped at 2 GB: push big batches in several pushes (e.g. one per theme).
 - **Ghostscript and tesseract must be installed** before `archive_files.py` / `detect_lang.py`: without `gs` nothing is compressed (silently), without tesseract scans fall back to the title's script.
 - **Material for MkDocs is EOL on 2027-05-05** (successor: Zensical). Versions are pinned.
 
@@ -130,7 +130,7 @@ _Last synced: 2026-12-19 @ dd01893 (+ SharePoint API batch of 572 documents, sea
 - **Version groups so far:** rabies-centre lists 2022 → 2023 (12 regions); vaccination-centre lists (Jan. 2025, several uploads); vaccination manual 2015 → 2016; ENPSF 2018 main report 2019 → 2nd edition; Santé en chiffres 2021 (two files); MERS poster → updated procedure; TB algorithms (undated → Jan 2020 final); vaccination calendar 2014 → 2018 → 2023 → 2025; certification guide 2019 → 2021; death-certificate form → A4 text version; paediatric emergency guide 2018 → 2019; child-TB guide July → Nov 2020; Global Fund procedures 2019 → 2021; COVID procedures Nov 2020 → Jan 2021; LNME 2017 → 2019.
 - **Unchecked guesses:** the 2025 "Centre de santé de vaccination" lists are titled neutrally (purpose not confirmed); theme/type of SharePoint entries were set by hand from the first page, but titles of scans come from OCR.
 - **Working on now:** merged PRs #1–#14; the SharePoint batch is the next PR (big: push in batches). Issue #15 (RAG search, later).
-- **Next up:** T020 (repo size), the Wayback lists in `manual-assistance.txt`; see `TRAJECTORY.md`.
+- **Next up:** the Wayback lists in `manual-assistance.txt`; see `TRAJECTORY.md`.
 
 ## Finding more documents
 → **[`search.md`](search.md)**: the six methods (crawl, SharePoint REST API, agent web search, owner files, Internet Archive, other official sites) with their yield, the search operators, the unreachable targets and the checklist. Every new source site still goes into `relevant-website.txt`.
