@@ -1,5 +1,5 @@
 # TRAJECTORY
-_Last synced: 2026-12-19 @ 43a2133 (+ second SharePoint pass, hub page, Internet Archive workflow, to-do.md, three-version tooling) · built from: my requests (chat) + README + GitHub issues · GitHub issues: 1 open (#15), 0 closed_
+_Last synced: 2026-12-19 @ 3a90d82 (+ originals on the Internet Archive, one item per document; Wayback captures) · built from: my requests (chat) + README + GitHub issues · GitHub issues: 1 open (#15), 0 closed_
 
 ## 🎯 Final Goal
 A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goal: **save all MSPS guides and guidelines** (French mainly, also Arabic, rarely English; MSPS-only; legal texts included; posters, images and web pages too): every MSPS guide and PDF in one place, with the option to categorise them, a search page and an option to download. **We must keep a backup in the GitHub repo, so we have the data even if MSPS deletes a file.** Each page links to our GitHub copy and keeps a button for the MSPS online version. Files organised into folders/sub-folders with a clean root, links fixed (no `auth-`), PDFs given bookmarks when they lack them.
@@ -14,7 +14,8 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 ## ✅ To Do
 
 ### Now
-- [ ] **T041** — Restore the 224 backups that are not the original (139 compressed, 115 with bookmarks written in): re-download, check against `original_sha256` (117 have it), list the missing ones in `manual-assistance.txt` · owner's rule: `archive/` holds the original, for printing · `(chat, to-do.md §1)`
+- [ ] **T041** — Originals of the 224 modified backups: `ia-originals.yml` re-downloads them and stores them on the Internet Archive (not git). Test 2026-12-19: 213 recoverable (115 checksum, 98 page count); the 11 others are TODO lines in `manual-assistance.txt` (7 uploaded by the owner: send the files again if you still have them) · `(chat, to-do.md §1)`
+- [ ] **T046** — Owner: choose the archive.org account (its email is shown on every item; a separate project account keeps yours private), then Actions → "Internet Archive: originals and Wayback captures" → Run workflow with limit 5, check one item, Run with 0 (then it runs daily) · `(chat, manual-assistance.txt)`
 - [ ] **T042** — Owner: Actions → "Snapshot to the Internet Archive" → Run workflow (secrets `IA_ACCESS_KEY` / `IA_SECRET_KEY` added 2026-12-19); note the archive.org address in `manual-assistance.txt` · `(chat, CONTEXT §5)`
 - [ ] **T045** — Owner: Actions → "Build the backup and interactive bundles" → Run workflow (first release of `compact-<theme>.zip` + `interactive-<theme>.zip`); then add a button to the release on each document page · `(chat, to-do.md §1)`
 - [ ] **T010** — Merge PR https://github.com/achma-learning/msps-data/pull/2 (PR #1 merged only the first commit) — "Copie GitHub" buttons point at `main` and 404 until then · `(chat, CONTEXT §7)`
@@ -31,12 +32,12 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] **T015** — Bookmarks for the PDFs without (mostly scanned legal texts and CAPM issues) a readable table of contents (fonts-based headings, or OCR for scans), written into the interactive copy, never into `archive/` · `(README, to-do.md §2)`
 
 ### Later
-- [ ] **T044** — Files over 25 MB also on the Internet Archive (one item per file, link as a `mirrors` entry) · start when: the owner asks, or the repo nears 4–5 GB · `(chat, to-do.md §3)`
-- [ ] **T020** — Move the bulkiest backups to GitHub Release assets (free, no size or bandwidth cap; links in the hook change) · start when: the repo nears 4–5 GB · decided 2026-12-19: keep plain git until then, never Git LFS · `(chat, GitHub limits)`
+- [ ] **T020** — Let new documents live on the Internet Archive only (no file in `archive/`; buttons point to the item) · start when: the repo nears 4.5 GB (2.3 GB on 2026-12-19) · decided 2026-12-19: plain git until then, never Git LFS · `(chat, GitHub limits)`
 - [ ] **T038** — RAG search over the database (ask a question → passage + document), Fandom-style wiki for the GP stays the core · start when: the owner says so (not now) · `(chat, #15)`
 - [ ] **T017** — Migrate from Material for MkDocs to Zensical · start when: before 2027-05-05 EOL · `(build warning)`
 
 ## ✔️ Done (latest 10)
+- [x] **T047** — Second home for the originals: `ia_upload.py` (one archive.org item per document, `msps-maroc-<id>`; originals of the 224 modified backups re-downloaded and checked), `wayback_save.py` (a Wayback capture of each official address, as proof of publication), daily workflow `ia-originals.yml`, buttons "Original sur l'Internet Archive" and "Capture Wayback Machine" + export fields · `(chat)`
 - [x] **T043** — Three versions, owner's rule: original in `archive/` for printing; compressed copy for a local backup (`make_compact.py`: lossless, or 200 dpi when ≥ 15 % smaller and readable); interactive copy for browsing and RAG (`enhance_pdf.py`: bookmarks from the table of contents / legal / font headings, « Accueil » button on every page, OCR of scans). Both derived copies built by `bundles.yml` into a GitHub Release, never into git · `(chat, to-do.md §1)`
 - [x] **T039** — Second SharePoint pass over all **226 sub-sites** (found with `GetSubwebsFilteredForCurrentUser`): 1,232 unknown files → **118 new documents stored untouched** (111 legal texts incl. 48 Arabic versions; arrêté 2519-05; pharmacovigilance form), 222 extra `mirrors`, 807 skipped with reasons. Hub page **"Le centre de santé en pratique"** built from the lessons of the owner's internship report (report not stored, no names) · `(chat)`
 - [x] **T040** — Long-term free backup: all files stay in the repo (none over 90 MB); `ia-snapshot.yml` zips the repo to archive.org every 3 months + asks the Wayback Machine to save the main pages; owner's rule "keep the original" written into CONTEXT, scripts (`--compress` opt-in, `add_bookmarks.py` refuses to write into `archive/`) and [`to-do.md`](to-do.md) · `(chat)`
@@ -46,7 +47,6 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [x] **T034** — Label **Affiche** (`affiche: true`, documents made to be printed): 65 tagged, printer icon in lists, page "Affiches à imprimer"; 12 regional rabies-centre lists added from the Centres-Antirabique image map; 2016 vaccination manual de-duplicated · `(chat)`
 - [x] **T033** — No duplicate files + keep all versions: `superseded_by` / `duplicate_of`, 10 duplicates merged, 9 old versions labelled with a link to the newest · `(chat)`
 - [x] **T031** — Posters + web content: 20 CAPM alerts and 249 Sehati articles saved as PDF (`snapshot_pages.py`), CAPM vigilance forms/bulletins/fiches (23), alert posters (2) · `(chat)`
-- [x] **T032** — Owner uploads: CAPM analysis catalogue (from Wayback), death-certificate form + instructions leaflet + 2019 certification guide; 2001 PAL guide found on archive.org · `(chat)`
 
 ## ❌ Won't Do
 - **T029** — Non-MSPS documents (OMS, HAS, CDC, RecoMédicales…) — why not: owner chose MSPS-only (2026-12-13) · `(chat)`

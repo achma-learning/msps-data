@@ -9,9 +9,28 @@ GUIDE — finding a file on the Wayback Machine / Internet Archive: (1) for a kn
 
 DONE 2026-12-16 | comptes-nationaux-de-la-sante-2010 | Comptes nationaux de la santé 2010 (PDF, 101 p.) | http://web.archive.org/web/20181221033413/http://conference2013.sante.gov.ma:80/DocumentsConf/COMPTESSANTE2010.pdf
 
+## Originals on the Internet Archive, one item per document (workflow ia-originals.yml, runs daily)
+
+TODO | ia-account | decide which archive.org account uploads: archive.org shows its email in every item's public metadata. To keep your personal email out, make a separate account (project email), create its S3 keys, and replace the secrets IA_ACCESS_KEY + IA_SECRET_KEY | https://archive.org/account/signup → https://archive.org/account/s3.php → https://github.com/achma-learning/msps-data/settings/secrets/actions
+TODO | ia-originals-first-run | Actions → "Internet Archive: originals and Wayback captures" → Run workflow with limit 5; open one of the 5 items to check it; then Run workflow with limit 0 (or let it run each day) | https://github.com/achma-learning/msps-data/actions/workflows/ia-originals.yml
+
+## Originals not found again (archive/ holds a modified copy; the Internet Archive item gets that copy until the original is found)
+
+TODO | affiche-campagne-grippe-saisonniere | the official address no longer serves the original (archive/ holds a modified copy: compressed); look for it on the Wayback Machine (GUIDE above) | https://sehati.gov.ma/uploads/All_cible_VF.pdf
+TODO | comptes-nationaux-de-la-sante-2010 | the official address no longer serves the original (archive/ holds a modified copy: bookmarks written in); look for it on the Wayback Machine (GUIDE above) | http://conference2013.sante.gov.ma/DocumentsConf/COMPTESSANTE2010.pdf ; http://web.archive.org/web/20181221033413/http://conference2013.sante.gov.ma:80/DocumentsConf/COMPTESSANTE2010.pdf
+TODO | manuel-pratique-vaccination-professionnels-2016 | the official address no longer serves the original (archive/ holds a modified copy: compressed); look for it on the Wayback Machine (GUIDE above) | https://www.capm-sante.ma/uploads/documents/Ebook_manuel%20sur%20la%20vaccination%202016.pdf
+TODO | revue-toxicologie-maroc-n36-2018-les-intoxications-au-methan | the official address no longer serves the original (archive/ holds a modified copy: compressed); look for it on the Wayback Machine (GUIDE above) | https://www.capm-sante.ma/uploads/documents/65.pdf
+TODO | guide-national-prise-en-charge-vih-enfant-2021 | you added this file yourself (no official address) and archive/ holds a modified copy (bookmarks written in): if you still have the file you uploaded, send it to Claude in the chat, it is the original | (your own copy)
+TODO | guide-pratique-maladies-respiratoires-pal-2002 | you added this file yourself (no official address) and archive/ holds a modified copy (bookmarks written in): if you still have the file you uploaded, send it to Claude in the chat, it is the original | (your own copy)
+TODO | guide-procedures-actes-grh-services-deconcentres-2022 | you added this file yourself (no official address) and archive/ holds a modified copy (bookmarks written in): if you still have the file you uploaded, send it to Claude in the chat, it is the original | (your own copy)
+TODO | lutte-antituberculeuse-progres-defis-perspectives-2019 | you added this file yourself (no official address) and archive/ holds a modified copy (compressed): if you still have the file you uploaded, send it to Claude in the chat, it is the original | (your own copy)
+TODO | strategie-cooperation-maroc-oms-2023-2027 | you added this file yourself (no official address) and archive/ holds a modified copy (compressed): if you still have the file you uploaded, send it to Claude in the chat, it is the original | (your own copy)
+TODO | strategie-multisectorielle-mnt-2016-2025 | you added this file yourself (no official address) and archive/ holds a modified copy (bookmarks written in): if you still have the file you uploaded, send it to Claude in the chat, it is the original | (your own copy)
+TODO | surveillance-grossesse-post-partum-2011 | you added this file yourself (no official address) and archive/ holds a modified copy (compressed): if you still have the file you uploaded, send it to Claude in the chat, it is the original | (your own copy)
+
 ## Full snapshot of the repo on the Internet Archive (every 3 months + after big batches; steps in README.md)
 
-TODO | ia-snapshot-2026-12 | easiest: add the secrets IA_ACCESS_KEY + IA_SECRET_KEY (archive.org/account/s3.php) and run Actions → "Snapshot to the Internet Archive"; or upload the repo zip by hand; then paste the archive.org address here | https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip → https://archive.org/upload
+TODO | ia-snapshot-2026-12 | secrets added 2026-12-19: run Actions → "Snapshot to the Internet Archive" → Run workflow, then paste the archive.org address printed in the run summary here | https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip → https://archive.org/upload
 
 ## Sites Claude cannot open
 

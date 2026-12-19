@@ -51,6 +51,8 @@ LANGS = {"fr": "Français", "ar": "العربية (arabe)", "en": "English", "fr
 
 VERSIONS = {}   # id -> {"latest": id, "group": [ids, newest first]} — filled in on_files
 BY_ID = {}
+IA = {}         # id -> row of data/ia_items.tsv (archive.org item), written by scripts/ia_upload.py
+WAYBACK = {}    # id -> row of data/wayback_saved.tsv (capture of the official address), by scripts/wayback_save.py
 
 REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"}  # set from mkdocs.yml in on_config
 
@@ -65,6 +67,26 @@ def _gh(d, kind="raw"):
 def _load(config):
     path = Path(config["config_file_path"]).parent / "data" / "documents.yml"
     return yaml.safe_load(path.read_text(encoding="utf-8"))["documents"]
+
+def _tsv(config, name):
+    """Rows of a state file written by the Internet Archive workflow, by id ({} if not there yet)."""
+    path = Path(config["config_file_path"]).parent / "data" / name
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8", newline="") as f:
+        return {r["id"]: r for r in csv.DictReader(f, delimiter="\t")}
+
+def _ia_url(d):
+    r = IA.get(d["id"])
+    return f"https://archive.org/details/{r['identifier']}" if r else None
+
+def _ia_original(d):
+    r = IA.get(d["id"])
+    return bool(r) and r["kind"] != "github-copy"
+
+def _wayback_url(d):
+    r = WAYBACK.get(d["id"])
+    return f"https://web.archive.org/web/{r['timestamp']}/{r['url']}" if r and r["status"] == "success" and r["timestamp"] else None
 
 def _md(s):  # escape table-breaking chars
     return (s or "").replace("|", "∣").replace("\n", " ")
@@ -170,12 +192,18 @@ def _doc_page(d):
         size = f" · {d['size'] / 2**20:.1f} Mo" if d.get("size") else ""
         lines.append(f"[:material-github: Télécharger la copie GitHub{size}]({_gh(d)}){{ .md-button .md-button--primary }}")
         lines.append(f"[:material-file-eye-outline: Voir sur GitHub]({_gh(d, 'blob')}){{ .md-button }}")
+    if _ia_url(d):
+        label = "Original sur l'Internet Archive" if _ia_original(d) else "Copie sur l'Internet Archive"
+        lines.append(f"[:material-archive-outline: {label}]({_ia_url(d)}){{ .md-button }}")
     if d.get("url"):
         lines.append(f"[:material-web: Version en ligne MSPS]({d['url']}){{ .md-button }}")
     if d.get("source_page") and d["source_page"].startswith("http"):
         lines.append(f"[:material-open-in-new: Page source]({d['source_page']}){{ .md-button }}")
     for m in d.get("mirrors") or []:
         lines.append(f"[:material-content-copy: {m['label']}]({m['url']}){{ .md-button }}")
+    if _wayback_url(d):
+        ts = WAYBACK[d["id"]]["timestamp"]
+        lines.append(f"[:material-history: Capture Wayback Machine ({ts[6:8]}/{ts[4:6]}/{ts[:4]})]({_wayback_url(d)}){{ .md-button }}")
     if v:
         rows = []
         for i in v["group"]:
@@ -187,10 +215,20 @@ def _doc_page(d):
     notes = []
     if d.get("file"):
         notes.append(f"Copie de sauvegarde archivée le {d.get('archived', '?')} dans le dépôt GitHub (`{d['file']}`), au cas où le fichier disparaîtrait de sante.gov.ma.")
+    if _ia_url(d):
+        kind = IA[d["id"]]["kind"]
+        what = {"original": "le fichier original", "snapshot": "la même capture",
+                "redownloaded": "le fichier original, téléchargé de nouveau sur le site officiel et vérifié par son empreinte",
+                "redownloaded-pages": "le fichier original, téléchargé de nouveau sur le site officiel",
+                "github-copy": "la copie GitHub (l'original n'a pas encore été retrouvé)"}.get(kind, "une copie")
+        notes.append(f"Deuxième copie, indépendante de GitHub : {what}, sur l'[Internet Archive]({_ia_url(d)}).")
+    if _wayback_url(d):
+        notes.append(f"La [Wayback Machine]({_wayback_url(d)}) a capturé l'adresse officielle : preuve que ce fichier y était publié à cette date.")
+    where = "sur l'Internet Archive (pour l'impression)" if _ia_original(d) else "sur le site du MSPS"
     if d.get("compressed"):
-        notes.append("La copie GitHub a été compressée (images à 200 dpi) ; l'original non modifié est sur le site du MSPS.")
+        notes.append(f"La copie GitHub a été compressée (images à 200 dpi) ; l'original non modifié est {where}.")
     if d.get("bookmarks_added"):
-        notes.append("Signets (table des matières) ajoutés à la copie GitHub.")
+        notes.append("Signets (table des matières) ajoutés à la copie GitHub" + ("; l'original sans signets est sur l'Internet Archive." if _ia_original(d) else "."))
     if d.get("snapshot"):
         notes.append("Ce contenu est une page web (pas un fichier) : la copie GitHub est une capture PDF de la page, faite le jour de l'archivage.")
     if d.get("from_wayback"):
@@ -210,6 +248,8 @@ def _dup_page(d):
 def on_files(files, config):
     alldocs = _load(config)
     BY_ID.clear(); BY_ID.update({d["id"]: d for d in alldocs})
+    IA.clear(); IA.update(_tsv(config, "ia_items.tsv"))
+    WAYBACK.clear(); WAYBACK.update(_tsv(config, "wayback_saved.tsv"))
     for d in alldocs:
         if d.get("duplicate_of"):
             assert d["duplicate_of"] in BY_ID and not BY_ID[d["duplicate_of"]].get("duplicate_of"), \
@@ -282,7 +322,8 @@ def _guides2print_page(docs):
     return body
 
 EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche", "guides2print",
-                 "version", "latest_version", "official_url", "backup_url", "page_url", "source", "source_page",
+                 "version", "latest_version", "official_url", "backup_url", "ia_url", "ia_original", "wayback_url",
+                 "page_url", "source", "source_page",
                  "pages", "size", "sha256", "snapshot", "from_wayback", "note"]
 
 def _record(d, site):
@@ -295,6 +336,7 @@ def _record(d, site):
         "version": ("latest" if v["latest"] == d["id"] else "old") if v else None,
         "latest_version": v["latest"] if v and v["latest"] != d["id"] else None,
         "official_url": d.get("url"), "backup_url": _gh(d) if d.get("file") else None,
+        "ia_url": _ia_url(d), "ia_original": _ia_original(d), "wayback_url": _wayback_url(d),
         "page_url": f"{site}documents/{d['id']}/", "source": d.get("source"), "source_page": d.get("source_page"),
         "pages": d.get("pages"), "size": d.get("size"), "sha256": d.get("sha256"),
         "snapshot": bool(d.get("snapshot")), "from_wayback": bool(d.get("from_wayback")), "note": d.get("note"),
