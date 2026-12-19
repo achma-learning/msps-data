@@ -5,9 +5,10 @@ Usage:
   python3 scripts/add_bookmarks.py file.pdf [...]      # dry run: print what would be added
   python3 scripts/add_bookmarks.py --write file.pdf    # write bookmarks in place
   python3 scripts/add_bookmarks.py --write --catalogue # every archived PDF in data/documents.yml without bookmarks
-Owner's rule (2026-12-19): files in archive/ stay the original, byte for byte. --catalogue therefore refuses
---write unless --allow-archive-edit is given; the plan is to write bookmarks to the interactive copy (to-do.md §1).
                                                        #  (sets bookmarks_added: true, refreshes size/sha256)
+Owner's rule (2026-12-19): files in archive/ stay the original, byte for byte. --catalogue therefore refuses
+--write unless --allow-archive-edit is given. The interactive copy (bookmarks + « Accueil » button + OCR) is
+built by scripts/enhance_pdf.py, which reuses this TOC parser, outside archive/ (to-do.md §1).
 How it works (no guessing from fonts):
   1. find "Sommaire" / "Table des matières" pages in the first 15 pages;
   2. parse lines like "Titre ........ 12" (dots optional, roman numerals ignored);

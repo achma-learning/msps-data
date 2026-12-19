@@ -26,6 +26,8 @@ jobs:
           fi
       - uses: actions/checkout@v4
         with: { fetch-depth: 1, lfs: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
       - name: Zip the repo
         run: |
           D=$(date -u +%F)

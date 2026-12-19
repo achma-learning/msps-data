@@ -61,7 +61,7 @@ python3 scripts/extract_links.py page.html --source "Guides & Manuels" --page-ur
 python3 scripts/make_catalogue.py links.jsonl
 ```
 
-Only new URLs are added; your hand edits are never overwritten. Theme and type are guessed, so check them. Then back them up and add bookmarks:
+Only new URLs are added; your hand edits are never overwritten. Theme and type are guessed, so check them. Then back them up:
 
 ```bash
 python3 scripts/archive_files.py
@@ -75,18 +75,38 @@ python3 scripts/snapshot_pages.py
 python3 scripts/detect_lang.py
 ```
 
-Backups are kept exactly as MSPS published them: no compression, and no bookmarks written into them. An interactive copy with OCR and bookmarks is planned, see [`to-do.md`](./to-do.md).
+Backups are kept exactly as MSPS published them: no compression, and no bookmarks written into them (see *Three versions of each document* below).
 
 - **Files the official sites deleted:** `python3 scripts/wayback_harvest.py` lists what the Internet Archive saved on the MSPS sites that the wiki lacks (needs access to web.archive.org).
 - **Your own PDFs:** list them in a small manifest and run `python3 scripts/import_local.py manifest.yml --root <folder>`. They land in `archive/<theme>/`, never at the repo root (format in `docs/contribuer.md`).
 
 Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` and die. Install the userscript [Sante.gov.ma – Fix auth- broken links](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) (Tampermonkey / Violentmonkey).
 
+## Three versions of each document
+
+| Version | For | Where |
+|---|---|---|
+| **Original**, byte for byte as MSPS published it | printing | `archive/<theme>/` in this repo, and the **Copie GitHub** button |
+| **Compressed copy**, same pages, fewer bytes | a local backup on your computer | `compact-<theme>.zip` in the [Releases](https://github.com/achma-learning/msps-data/releases) |
+| **Interactive copy**: bookmarks from the table of contents, a top bookmark *Accueil*, a **« Accueil » button on every page** (shown on screen, not printed), searchable text (OCR of scans) | reading on screen, and later AI search (RAG) | `interactive-<theme>.zip` in the [Releases](https://github.com/achma-learning/msps-data/releases) |
+
+The two copies are rebuilt from the originals by **Actions → Build the backup and interactive bundles → Run workflow** (`.github/workflows/bundles.yml`). They are never committed: rewriting a file already in git makes the repo bigger, not smaller, because git keeps the old copy. Expect little saving from compression: about 4 % lossless, about 13 % at best, because most bytes are scans whose images are already compressed. To build them on your own computer:
+
+```bash
+python3 scripts/make_compact.py --theme mere-enfant
+```
+
+```bash
+python3 scripts/enhance_pdf.py --catalogue --theme mere-enfant
+```
+
+They write into `build/` (needs `pip install pymupdf pikepdf numpy pyyaml ocrmypdf`, plus `ghostscript` and `tesseract-ocr-fra`/`-ara`).
+
 ## Second backup on the Internet Archive
 
 GitHub is one copy. Every 3 months, and after each big batch of new documents, a full snapshot goes to the Internet Archive, so the collection survives even if this repo disappears.
 
-**Automatic (recommended):** the workflow `.github/workflows/ia-snapshot.yml` zips the repo, uploads it to archive.org as the item `msps-data-maroc-snapshot-<date>`, and asks the Wayback Machine to save the wiki's main pages. It runs on 1 January, April, July and October, or by hand: **Actions → Snapshot to the Internet Archive → Run workflow**. One-time setup by the owner: create free archive.org keys at https://archive.org/account/s3.php and add them as repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (**Settings → Secrets and variables → Actions**). The keys never appear in the repo. (The Wayback Machine itself saves web pages; a zip goes to an archive.org item.)
+**Automatic (recommended):** the workflow `.github/workflows/ia-snapshot.yml` zips the repo, uploads it to archive.org as the item `msps-data-maroc-snapshot-<date>`, and asks the Wayback Machine to save the wiki's main pages. It runs on 1 January, April, July and October, or by hand: **Actions → Snapshot to the Internet Archive → Run workflow**. It uses free archive.org keys (https://archive.org/account/s3.php) stored as the repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (**Settings → Secrets and variables → Actions**; added 2026-12-19). The keys never appear in the repo. (The Wayback Machine itself saves web pages; a zip goes to an archive.org item.)
 
 **By hand**, if the workflow can't be used:
 
@@ -99,6 +119,8 @@ GitHub is one copy. Every 3 months, and after each big batch of new documents, a
 When a snapshot is due, Claude adds a `TODO` line for it to `manual-assistance.txt`.
 
 ## What's new
+
+**Three versions of each document.** The original stays in the repo for printing; a compressed copy (local backup) and an interactive copy (bookmarks from the table of contents, an « Accueil » button on every page, OCR of scans) are built on GitHub's servers into a Release. See *Three versions of each document* above.
 
 **118 more documents from the 215 sub-sites we had missed, and a page for the GP in a health centre.** sante.gov.ma has 226 sub-sites, not 11: a second SharePoint method lists them all. Their 1,232 unknown files gave 118 new documents, stored exactly as MSPS published them:
 - 111 legal texts, among them the **Arabic versions** of the AMO, RAMED, organ-donation and blood-donation texts (titled in Arabic with a French gloss)
@@ -143,8 +165,8 @@ They sit on one page, **Documents → Guides2print**, sorted by theme with page 
 ## Later
 
 Planned, not started (details in [`to-do.md`](./to-do.md)):
-- **Originals always kept.** Some large PDFs were compressed and some got bookmarks written into them, so they are no longer byte-identical to what MSPS published. Their originals will be put back.
-- **An interactive copy of every PDF,** next to the original: searchable text (OCR, also for scans) and clickable bookmarks built from the document's table of contents.
+- **Originals put back.** 224 older backups were compressed or got bookmarks written into them, so they are no longer byte-identical to what MSPS published. Their originals will be downloaded again.
+- **A button to the interactive copy** on each document page, once the first release is built.
 - Large files also hosted on the Internet Archive.
 - AI search over the whole collection (RAG, issue #15).
 
@@ -161,4 +183,4 @@ _No license file yet._ The documents belong to the Ministère de la Santé et de
 - [`CONTEXT.md`](./CONTEXT.md): for AI assistants joining the project
 - [`TRAJECTORY.md`](./TRAJECTORY.md): the final goal and the to-do list
 - [`search.md`](./search.md): how the documents were found, and how to search again
-- [`to-do.md`](./to-do.md): later work, starting with the most important rule: every original file is kept untouched, next to an interactive copy with OCR and bookmarks
+- [`to-do.md`](./to-do.md): later work, starting with the most important rule: three versions of each document (original for printing, compressed for a local backup, interactive for browsing)

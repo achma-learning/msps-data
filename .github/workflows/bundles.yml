@@ -1,0 +1,70 @@
+# The two derived copies of the archive, built on GitHub's servers and published as a GitHub Release
+# (free, outside git, so the repo does not grow). archive/ itself is the original, for printing, and is
+# never changed. On demand: Actions → "Build the backup and interactive bundles" → Run workflow.
+#   compact-<theme>.zip      compressed copy, for a local backup (scripts/make_compact.py:
+#                            lossless rewrite, or 200 dpi when it saves 15 % and still reads the same)
+#   interactive-<theme>.zip  PDFs with bookmarks from the table of contents, a « Accueil » button on
+#                            every page and a text layer (OCR of scans), for browsing and later RAG
+#                            (scripts/enhance_pdf.py)
+#   *-report-<theme>.tsv     what was done to each file
+# Each asset stays under GitHub's 2 GiB limit (zip split at 1900 MB if ever needed).
+name: Build the backup and interactive bundles
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: bundles, cancel-in-progress: false }
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    outputs: { tag: "${{ steps.t.outputs.tag }}" }
+    steps:
+      - id: t
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          TAG="bundles-$(date -u +%F)-${{ github.run_number }}"
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Copies de sauvegarde et interactives ($(date -u +%F))" \
+            --notes "Built from commit $GITHUB_SHA. The originals, for printing, stay in archive/ in the repo. compact-<theme>.zip: compressed copy for a local backup. interactive-<theme>.zip: bookmarks + « Accueil » button on every page + text layer (OCR), for browsing. See to-do.md §1."
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+  build:
+    needs: release
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        theme: [reglementation, infectieux, organisation, mere-enfant, toxicologie, mnt, statistiques,
+                nutrition, pharmacie, addictologie-sante-mentale, urgences, ressources-humaines]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          lfs: false
+          sparse-checkout: |
+            scripts
+            data
+            archive/${{ matrix.theme }}
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install the tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ghostscript tesseract-ocr tesseract-ocr-fra tesseract-ocr-ara zip
+          pip install --quiet pymupdf pikepdf numpy pyyaml ocrmypdf
+      - name: Compressed copy
+        run: python3 scripts/make_compact.py --theme "${{ matrix.theme }}" --out "build/compact"
+      - name: Interactive copy
+        env: { OMP_THREAD_LIMIT: "1" }
+        run: python3 scripts/enhance_pdf.py --catalogue --theme "${{ matrix.theme }}" --out "build/interactive" --ocr-budget 240
+      - name: Zip and upload
+        env: { GH_TOKEN: "${{ github.token }}", T: "${{ matrix.theme }}", TAG: "${{ needs.release.outputs.tag }}" }
+        run: |
+          mkdir -p "build/compact/$T" "build/interactive/$T"
+          mv build/compact/compact-report-"$T".tsv build/interactive/interactive-report-"$T".tsv . 2>/dev/null || true
+          (cd build/compact && zip -q -r -1 -s 1900m "../../compact-$T.zip" "$T")
+          (cd build/interactive && zip -q -r -1 -s 1900m "../../interactive-$T.zip" "$T")
+          ls -lh compact-"$T".z* interactive-"$T".z* ./*-report-"$T".tsv
+          gh release upload "$TAG" compact-"$T".z* interactive-"$T".z* ./*-report-"$T".tsv --repo "$GITHUB_REPOSITORY" --clobber
+          echo "$T: https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"
