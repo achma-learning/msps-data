@@ -6,6 +6,9 @@ Usage:
   python3 scripts/add_bookmarks.py --write file.pdf    # write bookmarks in place
   python3 scripts/add_bookmarks.py --write --catalogue # every archived PDF in data/documents.yml without bookmarks
                                                        #  (sets bookmarks_added: true, refreshes size/sha256)
+Owner's rule (2026-12-19): files in archive/ stay the original, byte for byte. --catalogue therefore refuses
+--write unless --allow-archive-edit is given. The interactive copy (bookmarks + « Accueil » button + OCR) is
+built by scripts/enhance_pdf.py, which reuses this TOC parser, outside archive/ (to-do.md §1).
 How it works (no guessing from fonts):
   1. find "Sommaire" / "Table des matières" pages in the first 15 pages;
   2. parse lines like "Titre ........ 12" (dots optional, roman numerals ignored);
@@ -119,7 +122,10 @@ def main():
     ap.add_argument("files", nargs="*")
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--catalogue", action="store_true")
+    ap.add_argument("--allow-archive-edit", action="store_true", help="write into archive/ files (breaks the keep-the-original rule)")
     a = ap.parse_args()
+    if a.catalogue and a.write and not a.allow_archive_edit:
+        sys.exit("Refused: archive/ must keep the original file (to-do.md §1). Dry run: drop --write.")
     if a.catalogue:
         import yaml
         sys.path.insert(0, str(Path(__file__).resolve().parent))

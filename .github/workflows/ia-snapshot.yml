@@ -1,0 +1,59 @@
+# Second backup: a zip of the whole repo uploaded to the Internet Archive (archive.org), every 3 months
+# and on demand (Actions → "Snapshot to the Internet Archive" → Run workflow). Free, runs on GitHub's servers.
+# Needs two repository secrets (Settings → Secrets and variables → Actions), from https://archive.org/account/s3.php :
+#   IA_ACCESS_KEY  and  IA_SECRET_KEY
+# The archive.org address of each snapshot is printed in the run summary: note it as a DONE line in
+# manual-assistance.txt. The Wayback Machine also captures the wiki's home page and catalogue export.
+name: Snapshot to the Internet Archive
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 1 1,4,7,10 *"   # 1 Jan, Apr, Jul, Oct at 03:17 UTC
+permissions:
+  contents: read
+concurrency: { group: ia-snapshot, cancel-in-progress: false }
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Check the archive.org keys
+        env: { IA_ACCESS_KEY: "${{ secrets.IA_ACCESS_KEY }}", IA_SECRET_KEY: "${{ secrets.IA_SECRET_KEY }}" }
+        run: |
+          if [ -z "$IA_ACCESS_KEY" ] || [ -z "$IA_SECRET_KEY" ]; then
+            echo "::error::Add the repository secrets IA_ACCESS_KEY and IA_SECRET_KEY (keys from https://archive.org/account/s3.php)."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1, lfs: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Zip the repo
+        run: |
+          D=$(date -u +%F)
+          echo "D=$D" >> "$GITHUB_ENV"
+          git archive --format=zip --prefix="msps-data-$D/" -o "msps-data-$D.zip" HEAD
+          ls -lh "msps-data-$D.zip"
+      - name: Upload to archive.org
+        env: { IA_ACCESS_KEY: "${{ secrets.IA_ACCESS_KEY }}", IA_SECRET_KEY: "${{ secrets.IA_SECRET_KEY }}" }
+        run: |
+          pip install --quiet internetarchive
+          mkdir -p ~/.config/internetarchive
+          printf '[s3]\naccess = %s\nsecret = %s\n' "$IA_ACCESS_KEY" "$IA_SECRET_KEY" > ~/.config/internetarchive/ia.ini
+          ID="msps-data-maroc-snapshot-$D"
+          ia upload "$ID" "msps-data-$D.zip" --retries 20 --sleep 60 \
+            --metadata="mediatype:texts" --metadata="collection:opensource" \
+            --metadata="title:MSPS Maroc — documents du Ministère de la Santé (snapshot $D)" \
+            --metadata="subject:Maroc;santé;Ministère de la Santé;MSPS;documents officiels" \
+            --metadata="language:fre;ara" \
+            --metadata="description:Copie complète du dépôt https://github.com/$GITHUB_REPOSITORY (wiki https://${GITHUB_REPOSITORY%%/*}.github.io/${GITHUB_REPOSITORY#*/}/) : guides, protocoles, textes juridiques et affiches du Ministère de la Santé et de la Protection Sociale du Maroc, avec le catalogue data/documents.yml. Site non officiel."
+          echo "Snapshot: https://archive.org/details/$ID" >> "$GITHUB_STEP_SUMMARY"
+          rm -f ~/.config/internetarchive/ia.ini
+      - name: Ask the Wayback Machine to capture the wiki
+        continue-on-error: true
+        run: |
+          SITE="https://${GITHUB_REPOSITORY%%/*}.github.io/${GITHUB_REPOSITORY#*/}"
+          for u in "$SITE/" "$SITE/tous/" "$SITE/guides2print/" "$SITE/documents.json" "$SITE/llms.txt"; do
+            curl -s -o /dev/null -w "%{http_code} $u\n" --max-time 120 "https://web.archive.org/save/$u" || true
+            sleep 20
+          done

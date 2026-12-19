@@ -26,8 +26,16 @@ Puis créez la copie de sauvegarde :
 
 ```bash
 python3 scripts/archive_files.py            # télécharge tout ce qui n'a pas encore de copie
-python3 scripts/add_bookmarks.py --write --catalogue   # ajoute des signets aux PDF qui n'en ont pas
+python3 scripts/add_bookmarks.py --catalogue           # liste les signets possibles (sans modifier : la copie reste l'original)
 ```
+
+## Trois versions de chaque document
+
+- **L'original**, pour imprimer : le fichier de `archive/`, identique octet pour octet à celui publié par le MSPS. On ne le modifie jamais.
+- **La copie compressée**, pour une sauvegarde sur votre ordinateur : `python3 scripts/make_compact.py --theme <thème>`.
+- **La copie interactive**, pour lire à l'écran (et plus tard la recherche par IA) : signets tirés du sommaire, bouton « Accueil » sur chaque page (visible à l'écran, pas à l'impression), texte cherchable (OCR des scans) : `python3 scripts/enhance_pdf.py --catalogue --theme <thème>`.
+
+Les deux copies vont dans `build/` (jamais dans git) et sont publiées dans les [Releases](https://github.com/achma-learning/msps-data/releases) par **Actions → Build the backup and interactive bundles → Run workflow**.
 
 ## Toute une page du site (en masse)
 
@@ -71,7 +79,7 @@ La liste des sites à surveiller est dans [`relevant-website.txt`](https://githu
 ```bash
 python3 scripts/crawl_sources.py          # sites non vérifiés depuis plus de 6 mois
 python3 scripts/crawl_sources.py --all    # tout revérifier maintenant
-python3 scripts/archive_files.py && python3 scripts/snapshot_pages.py && python3 scripts/detect_lang.py && python3 scripts/add_bookmarks.py --write --catalogue
+python3 scripts/archive_files.py && python3 scripts/snapshot_pages.py && python3 scripts/detect_lang.py
 ```
 
 Les pages web utiles (alertes du CAPM, articles Sehati) sont aussi gardées : `snapshot_pages.py` en fait une copie PDF.
