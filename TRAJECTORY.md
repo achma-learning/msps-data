@@ -15,7 +15,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 
 ### Now
 - [ ] **T041** — Originals of the 224 modified backups: `ia-originals.yml` re-downloads them and stores them on the Internet Archive (not git). Test 2026-12-19: 213 recoverable (115 checksum, 98 page count); the 11 others are TODO lines in `manual-assistance.txt` (7 uploaded by the owner: send the files again if you still have them) · `(chat, to-do.md §1)`
-- [ ] **T046** — Owner: choose the archive.org account (its email is shown on every item; a separate project account keeps yours private), then Actions → "Internet Archive: originals and Wayback captures" → Run workflow with limit 5, check one item, Run with 0 (then it runs daily) · `(chat, manual-assistance.txt)`
+- [ ] **T046** — Owner (account settled 2026-12-19: its email carries no name, keys in the secrets): Actions → "Internet Archive: originals and Wayback captures" → Run workflow with limit 5, check one item, Run with 0 (then it runs daily) · `(chat, manual-assistance.txt)`
 - [ ] **T042** — Owner: Actions → "Snapshot to the Internet Archive" → Run workflow (secrets `IA_ACCESS_KEY` / `IA_SECRET_KEY` added 2026-12-19); note the archive.org address in `manual-assistance.txt` · `(chat, CONTEXT §5)`
 - [ ] **T045** — Owner: Actions → "Build the backup and interactive bundles" → Run workflow (first release of `compact-<theme>.zip` + `interactive-<theme>.zip`); then add a button to the release on each document page · `(chat, to-do.md §1)`
 - [ ] **T010** — Merge PR https://github.com/achma-learning/msps-data/pull/2 (PR #1 merged only the first commit) — "Copie GitHub" buttons point at `main` and 404 until then · `(chat, CONTEXT §7)`
