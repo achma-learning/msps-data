@@ -28,6 +28,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 20
 - id: diphterie-protocole-national-de-prise-en-charge-therapeutiqu
   title: 'Diphtérie: Protocole National de prise en charge Thérapeutique'
   year: 2026
@@ -42,6 +44,8 @@ documents:
   archived: '2026-12-12'
   lang: fr
   affiche: true
+  guides2print: true
+  pages: 1
 - id: l-algorithme-de-veille-de-surveillance-et-de-gestion-d-un-ca
   title: L'algorithme de veille, de surveillance et de gestion d'un cas suspect de diphtérie
   year: 2026
@@ -56,6 +60,8 @@ documents:
   archived: '2026-12-12'
   lang: fr
   affiche: true
+  guides2print: true
+  pages: 1
 - id: gestion-des-contacts-dun-cas-de-diphterie
   title: GESTION DES CONTACTS D’UN CAS DE DIPHTÉRIE
   year: 2026
@@ -70,6 +76,8 @@ documents:
   archived: '2026-12-12'
   lang: fr
   affiche: true
+  guides2print: true
+  pages: 1
 - id: plan-strategique-national-de-prevention-et-de-controle-du-rh
   title: Plan Stratégique National de Prévention et de Contrôle du Rhumatime Articulaire Aigu/ Maladies Cardiaques Rhumatismales 2026-2030
   year: 2026
@@ -99,6 +107,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 81
 - id: fievre-de-la-vallee-du-rift-fvr-manuel-de-veille-et-de-ripos
   title: FIEVRE DE LA VALLEE DU RIFT (FVR) Manuel de veille et de riposte 1ère Edition ; Novembre 2025
   year: 2025
@@ -127,6 +137,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr+ar
+  guides2print: true
+  pages: 38
 - id: manuel-de-surveillance-et-de-riposte-a-lepidemie-de-rougeole
   title: Manuel de surveillance et de riposte à l’épidémie de rougeole
   year: 2025
@@ -141,6 +153,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 33
 - id: projet-de-construction-du-centre-hospitalier-regional-de-ben
   title: Projet de Construction du Centre Hospitalier Régional de Béni Mellal.
   year: 2024
@@ -251,6 +265,8 @@ documents:
   sha256: dd4e3e73c0853b831d6e51aafd3aec7ae4db21888a261fff318dfaab3351791b
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 65
 - id: guide-du-developpement-psychomoteur-de-la-petite-enfance
   title: Guide du Developpement Psychomoteur de la Petite Enfance
   year: 2024
@@ -266,6 +282,8 @@ documents:
   sha256: 047ed6e548fe18efda5815585a91e79fb94adcfabce908c4be7b8981a4576b40
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 112
 - id: guide-national-de-prise-en-charge-de-la-co-infection-tubercu
   title: Guide national de prise en charge de la co-infection TUBERCULOSE/VIH
   year: 2024
@@ -280,6 +298,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 144
 - id: guide-national-de-prise-en-charge-de-la-tuberculose-chez-l-e
   title: Guide national de prise en charge de la tuberculose chez l'enfant et l'adolescent
   year: 2020
@@ -309,6 +329,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 41
 - id: le-premier-rapport-annuel-de-surveillance-de-la-resistance-a
   title: Le Premier Rapport Annuel de Surveillance de la Résistance aux Antimicrobiens
   year: 2024
@@ -365,6 +387,8 @@ documents:
   sha256: d335eedaa73067110a3b6279d56187a3d850c4f2897dac0a272ca44eaa623b2c
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 52
 - id: lignes-directrices-nationales-pour-la-dispensation-multi-moi
   title: Lignes Directrices Nationales pour la Dispensation Multi-Mois du traitement ANTIRÉTROVIRAL
   year: 2023
@@ -392,6 +416,8 @@ documents:
   sha256: 6bbc71c7292f719c3bcca70fb6ac2ab94287edcbbefcc9038603a46b83cf3b71
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 190
 - id: guide-national-de-la-prise-en-charge-des-accidents-dexpositi
   title: GUIDE NATIONAL DE LA PRISE EN CHARGE DES ACCIDENTS D’EXPOSITION AU SANG ET SEXUELLE 2023
   year: 2023
@@ -406,6 +432,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 63
 - id: strategie-nationale-de-depistage-et-de-confirmation-du-vih-2
   title: Stratégie Nationale de dépistage et de confirmation du VIH 2021-2026
   year: 2023
@@ -492,6 +520,8 @@ documents:
   sha256: 6f7c8cd7103aff54a320d3603dfe28a992b05f456f1689402fa1499adfa214b9
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 53
 - id: guide-des-evictions-scolaires
   title: Guide des évictions scolaires
   year: 2023
@@ -506,6 +536,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr+ar
+  guides2print: true
+  pages: 59
 - id: plan-strategique-national-pour-la-prevention-et-le-controle
   title: Plan Stratégique National pour la Prévention et le Contrôle de la Tuberculose au Maroc
   year: 2023
@@ -534,6 +566,8 @@ documents:
   sha256: c809f80770b8a01927bd50ac35b485c598b1cde70f17efa1ec6acc19a7668a02
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 70
 - id: prise-en-charge-de-l-infertilite-du-couple
   title: Prise en Charge de l'Infertilité du Couple
   year: 2023
@@ -548,6 +582,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 44
 - id: strategie-nationale-de-la-sante-sexuelle-et-reproductive-202
   title: Stratégie Nationale de la Santé Sexuelle et Reproductive 2021-2030
   year: 2023
@@ -614,7 +650,11 @@ documents:
   mirrors:
   - url: https://sehati.gov.ma/uploads/Guide_de_prise_en_charge_HVC.pdf
     label: Sehati (portail MSPS)
+  - url: https://www.sante.gov.ma/ActivitesImages/Guide%20national%20HVC.pdf
+    label: Autre copie MSPS (ActivitesImages)
   lang: fr+ar
+  guides2print: true
+  pages: 118
 - id: programme-dappui-a-lacces-inclusif-aux-infrastructures-de-sa
   title: PROGRAMME D’APPUI A L’ACCES INCLUSIF AUX INFRASTRUCTURES DE SANTE (PAAIIS)
   year: 2023
@@ -643,6 +683,8 @@ documents:
   sha256: ee3c5a11db48b0b1b62fb659a909e1002b4b5a05ad937c6510dd2910b1856a80
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 2
 - id: guide-devaluation-et-de-prise-en-charge-du-risque-cardiovasc
   title: GUIDE D’EVALUATION ET DE PRISE EN CHARGE DU RISQUE CARDIOVASCULAIRE
   year: 2023
@@ -670,6 +712,8 @@ documents:
   sha256: 30b379ba85d4344775e92a633c612bf74eec1eca7b8316e9229c420d5ef45ad5
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 32
 - id: la-prevention-des-complications-chez-les-patients-souffrant
   title: La prévention des Complications Chez les patients souffrant d'hypertension artérielle
   year: 2023
@@ -683,6 +727,8 @@ documents:
   sha256: d4eea1f1298572814f76cd3c1210aae2ddef0b88ea64bf36db0a8e3ffd5e8457
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 28
 - id: filieres-de-soins-et-protocoles-therapeutiques-des-urgences
   title: Filières de soins et protocoles thérapeutiques des Urgences Neuro-Cardiovasculaires (SCA et AVC)
   year: 2023
@@ -697,6 +743,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 86
 - id: avc-orientation-et-prise-en-charge
   title: 'AVC: Orientation et prise en charge'
   year: 2023
@@ -706,11 +754,13 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20AVC.png
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mnt/avc-orientation-et-prise-en-charge.png
+  pages: 1
   size: 271181
   sha256: 306ed645b217672dbebc7016ddd2f896d6f0236958d9fd42068458133a2cea1e
   archived: '2026-12-12'
   lang: fr+ar
   affiche: true
+  guides2print: true
 - id: logigramme-filieres-de-soins-avc
   title: Logigramme filières de soins AVC
   year: 2023
@@ -720,11 +770,13 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20fili%C3%A8res%20de%20soins%20AVC.png
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mnt/logigramme-filieres-de-soins-avc.png
+  pages: 1
   size: 272571
   sha256: 9aa77ca557bc9a112cf4d53ca08cdf246fbf80274926d25bfaf08e71b344249c
   archived: '2026-12-12'
   lang: fr+ar
   affiche: true
+  guides2print: true
 - id: logigramme-filieres-de-soins-sca
   title: Logigramme filières de soins SCA
   year: 2023
@@ -734,11 +786,13 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20fili%C3%A8res%20de%20soins%20SCA.png
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mnt/logigramme-filieres-de-soins-sca.png
+  pages: 1
   size: 293257
   sha256: 4950e6b3313723d1ca088d6b2b7028ad7f2c945d7c4dedad0c90fce845bcff7b
   archived: '2026-12-12'
   lang: fr
   affiche: true
+  guides2print: true
 - id: logigramme-sca-st-negatif
   title: Logigramme SCA ST négatif
   year: 2023
@@ -748,11 +802,13 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20SCA%20ST%20n%C3%A9gatif.png
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mnt/logigramme-sca-st-negatif.png
+  pages: 1
   size: 295157
   sha256: 081c7ee7ec0ebdf9a978ca19447aef24f23c07f8efa40ce20e000bbe8e3099bf
   archived: '2026-12-12'
   lang: fr
   affiche: true
+  guides2print: true
 - id: logigramme-sca-st-positif
   title: Logigramme SCA ST positif
   year: 2023
@@ -762,11 +818,13 @@ documents:
   url: https://www.sante.gov.ma/Documents/2023/03/Logigramme%20SCA%20ST%20positif.png
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
   file: archive/mnt/logigramme-sca-st-positif.png
+  pages: 1
   size: 270614
   sha256: b42c7b666b5981f6adc8a9c9ca721cce49d7ae8b952c56945e64644e8d8ba45b
   archived: '2026-12-12'
   lang: fr
   affiche: true
+  guides2print: true
 - id: referentiel-de-depistage-et-de-prise-en-charge-de-la-surdite
   title: Référentiel de Dépistage et de Prise en Charge de la Surdité Chez l’Enfant
   year: 2022
@@ -781,6 +839,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 76
 - id: covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de
   title: COVID-19 et infection au SARS-CoV-2 Manuel de procédures de veille et de riposte
   year: 2023
@@ -837,6 +897,8 @@ documents:
   sha256: 5b9a8f7eb676072fbab3ec9b8847d1ff6e910d11d6fced8cdac2cc10926488cf
   archived: '2026-12-12'
   lang: fr+ar
+  guides2print: true
+  pages: 84
 - id: covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de-2
   title: COVID-19 et infection au SARS-CoV-2 Manuel de procédures de Veille et de Riposte 3ème mise à jour Version Janvier 2022
   year: 2022
@@ -892,6 +954,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 97
 - id: programme-d-appui-du-fonds-mondial-au-maroc-manuel-de-proced
   title: Programme d'appui du Fonds Mondial au Maroc :Manuel de procédures (2021)
   year: 2021
@@ -1073,6 +1137,8 @@ documents:
   sha256: 19dea60d816eca3633a319c3de45f33af7f20be722a209bbfadd1868fb9161c0
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 38
 - id: guide-des-prelevementsbiologiques-pour-l-investigation-des-m
   title: Guide des PrélèvementsBiologiques pour L'investigation des Maladies à Caractère épidémique
   year: 2020
@@ -1201,6 +1267,8 @@ documents:
   archived: '2026-12-12'
   lang: fr
   original_sha256: ac51e225e795b4b437eef03a9a4f6d18568cc9593f7dbe3ba918cea7e579e4da
+  guides2print: true
+  pages: 336
 - id: guide-national-de-reference
   title: Guide national de référence – Guide pratique de la thérapie de maintenance à la méthadone au Maroc (traitement de substitution aux opiacés)
   year: 2018
@@ -1300,6 +1368,8 @@ documents:
   sha256: 56d39fc1ad9e7c1d36a100fc2ec82ca7139811cc541377abc5cc6ab4f7a8a90d
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 68
 - id: prise-en-charge-integree-des-problemes-du-nouveau-ne
   title: PRISE EN CHARGE INTEGREE DES PROBLÈMES DU NOUVEAU-NÉ
   year: 2018
@@ -1328,6 +1398,8 @@ documents:
   sha256: f7bb124946fd9b82f52486e2b26577fe7aa0bae96fb93a9060a96e9b4a8c7a50
   archived: '2026-12-12'
   lang: fr+ar
+  guides2print: true
+  pages: 134
 - id: guide-daide-au-sevrage-tabagique
   title: Guide d’aide au sevrage tabagique
   year: 2018
@@ -1341,6 +1413,8 @@ documents:
   sha256: b197f5e26fef24b466de2eaa8b81d8b82ff0e9e9da05037059183da4bc64152e
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 25
 - id: programme-national-de-detection-precocedes-cancers-du-sein-e
   title: Programme National de Détection Précocedes Cancers du Sein et du Col de l’utérus
   year: 2018
@@ -1367,6 +1441,8 @@ documents:
   sha256: 5e094109af5e339a563fd376e4630ad44dc32f5468401508f9c60d75394c1251
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 48
 - id: rapport-snfs-vd-avril-2021
   title: rapport_SNFS VD avril 2021
   year: 2021
@@ -1408,6 +1484,8 @@ documents:
   archived: '2026-12-12'
   note: 'Version rectifiée du 29 novembre 2020 (correction du tableau de la page 50 : monorésistance à l''isoniazide).'
   lang: fr
+  guides2print: true
+  pages: 128
 - id: cooperation-internationale-en-sante-2020
   title: COOPERATION INTERNATIONALE EN SANTE 2020
   year: 2022
@@ -3015,6 +3093,8 @@ documents:
   archived: '2026-12-12'
   lang: fr
   affiche: true
+  guides2print: true
+  pages: 1
 - id: manuel-de-surveillance-et-de-riposte-a-l-epidemie-de-diphter
   title: Manuel de surveillance et de riposte à l'épidémie de diphtérie (version septembre 2026)
   year: 2026
@@ -3031,6 +3111,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 23
 - id: prise-en-charge-de-la-tuberculose-chez-l-enfant-l-adolescent
   title: 'Prise en charge de la tuberculose chez l''enfant, l''adolescent et l''adulte : Algorithmes et procédures opérationnelles standards'
   year: null
@@ -3048,6 +3130,7 @@ documents:
   bookmarks_added: true
   lang: fr
   affiche: true
+  superseded_by: algorithmes-et-procedures-operationnelles-standards-de-prise
 - id: protocole-therapeutique-de-prise-en-charge-du-diabete-editio
   title: Protocole thérapeutique de prise en charge du diabète (édition 2023)
   year: 2024
@@ -3064,6 +3147,8 @@ documents:
   sha256: 8319604c05c438a23bdd4dcee1d33d14548674db02a3d044acf75929a61ee314
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 75
 - id: education-therapeutique-des-diabetiques
   title: Éducation thérapeutique des diabétiques
   year: 2024
@@ -3080,6 +3165,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 77
 - id: didacticiel-d-education-therapeutique-du-patient-etp-diabeti
   title: Didacticiel d'éducation thérapeutique du patient (ETP) diabétique
   year: 2024
@@ -3111,6 +3198,8 @@ documents:
   sha256: 5dd335b3a1cd651194f449bf428380b420b7ef9c1b80ae8bbbee7368350bd171
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 12
 - id: e-book-education-therapeutique-du-diabete
   title: E-Book – Éducation thérapeutique du diabète
   year: 2024
@@ -3175,6 +3264,8 @@ documents:
   sha256: a09a3d28df68a7f11ce373629cbf00da8422d3e40b0027a23644df33c374ab33
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 85
 - id: syndrome-nephrotique-recommandations-de-bonnes-pratiques-med
   title: 'Syndrome néphrotique : Recommandations de bonnes pratiques médicales'
   year: 2012
@@ -3286,6 +3377,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 142
 - id: les-standards-des-methodes-de-planification-familiale-au-mar
   title: Les standards des méthodes de planification familiale au Maroc (édition 2007)
   year: 2007
@@ -3301,6 +3394,8 @@ documents:
   sha256: 46884cbe312ffe7aa90223048b0c5345cda5ada22299ca839cbcfce1e1319a78
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 113
 - id: guide-des-activites-de-lutte-contre-les-leishmanioses
   title: Guide des activités de lutte contre les leishmanioses
   year: null
@@ -3317,6 +3412,8 @@ documents:
   sha256: 29ed1601256a174db035751ee84cf074815a5fc290d0880548016f55b01a0beb
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 109
 - id: programme-national-d-immunisation-calendrier-de-vaccination
   title: Programme National d'Immunisation – Calendrier de vaccination 2014
   year: 2014
@@ -3349,6 +3446,8 @@ documents:
   sha256: 1f1ae694ad25124f16235b41ef60b6094d819e9012b3f782767daf08756c2e4e
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 43
 - id: guide-de-la-lutte-contre-les-meningites-bacteriennes-communa
   title: Guide de la lutte contre les méningites bactériennes communautaires
   year: 2010
@@ -3365,6 +3464,8 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  guides2print: true
+  pages: 83
 - id: carnet-de-sante-de-la-femme
   title: Carnet de santé de la femme
   year: null
@@ -3380,6 +3481,8 @@ documents:
   sha256: 377cb64f4dfbc8067a70c72a281615836cb09f887c144d9e14bdabc45b5e21fc
   archived: '2026-12-12'
   lang: fr+ar
+  guides2print: true
+  pages: 66
 - id: document-de-cadrage-programme-national-de-prise-en-charge-de
   title: Document de cadrage – Programme national de prise en charge des femmes et enfants victimes de violence
   year: null
@@ -3413,6 +3516,8 @@ documents:
   sha256: e2603c3d257cbf953a393db9e9395edd7a5135c675cce2e4bad92e4054d19256
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 94
 - id: carte-des-centres-de-prise-en-charge-de-la-rage-centres-anti
   title: Carte des centres de prise en charge de la rage (centres antirabiques)
   year: 2025
@@ -3424,11 +3529,13 @@ documents:
   note: Carte nationale des centres antirabiques pour l'orientation de la prophylaxie post-exposition.
   original_sha256: 008d82a07a2b3bbe8044424c09e03497370a8b1f4e621a819155a0e428343aa9
   file: archive/organisation/carte-des-centres-de-prise-en-charge-de-la-rage-centres-anti.png
+  pages: 1
   size: 855016
   sha256: 008d82a07a2b3bbe8044424c09e03497370a8b1f4e621a819155a0e428343aa9
   archived: '2026-12-12'
   lang: fr
   affiche: true
+  guides2print: true
 - id: accueil-et-orientation-des-usagers-des-hopitaux-publics
   title: Accueil et orientation des usagers des hôpitaux publics
   year: null
@@ -4075,6 +4182,8 @@ documents:
   sha256: 37492e6ac77bc12b6ada1371cfbd4ce173c258e1ababcf972e71cc8a7c3ae30e
   archived: '2026-12-12'
   lang: fr+ar
+  guides2print: true
+  pages: 48
 - id: circulaire-liste-nationale-des-medicaments-et-dispositifs-me
   title: Circulaire – Liste nationale des médicaments et dispositifs médicaux essentiels (Commission nationale, 2024)
   year: 2024
@@ -4106,6 +4215,8 @@ documents:
   sha256: 23a415b6d5bfa9f851158371044eba51b876ff719b4f3324fc5d9b1b4419961a
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 136
 - id: livre-blanc
   title: 'الكتاب الأبيض : من أجل حكامة جديدة لقطاع الصحة (Livre blanc)'
   year: null
@@ -4319,6 +4430,8 @@ documents:
   sha256: 0576825c07123d4bc68ccf25932862203fb1259aa25594e27c282631c9a2f185
   archived: '2026-12-12'
   lang: fr
+  guides2print: true
+  pages: 2
 - id: circulaire-relative-a-la-procedure-d-autorisation-d-importat
   title: Circulaire relative à la procédure d'autorisation d'importation de médicaments et de dispositifs médicaux à titre de dons
   year: null
@@ -4652,6 +4765,7 @@ documents:
   archived: '2026-12-12'
   pages: 44
   lang: fr
+  guides2print: true
 - id: strategie-cooperation-maroc-oms-2023-2027
   title: Stratégie de coopération Maroc–OMS (SCP) 2023-2027
   year: 2023
@@ -4700,6 +4814,7 @@ documents:
   pages: 62
   bookmarks_added: true
   lang: fr
+  guides2print: true
 - id: strategie-multisectorielle-mnt-2016-2025
   title: Stratégie Multisectorielle de Prévention et de Contrôle des Maladies Non Transmissibles 2016-2025
   year: 2016
@@ -4744,6 +4859,7 @@ documents:
   pages: 1
   lang: fr
   affiche: true
+  guides2print: true
 - id: calendrier-vaccination-maroc-tableau
   title: Calendrier de vaccination du Maroc (tableau par âge et antigène)
   year: null
@@ -4780,6 +4896,7 @@ documents:
   archived: '2026-12-12'
   pages: 340
   lang: fr
+  guides2print: true
 - id: pni-manuel-aspects-pratiques-vaccination-2013
   title: Programme National d'Immunisation — Aspects pratiques de la vaccination (manuel de formation)
   year: 2013
@@ -4796,6 +4913,7 @@ documents:
   bookmarks_added: true
   lang: fr
   original_sha256: 8b6dc8cf41fc2f5f9e826b9ed1211638d76dc86a85e7f3fc5f12c03155499e7e
+  guides2print: true
 - id: aide-memoire-eipv
   title: Événements indésirables post-vaccinaux (EIPV) — généralités et modalités pratiques de gestion (aide-mémoire)
   year: null
@@ -4811,6 +4929,7 @@ documents:
   pages: 1
   lang: fr
   affiche: true
+  guides2print: true
 - id: manuel-pratique-vaccination-professionnels-2016
   title: Manuel pratique sur la vaccination à l'intention des professionnels de santé
   year: 2016
@@ -4828,6 +4947,7 @@ documents:
   bookmarks_added: true
   lang: fr
   publisher: CAPM (MSPS)
+  guides2print: true
 - id: surveillance-grossesse-post-partum-2011
   title: Surveillance de la grossesse et du post-partum — manuel à l'usage des professionnels de santé
   year: 2011
@@ -4844,6 +4964,7 @@ documents:
   pages: 138
   bookmarks_added: true
   lang: fr
+  guides2print: true
 - id: dahir-n-1-23-84-du-16-joumada-i-1445-30-novembre-2023-portan
   title: Dahir n° 1-23-84 du 16 joumada I 1445 (30 novembre 2023) portant promulgation de la loi n° 07-22 relatif à la création de la haute autorité de la santé
   year: 2023
@@ -5281,6 +5402,8 @@ documents:
   sha256: c5630434e3c11b85ad646a68068997341ebadf3b648e3ca22b3b6d0d641630c5
   archived: '2026-12-13'
   lang: fr
+  guides2print: true
+  pages: 3
 - id: organisation-du-systeme-national-de-pharmacovigilance
   title: Organisation du Système National de Pharmacovigilance
   year: null
@@ -5326,6 +5449,8 @@ documents:
   sha256: 845bcdcf6ae158bed30a590be11819ae68c390e9f51136458335ef55854684af
   archived: '2026-12-13'
   lang: fr
+  guides2print: true
+  pages: 3
 - id: matrice-filieres-de-soins-pour-les-cancers-du-sein
   title: MATRICE FILIERES DE SOINS POUR LES CANCERS DU SEIN
   year: null
@@ -5341,6 +5466,8 @@ documents:
   sha256: 197d03e1b2997f1eb0ecd23949c35ea3bb258c47a0ef119c0f9abf04cb83f2d4
   archived: '2026-12-13'
   lang: fr
+  guides2print: true
+  pages: 3
 - id: matrice-filieres-de-soins-pour-les-cancers-du-col-uterin
   title: MATRICE FILIERES DE SOINS POUR LES CANCERS DU COL UTERIN
   year: null
@@ -5356,6 +5483,8 @@ documents:
   sha256: 04e452f7bde403477cb8f1f6c43aefaebfcc8a32aa7811672e36e439227f1c21
   archived: '2026-12-13'
   lang: fr
+  guides2print: true
+  pages: 3
 - id: matrice-filieres-de-soins-pour-les-cancers-de-l-enfant
   title: MATRICE FILIERES DE SOINS POUR LES CANCERS DE L'ENFANT
   year: null
@@ -8736,6 +8865,8 @@ documents:
   sha256: 1ff6db601ae2094e5670cbb83539ff49d436d5aa286488ff542bf74a0d8282ce
   archived: '2026-12-13'
   lang: fr
+  guides2print: true
+  pages: 1
 - id: circulaire-toxicovigilance
   title: Circulaire Toxicovigilance
   year: 2019
@@ -8767,6 +8898,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
   affiche: true
+  guides2print: true
+  pages: 1
 - id: conduite-a-tenir-devant-une-piqure-de-scorpion
   title: Conduite à tenir devant une piqûre de scorpion
   year: null
@@ -8783,6 +8916,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
   affiche: true
+  guides2print: true
+  pages: 1
 - id: conduite-a-tenir-devant-une-intoxication-aigue-au-monoxyde-d
   title: Conduite à tenir devant une intoxication aigûe au Monoxyde de Carbone
   year: null
@@ -8799,6 +8934,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
   affiche: true
+  guides2print: true
+  pages: 1
 - id: conduite-a-tenir-devant-une-intoxication-et-ou-une-toxi-infe
   title: Conduite à tenir devant une intoxication et/ou une toxi-infection alimentaire
   year: null
@@ -8815,6 +8952,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
   affiche: true
+  guides2print: true
+  pages: 1
 - id: capm-depliant-ar-prevention-monoxyde-de-carbone
   title: الوقاية من التسمم بغاز أحادي أكسيد الكربون
   year: null
@@ -14655,6 +14794,7 @@ documents:
   pages: 2
   lang: fr
   affiche: true
+  guides2print: true
 - id: guide-de-la-certification-des-causes-medicales-de-deces-2019
   title: Guide de la certification des causes médicales de décès (édition 2019, 86 p.)
   year: 2019
@@ -14688,6 +14828,8 @@ documents:
   archived: '2026-12-16'
   lang: fr
   bookmarks_added: true
+  guides2print: true
+  pages: 44
 - id: guide-national-prise-en-charge-vih-enfant-2021
   title: Guide national de prise en charge de l'infection à VIH chez l'enfant, à l'usage des professionnels de la santé
   year: 2021
@@ -14709,7 +14851,7 @@ documents:
   theme: mere-enfant
   type: Guide
   source: Fichier personnel
-  url: null
+  url: https://www.sante.gov.ma/Documents/2018/01/Guid_Urgece_Ped_Valide_25Dec17_From_M.pdf
   source_page: null
   note: Première édition (fichier de décembre 2017, 128 pages, conduites à tenir de A à Z). Remplacée par l'édition complète de 336 pages publiée en 2019.
   compressed: true
@@ -14736,6 +14878,7 @@ documents:
   archived: '2026-12-16'
   pages: 2
   lang: fr+ar
+  guides2print: true
 - id: centres-antirabiques-tanger-tetouan-al-hoceima
   title: Liste des centres de référence antirabique — Région Tanger-Tétouan-Al Hoceima
   year: 2022
@@ -15052,3 +15195,70 @@ documents:
   pages: 24
   lang: fr
   superseded_by: nomenclature-nationale-des-medicaments-et-dispositifs-medica
+- id: circulaire-n-23-du-8-mars-2016-relative-au-concours-d-admiss
+  title: Circulaire n° 23 du 8 mars 2016 relative au concours d'admission à l'École Nationale de Santé Publique (ENSP), promotion 2016-2018
+  year: 2016
+  theme: reglementation
+  type: Circulaire
+  source: Réglementation
+  url: https://www.sante.gov.ma/Reglementation/FORMATIONSETUDESETSPECIALITES/Concours%20d'admission%20%C3%A0%20l'Ecole%20Nationale%20de%20Sant%C3%A9%20Publique%20(ENSP)%20Promotion%202016-2018.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/FORMATIONS-ETUDES-ET-SPECIALITES.aspx
+  legal: true
+  original_sha256: 3d690e7d2e5e38d522675bb71e5261a6aa050974f3c457441850c239e35ce786
+  file: archive/reglementation/circulaire-n-23-du-8-mars-2016-relative-au-concours-d-admiss.pdf
+  size: 346489
+  sha256: 3d690e7d2e5e38d522675bb71e5261a6aa050974f3c457441850c239e35ce786
+  archived: '2026-12-19'
+  lang: fr
+  pages: 3
+- id: circulaire-dprf-relative-aux-bourses-espagnoles-au-titre-de
+  title: Circulaire DPRF relative aux bourses espagnoles au titre de l'année 2016-2017
+  year: 2016
+  theme: reglementation
+  type: Circulaire
+  source: Réglementation
+  url: https://www.sante.gov.ma/Reglementation/FORMATIONSETUDESETSPECIALITES/Bourses%20espagnoles%20au%20titre%20de%20l'ann%C3%A9e%202016-2017.pdf
+  source_page: https://www.sante.gov.ma/Reglementation/Pages/FORMATIONS-ETUDES-ET-SPECIALITES.aspx
+  legal: true
+  original_sha256: 81e6fc51b0c84f83325c55f289cea742417769308fb46fec1cbb3cc645b85229
+  file: archive/reglementation/circulaire-dprf-relative-aux-bourses-espagnoles-au-titre-de.pdf
+  size: 133596
+  sha256: 81e6fc51b0c84f83325c55f289cea742417769308fb46fec1cbb3cc645b85229
+  archived: '2026-12-19'
+  lang: fr
+  pages: 2
+- id: algorithmes-et-procedures-operationnelles-standards-de-prise
+  title: Algorithmes et procédures opérationnelles standards de prise en charge de la tuberculose chez l'enfant, l'adolescent et l'adulte (version finale, 13 janvier 2020)
+  year: 2020
+  theme: infectieux
+  type: Logigramme
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/2022/03/Algorithmes%20et%20POS%20de%20prise%20en%20charge%20de%20la%20TB%20VF%2013%20jan%202020.pdf
+  source_page: https://www.sante.gov.ma/Pages/Dossiers.aspx
+  note: 'Version finale du 13 janvier 2020, publiée dans /Documents/2022/03/ : ajoute la couverture et la 4e de couverture, et corrige la page 16 (figure 3, algorithme de diagnostic de la tuberculose pulmonaire
+    chez l''enfant). Remplace le fichier sans date « Prise-en-charge-de-la-TB.pdf ».'
+  guides2print: true
+  original_sha256: f2e8d194ebe5630dff2b2f097643dd85db1fec85ba79536b30867351e1cf779d
+  file: archive/infectieux/algorithmes-et-procedures-operationnelles-standards-de-prise.pdf
+  size: 1888786
+  sha256: f0d85cce5bd8d333321c7075cbbf0e04264ca0d2f7359eb05b6e4e10254e4393
+  archived: '2026-12-19'
+  lang: fr
+  bookmarks_added: true
+  pages: 50
+- id: plan-national-de-prevention-et-de-controle-du-cancer-2010-20
+  title: 'Plan national de prévention et de contrôle du cancer 2010-2019 : synthèse'
+  year: 2011
+  theme: mnt
+  type: Stratégie / Plan
+  source: Recherche web (agent IA)
+  url: https://www.sante.gov.ma/Documents/Synthese_PNPCC_2010-1019.pdf
+  source_page: null
+  publisher: MSPS (avec la Fondation Lalla Salma)
+  original_sha256: 33ce8c8042bc6c044cd32390cb838d8973395918accdd3acda3ce40a162974d0
+  file: archive/mnt/plan-national-de-prevention-et-de-controle-du-cancer-2010-20.pdf
+  size: 491464
+  sha256: 33ce8c8042bc6c044cd32390cb838d8973395918accdd3acda3ce40a162974d0
+  archived: '2026-12-19'
+  lang: fr
+  pages: 20

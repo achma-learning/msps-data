@@ -8,7 +8,7 @@
 
 ## What it is
 
-A MkDocs Material wiki listing 1002 MSPS documents: national guides, treatment protocols, strategies, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins, 253 legal texts (laws, décrets, arrêtés, circulaires), the poison centre's (CAPM) conduites à tenir and all 53 issues of *Revue Toxicologie Maroc*, CAPM safety alerts, vigilance forms and lab fiches, Sehati posters and leaflets, the regional lists of rabies centres, and 249 Sehati health articles. Web pages are saved as PDF snapshots, so even content that was never a file has a backup. Mostly French, 83 in Arabic, 43 bilingual. No duplicates: when a document has several editions, all are kept, the newest is labelled *Dernière version* and older ones point to it. Documents made to be printed (posters, leaflets, one-page sheets) carry the **Affiche** label and are gathered on one page. Each one has its own page with year, type, theme and language tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
+A MkDocs Material wiki listing 1006 MSPS documents: national guides, treatment protocols, strategies, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins, 255 legal texts (laws, décrets, arrêtés, circulaires), the poison centre's (CAPM) conduites à tenir and all 53 issues of *Revue Toxicologie Maroc*, CAPM safety alerts, vigilance forms and lab fiches, Sehati posters and leaflets, the regional lists of rabies centres, and 249 Sehati health articles. Web pages are saved as PDF snapshots, so even content that was never a file has a backup. Mostly French, 83 in Arabic, 43 bilingual. No duplicates: when a document has several editions, all are kept, the newest is labelled *Dernière version* and older ones point to it. Documents made to be printed (posters, leaflets, one-page sheets) carry the **Affiche** label and are gathered on one page. The guides a GP in a *centre de santé* keeps at hand carry the **Guides2print** label and have their own page too. Each one has its own page with year, type, theme and language tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
 
 What makes it different: **every PDF is backed up in this repo** (`archive/<theme>/`, 1.4 GB), so nothing is lost when sante.gov.ma moves or deletes a file. The whole site comes from one YAML file (`data/documents.yml`), and every official link has the broken `auth-` prefix removed.
 
@@ -95,6 +95,16 @@ GitHub is one copy. From time to time (every 3 months, and after each big batch 
 When a snapshot is due, Claude adds a `TODO` line for it to `manual-assistance.txt`.
 
 ## What's new
+
+**Guides2print, the GP's desk set:** a new label for the **76 guides a general practitioner in a *centre de santé*** (primary-care centre, ESSP) prints and keeps at hand. They cover:
+- consultation protocols (TB, HIV, hepatitis C, diabetes, hypertension and cardiovascular risk, the child's respiratory infections, rheumatic fever)
+- screening and vaccination
+- the level-1 care pathways (*filières de soins*)
+- poisonings (CAPM)
+- notifiable diseases and the death certificate
+- the essential-medicines list
+
+They sit on one page, **Documents → Guides2print**, sorted by theme with page counts (about 4,500 pages in all), and each one carries the **Guides2print** tag. A new search for documents added 4: a corrected 2020 edition of the TB algorithms (page 16 redrawn), the 2010–2019 national cancer plan summary, and 2 circulars from 2016.
 
 **Second batch of owner uploads checked (sante.gov.ma + Sehati zips, 44 documents):** 42 were already in the wiki, byte for byte or as the same document. One was new: the **2017 edition (5th) of the national essential-medicines list**, gone from sante.gov.ma, now kept as the old version of the 2019 edition. A US CDC growth chart was left out (not an MSPS document).
 

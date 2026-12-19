@@ -17,7 +17,7 @@ Tout le catalogue existe aussi en **un seul fichier**, mis à jour à chaque pub
 | `title`, `year`, `type`, `lang` | Titre, année de publication, type, langue (`fr`, `ar`, `fr+ar`, `en`) |
 | `theme`, `theme_label` | Thème (code et libellé) |
 | `publisher` | Éditeur : `MSPS` par défaut, sinon CAPM, Sehati, HCP… |
-| `legal`, `affiche` | Texte juridique ; document conçu pour être imprimé |
+| `legal`, `affiche`, `guides2print` | Texte juridique ; document conçu pour être imprimé ; guide de référence du médecin généraliste en centre de santé |
 | `version`, `latest_version` | `latest` ou `old` quand il existe plusieurs éditions ; pour une ancienne, l'`id` de la dernière |
 | `official_url` | Lien officiel (peut être mort) |
 | `backup_url` | **Le fichier lui-même**, copie de sauvegarde sur GitHub |

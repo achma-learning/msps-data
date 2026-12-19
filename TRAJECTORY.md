@@ -1,5 +1,5 @@
 # TRAJECTORY
-_Last synced: 2026-12-16 @ e4ed6e8 (+ CAPM vigilances/alertes, Sehati articles, Wayback tools, uploads) · built from: my requests (chat) + README · GitHub issues: none open or closed_
+_Last synced: 2026-12-19 @ 96f1f5c (+ Guides2print label, Dec. 2026 search) · built from: my requests (chat) + README · GitHub issues: none open or closed_
 
 ## 🎯 Final Goal
 A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goal: **save all MSPS guides and guidelines** (French mainly, also Arabic, rarely English; MSPS-only; legal texts included; posters, images and web pages too): every MSPS guide and PDF in one place, with the option to categorise them, a search page and an option to download. **We must keep a backup in the GitHub repo, so we have the data even if MSPS deletes a file.** Each page links to our GitHub copy and keeps a button for the MSPS online version. Files organised into folders/sub-folders with a clean root, links fixed (no `auth-`), PDFs given bookmarks when they lack them.
@@ -32,6 +32,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] **T017** — Migrate from Material for MkDocs to Zensical · start when: before 2027-05-05 EOL · `(build warning)`
 
 ## ✔️ Done (latest 10)
+- [x] **T036** — **Guides2print** label (`guides2print: true`): 76 guides for the GP in a centre de santé, own page with page counts; new search: 4 new documents (TB algorithms final 2020, PNPCC 2010-2019 summary, 2 circulars), 2 extra official addresses · `(chat)`
 - [x] **T035** — Machine-readable catalogue (`documents.json`, `documents.csv`, `llms.txt`, page Données); HCP population data (RGPH 2024 legal population PDF + Excel, national report 2026); Carte Sanitaire link · `(chat)`
 - [x] **T034** — Label **Affiche** (`affiche: true`, documents made to be printed): 65 tagged, printer icon in lists, page "Affiches à imprimer"; 12 regional rabies-centre lists added from the Centres-Antirabique image map; 2016 vaccination manual de-duplicated · `(chat)`
 - [x] **T033** — No duplicate files + keep all versions: `superseded_by` / `duplicate_of`, 10 duplicates merged, 9 old versions labelled with a link to the newest · `(chat)`
@@ -50,5 +51,6 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - **T023** — Import SMALMI 2025 congress poster, CDC saved web page, `.txt`/`.avif` leftovers from the zip — why not: not documents (listed in the import manifest as `skip`) · `(chat)`
 
 ## ❓ Questions for me
+- Guides2print: the selection (76) was made by Claude from titles and content — anything to add or remove? Should the regional rabies-centre lists be in it too (only the national map is)?
 - Sehati also has the same articles in Arabic (`/ar/article/…`). Save those too, or is the French version enough?
 - OK to add a GitHub Actions workflow that runs the Wayback harvest on GitHub's servers and commits the results to a branch?
