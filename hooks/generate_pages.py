@@ -9,6 +9,8 @@ Generated:
   annees.md           documents grouped by release year
   tous.md             every document in one filterable table
   affiches.md         documents made to be printed (`affiche: true`), by theme
+  guides2print.md     the GP's desk set (`guides2print: true`): guides a médecin généraliste in a
+                      centre de santé (ESSP) prints and keeps at hand, by theme, with page counts
   documents.json      the whole catalogue for machines / AI agents (one clean record per document)
   catalogue/<theme>.json  the same records, one file per theme (smaller reads for AI agents)
   documents.csv       the same, as a spreadsheet
@@ -120,6 +122,7 @@ def _table(docs, rel, show_theme=False):
     for d in sorted(docs, key=lambda x: (-(x.get("year") or 0), x["title"].lower())):
         theme = f"[{THEMES[d['theme']][0]}]({rel}themes/{d['theme']}.md) | " if show_theme else ""
         pr = " :material-printer:{ title=\"Affiche (à imprimer)\" }" if d.get("affiche") else ""
+        pr += " :material-stethoscope:{ title=\"Guides2print (médecin généraliste, centre de santé)\" }" if d.get("guides2print") else ""
         rows.append(f"| {_year(d)} | [{_md(d['title'])}]({rel}documents/{d['id']}.md){pr}{_vlabel(d)} | {d['type']} | {theme}{_download(d, rel)} |")
     return head + "\n".join(rows) + "\n"
 
@@ -130,6 +133,8 @@ def _doc_page(d):
         tags.append("Texte juridique")
     if d.get("affiche"):
         tags.append("Affiche")
+    if d.get("guides2print"):
+        tags.append("Guides2print")
     if d.get("lang"):
         tags.append(LANGS.get(d["lang"], d["lang"]))
     v = VERSIONS.get(d["id"])
@@ -154,6 +159,8 @@ def _doc_page(d):
         lines.append("| **Nature** | :material-scale-balance: Texte juridique |")
     if d.get("affiche"):
         lines.append("| **Format** | :material-printer: Affiche — document conçu pour être imprimé et affiché ou distribué |")
+    if d.get("guides2print"):
+        lines.append("| **Usage** | :material-stethoscope: [Guides2print](../guides2print.md) — guide de référence du médecin généraliste en centre de santé (ESSP), à imprimer et garder au cabinet |")
     if d.get("pages"):
         lines.append(f"| **Pages** | {d['pages']} |")
     lines.append("")
@@ -247,10 +254,34 @@ def on_files(files, config):
         if items:
             body += f"## {icon} {label}\n\n" + _table(items, "") + "\n"
     files.append(File.generated(config, "affiches.md", content=body))
+    files.append(File.generated(config, "guides2print.md", content=_guides2print_page(docs)))
     _exports(files, config, docs)
     return files
 
-EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche",
+def _guides2print_page(docs):
+    g = [d for d in docs if d.get("guides2print")]
+    old = [d["id"] for d in g if VERSIONS.get(d["id"], {}).get("latest", d["id"]) != d["id"]]
+    assert not old, f"guides2print is for the newest version only, move it from: {old}"
+    total = sum(d.get("pages") or 0 for d in g)
+    body = ("---\nhide: [toc]\n---\n# :material-stethoscope: Guides2print — le classeur du médecin généraliste\n\n"
+            "Les guides, protocoles, logigrammes et référentiels du MSPS utiles au **médecin généraliste en centre de santé** "
+            "(établissement de soins de santé primaires, ESSP) : consultation, dépistage, vaccination, orientation dans les "
+            "filières de soins, déclaration obligatoire, certificat de décès, intoxications. À imprimer et à garder au cabinet.\n\n"
+            f"{len(g)} document(s)" + (f", environ {total} pages" if total else "") + ". Seule la dernière version de chaque "
+            "document est listée. Tous portent le tag **Guides2print**. Le nombre de pages aide à prévoir l'impression.\n\n"
+            '<input id="doc-filter" class="doc-filter" type="search" placeholder="ex. diabète, vaccination, tuberculose">\n\n')
+    for slug, (label, icon) in THEMES.items():
+        items = sorted((d for d in g if d["theme"] == slug), key=lambda x: (-(x.get("year") or 0), x["title"].lower()))
+        if not items:
+            continue
+        body += f"## {icon} {label}\n\n| Année | Titre | Type | Pages | Fichier |\n|---|---|---|---|---|\n"
+        for d in items:
+            pr = " :material-printer:{ title=\"Affiche (à imprimer)\" }" if d.get("affiche") else ""
+            body += f"| {_year(d)} | [{_md(d['title'])}](documents/{d['id']}.md){pr} | {d['type']} | {d.get('pages') or '—'} | {_download(d, '')} |\n"
+        body += "\n"
+    return body
+
+EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche", "guides2print",
                  "version", "latest_version", "official_url", "backup_url", "page_url", "source", "source_page",
                  "pages", "size", "sha256", "snapshot", "from_wayback", "note"]
 
@@ -260,6 +291,7 @@ def _record(d, site):
         "id": d["id"], "title": d["title"], "year": d.get("year"), "theme": d["theme"],
         "theme_label": THEMES[d["theme"]][0], "type": d.get("type"), "lang": d.get("lang"),
         "publisher": d.get("publisher", "MSPS"), "legal": bool(d.get("legal")), "affiche": bool(d.get("affiche")),
+        "guides2print": bool(d.get("guides2print")),
         "version": ("latest" if v["latest"] == d["id"] else "old") if v else None,
         "latest_version": v["latest"] if v and v["latest"] != d["id"] else None,
         "official_url": d.get("url"), "backup_url": _gh(d) if d.get("file") else None,
@@ -315,6 +347,7 @@ Read the catalogue files instead of crawling the HTML pages. To save tokens, fet
 - [Every document in one table]({site}tous/)
 - [By year]({site}annees/)
 - [Posters to print]({site}affiches/)
+- [Guides2print: the GP's desk set for a primary health centre]({site}guides2print/)
 
 ## Optional
 

@@ -90,6 +90,8 @@ Seuls les documents du MSPS (et de ses structures : CAPM, Sehati, DRH…) sont g
 
 Un document **conçu pour être imprimé** (affiche, dépliant, fiche d'une page, logigramme) reçoit `affiche: true` : tag **Affiche**, icône d'imprimante dans les listes et page [Affiches à imprimer](affiches.md). Les types « Affiche / Dépliant » et « Logigramme » le reçoivent automatiquement.
 
+Un guide **de référence pour le médecin généraliste en centre de santé** (ESSP) reçoit `guides2print: true` : tag **Guides2print**, icône de stéthoscope dans les listes et page [Guides2print](guides2print.md), avec le nombre de pages pour prévoir l'impression (remplissez `pages`). Critères : document utilisé en consultation, en dépistage, en vaccination, pour orienter le patient (filières de soins, niveau 1), déclarer (maladies à déclaration obligatoire, décès, intoxications) ou prescrire (liste des médicaments essentiels). Pas pour : guides hospitaliers ou de spécialiste, stratégies, rapports, textes administratifs, affiches grand public. Seule la **dernière version** le porte : quand une nouvelle édition arrive, déplacez le tag vers elle (le build échoue sinon).
+
 ## Nouvelle version d'un document, doublons
 
 - **Nouvelle édition** : ajoutez-la comme une nouvelle entrée, puis mettez `superseded_by: <id de la nouvelle>` sur l'ancienne. L'ancienne reste archivée, marquée *Ancienne version* avec un lien vers la dernière ; la plus récente est marquée *Dernière version*.
