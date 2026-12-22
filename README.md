@@ -102,6 +102,8 @@ python3 scripts/enhance_pdf.py --catalogue --theme mere-enfant
 
 They write into `build/` (needs `pip install pymupdf pikepdf numpy pyyaml ocrmypdf`, plus `ghostscript` and `tesseract-ocr-fra`/`-ara`).
 
+Each PDF document page also links directly to the **compact** and **interactive ZIP for its theme** in the latest bundle release. The first release is [bundles-2026-12-20-1](https://github.com/achma-learning/msps-data/releases/tag/bundles-2026-12-20-1).
+
 ## Second home on the Internet Archive
 
 GitHub is one copy. The Internet Archive (archive.org, a non-profit library) holds a second, independent one, so the collection survives even if this repo disappears. The two fail for different reasons (a company's policy versus a non-profit's lawsuits or outages), so losing both at once is much less likely than losing either.
@@ -112,11 +114,11 @@ GitHub is one copy. The Internet Archive (archive.org, a non-profit library) hol
 - it makes sure the Wayback Machine has a capture of each document's official MSPS address (`scripts/wayback_save.py`). That capture proves where and when MSPS published the file, which an upload alone cannot;
 - it saves its progress in `data/ia_items.tsv` and `data/wayback_saved.tsv` and redeploys the wiki, so each document page gets its **Internet Archive** and **Wayback Machine** buttons.
 
-Each run works for up to about 5 hours; the first full upload takes a few days of daily runs. After that a run finds nothing new and ends in a minute; new documents go up the next day.
+The current release has uploaded **192 of 1,696 originals**. The Dec. 22 run added 82, then archive.org began rejecting uploads as spam/rate-limited (with six timeouts and one invalid-PDF rejection). The uploader now stops on account-level rejection, caps itself at 25 attempts per run with a 60-second pause after successful uploads, redacts emails/keys in exception output, and records permanent or retryable failures. The archive.org account needs support to clear the block before uploads resume.
 
-**Privacy:** archive.org shows the email address of the uploading account in each item's public metadata. To keep your personal email out of it, upload from a separate archive.org account (for example one made with a project email) and put its keys in the two secrets.
+**Privacy:** archive.org shows the account email on public item metadata. The project account already uses an email without the owner's name, and its keys are stored as repository secrets. Do not paste the keys into chat, logs, or files. Exception output now redacts email addresses and configured keys.
 
-**2. A zip of the whole repo (every 3 months).** The workflow `.github/workflows/ia-snapshot.yml` zips the repo, uploads it to archive.org as the item `msps-data-maroc-snapshot-<date>`, and asks the Wayback Machine to save the wiki's main pages. It runs on 1 January, April, July and October, or by hand: **Actions → Snapshot to the Internet Archive → Run workflow**. It uses free archive.org keys (https://archive.org/account/s3.php) stored as the repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (**Settings → Secrets and variables → Actions**; added 2026-12-19). The keys never appear in the repo. (The Wayback Machine itself saves web pages; a zip goes to an archive.org item.)
+**2. A zip of the whole repo (every 3 months).** The workflow `.github/workflows/ia-snapshot.yml` zips the repo, uploads it to archive.org, and asks the Wayback Machine to save the wiki's main pages. The Dec. 20, 2026 snapshot is live at [msps-data-maroc-snapshot-2026-12-20](https://archive.org/details/msps-data-maroc-snapshot-2026-12-20). Future snapshots run quarterly or by hand: **Actions → Snapshot to the Internet Archive → Run workflow**. The workflow uses the repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY`; the keys never appear in the repo. (The Wayback Machine itself saves web pages; a zip goes to an archive.org item.)
 
 **By hand**, if the workflow can't be used:
 
@@ -126,13 +128,15 @@ Each run works for up to about 5 hours; the first full upload takes a few days o
 4. Upload the zip. Title: *MSPS Maroc — documents du Ministère de la Santé (snapshot 2026-12-16)*. Subjects: `Maroc; santé; Ministère de la Santé; MSPS; documents officiels`. Description: link to this repo and to the site. Same collection each time (Community texts).
 5. Note the archive.org address of the upload as a `DONE` line in [`manual-assistance.txt`](./manual-assistance.txt).
 
-When a snapshot is due, Claude adds a `TODO` line for it to `manual-assistance.txt`.
+When a snapshot is due, record its archive.org URL in `manual-assistance.txt`.
 
 ## What's new
 
 **A second home for every original, on the Internet Archive.** A daily workflow gives each document its own archive.org item, plus a Wayback Machine capture of its official address as proof of publication. For 213 of the 224 older backups that were compressed or got bookmarks, the original is downloaded again and checked, and lives there instead of growing the repo by 1.85 GB. Each document page gets the buttons *Original sur l'Internet Archive* and *Capture Wayback Machine*.
 
 **Three versions of each document.** The original stays in the repo for printing; a compressed copy (local backup) and an interactive copy (bookmarks from the table of contents, an « Accueil » button on every page, OCR of scans) are built on GitHub's servers into a Release. See *Three versions of each document* above.
+
+**Archive workflow status (Dec. 22, 2026).** The latest Internet Archive upload run reported success at the job level but logged 332 spam/rate-limit rejections, six timeouts, and one PDF syntax rejection; 82 uploads succeeded. The Wayback state has 982/1,671 official addresses captured, with 519 `blocked-user` and 170 HTTP 503 failures. The scripts now pause on account-level blocks, retain failure state, and avoid repeating permanent PDF failures. Contact Internet Archive support before resuming; see [`manual-assistance.txt`](./manual-assistance.txt) for how to clear the pause safely.
 
 **118 more documents from the 215 sub-sites we had missed, and a page for the GP in a health centre.** sante.gov.ma has 226 sub-sites, not 11: a second SharePoint method lists them all. Their 1,232 unknown files gave 118 new documents, stored exactly as MSPS published them:
 - 111 legal texts, among them the **Arabic versions** of the AMO, RAMED, organ-donation and blood-donation texts (titled in Arabic with a French gloss)
@@ -177,8 +181,7 @@ They sit on one page, **Documents → Guides2print**, sorted by theme with page 
 ## Later
 
 Planned, not started (details in [`to-do.md`](./to-do.md)):
-- **Originals put back.** 224 older backups were compressed or got bookmarks written into them, so they are no longer byte-identical to what MSPS published. Their originals will be downloaded again.
-- **A button to the interactive copy** on each document page, once the first release is built.
+- **Finish originals on the Internet Archive.** 192/1,696 uploads are recorded; uploads are paused pending account support. The 11 originals not found are listed in [`manual-assistance.txt`](./manual-assistance.txt).
 - Large files also hosted on the Internet Archive.
 - AI search over the whole collection (RAG, issue #15).
 

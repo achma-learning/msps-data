@@ -12,7 +12,13 @@ DONE 2026-12-16 | comptes-nationaux-de-la-sante-2010 | Comptes nationaux de la s
 ## Originals on the Internet Archive, one item per document (workflow ia-originals.yml, runs daily)
 
 DONE 2026-12-19 | ia-account | the owner uploads from an archive.org account whose email carries no name; its keys are the repository secrets IA_ACCESS_KEY + IA_SECRET_KEY | —
-TODO | ia-originals-first-run | Actions → "Internet Archive: originals and Wayback captures" → Run workflow with limit 5; open one of the 5 items to check it; then Run workflow with limit 0 (or let it run each day) | https://github.com/achma-learning/msps-data/actions/workflows/ia-originals.yml
+DONE 2026-12-22 | ia-originals-first-run | The daily workflow has run; 192/1,696 originals are recorded, including 82 added on Dec. 22. The Dec. 22 job was green but many uploads were rejected as spam/rate-limited. The workflow now pauses on this account-level response and caps attempts. | https://github.com/achma-learning/msps-data/actions/workflows/ia-originals.yml
+
+TODO | ia-upload-account-block | Contact info@archive.org about the account's spam/rate-limit rejection; do not repeatedly rerun uploads while the account is blocked. After support confirms it is resolved, remove the `__account__` row from `data/ia_errors.tsv`, then run the workflow with limit 5 to verify before continuing. Exception logs now redact email addresses and configured keys. | https://github.com/achma-learning/msps-data/actions/workflows/ia-originals.yml
+
+TODO | wayback-account-block | Save Page Now returned `blocked-user` for 519 addresses. Contact Internet Archive support; the workflow records a pause and will keep checking CDX but will not send new Save Page Now requests until the block is resolved. After support confirms it is resolved, change the `__account__` row's status to `unblocked` in `data/wayback_saved.tsv`; keep the per-document failure rows so captures can retry. | https://github.com/achma-learning/msps-data/actions/workflows/ia-originals.yml
+
+TODO | enpsf-2011-invalid-pdf | Internet Archive rejected the upload with “Uploaded content is unacceptable — Syntax error detected in pdf data.” The automated uploader now records this as a permanent error instead of retrying it daily. Keep the GitHub backup unchanged; inspect/recover a valid source copy before clearing this document's row from `data/ia_errors.tsv`. | https://github.com/achma-learning/msps-data/actions/workflows/ia-originals.yml
 
 ## Originals not found again (archive/ holds a modified copy; the Internet Archive item gets that copy until the original is found)
 
@@ -30,7 +36,7 @@ TODO | surveillance-grossesse-post-partum-2011 | you added this file yourself (n
 
 ## Full snapshot of the repo on the Internet Archive (every 3 months + after big batches; steps in README.md)
 
-TODO | ia-snapshot-2026-12 | secrets added 2026-12-19: run Actions → "Snapshot to the Internet Archive" → Run workflow, then paste the archive.org address printed in the run summary here | https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip → https://archive.org/upload
+DONE 2026-12-20 | ia-snapshot-2026-12 | repository snapshot uploaded | https://archive.org/details/msps-data-maroc-snapshot-2026-12-20
 
 ## Sites Claude cannot open
 

@@ -55,6 +55,7 @@ IA = {}         # id -> row of data/ia_items.tsv (archive.org item), written by 
 WAYBACK = {}    # id -> row of data/wayback_saved.tsv (capture of the official address), by scripts/wayback_save.py
 
 REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"}  # set from mkdocs.yml in on_config
+BUNDLE_RELEASE = "https://github.com/achma-learning/msps-data/releases/latest/download"
 
 def on_config(config):
     REPO["url"] = (config.get("repo_url") or REPO["url"]).rstrip("/")
@@ -87,6 +88,11 @@ def _ia_original(d):
 def _wayback_url(d):
     r = WAYBACK.get(d["id"])
     return f"https://web.archive.org/web/{r['timestamp']}/{r['url']}" if r and r["status"] == "success" and r["timestamp"] else None
+
+def _bundle_url(d, kind):
+    if not d.get("file") or not d["file"].lower().endswith(".pdf"):
+        return None
+    return f"{BUNDLE_RELEASE}/{kind}-{d['theme']}.zip"
 
 def _md(s):  # escape table-breaking chars
     return (s or "").replace("|", "∣").replace("\n", " ")
@@ -204,6 +210,9 @@ def _doc_page(d):
     if _wayback_url(d):
         ts = WAYBACK[d["id"]]["timestamp"]
         lines.append(f"[:material-history: Capture Wayback Machine ({ts[6:8]}/{ts[4:6]}/{ts[:4]})]({_wayback_url(d)}){{ .md-button }}")
+    if _bundle_url(d, "compact"):
+        lines.append(f"[:material-zip-box: Copie compacte du thème]({_bundle_url(d, 'compact')}){{ .md-button }}")
+        lines.append(f"[:material-book-open-page-variant: Copie interactive du thème]({_bundle_url(d, 'interactive')}){{ .md-button }}")
     if v:
         rows = []
         for i in v["group"]:
@@ -323,7 +332,7 @@ def _guides2print_page(docs):
 
 EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche", "guides2print",
                  "version", "latest_version", "official_url", "backup_url", "ia_url", "ia_original", "wayback_url",
-                 "page_url", "source", "source_page",
+                 "compact_url", "interactive_url", "page_url", "source", "source_page",
                  "pages", "size", "sha256", "snapshot", "from_wayback", "note"]
 
 def _record(d, site):
@@ -337,6 +346,7 @@ def _record(d, site):
         "latest_version": v["latest"] if v and v["latest"] != d["id"] else None,
         "official_url": d.get("url"), "backup_url": _gh(d) if d.get("file") else None,
         "ia_url": _ia_url(d), "ia_original": _ia_original(d), "wayback_url": _wayback_url(d),
+        "compact_url": _bundle_url(d, "compact"), "interactive_url": _bundle_url(d, "interactive"),
         "page_url": f"{site}documents/{d['id']}/", "source": d.get("source"), "source_page": d.get("source_page"),
         "pages": d.get("pages"), "size": d.get("size"), "sha256": d.get("sha256"),
         "snapshot": bool(d.get("snapshot")), "from_wayback": bool(d.get("from_wayback")), "note": d.get("note"),

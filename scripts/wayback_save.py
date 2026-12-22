@@ -30,6 +30,7 @@ SAVE = "https://web.archive.org/save"
 TODAY = datetime.date.today()
 UA = "msps-data-backup/1.0 (+https://github.com/achma-learning/msps-data)"
 IN_FLIGHT = 4
+ACCOUNT_ROW = "__account__"
 
 
 def load_state():
@@ -52,14 +53,29 @@ def wanted(d):
     return u.startswith("http") and "archive.org/" not in u and not d.get("from_wayback")
 
 
-def needs_work(d, row):
+def needs_work(d, row, account_blocked=False):
     if not row or row["url"] != d["url"]:
         return True
     if row["status"] == "success":
         return False
+    if row["status"] == "error:blocked-user" and not account_blocked:
+        return True
     tries = int(row.get("tries") or 0)
     last = datetime.date.fromisoformat(row.get("last_try") or "2000-01-01")
     return tries < 3 and (TODAY - last).days >= 7
+
+
+def blocked_user(response, payload):
+    detail = " ".join(str(payload.get(k) or "") for k in ("status_ext", "message", "status")).lower()
+    return "blocked-user" in detail or (response is not None and response.status_code == 403
+                                         and "blocked" in detail)
+
+
+def account_is_blocked(state):
+    marker = state.get(ACCOUNT_ROW)
+    if marker is not None:
+        return marker.get("status") == "blocked-user"
+    return any("blocked-user" in row.get("status", "") for row in state.values())
 
 
 def existing_capture(s, url):
@@ -81,7 +97,11 @@ def main():
     docs = [d for d in yaml.safe_load((ROOT / "data/documents.yml").read_text(encoding="utf-8"))["documents"]
             if not d.get("duplicate_of") and wanted(d)]
     state = load_state()
-    todo = [d for d in docs if needs_work(d, state.get(d["id"]))]
+    account_blocked = account_is_blocked(state)
+    if account_blocked and ACCOUNT_ROW not in state:
+        state[ACCOUNT_ROW] = {"id": ACCOUNT_ROW, "url": "", "status": "blocked-user",
+                             "timestamp": "", "via": "", "tries": 0, "last_try": TODAY.isoformat()}
+    todo = [d for d in docs if needs_work(d, state.get(d["id"]), account_blocked)]
     if a.count:
         print(len(todo)); return
     if a.limit:
@@ -93,16 +113,17 @@ def main():
     s.headers.update({"User-Agent": UA})
     auth = {"Accept": "application/json", "Authorization": f"LOW {ak}:{sk}"}
     deadline = time.monotonic() + 60 * a.budget if a.budget else None
-    count = {"existing": 0, "saved": 0, "failed": 0}
+    count = {"existing": 0, "saved": 0, "failed": 0, "blocked": 0}
 
-    def record(d, status, ts="", via=""):
+    def record(d, status, ts="", via="", count_attempt=True):
         old = state.get(d["id"]) or {}
-        tries = 0 if status == "success" else int(old.get("tries") or 0) + 1
+        tries = 0 if status == "success" else int(old.get("tries") or 0) + int(count_attempt)
         state[d["id"]] = {"id": d["id"], "url": d["url"], "status": status, "timestamp": ts, "via": via,
                           "tries": tries, "last_try": TODAY.isoformat()}
 
     queue, flight = list(todo), {}  # flight: job_id -> (doc, started)
     saved_at = 0
+    rate_limits = 0
     while queue or flight:
         if deadline and time.monotonic() > deadline and not flight:
             print(f"time budget reached: {len(queue)} left for the next run"); break
@@ -111,20 +132,41 @@ def main():
             ts = existing_capture(s, d["url"])
             if ts:
                 record(d, "success", ts, "existing"); count["existing"] += 1; continue
+            if account_blocked:
+                record(d, "error:blocked-user", count_attempt=False)
+                count["blocked"] += 1
+                continue
             try:
                 r = s.post(SAVE, headers=auth, data={"url": d["url"], "skip_first_archive": "1",
                                                      "if_not_archived_within": "365d"}, timeout=120)
                 j = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
             except (requests.RequestException, ValueError) as e:
                 r, j = None, {"status_ext": f"error:{type(e).__name__}"}
+            if blocked_user(r, j):
+                account_blocked = True
+                state[ACCOUNT_ROW] = {"id": ACCOUNT_ROW, "url": "", "status": "blocked-user",
+                                     "timestamp": "", "via": "", "tries": 0, "last_try": TODAY.isoformat()}
+                record(d, "error:blocked-user", count_attempt=False)
+                count["blocked"] += 1
+                print("Save Page Now reports this account as blocked; stopping new capture requests. "
+                      "CDX checks will continue.")
+                continue
             if r is not None and r.status_code == 429:
-                queue.insert(0, d); print("slow down (429): waiting 2 min"); time.sleep(120); break
+                queue.insert(0, d)
+                rate_limits += 1
+                delay = min(900, 60 * 2 ** min(rate_limits, 4))
+                print(f"slow down (429): waiting {delay} seconds")
+                time.sleep(delay)
+                break
             if j.get("job_id"):
                 flight[j["job_id"]] = (d, time.monotonic())
             else:
                 ext = j.get("status_ext") or j.get("message") or f"HTTP {getattr(r, 'status_code', '?')}"
                 if "session-limit" in str(ext) or "too-many" in str(ext):
-                    queue.insert(0, d); time.sleep(60); break
+                    rate_limits += 1
+                    queue.insert(0, d)
+                    time.sleep(min(900, 60 * 2 ** min(rate_limits, 4)))
+                    break
                 record(d, f"error:{str(ext)[:80]}"); count["failed"] += 1
             time.sleep(3)
         time.sleep(10)
@@ -138,14 +180,25 @@ def main():
                 record(d, "success", j.get("timestamp", ""), "save"); count["saved"] += 1; del flight[job]
                 print(f"ok   {j.get('timestamp')} {d['url']}", flush=True)
             elif st == "error" or time.monotonic() - t0 > 300:
-                record(d, f"error:{(j.get('status_ext') or 'timeout')[:80]}"); count["failed"] += 1; del flight[job]
-                print(f"FAIL {d['url']}: {j.get('status_ext') or 'timeout'}", flush=True)
+                ext = j.get("status_ext") or "timeout"
+                if blocked_user(None, j):
+                    account_blocked = True
+                    state[ACCOUNT_ROW] = {"id": ACCOUNT_ROW, "url": "", "status": "blocked-user",
+                                         "timestamp": "", "via": "", "tries": 0, "last_try": TODAY.isoformat()}
+                    record(d, "error:blocked-user", count_attempt=False); count["blocked"] += 1
+                    print("Save Page Now reports this account as blocked; stopping new capture requests. "
+                          "CDX checks will continue.")
+                else:
+                    record(d, f"error:{ext[:80]}"); count["failed"] += 1
+                    print(f"FAIL {d['url']}: {ext}", flush=True)
+                del flight[job]
         if sum(count.values()) - saved_at >= 25:
             save_state(state); saved_at = sum(count.values())
     save_state(state)
     ok = sum(1 for r in state.values() if r["status"] == "success")
     summary = (f"Wayback Machine: {count['existing']} already captured, {count['saved']} newly captured, "
-               f"{count['failed']} failed this run; {ok}/{len(docs)} official addresses have a capture")
+               f"{count['failed']} failed, {count['blocked']} deferred while the account is blocked; "
+               f"{ok}/{len(docs)} official addresses have a capture")
     print(summary)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:

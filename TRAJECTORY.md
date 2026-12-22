@@ -1,29 +1,24 @@
 # TRAJECTORY
-_Last synced: 2026-12-19 @ 3a90d82 (+ originals on the Internet Archive, one item per document; Wayback captures) · built from: my requests (chat) + README + GitHub issues · GitHub issues: 1 open (#15), 0 closed_
+_Last synced: 2026-12-22 @ 9fde9ff (+ archive run status, throttling safeguards, bundle links, snapshot) · built from: owner requests + README + GitHub issues · GitHub issues: 1 open (#15), 1 closed (#20)_
 
 ## 🎯 Final Goal
-A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goal: **save all MSPS guides and guidelines** (French mainly, also Arabic, rarely English; MSPS-only; legal texts included; posters, images and web pages too): every MSPS guide and PDF in one place, with the option to categorise them, a search page and an option to download. **We must keep a backup in the GitHub repo, so we have the data even if MSPS deletes a file.** Each page links to our GitHub copy and keeps a button for the MSPS online version. Files organised into folders/sub-folders with a clean root, links fixed (no `auth-`), PDFs given bookmarks when they lack them.
+A Fandom-style wiki for the **general practitioner in a centre de santé**: gather and organise MSPS guides, protocols, legal texts, posters, images and web pages (French mainly, also Arabic, rarely English), with searchable, cross-linked pages and downloads. Keep the originals in GitHub and an independent archive.org copy; each page links to the GitHub backup, official MSPS source and available archive copies. Derived compressed and interactive versions live in release assets, not git.
 
 **Done when:**
 - [ ] Every document from the sites in `relevant-website.txt` (sante.gov.ma Publications + Réglementation, CAPM, Sehati) is in `data/documents.yml` with a working (non-`auth-`) link
 - [x] Each document is browsable by theme, type and release year (tags 2024, 2025…), and findable by search
-- [x] Every document has a backup in `archive/<theme>/` and a page with "Copie GitHub" + "Version en ligne MSPS" buttons (1002/1002; the 2010 national health accounts were recovered from the Wayback Machine)
+- [x] Every document has a backup in `archive/<theme>/` and a page with the GitHub and official MSPS buttons (1696/1696)
 - [ ] The site is live on GitHub Pages and rebuilds on push
 - [ ] Repo root holds only config + docs files (no loose PDFs)
 
 ## ✅ To Do
 
 ### Now
-- [ ] **T041** — Originals of the 224 modified backups: `ia-originals.yml` re-downloads them and stores them on the Internet Archive (not git). Test 2026-12-19: 213 recoverable (115 checksum, 98 page count); the 11 others are TODO lines in `manual-assistance.txt` (7 uploaded by the owner: send the files again if you still have them) · `(chat, to-do.md §1)`
-- [ ] **T046** — Owner (account settled 2026-12-19: its email carries no name, keys in the secrets): Actions → "Internet Archive: originals and Wayback captures" → Run workflow with limit 5, check one item, Run with 0 (then it runs daily) · `(chat, manual-assistance.txt)`
-- [ ] **T042** — Owner: Actions → "Snapshot to the Internet Archive" → Run workflow (secrets `IA_ACCESS_KEY` / `IA_SECRET_KEY` added 2026-12-19); note the archive.org address in `manual-assistance.txt` · `(chat, CONTEXT §5)`
-- [ ] **T045** — Owner: Actions → "Build the backup and interactive bundles" → Run workflow (first release of `compact-<theme>.zip` + `interactive-<theme>.zip`); then add a button to the release on each document page · `(chat, to-do.md §1)`
-- [ ] **T010** — Merge PR https://github.com/achma-learning/msps-data/pull/2 (PR #1 merged only the first commit) — "Copie GitHub" buttons point at `main` and 404 until then · `(chat, CONTEXT §7)`
+- [ ] **T041** — Finish the 224 originals on archive.org (not git). 213/224 are recoverable; 192/1,696 uploads are recorded. The Dec. 22 run added 82, then hit spam/rate-limit rejection; the workflow now pauses and records failures. Contact archive.org support before clearing the pause marker. The 11 not found remain in `manual-assistance.txt` · `(chat, to-do.md §1)`
 - [ ] **T030** — Run `scripts/wayback_harvest.py` where web.archive.org is reachable (own computer, or a GitHub Actions workflow — needs the owner's OK), review `data/wayback_candidates.jsonl`, import + archive · `(chat)`
 - [ ] **T011** — Review auto-guessed `theme` / `type` and agent-written titles in `data/documents.yml` (agent flagged 8 reconstructed titles) — guesses, some will be off · `(CONTEXT §6)`
 
 ### Next
-- [ ] **T018** — *Comptes nationaux de la santé 2010*: `archive_files.py --retry-failed` now falls back to its Wayback copy — run it where web.archive.org is reachable (or download by hand) · `(archive run)`
 - [ ] **T013b** — drh.sante.gov.ma (DRH circulars): unreachable from the sandbox — try from another network · `(chat, agents)`
 - [ ] **T019** — Identify `/Documents/GuideFinal.pdf` (unknown document left out by the agents) · `(agents)`
 - [ ] **T024** — Review auto-guessed types of the 253 legal texts (many "Texte juridique") · `(crawl)`
@@ -37,7 +32,13 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] **T017** — Migrate from Material for MkDocs to Zensical · start when: before 2027-05-05 EOL · `(build warning)`
 
 ## ✔️ Done (latest 10)
-- [x] **T047** — Second home for the originals: `ia_upload.py` (one archive.org item per document, `msps-maroc-<id>`; originals of the 224 modified backups re-downloaded and checked), `wayback_save.py` (a Wayback capture of each official address, as proof of publication), daily workflow `ia-originals.yml`, buttons "Original sur l'Internet Archive" and "Capture Wayback Machine" + export fields · `(chat)`
+- [x] **T048** — Hardened archive workflows: upload cap and pacing; persistent archive.org account pause; sanitized failures; delayed transient and suppressed permanent-PDF retries; Wayback `blocked-user` pause with CDX checks continuing. Added compact/interactive release links to document pages and exports · `(Actions logs, 2026-12-22)`
+- [x] **T046** — Internet Archive workflow has run; 192/1,696 originals uploaded so far. Account support is now needed before uploads resume · `(Actions, manual-assistance.txt)`
+- [x] **T045** — Built [`bundles-2026-12-20-1`](https://github.com/achma-learning/msps-data/releases/tag/bundles-2026-12-20-1); document pages now link to the theme's compact and interactive ZIPs · `(Actions, hooks/generate_pages.py)`
+- [x] **T042** — Uploaded the full repo snapshot to [archive.org](https://archive.org/details/msps-data-maroc-snapshot-2026-12-20); issue #20 tracks this completed snapshot · `(Actions, manual-assistance.txt)`
+- [x] **T010** — Merged PR #2; backup links point to `main` · `(GitHub)`
+- [x] **T018** — Recovered *Comptes nationaux de la santé 2010* from its Wayback copy · `(data/documents.yml, archive/)`
+- [x] **T047** — Second home for the originals: `ia_upload.py` (one archive.org item per document), `wayback_save.py` (capture of each official address), daily workflow, original/Wayback buttons and export fields · `(chat)`
 - [x] **T043** — Three versions, owner's rule: original in `archive/` for printing; compressed copy for a local backup (`make_compact.py`: lossless, or 200 dpi when ≥ 15 % smaller and readable); interactive copy for browsing and RAG (`enhance_pdf.py`: bookmarks from the table of contents / legal / font headings, « Accueil » button on every page, OCR of scans). Both derived copies built by `bundles.yml` into a GitHub Release, never into git · `(chat, to-do.md §1)`
 - [x] **T039** — Second SharePoint pass over all **226 sub-sites** (found with `GetSubwebsFilteredForCurrentUser`): 1,232 unknown files → **118 new documents stored untouched** (111 legal texts incl. 48 Arabic versions; arrêté 2519-05; pharmacovigilance form), 222 extra `mirrors`, 807 skipped with reasons. Hub page **"Le centre de santé en pratique"** built from the lessons of the owner's internship report (report not stored, no names) · `(chat)`
 - [x] **T040** — Long-term free backup: all files stay in the repo (none over 90 MB); `ia-snapshot.yml` zips the repo to archive.org every 3 months + asks the Wayback Machine to save the main pages; owner's rule "keep the original" written into CONTEXT, scripts (`--compress` opt-in, `add_bookmarks.py` refuses to write into `archive/`) and [`to-do.md`](to-do.md) · `(chat)`

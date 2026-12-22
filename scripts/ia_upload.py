@@ -24,7 +24,8 @@ wiki reads it to show the "Original sur l'Internet Archive" button. Never edit i
 Usage:
   python3 scripts/ia_upload.py --count             # how many documents need work (no network)
   python3 scripts/ia_upload.py --dry-run [--limit 5]
-  IA_ACCESS_KEY=… IA_SECRET_KEY=… python3 scripts/ia_upload.py [--budget 300] [--limit N] [--only <id> …]
+  IA_ACCESS_KEY=… IA_SECRET_KEY=… python3 scripts/ia_upload.py [--budget 300] [--limit N]
+      [--daily-limit 25] [--only <id> …]
 Keys: the owner's archive.org S3 keys, as repository secrets. Never write them in a file.
 Needs: internetarchive, pymupdf, pyyaml, requests.
 """
@@ -36,13 +37,21 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "ia_items.tsv"
+ERRORS = ROOT / "data" / "ia_errors.tsv"
 COLS = ["id", "identifier", "file", "kind", "sha256", "uploaded", "checked"]
+ERROR_COLS = ["id", "status", "attempts", "last_try", "error"]
 PREFIX = "msps-maroc-"
 RETRY_DAYS = 30
+ERROR_RETRY_DAYS = 7
 TODAY = datetime.date.today().isoformat()
 UA = {"User-Agent": "msps-data-backup/1.0 (+https://github.com/achma-learning/msps-data)"}
 LANG = {"fr": ["fre"], "ar": ["ara"], "fr+ar": ["fre", "ara"], "en": ["eng"]}
 CREATOR = {"MSPS": "Ministère de la Santé et de la Protection Sociale (Maroc)"}
+ACCOUNT_ROW = "__account__"
+SPAM_MARKERS = ("appears to be spam", "please reduce your request rate", "total_tasks_queued",
+                "exceeds global_limit")
+PERMANENT_MARKERS = ("uploaded content is unacceptable", "syntax error detected in pdf data")
+EMAIL_RE = re.compile(r"\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", re.I)
 
 
 def site_url():
@@ -80,6 +89,57 @@ def save_state(state):
         w.writeheader()
         for k in sorted(state):
             w.writerow({c: state[k].get(c, "") for c in COLS})
+
+
+def load_errors():
+    if not ERRORS.exists():
+        return {}
+    with ERRORS.open(encoding="utf-8", newline="") as f:
+        return {r["id"]: r for r in csv.DictReader(f, delimiter="\t")}
+
+
+def save_errors(errors):
+    with ERRORS.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=ERROR_COLS, delimiter="\t", lineterminator="\n")
+        w.writeheader()
+        for k in sorted(errors):
+            w.writerow({c: errors[k].get(c, "") for c in ERROR_COLS})
+
+
+def safe_error(message):
+    """Remove credentials and email addresses before an exception reaches public Actions logs."""
+    out = str(message)
+    for secret in (os.environ.get("IA_ACCESS_KEY"), os.environ.get("IA_SECRET_KEY")):
+        if secret:
+            out = out.replace(secret, "[REDACTED]")
+    return EMAIL_RE.sub("[REDACTED_EMAIL]", out)[:500]
+
+
+def error_status(message):
+    text = str(message).lower()
+    if any(marker in text for marker in SPAM_MARKERS):
+        return "blocked-account"
+    if any(marker in text for marker in PERMANENT_MARKERS):
+        return "permanent"
+    return "retry"
+
+
+def error_is_due(row, account_blocked=False):
+    if not row:
+        return True
+    if row.get("status") == "permanent":
+        return False
+    if row.get("status") == "blocked-account":
+        return not account_blocked
+    last = datetime.date.fromisoformat(row.get("last_try") or "2000-01-01")
+    return (datetime.date.today() - last).days >= ERROR_RETRY_DAYS
+
+
+def pending_documents(docs, state, errors):
+    account_blocked = errors.get(ACCOUNT_ROW, {}).get("status") == "blocked-account"
+    if account_blocked:
+        return []
+    return [d for d in docs if needs_work(d, state.get(d["id"])) and error_is_due(errors.get(d["id"]))]
 
 
 def modified(d):
@@ -200,16 +260,22 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="show what would be uploaded; no network for uploads")
     ap.add_argument("--only", nargs="*", default=[])
     ap.add_argument("--limit", type=int, default=0, help="at most this many documents (0 = all)")
+    ap.add_argument("--daily-limit", type=int, default=25,
+                    help="at most this many upload attempts per run (0 = unlimited)")
     ap.add_argument("--budget", type=float, default=0, help="minutes; stop starting new uploads after that")
     a = ap.parse_args()
     docs = [d for d in yaml.safe_load((ROOT / "data/documents.yml").read_text(encoding="utf-8"))["documents"]
             if d.get("file") and not d.get("duplicate_of") and (not a.only or d["id"] in a.only)]
     state = load_state()
-    todo = [d for d in docs if needs_work(d, state.get(d["id"]))]
+    errors = load_errors()
+    account_blocked = errors.get(ACCOUNT_ROW, {}).get("status") == "blocked-account"
+    todo = pending_documents(docs, state, errors)
     if a.count:
         print(len(todo)); return
     if a.limit:
         todo = todo[: a.limit]
+    if a.daily_limit:
+        todo = todo[: a.daily_limit]
     themes, site = theme_labels(), site_url()
     session = None
     if not a.dry_run:
@@ -219,7 +285,10 @@ def main():
             sys.exit("IA_ACCESS_KEY and IA_SECRET_KEY must be set (repository secrets)")
         session = get_session(config={"s3": {"access": ak, "secret": sk}})
     deadline = time.monotonic() + 60 * a.budget if a.budget else None
-    done = {"ok": 0, "failed": 0, "taken": 0}
+    done = {"ok": 0, "failed": 0, "permanent": 0, "taken": 0, "paused": 0}
+    if account_blocked:
+        print("uploads paused: archive.org previously rejected this account as spam; clear the "
+              f"{ERRORS.relative_to(ROOT)} {ACCOUNT_ROW!r} row only after the account is unblocked")
     for n, d in enumerate(todo, 1):
         if deadline and time.monotonic() > deadline:
             print(f"time budget reached: {len(todo) - n + 1} left for the next run"); break
@@ -238,29 +307,62 @@ def main():
             try:
                 item = session.get_item(ident)
                 if item.exists and item.metadata.get("msps_data_id") != d["id"]:
-                    print(f"TAKEN {ident}: the identifier belongs to someone else's item"); done["taken"] += 1; continue
+                    old = errors.get(d["id"], {})
+                    errors[d["id"]] = {
+                        "id": d["id"], "status": "permanent",
+                        "attempts": int(old.get("attempts") or 0) + 1, "last_try": TODAY,
+                        "error": "archive.org identifier belongs to another item",
+                    }
+                    print(f"TAKEN {ident}: identifier belongs to another item")
+                    done["taken"] += 1
+                    done["permanent"] += 1
+                    continue
                 if item.exists:  # ours: refresh what changed (kind, checksum, description)
                     item.modify_metadata({k: md[k] for k in ("msps_data_kind", "msps_data_sha256", "description")})
-                rs = item.upload({name: str(src)}, metadata=md, retries=10, retries_sleep=60,
+                rs = item.upload({name: str(src)}, metadata=md, retries=2, retries_sleep=60,
                                  verify=True, checksum=True, queue_derive=True)
                 bad = [r for r in rs if getattr(r, "status_code", 200) >= 400]
                 if bad:
                     raise RuntimeError(f"HTTP {bad[0].status_code}")
-            except Exception as e:  # keep going: the next run retries it
-                print(f"FAIL {ident}: {type(e).__name__}: {e}"); done["failed"] += 1; time.sleep(10); continue
+            except Exception as e:
+                message = safe_error(e)
+                status = error_status(message)
+                old = errors.get(d["id"], {})
+                attempts = int(old.get("attempts") or 0) + 1
+                errors[d["id"]] = {"id": d["id"], "status": status, "attempts": attempts,
+                                   "last_try": TODAY, "error": message}
+                if status == "blocked-account":
+                    errors[ACCOUNT_ROW] = {"id": ACCOUNT_ROW, "status": status,
+                                           "attempts": str(int(errors.get(ACCOUNT_ROW, {}).get("attempts") or 0) + 1),
+                                           "last_try": TODAY, "error": message}
+                    done["paused"] += 1
+                    print(f"PAUSED {ident}: archive.org rate limit or spam rejection; remaining uploads "
+                          "will wait until the account is unblocked")
+                    break
+                done["failed"] += 1
+                if status == "permanent":
+                    done["permanent"] += 1
+                print(f"FAIL {ident}: {type(e).__name__}: {message}")
+                time.sleep(30)
+                continue
         state[d["id"]] = {"id": d["id"], "identifier": ident, "file": name, "kind": kind, "sha256": h,
                           "uploaded": TODAY, "checked": TODAY}
+        errors.pop(d["id"], None)
         done["ok"] += 1
         print(f"ok   {kind:18} https://archive.org/details/{ident}", flush=True)
-        if done["ok"] % 20 == 0:
+        if done["ok"] % 10 == 0:
             save_state(state)
-        time.sleep(1)
+        if n < len(todo):
+            time.sleep(60)
     if not a.dry_run:
         save_state(state)
+        save_errors(errors)
     kinds = {}
     for r in state.values():
         kinds[r["kind"]] = kinds.get(r["kind"], 0) + 1
-    summary = (f"Internet Archive: {done['ok']} uploaded this run, {done['failed']} failed, {done['taken']} identifiers taken; "
+    summary = (f"Internet Archive: {done['ok']} uploaded this run, {done['failed']} failed "
+               f"({done['permanent']} permanent), {done['taken']} identifiers taken, "
+               f"{done['paused']} rate-limit pauses; "
                f"{len(state)}/{len(docs)} documents on archive.org ({', '.join(f'{k} {v}' for k, v in sorted(kinds.items()))})")
     print(summary)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
