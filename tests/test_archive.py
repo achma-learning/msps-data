@@ -151,14 +151,44 @@ class MainLoop(unittest.TestCase):
                 return {r["id"]: r for r in csv.DictReader(f, delimiter="\t")}
         return out.getvalue(), rows(self.root / "data/ia_items.tsv"), rows(self.root / "data/ia_errors.tsv"), clock
 
-    def test_refusal_waits_and_retries_the_same_file(self):
+    def test_short_blip_retried_after_3_min(self):
         s = FakeSession({"msps-maroc-doc1": ["spam", "ok"]})
-        out, items, errors, clock = self.run_main(s, "--spacing", "330", "--cooldown", "45")
-        self.assertEqual(len(items), 6)                      # all six uploaded, doc1 after one cooldown
+        out, items, errors, clock = self.run_main(s)
+        self.assertEqual(len(items), 6)                      # all six uploaded, doc1 on its second try
         self.assertEqual(errors, {})
-        self.assertIn("waiting 45 min", out)
+        self.assertIn("retrying in 3 min", out)
+        self.assertIn("open again after", out)
         self.assertNotIn("owner@example.org", out)           # the account e-mail never reaches the log
-        self.assertGreaterEqual(clock.t - 1000, 45 * 60 + 5 * 330)
+        self.assertLess(clock.t - 1000, 30 * 60)             # no 45-min wait for a blip
+
+    def test_penalty_waits_it_out_and_halves_the_speed(self):
+        s = FakeSession({"msps-maroc-doc0": ["spam", "spam", "ok"]})
+        out, items, errors, clock = self.run_main(s, "--spacing", "90")
+        self.assertEqual(len(items), 6)
+        self.assertIn("retrying in 44 min", out)
+        self.assertIn("one upload every 180 s", out)         # doubled once for the block, not per refusal
+        self.assertNotIn("one upload every 360 s", out)
+        self.assertGreaterEqual(clock.t - 1000, (3 + 44) * 60)
+
+    def test_pace_speeds_up_after_successes(self):
+        s = FakeSession({})
+        out, items, errors, clock = self.run_main(s, "--spacing", "90", "--step", "3", "--min-spacing", "80")
+        self.assertIn("gap  87 s", out)                      # first success: 90 - 3
+        self.assertIn("gap  80 s", out)                      # never below the floor
+        self.assertIn("pace at the end one upload every 80 s", out)
+
+    def test_remembers_the_pace_that_caused_a_block(self):
+        s = FakeSession({"msps-maroc-doc0": ["spam", "spam", "ok"]})
+        out, items, errors, _ = self.run_main(s, "--spacing", "90", "--step", "30", "--min-spacing", "30")
+        self.assertIn("gap 150 s", out)                      # 180 after the block, then faster ...
+        self.assertIn("gap 112 s", out)                      # ... but not below 1.25 x 90
+        self.assertNotIn("gap  90 s", out)
+
+    def test_long_block_stops_the_day(self):
+        s = FakeSession({f"msps-maroc-doc{i}": ["spam"] * 10 for i in range(6)})
+        out, items, errors, _ = self.run_main(s, "--max-blocked", "60")
+        self.assertIn("refused for more than 60 min in a row", out)   # 3 + 44 = 47, then +15 > 60
+        self.assertEqual(items, {})
 
     def test_timeout_but_stored_counts_as_uploaded(self):
         s = FakeSession({"msps-maroc-doc0": ["timeout-stored"]})
