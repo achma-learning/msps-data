@@ -23,6 +23,7 @@ Tout le catalogue existe aussi en **un seul fichier**, mis à jour à chaque pub
 | `backup_url` | **Le fichier lui-même**, copie de sauvegarde sur GitHub |
 | `ia_url`, `ia_original` | Deuxième copie, sur l'Internet Archive (un élément archive.org par document) ; `true` si c'est le fichier original |
 | `wayback_url` | Capture de l'adresse officielle par la Wayback Machine (preuve de publication) |
+| `compact_url`, `interactive_url` | Zip du thème contenant la copie compressée (sauvegarde locale) et la copie interactive (signets, bouton « Accueil », OCR ; PDF seulement), dans la dernière [version publiée](https://github.com/achma-learning/msps-data/releases/latest) |
 | `page_url` | Page du document sur ce site |
 | `source`, `source_page` | Rubrique et page d'où vient le document |
 | `pages`, `size`, `sha256` | Nombre de pages, taille en octets, empreinte du fichier sauvegardé |

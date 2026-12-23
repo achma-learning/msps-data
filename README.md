@@ -87,8 +87,10 @@ Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` an
 | Version | For | Where |
 |---|---|---|
 | **Original**, byte for byte as MSPS published it | printing | `archive/<theme>/` in this repo (**Copie GitHub** button) **and** one Internet Archive item per document (**Original sur l'Internet Archive** button). For the 224 older backups that were compressed or got bookmarks, the original is on the Internet Archive only, so git does not grow. |
-| **Compressed copy**, same pages, fewer bytes | a local backup on your computer | `compact-<theme>.zip` in the [Releases](https://github.com/achma-learning/msps-data/releases) |
-| **Interactive copy**: bookmarks from the table of contents, a top bookmark *Accueil*, a **« Accueil » button on every page** (shown on screen, not printed), searchable text (OCR of scans) | reading on screen, and later AI search (RAG) | `interactive-<theme>.zip` in the [Releases](https://github.com/achma-learning/msps-data/releases) |
+| **Compressed copy**, same pages, fewer bytes | a local backup on your computer | `compact-<theme>.zip` in the [latest release](https://github.com/achma-learning/msps-data/releases/latest) |
+| **Interactive copy**: bookmarks from the table of contents, a top bookmark *Accueil*, a **« Accueil » button on every page** (shown on screen, not printed), searchable text (OCR of scans) | reading on screen, and later AI search (RAG) | `interactive-<theme>.zip` in the [latest release](https://github.com/achma-learning/msps-data/releases/latest) |
+
+Each document page has a **Copie compressée et interactive (zip du thème)** button that opens the latest release; the JSON/CSV exports give the direct zip addresses (`compact_url`, `interactive_url`). The first release, [`bundles-2026-12-20-1`](https://github.com/achma-learning/msps-data/releases/tag/bundles-2026-12-20-1) (all 12 themes): the compressed copy is 2.27 GB for 2.64 GB of originals (86 %); the interactive copy has 19,240 bookmarks in 899 of 1,660 PDFs and 363 scans made searchable by OCR. Most of the 761 PDFs without bookmarks are web snapshots or 1–3 page posters and notes, which need none. The biggest zips are those of *Maladies infectieuses* (780 and 846 MB): download them on Wi-Fi.
 
 The two copies are rebuilt from the originals by **Actions → Build the backup and interactive bundles → Run workflow** (`.github/workflows/bundles.yml`). They are never committed: rewriting a file already in git makes the repo bigger, not smaller, because git keeps the old copy. Expect little saving from compression: about 4 % lossless, about 13 % at best, because most bytes are scans whose images are already compressed. To build them on your own computer:
 
@@ -110,11 +112,11 @@ GitHub is one copy. The Internet Archive (archive.org, a non-profit library) hol
 - it uploads each document's original to its own archive.org item `msps-maroc-<id>`, with its title, year, language, theme and official address (`scripts/ia_upload.py`). One item per document: a complaint disables a whole item, so it would hide one document, not a whole theme;
 - for the 224 modified backups it downloads the original again from the official address and checks its checksum first;
 - it makes sure the Wayback Machine has a capture of each document's official MSPS address (`scripts/wayback_save.py`). That capture proves where and when MSPS published the file, which an upload alone cannot;
-- it saves its progress in `data/ia_items.tsv` and `data/wayback_saved.tsv` and redeploys the wiki, so each document page gets its **Internet Archive** and **Wayback Machine** buttons.
+- it saves its progress in `data/ia_items.tsv`, `data/ia_errors.tsv` and `data/wayback_saved.tsv` and redeploys the wiki, so each document page gets its **Internet Archive** and **Wayback Machine** buttons.
 
-Each run works for up to about 5 hours; the first full upload takes a few days of daily runs. After that a run finds nothing new and ends in a minute; new documents go up the next day.
+**archive.org's pace sets the speed.** The first runs (20–22 Dec. 2026) showed a rolling limit: after about a dozen new items in an hour, archive.org refuses uploads for 30–45 minutes ("Please reduce your request rate … appears to be spam"), then accepts again. The uploader now keeps under it: one upload every 5½ minutes, a wait of 45 minutes and a retry of the same file when refused, a stop for the day after 4 refusals. About 50 originals a day, so the ~1,430 left take about four weeks; then a run finds nothing new and ends in a minute. A "timeout" is not a failure: archive.org often stores the file and answers late, so the uploader checks the item before sending again. On 23 Dec. 2026, 270 documents were on archive.org and 982 of 1,671 official addresses had a Wayback capture; Save Page Now refuses this account for now, so new captures wait for archive.org to lift that (see `manual-assistance.txt`).
 
-**Privacy:** archive.org shows the email address of the uploading account in each item's public metadata. To keep your personal email out of it, upload from a separate archive.org account (for example one made with a project email) and put its keys in the two secrets.
+**Privacy:** archive.org shows the email address of the uploading account in each item's public metadata, and prints it in its error messages (so it may appear in the public Actions logs; the uploader now hides it from its own output). The project's account uses an address without the owner's name. Keep that inbox alive: it is the only way to recover the account.
 
 **2. A zip of the whole repo (every 3 months).** The workflow `.github/workflows/ia-snapshot.yml` zips the repo, uploads it to archive.org as the item `msps-data-maroc-snapshot-<date>`, and asks the Wayback Machine to save the wiki's main pages. It runs on 1 January, April, July and October, or by hand: **Actions → Snapshot to the Internet Archive → Run workflow**. It uses free archive.org keys (https://archive.org/account/s3.php) stored as the repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (**Settings → Secrets and variables → Actions**; added 2026-12-19). The keys never appear in the repo. (The Wayback Machine itself saves web pages; a zip goes to an archive.org item.)
 
@@ -126,9 +128,11 @@ Each run works for up to about 5 hours; the first full upload takes a few days o
 4. Upload the zip. Title: *MSPS Maroc — documents du Ministère de la Santé (snapshot 2026-12-16)*. Subjects: `Maroc; santé; Ministère de la Santé; MSPS; documents officiels`. Description: link to this repo and to the site. Same collection each time (Community texts).
 5. Note the archive.org address of the upload as a `DONE` line in [`manual-assistance.txt`](./manual-assistance.txt).
 
-When a snapshot is due, Claude adds a `TODO` line for it to `manual-assistance.txt`.
+First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/details/msps-data-maroc-snapshot-2026-12-20) (2.25 GB). The next one runs by itself on 1 March 2027; note each snapshot's address as a `DONE` line in `manual-assistance.txt`.
 
 ## What's new
+
+**Uploads that respect archive.org's pace.** The first runs were green but archive.org refused about 300 uploads a day as too fast. The uploader now spaces its uploads, waits out each refusal and retries the same file, checks after a timeout instead of uploading twice, zips a PDF that archive.org rejects as malformed, and lists what failed in `data/ia_errors.tsv`. Each document page also links to its theme's compressed and interactive zips.
 
 **A second home for every original, on the Internet Archive.** A daily workflow gives each document its own archive.org item, plus a Wayback Machine capture of its official address as proof of publication. For 213 of the 224 older backups that were compressed or got bookmarks, the original is downloaded again and checked, and lives there instead of growing the repo by 1.85 GB. Each document page gets the buttons *Original sur l'Internet Archive* and *Capture Wayback Machine*.
 
@@ -177,9 +181,8 @@ They sit on one page, **Documents → Guides2print**, sorted by theme with page 
 ## Later
 
 Planned, not started (details in [`to-do.md`](./to-do.md)):
-- **Originals put back.** 224 older backups were compressed or got bookmarks written into them, so they are no longer byte-identical to what MSPS published. Their originals will be downloaded again.
-- **A button to the interactive copy** on each document page, once the first release is built.
-- Large files also hosted on the Internet Archive.
+- **The last 9 originals.** Of the 224 older backups that were compressed or got bookmarks, 215 originals were found again; 9 are still missing (`manual-assistance.txt`).
+- Large files hosted on the Internet Archive only, once the repo nears 4.5 GB.
 - AI search over the whole collection (RAG, issue #15).
 
 ## Why I built this

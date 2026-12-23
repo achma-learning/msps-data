@@ -21,14 +21,29 @@ archive/ is not changed: the restored originals live on archive.org, so git does
 data/ia_items.tsv is written by this script only (run by .github/workflows/ia-originals.yml); the
 wiki reads it to show the "Original sur l'Internet Archive" button. Never edit it by hand.
 
+Pacing (measured on the runs of 19–22 Dec. 2026): archive.org accepts about 7–16 new items, then
+refuses for 30–45 min ("Please reduce your request rate … appears to be spam", "total_tasks_queued
+exceeds global_limit"), then accepts again: a rolling limit of roughly a dozen new items an hour.
+So the script starts one upload every --spacing seconds (330 by default, ~11 an hour), checks the
+S3 load before each one, and on a refusal waits --cooldown minutes, slows down by a quarter and
+retries the same file; after --max-refusals refusals it stops for the day (the next run goes on).
+A read timeout is not a failure: archive.org often stores the file and answers late, so the item
+is checked (same md5) before anything is retried. A PDF that archive.org refuses as malformed
+("Uploaded content is unacceptable") goes up inside a .zip, bytes unchanged.
+Order: the 224 modified backups first (archive.org is the only place their original is kept), then
+Guides2print, then the rest. Problems are kept in data/ia_errors.tsv (`retry`: next run;
+`permanent`: not retried until the row is removed). Error text is stripped of e-mail addresses and
+keys before it reaches the public Actions log.
+
 Usage:
   python3 scripts/ia_upload.py --count             # how many documents need work (no network)
   python3 scripts/ia_upload.py --dry-run [--limit 5]
-  IA_ACCESS_KEY=… IA_SECRET_KEY=… python3 scripts/ia_upload.py [--budget 300] [--limit N] [--only <id> …]
+  IA_ACCESS_KEY=… IA_SECRET_KEY=… python3 scripts/ia_upload.py [--budget 290] [--limit N] [--only <id> …]
+      [--spacing 330] [--cooldown 45] [--max-refusals 4]
 Keys: the owner's archive.org S3 keys, as repository secrets. Never write them in a file.
 Needs: internetarchive, pymupdf, pyyaml, requests.
 """
-import argparse, ast, csv, datetime, hashlib, os, re, sys, tempfile, time
+import argparse, ast, csv, datetime, hashlib, os, re, signal, sys, tempfile, time, zipfile
 from pathlib import Path
 
 import requests
@@ -36,7 +51,14 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "ia_items.tsv"
+ERRORS = ROOT / "data" / "ia_errors.tsv"
 COLS = ["id", "identifier", "file", "kind", "sha256", "uploaded", "checked"]
+ERROR_COLS = ["id", "status", "attempts", "last_try", "error"]
+THROTTLE = ("appears to be spam", "reduce your request rate", "total_tasks_queued", "global_limit",
+            "slowdown", "slow down", "s3 is overloaded")
+BAD_CONTENT = ("uploaded content is unacceptable", "syntax error detected")
+TIMEOUT = ("readtimeout", "read timed out", "connectionerror", "connection aborted", "remotedisconnected")
+EMAIL = re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}", re.I)
 PREFIX = "msps-maroc-"
 RETRY_DAYS = 30
 TODAY = datetime.date.today().isoformat()
@@ -80,6 +102,65 @@ def save_state(state):
         w.writeheader()
         for k in sorted(state):
             w.writerow({c: state[k].get(c, "") for c in COLS})
+
+
+def load_errors():
+    if not ERRORS.exists():
+        return {}
+    with ERRORS.open(encoding="utf-8", newline="") as f:
+        return {r["id"]: r for r in csv.DictReader(f, delimiter="\t") if not r["id"].startswith("__")}
+
+
+def save_errors(errors):
+    with ERRORS.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=ERROR_COLS, delimiter="\t", lineterminator="\n")
+        w.writeheader()
+        for k in sorted(errors):
+            w.writerow({c: errors[k].get(c, "") for c in ERROR_COLS})
+
+
+def safe(message):
+    """Error text fit for a public log: no keys, no e-mail address, one line."""
+    out = str(message)
+    for secret in (os.environ.get("IA_ACCESS_KEY"), os.environ.get("IA_SECRET_KEY")):
+        if secret:
+            out = out.replace(secret, "[key]")
+    return " ".join(EMAIL.sub("[account]", out).split())[:300]
+
+
+def classify(message):
+    """throttle (archive.org asks us to slow down), bad-content, timeout, or other."""
+    t = str(message).lower()
+    if any(m in t for m in THROTTLE):
+        return "throttle"
+    if any(m in t for m in BAD_CONTENT):
+        return "bad-content"
+    if any(m in t for m in TIMEOUT):
+        return "timeout"
+    return "other"
+
+
+def error_due(row):
+    """A `retry` problem is tried again on the next day's run; a `permanent` one is not."""
+    if not row:
+        return True
+    return row.get("status") != "permanent" and (row.get("last_try") or "") < TODAY
+
+
+def md5(path):
+    h = hashlib.md5()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def remote_has(item, name, digest):
+    return any(f.get("name") == name and f.get("md5") == digest for f in (item.files or []))
+
+
+def priority(d):
+    return 0 if modified(d) else 1 if d.get("guides2print") else 2
 
 
 def modified(d):
@@ -201,72 +282,144 @@ def main():
     ap.add_argument("--only", nargs="*", default=[])
     ap.add_argument("--limit", type=int, default=0, help="at most this many documents (0 = all)")
     ap.add_argument("--budget", type=float, default=0, help="minutes; stop starting new uploads after that")
+    ap.add_argument("--spacing", type=float, default=330, help="seconds between two upload starts")
+    ap.add_argument("--cooldown", type=float, default=45, help="minutes to wait after archive.org refuses")
+    ap.add_argument("--max-refusals", type=int, default=4, help="refusals after which the run stops for the day")
     a = ap.parse_args()
     docs = [d for d in yaml.safe_load((ROOT / "data/documents.yml").read_text(encoding="utf-8"))["documents"]
             if d.get("file") and not d.get("duplicate_of") and (not a.only or d["id"] in a.only)]
-    state = load_state()
-    todo = [d for d in docs if needs_work(d, state.get(d["id"]))]
+    state, errors = load_state(), load_errors()
+    todo = sorted((d for d in docs if needs_work(d, state.get(d["id"])) and error_due(errors.get(d["id"]))), key=priority)
     if a.count:
         print(len(todo)); return
     if a.limit:
         todo = todo[: a.limit]
     themes, site = theme_labels(), site_url()
-    session = None
+    session = ak = None
     if not a.dry_run:
         from internetarchive import get_session
         ak, sk = os.environ.get("IA_ACCESS_KEY"), os.environ.get("IA_SECRET_KEY")
         if not ak or not sk:
             sys.exit("IA_ACCESS_KEY and IA_SECRET_KEY must be set (repository secrets)")
         session = get_session(config={"s3": {"access": ak, "secret": sk}})
-    deadline = time.monotonic() + 60 * a.budget if a.budget else None
-    done = {"ok": 0, "failed": 0, "taken": 0}
-    for n, d in enumerate(todo, 1):
-        if deadline and time.monotonic() > deadline:
-            print(f"time budget reached: {len(todo) - n + 1} left for the next run"); break
-        ident = PREFIX + d["id"]
-        row = state.get(d["id"])
-        with tempfile.TemporaryDirectory() as tmp:
+        signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))  # a cancelled job still saves its progress
+    deadline = time.monotonic() + 60 * a.budget if a.budget else float("inf")
+    spacing, refusals, last_start = a.spacing, 0, -1e9
+    done = {"uploaded": 0, "already there": 0, "failed": 0, "taken": 0}
+    stop = ""
+
+    def left(seconds=0):
+        return time.monotonic() + seconds < deadline
+
+    def note_error(d, status, message):
+        old = errors.get(d["id"], {})
+        errors[d["id"]] = {"id": d["id"], "status": status, "attempts": int(old.get("attempts") or 0) + 1,
+                           "last_try": TODAY, "error": message}
+
+    try:
+        for d in todo:
+            if stop:
+                break
+            if not left():
+                stop = "time budget reached"; break
+            ident, row = PREFIX + d["id"], state.get(d["id"])
             if not (ROOT / d["file"]).exists():
                 print(f"skip {d['id']}: {d['file']} not checked out"); continue
-            src, kind, h = pick(d, tmp)
-            if row and row["kind"] == "github-copy" and kind == "github-copy":
-                row["checked"] = TODAY; print(f"still no original: {d['id']}"); continue
-            name = item_name(d, kind)
-            md = metadata(d, kind, h, themes, site)
-            if a.dry_run:
-                print(f"{kind:18} {ident}/{name}  {src.stat().st_size / 1e6:.1f} MB"); continue
-            try:
-                item = session.get_item(ident)
-                if item.exists and item.metadata.get("msps_data_id") != d["id"]:
-                    print(f"TAKEN {ident}: the identifier belongs to someone else's item"); done["taken"] += 1; continue
-                if item.exists:  # ours: refresh what changed (kind, checksum, description)
-                    item.modify_metadata({k: md[k] for k in ("msps_data_kind", "msps_data_sha256", "description")})
-                rs = item.upload({name: str(src)}, metadata=md, retries=10, retries_sleep=60,
-                                 verify=True, checksum=True, queue_derive=True)
-                bad = [r for r in rs if getattr(r, "status_code", 200) >= 400]
-                if bad:
-                    raise RuntimeError(f"HTTP {bad[0].status_code}")
-            except Exception as e:  # keep going: the next run retries it
-                print(f"FAIL {ident}: {type(e).__name__}: {e}"); done["failed"] += 1; time.sleep(10); continue
-        state[d["id"]] = {"id": d["id"], "identifier": ident, "file": name, "kind": kind, "sha256": h,
-                          "uploaded": TODAY, "checked": TODAY}
-        done["ok"] += 1
-        print(f"ok   {kind:18} https://archive.org/details/{ident}", flush=True)
-        if done["ok"] % 20 == 0:
-            save_state(state)
-        time.sleep(1)
-    if not a.dry_run:
-        save_state(state)
+            with tempfile.TemporaryDirectory() as tmp:
+                src, kind, h = pick(d, tmp)
+                if row and row["kind"] == "github-copy" and kind == "github-copy":
+                    row["checked"] = TODAY; print(f"still no original: {d['id']}"); continue
+                name = item_name(d, kind)
+                md = metadata(d, kind, h, themes, site)
+                if a.dry_run:
+                    print(f"{kind:18} {ident}/{name}  {src.stat().st_size / 1e6:.1f} MB"); continue
+                digest, result, tries = md5(src), None, 0
+                while result is None:
+                    wait = last_start + spacing - time.monotonic()
+                    if wait > 0:
+                        if not left(wait):
+                            stop = "time budget reached"; break
+                        time.sleep(wait)
+                    try:
+                        if session.s3_is_overloaded(identifier=ident, access_key=ak):
+                            raise RuntimeError("s3 is overloaded (check_limit)")
+                        item = session.get_item(ident)
+                        if item.exists and item.metadata.get("msps_data_id") != d["id"]:
+                            result = "taken"; break
+                        if item.exists and remote_has(item, name, digest):
+                            result = "already there"; break
+                        last_start = time.monotonic()
+                        if item.exists:  # ours, but the file changed: refresh only what differs (each change is a task)
+                            diff = {k: md[k] for k in ("msps_data_kind", "msps_data_sha256", "description")
+                                    if item.metadata.get(k) != md[k]}
+                            if diff:
+                                item.modify_metadata(diff)
+                        rs = item.upload({name: str(src)}, metadata=md, retries=3, retries_sleep=120, verify=True,
+                                         checksum=True, queue_derive=True, request_kwargs={"timeout": (30, 900)})
+                        bad = [r for r in rs if getattr(r, "status_code", 200) >= 400]
+                        if bad:
+                            raise RuntimeError(f"HTTP {bad[0].status_code} {getattr(bad[0], 'text', '')[:200]}")
+                        result = "uploaded"
+                    except Exception as e:
+                        msg = safe(f"{type(e).__name__}: {e}")
+                        cls = classify(msg)
+                        if cls == "throttle":
+                            refusals += 1
+                            if refusals > a.max_refusals or not left(60 * a.cooldown):
+                                stop = f"archive.org refused {refusals} times (rolling rate limit)"; break
+                            spacing = min(900, spacing * 1.25)
+                            print(f"wait {ident}: archive.org asks to slow down ({msg[:90]}); waiting {a.cooldown:.0f} min, "
+                                  f"then one upload every {spacing:.0f} s", flush=True)
+                            time.sleep(60 * a.cooldown); continue
+                        if cls == "timeout" and tries < 1:  # often stored anyway: check before uploading again
+                            tries += 1; time.sleep(90)
+                            try:
+                                if remote_has(session.get_item(ident), name, digest):
+                                    result = "uploaded"; break
+                            except Exception:
+                                pass
+                            continue
+                        if cls == "bad-content" and not name.endswith(".zip"):
+                            z = Path(tmp) / f"{name}.zip"
+                            with zipfile.ZipFile(z, "w", zipfile.ZIP_STORED) as zf:
+                                zf.write(src, arcname=name)
+                            print(f"zip  {ident}: archive.org refused the file as malformed; sending it inside {z.name}")
+                            md["description"] = md["description"].replace("</p>", " Le fichier est dans une archive .zip "
+                                                                          "(octets inchangés) : archive.org refusait le PDF.</p>", 1)
+                            src, name, digest = z, z.name, md5(z); continue
+                        note_error(d, "permanent" if cls == "bad-content" else "retry", msg)
+                        result = "failed"
+                        print(f"FAIL {ident}: {msg}", flush=True)
+                if result is None:
+                    break
+                done[result] += 1
+                if result == "taken":
+                    note_error(d, "permanent", "the identifier belongs to another archive.org item")
+                    print(f"TAKEN {ident}: the identifier belongs to another archive.org item"); continue
+                if result == "failed":
+                    continue
+                state[d["id"]] = {"id": d["id"], "identifier": ident, "file": name, "kind": kind, "sha256": h,
+                                  "uploaded": TODAY, "checked": TODAY}
+                errors.pop(d["id"], None)
+                print(f"ok   {kind:18} {result:13} https://archive.org/details/{ident}", flush=True)
+                if (done["uploaded"] + done["already there"]) % 10 == 0:
+                    save_state(state)
+    finally:
+        if not a.dry_run:
+            save_state(state); save_errors(errors)
+    if stop:
+        print(f"stopped: {stop}; the next run goes on")
     kinds = {}
     for r in state.values():
         kinds[r["kind"]] = kinds.get(r["kind"], 0) + 1
-    summary = (f"Internet Archive: {done['ok']} uploaded this run, {done['failed']} failed, {done['taken']} identifiers taken; "
-               f"{len(state)}/{len(docs)} documents on archive.org ({', '.join(f'{k} {v}' for k, v in sorted(kinds.items()))})")
+    left_n = sum(1 for d in docs if needs_work(d, state.get(d["id"])))
+    summary = (f"Internet Archive: {done['uploaded']} uploaded, {done['already there']} already there, {done['failed']} failed, "
+               f"{refusals} refusals (rate limit){'; ' + stop if stop else ''}. {len(state)}/{len(docs)} documents on "
+               f"archive.org ({', '.join(f'{k} {v}' for k, v in sorted(kinds.items()))}); {left_n} to go")
     print(summary)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(summary + "\n")
-
 
 if __name__ == "__main__":
     main()
