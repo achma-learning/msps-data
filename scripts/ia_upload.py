@@ -21,12 +21,21 @@ archive/ is not changed: the restored originals live on archive.org, so git does
 data/ia_items.tsv is written by this script only (run by .github/workflows/ia-originals.yml); the
 wiki reads it to show the "Original sur l'Internet Archive" button. Never edit it by hand.
 
-Pacing (measured on the runs of 19–22 Dec. 2026): archive.org accepts about 7–16 new items, then
-refuses for 30–45 min ("Please reduce your request rate … appears to be spam", "total_tasks_queued
-exceeds global_limit"), then accepts again: a rolling limit of roughly a dozen new items an hour.
-So the script starts one upload every --spacing seconds (330 by default, ~11 an hour), checks the
-S3 load before each one, and on a refusal waits --cooldown minutes, slows down by a quarter and
-retries the same file; after --max-refusals refusals it stops for the day (the next run goes on).
+Pacing. Measured on the runs of 20–23 Dec. 2026 (one upload every ~30 s, the timestamps of the "ok"
+lines): archive.org's anti-spam check ("Please reduce your request rate … appears to be spam")
+let 5–23 uploads through in 3–24 min, then refused for ~46 min (45.6–48.6 in most cases), with short
+1–17 min blips in between; the first stretch of every day ended after 5–9 quick uploads, so speed is
+the trigger. Nobody knows the safe speed, so the script measures it, as TCP does on a network:
+it starts one upload every --spacing s (90), shortens the gap by --step s (3) after each success
+down to --min-spacing (60), and doubles it (up to --max-spacing, 600) once per refusal block; it
+remembers the gap that caused a block and never goes below --memory (1.25) times it again in that
+run (TCP's "ssthresh"). On a model fitted to the logs (> 12 uploads in 15 min → 46 min block) this
+gives ~190 uploads a run with 2 refused requests, against ~72 and ~480 for the old loop. A
+refusal is retried on the same file after the --waits schedule (3 min: most blips are over; 44 min:
+the rest of the ~46 min penalty; then 15 min each), so a block costs ~2 refused requests, not the 50–80
+of the old loop (each of which sent the whole file). The run stops for the day after --max-blocked
+minutes in one block or --max-refusals in all; the next run goes on. The S3 load is checked first
+(`check_limit`: archive.org's global task queue, ~11,000 of 12,000 on 23 Dec.).
 A read timeout is not a failure: archive.org often stores the file and answers late, so the item
 is checked (same md5) before anything is retried. A PDF that archive.org refuses as malformed
 ("Uploaded content is unacceptable") goes up inside a .zip, bytes unchanged.
@@ -39,7 +48,8 @@ Usage:
   python3 scripts/ia_upload.py --count             # how many documents need work (no network)
   python3 scripts/ia_upload.py --dry-run [--limit 5]
   IA_ACCESS_KEY=… IA_SECRET_KEY=… python3 scripts/ia_upload.py [--budget 290] [--limit N] [--only <id> …]
-      [--spacing 330] [--cooldown 45] [--max-refusals 4]
+      [--spacing 90] [--min-spacing 60] [--max-spacing 600] [--step 3] [--memory 1.25] [--waits 3,44,15]
+      [--max-blocked 120] [--max-refusals 25]
 Keys: the owner's archive.org S3 keys, as repository secrets. Never write them in a file.
 Needs: internetarchive, pymupdf, pyyaml, requests.
 """
@@ -282,10 +292,19 @@ def main():
     ap.add_argument("--only", nargs="*", default=[])
     ap.add_argument("--limit", type=int, default=0, help="at most this many documents (0 = all)")
     ap.add_argument("--budget", type=float, default=0, help="minutes; stop starting new uploads after that")
-    ap.add_argument("--spacing", type=float, default=330, help="seconds between two upload starts")
-    ap.add_argument("--cooldown", type=float, default=45, help="minutes to wait after archive.org refuses")
-    ap.add_argument("--max-refusals", type=int, default=4, help="refusals after which the run stops for the day")
+    ap.add_argument("--spacing", type=float, default=90, help="seconds between two upload starts, at first")
+    ap.add_argument("--min-spacing", type=float, default=60, help="fastest pace, seconds")
+    ap.add_argument("--max-spacing", type=float, default=600, help="slowest pace, seconds")
+    ap.add_argument("--step", type=float, default=3, help="seconds taken off the gap after each success")
+    ap.add_argument("--memory", type=float, default=1.25,
+                    help="after a block, never again go faster than the gap that caused it times this (1 = forget)")
+    ap.add_argument("--waits", default="3,44,15", help="minutes before retrying after the 1st, 2nd, then each refusal in a row")
+    ap.add_argument("--max-blocked", type=float, default=120, help="minutes of one refusal block after which the run stops")
+    ap.add_argument("--max-refusals", type=int, default=25, help="refusals in all after which the run stops for the day")
     a = ap.parse_args()
+    waits = [float(x) for x in a.waits.split(",") if x.strip()] or [15.0]
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(line_buffering=True)  # true timestamps in the Actions log, line by line
     docs = [d for d in yaml.safe_load((ROOT / "data/documents.yml").read_text(encoding="utf-8"))["documents"]
             if d.get("file") and not d.get("duplicate_of") and (not a.only or d["id"] in a.only)]
     state, errors = load_state(), load_errors()
@@ -304,7 +323,8 @@ def main():
         session = get_session(config={"s3": {"access": ak, "secret": sk}})
         signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))  # a cancelled job still saves its progress
     deadline = time.monotonic() + 60 * a.budget if a.budget else float("inf")
-    spacing, refusals, last_start = a.spacing, 0, -1e9
+    spacing, refusals, last_start, floor = a.spacing, 0, -1e9, a.min_spacing
+    in_row, blocked_since, blocks, blocked_min = 0, None, 0, 0.0  # current refusal block, and totals
     done = {"uploaded": 0, "already there": 0, "failed": 0, "taken": 0}
     stop = ""
 
@@ -364,13 +384,22 @@ def main():
                         msg = safe(f"{type(e).__name__}: {e}")
                         cls = classify(msg)
                         if cls == "throttle":
-                            refusals += 1
-                            if refusals > a.max_refusals or not left(60 * a.cooldown):
-                                stop = f"archive.org refused {refusals} times (rolling rate limit)"; break
-                            spacing = min(900, spacing * 1.25)
-                            print(f"wait {ident}: archive.org asks to slow down ({msg[:90]}); waiting {a.cooldown:.0f} min, "
-                                  f"then one upload every {spacing:.0f} s", flush=True)
-                            time.sleep(60 * a.cooldown); continue
+                            refusals += 1; in_row += 1
+                            if in_row == 1:  # a new block: halve the speed once, and remember the pace that caused it
+                                blocks += 1; blocked_since = time.monotonic()
+                                floor = min(a.max_spacing, max(floor, spacing * a.memory))
+                                spacing = min(a.max_spacing, max(spacing * 2, floor))
+                            pause = 60 * waits[min(in_row, len(waits)) - 1]
+                            so_far = (time.monotonic() - blocked_since) / 60
+                            if refusals > a.max_refusals:
+                                stop = f"archive.org refused {refusals} times (anti-spam rate limit)"; break
+                            if so_far + pause / 60 > a.max_blocked:
+                                stop = f"archive.org refused for more than {a.max_blocked:.0f} min in a row"; break
+                            if not left(pause):
+                                stop = "time budget reached during a refusal"; break
+                            print(f"wait {ident}: archive.org refused ({in_row} in a row, blocked {so_far:.0f} min: {msg[:70]}); "
+                                  f"retrying in {pause / 60:.0f} min, then one upload every {spacing:.0f} s")
+                            time.sleep(pause); continue
                         if cls == "timeout" and tries < 1:  # often stored anyway: check before uploading again
                             tries += 1; time.sleep(90)
                             try:
@@ -392,6 +421,12 @@ def main():
                         print(f"FAIL {ident}: {msg}", flush=True)
                 if result is None:
                     break
+                if in_row and result in ("uploaded", "failed"):  # archive.org answered something else: the block is over
+                    blocked_min += (time.monotonic() - blocked_since) / 60
+                    print(f"open again after {(time.monotonic() - blocked_since) / 60:.0f} min and {in_row} refusals")
+                    in_row = 0
+                if result == "uploaded" and not in_row:
+                    spacing = max(floor, spacing - a.step)
                 done[result] += 1
                 if result == "taken":
                     note_error(d, "permanent", "the identifier belongs to another archive.org item")
@@ -401,7 +436,7 @@ def main():
                 state[d["id"]] = {"id": d["id"], "identifier": ident, "file": name, "kind": kind, "sha256": h,
                                   "uploaded": TODAY, "checked": TODAY}
                 errors.pop(d["id"], None)
-                print(f"ok   {kind:18} {result:13} https://archive.org/details/{ident}", flush=True)
+                print(f"ok   {kind:18} {result:13} gap {spacing:3.0f} s  https://archive.org/details/{ident}")
                 if (done["uploaded"] + done["already there"]) % 10 == 0:
                     save_state(state)
     finally:
@@ -414,7 +449,8 @@ def main():
         kinds[r["kind"]] = kinds.get(r["kind"], 0) + 1
     left_n = sum(1 for d in docs if needs_work(d, state.get(d["id"])))
     summary = (f"Internet Archive: {done['uploaded']} uploaded, {done['already there']} already there, {done['failed']} failed, "
-               f"{refusals} refusals (rate limit){'; ' + stop if stop else ''}. {len(state)}/{len(docs)} documents on "
+               f"{refusals} refusals in {blocks} blocks ({blocked_min:.0f} min blocked), pace at the end one upload every "
+               f"{spacing:.0f} s{'; ' + stop if stop else ''}. {len(state)}/{len(docs)} documents on "
                f"archive.org ({', '.join(f'{k} {v}' for k, v in sorted(kinds.items()))}); {left_n} to go")
     print(summary)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
