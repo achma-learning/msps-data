@@ -35,7 +35,9 @@ python3 scripts/add_bookmarks.py --catalogue           # liste les signets possi
 - **La copie compressée**, pour une sauvegarde sur votre ordinateur : `python3 scripts/make_compact.py --theme <thème>`.
 - **La copie interactive**, pour lire à l'écran (et plus tard la recherche par IA) : signets tirés du sommaire, bouton « Accueil » sur chaque page (visible à l'écran, pas à l'impression), texte cherchable (OCR des scans) : `python3 scripts/enhance_pdf.py --catalogue --theme <thème>`.
 
-Les deux copies vont dans `build/` (jamais dans git) et sont publiées dans les [Releases](https://github.com/achma-learning/msps-data/releases) par **Actions → Build the backup and interactive bundles → Run workflow**.
+Les deux copies vont dans `build/` (jamais dans git) et sont publiées dans les [Releases](https://github.com/achma-learning/msps-data/releases/latest) par **Actions → Build the backup and interactive bundles → Run workflow** ; chaque page de document a un bouton vers le zip de son thème.
+
+L'envoi vers l'Internet Archive suit le rythme qu'archive.org accepte (environ un envoi toutes les 5 minutes et demie, une cinquantaine par jour) : un nouveau document y arrive en un ou deux jours, sans rien faire. Pour vérifier les scripts d'archivage après une modification : `python3 -m unittest discover -s tests`.
 
 ## Toute une page du site (en masse)
 

@@ -55,6 +55,10 @@ IA = {}         # id -> row of data/ia_items.tsv (archive.org item), written by 
 WAYBACK = {}    # id -> row of data/wayback_saved.tsv (capture of the official address), by scripts/wayback_save.py
 
 REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"}  # set from mkdocs.yml in on_config
+# Theme bundles built by .github/workflows/bundles.yml: compact-<theme>.zip (compressed copy, local backup) and
+# interactive-<theme>.zip (bookmarks + « Accueil » button + OCR). Pages link to the release page (a theme zip
+# can be 850 MB: no one-click download); the exports give the direct asset URLs.
+BUNDLES = "/releases/latest"
 
 def on_config(config):
     REPO["url"] = (config.get("repo_url") or REPO["url"]).rstrip("/")
@@ -87,6 +91,12 @@ def _ia_original(d):
 def _wayback_url(d):
     r = WAYBACK.get(d["id"])
     return f"https://web.archive.org/web/{r['timestamp']}/{r['url']}" if r and r["status"] == "success" and r["timestamp"] else None
+
+def _bundle_url(d, kind):
+    """Direct URL of the theme zip holding this document's compressed or interactive copy."""
+    if not d.get("file") or (kind == "interactive" and not d["file"].lower().endswith(".pdf")):
+        return None
+    return f"{REPO['url']}{BUNDLES}/download/{kind}-{d['theme']}.zip"
 
 def _md(s):  # escape table-breaking chars
     return (s or "").replace("|", "∣").replace("\n", " ")
@@ -204,6 +214,9 @@ def _doc_page(d):
     if _wayback_url(d):
         ts = WAYBACK[d["id"]]["timestamp"]
         lines.append(f"[:material-history: Capture Wayback Machine ({ts[6:8]}/{ts[4:6]}/{ts[:4]})]({_wayback_url(d)}){{ .md-button }}")
+    if _bundle_url(d, "compact"):
+        what = "compressée et interactive" if _bundle_url(d, "interactive") else "compressée"
+        lines.append(f"[:material-folder-zip-outline: Copie {what} (zip du thème)]({REPO['url']}{BUNDLES}){{ .md-button }}")
     if v:
         rows = []
         for i in v["group"]:
@@ -323,6 +336,7 @@ def _guides2print_page(docs):
 
 EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche", "guides2print",
                  "version", "latest_version", "official_url", "backup_url", "ia_url", "ia_original", "wayback_url",
+                 "compact_url", "interactive_url",
                  "page_url", "source", "source_page",
                  "pages", "size", "sha256", "snapshot", "from_wayback", "note"]
 
@@ -337,6 +351,7 @@ def _record(d, site):
         "latest_version": v["latest"] if v and v["latest"] != d["id"] else None,
         "official_url": d.get("url"), "backup_url": _gh(d) if d.get("file") else None,
         "ia_url": _ia_url(d), "ia_original": _ia_original(d), "wayback_url": _wayback_url(d),
+        "compact_url": _bundle_url(d, "compact"), "interactive_url": _bundle_url(d, "interactive"),
         "page_url": f"{site}documents/{d['id']}/", "source": d.get("source"), "source_page": d.get("source_page"),
         "pages": d.get("pages"), "size": d.get("size"), "sha256": d.get("sha256"),
         "snapshot": bool(d.get("snapshot")), "from_wayback": bool(d.get("from_wayback")), "note": d.get("note"),

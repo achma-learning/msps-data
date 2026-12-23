@@ -1,9 +1,11 @@
 # Second home for the originals, independent of GitHub: one archive.org item per document
 # (msps-maroc-<id>), plus a Wayback Machine capture of each document's official MSPS address.
 # Runs every day and on demand (Actions → "Internet Archive: originals and Wayback captures" → Run workflow).
-# Each run works up to ~5 h, saves its progress in data/ia_items.tsv and data/wayback_saved.tsv (committed
-# to main by the bot), then redeploys the wiki so the new "Internet Archive" buttons show. Once everything
-# is archived, a run finds nothing to do and ends in a minute; new documents are picked up the next day.
+# Each run works up to ~5 h at archive.org's pace (one upload every ~5.5 min, ~50 a day: archive.org
+# refuses for 30-45 min after about a dozen new items in an hour), saves its progress in data/ia_items.tsv,
+# data/ia_errors.tsv and data/wayback_saved.tsv (committed to main by the bot), then redeploys the wiki so
+# the new "Internet Archive" buttons show. Once everything is archived, a run finds nothing to do and ends
+# in a minute; new documents are picked up the next day.
 # Needs the repository secrets IA_ACCESS_KEY and IA_SECRET_KEY (https://archive.org/account/s3.php).
 # archive.org shows the email of the account that owns these keys in each item's public metadata.
 name: "Internet Archive: originals and Wayback captures"
@@ -11,7 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       limit:
-        description: "Upload at most this many documents (0 = all). Try 5 for a first test."
+        description: "Upload at most this many documents (0 = as many as the paced 5-hour run allows)."
         default: "0"
   schedule:
     - cron: "41 2 * * *"   # every day at 02:41 UTC
@@ -53,7 +55,7 @@ jobs:
         id: save
         if: always() && steps.todo.outputs.n != '0'
         run: |
-          bash scripts/commit_state.sh data/ia_items.tsv "Internet Archive: update the list of uploaded originals"
+          bash scripts/commit_state.sh data/ia_items.tsv data/ia_errors.tsv "Internet Archive: update the list of uploaded originals"
   wayback:
     runs-on: ubuntu-latest
     timeout-minutes: 340

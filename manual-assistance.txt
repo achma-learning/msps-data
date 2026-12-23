@@ -12,13 +12,16 @@ DONE 2026-12-16 | comptes-nationaux-de-la-sante-2010 | Comptes nationaux de la s
 ## Originals on the Internet Archive, one item per document (workflow ia-originals.yml, runs daily)
 
 DONE 2026-12-19 | ia-account | the owner uploads from an archive.org account whose email carries no name; its keys are the repository secrets IA_ACCESS_KEY + IA_SECRET_KEY | —
-TODO | ia-originals-first-run | Actions → "Internet Archive: originals and Wayback captures" → Run workflow with limit 5; open one of the 5 items to check it; then Run workflow with limit 0 (or let it run each day) | https://github.com/achma-learning/msps-data/actions/workflows/ia-originals.yml
+DONE 2026-12-19 | ia-originals-first-run | first test run (5 documents), then daily runs from 20 Dec.; 270 items on archive.org on 23 Dec. | https://archive.org/search?query=identifier%3Amsps-maroc-*
+TODO | ia-account-trust | archive.org trusts the account little: uploads are refused for 30-45 min after about a dozen new items ("appears to be spam"), and Save Page Now refuses it entirely ("blocked-user", 519 addresses). The uploader now keeps under that pace (~50 a day, done in about 4 weeks), so nothing breaks; to go faster and to get Wayback captures, write to info@archive.org with the DRAFT below, from the account's address | mailto:info@archive.org
+TODO | ia-account-email | the account's address looks like a temporary-mail address. If that inbox disappears you cannot reset the password or answer archive.org, and the account holds the second copy of every original: if archive.org lets you change the address in the account settings, switch to a lasting address you control (still without your name); the keys and items stay the same | https://archive.org/account/index.php
+NOTE | DRAFT for info@archive.org | Subject: Bulk upload of Moroccan public-health documents (items msps-maroc-*) flagged as spam. Body: Hello, my account uploads one item per document of a non-official backup of the Moroccan Ministry of Health's public guides, protocols and legal texts (about 1,700 PDFs, identifiers msps-maroc-<id>, collection opensource; project: https://github.com/achma-learning/msps-data). Uploads are refused as "appears to be spam" after about a dozen items an hour, and Save Page Now answers "blocked-user" for the official addresses of these documents. The uploads are paced at one every 5-6 minutes from a GitHub Actions job. Could you review the account and, if the project is acceptable, lift the spam flag and the Save Page Now block? Thank you. | —
 
-## Originals not found again (archive/ holds a modified copy; the Internet Archive item gets that copy until the original is found)
+## Originals not found again (archive/ holds a modified copy; the Internet Archive item gets that copy until the original is found) — 9 left on 23 Dec.; 6 are on archive.org as the GitHub copy, the other 3 follow
 
 TODO | affiche-campagne-grippe-saisonniere | the official address no longer serves the original (archive/ holds a modified copy: compressed); look for it on the Wayback Machine (GUIDE above) | https://sehati.gov.ma/uploads/All_cible_VF.pdf
-TODO | comptes-nationaux-de-la-sante-2010 | the official address no longer serves the original (archive/ holds a modified copy: bookmarks written in); look for it on the Wayback Machine (GUIDE above) | http://conference2013.sante.gov.ma/DocumentsConf/COMPTESSANTE2010.pdf ; http://web.archive.org/web/20181221033413/http://conference2013.sante.gov.ma:80/DocumentsConf/COMPTESSANTE2010.pdf
-TODO | manuel-pratique-vaccination-professionnels-2016 | the official address no longer serves the original (archive/ holds a modified copy: compressed); look for it on the Wayback Machine (GUIDE above) | https://www.capm-sante.ma/uploads/documents/Ebook_manuel%20sur%20la%20vaccination%202016.pdf
+DONE 2026-12-20 | comptes-nationaux-de-la-sante-2010 | original recovered by the daily workflow from its Wayback copy (raw `id_` address), checksum verified, on archive.org | https://archive.org/details/msps-maroc-comptes-nationaux-de-la-sante-2010
+DONE 2026-12-20 | manuel-pratique-vaccination-professionnels-2016 | original served again by CAPM to GitHub's servers (same page count), on archive.org | https://archive.org/details/msps-maroc-manuel-pratique-vaccination-professionnels-2016
 TODO | revue-toxicologie-maroc-n36-2018-les-intoxications-au-methan | the official address no longer serves the original (archive/ holds a modified copy: compressed); look for it on the Wayback Machine (GUIDE above) | https://www.capm-sante.ma/uploads/documents/65.pdf
 TODO | guide-national-prise-en-charge-vih-enfant-2021 | you added this file yourself (no official address) and archive/ holds a modified copy (bookmarks written in): if you still have the file you uploaded, send it to Claude in the chat, it is the original | (your own copy)
 TODO | guide-pratique-maladies-respiratoires-pal-2002 | you added this file yourself (no official address) and archive/ holds a modified copy (bookmarks written in): if you still have the file you uploaded, send it to Claude in the chat, it is the original | (your own copy)
@@ -30,7 +33,7 @@ TODO | surveillance-grossesse-post-partum-2011 | you added this file yourself (n
 
 ## Full snapshot of the repo on the Internet Archive (every 3 months + after big batches; steps in README.md)
 
-TODO | ia-snapshot-2026-12 | secrets added 2026-12-19: run Actions → "Snapshot to the Internet Archive" → Run workflow, then paste the archive.org address printed in the run summary here | https://github.com/achma-learning/msps-data/archive/refs/heads/main.zip → https://archive.org/upload
+DONE 2026-12-20 | ia-snapshot-2026-12 | whole repo zipped (2.25 GB) and uploaded; the 5 main wiki pages sent to the Wayback Machine. Next snapshot: 1 March 2027 (the workflow runs by itself) | https://archive.org/details/msps-data-maroc-snapshot-2026-12-20
 
 ## Sites Claude cannot open
 
