@@ -132,6 +132,15 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**Pregnancy, family planning, child health, youth: 30 Ministry documents found in WHO's databases.** Morocco deposits its own guides with WHO; reading those deposits gave:
+- **new editions** that replace what the catalogue had: the prenatal follow-up manual **2021** (eight-contact model, replaces 2011), the breast and cervical screening **provider guide 2020** (replaces 2011), the healthy-child algorithm 2012, the PCIE training modules 2015 and the *Classe des parents* 2019. Guides2print moves to the newest edition; the old one is marked *ancienne version*
+- the family-planning **decision tool** for providers (2011) and the **DIU trainer's guide** (2015), essential mother-newborn care (2018), nutrition recommendations for children under 5 (2019), three circulars (free prenatal tests, free delivery and caesarean, HIV screening in pregnancy), the violence-against-women-and-children guide, the 2012 revised **STI syndromic algorithms**, the Espaces Santé Jeunes manual, the full Plan Santé 2025, the WHO-AIMS mental-health report and two INH bulletins
+- 35 more official addresses for documents we hold (`mirrors`), and two fixes: the PCIE guide is the 2016 edition, and the *Guide de planification familiale* is the *Critères de recevabilité* of 2019
+
+**Where the health centres and hospitals are: the Carte sanitaire's own tables.** The Carte Sanitaire site answers only from Morocco, but its data is elsewhere:
+- on **data.gov.ma**, the Ministry's spreadsheets: every primary-care facility (3,248 ESSP, end 2025) and every public hospital (184) by region, province and commune with its category, the private sector's counts, and the 2024, 2022, 2020, 2013 and 2011 versions
+- in **Common Crawl**, old server-rendered *Fiches sur l'offre de soins* (national 2017-2021, one region, one province): staff, beds, heavy equipment and coverage ratios, and the official definition of each kind of facility. A new script, `scripts/commoncrawl.py`, fetches such old copies when the Wayback Machine does not answer
+
 **Nutrition and food law: six joint orders signed by the minister of Health.** Read from WHO's nutrition-policy base (GIFNA) and the ONSSA regulation pages:
 - **salt iodisation**: the first text (1996), the salt specifications (2010) and the iodine content, 20-40 mg/kg at the factory and at least 15 mg/kg on sale (2009)
 - **flour fortified with iron and folic acid** (2019): against iron-deficiency anaemia and neural-tube defects

@@ -284,6 +284,9 @@ documents:
   lang: fr
   guides2print: true
   pages: 112
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide-developpement-psychomoteur-petite-enfance-chx37.pdf?sfvrsn=dbefd6e3_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), fichier identique
 - id: guide-national-de-prise-en-charge-de-la-co-infection-tubercu
   title: Guide national de prise en charge de la co-infection TUBERCULOSE/VIH
   year: 2024
@@ -364,6 +367,9 @@ documents:
   sha256: 098a11d59a2b883d47138d24f77162221fcc489cc8e6afec1c88f0219d622306
   archived: '2026-12-12'
   lang: fr+ar
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-snsaj-2022-2030--adx14-fu-mx8erex9jjncm6a.pdf?sfvrsn=6f5e3693_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
 - id: projet-etablissements-d-enseignement-superieur-sans-tabac
   title: Projet Etablissements d'Enseignement Superieur Sans Tabac
   year: 2023
@@ -563,8 +569,8 @@ documents:
   bookmarks_added: true
   lang: fr
 - id: guide-de-planification-familiale
-  title: Guide de Planification Familiale
-  year: 2023
+  title: 'Guide de planification familiale : critères de recevabilité et sélection de recommandations pratiques pour l''adoption et l''utilisation continue des méthodes contraceptives'
+  year: 2019
   theme: mere-enfant
   type: Guide
   source: Guides & Manuels
@@ -578,6 +584,11 @@ documents:
   lang: fr
   guides2print: true
   pages: 70
+  note: 'Adaptation marocaine de deux guides de l''OMS (critères de recevabilité médicale, 5e édition 2015 ; recommandations pratiques, 3e édition 2017) : pour chaque méthode, à qui la proposer et comment
+    la suivre. Fichier officiel nommé « Critères recevabilté PF 2019 » (mis en ligne en 2023).'
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-criteres-de-recevabilte2019-rhx17-fu-hpn2ghwehwqprvh.pdf?sfvrsn=4118c3fb_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
 - id: prise-en-charge-de-l-infertilite-du-couple
   title: Prise en Charge de l'Infertilité du Couple
   year: 2023
@@ -594,6 +605,9 @@ documents:
   lang: fr
   guides2print: true
   pages: 44
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide-infertilite--rhx30-fu-stnks3ny5u74r89.pdf?sfvrsn=ee0c9207_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
 - id: strategie-nationale-de-la-sante-sexuelle-et-reproductive-202
   title: Stratégie Nationale de la Santé Sexuelle et Reproductive 2021-2030
   year: 2023
@@ -609,6 +623,11 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-snssr-2021-2030-rhx12-fu-nvxnvfq4px5vkkj.pdf?sfvrsn=69ab2658_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
+  - url: https://platform.who.int/docs/default-source/mca-documents/srh-policy-documents/mar-la_strate-gie_nationale_de_la_sante-_sexuelle_et_reproductive_2021-2030.pdf.pdf?sfvrsn=45432212_6
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même document, version numérisée de 42 p.
 - id: guide-de-la-lutte-antilepreuse
   title: GUIDE DE LA LUTTE ANTILEPREUSE
   year: 2014
@@ -935,6 +954,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Documents/2017/08/CS_Enfant_A5_Deux_Couleur_Depot_Leg_Fev2017%20%282%29.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-cs-enfant-a5-deux-couleur-depot-leg-fev2017--2--chx8-fu-v5gciz9jannxwvp.pdf?sfvrsn=42ae0cb2_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), fichier identique
 - id: covid-19-et-infection-au-sars-cov-2-manuel-de-procedures-de-2
   title: COVID-19 et infection au SARS-CoV-2 Manuel de procédures de Veille et de Riposte 3ème mise à jour Version Janvier 2022
   year: 2022
@@ -1025,6 +1046,8 @@ documents:
     label: 'Copie OMS (NCD CCS) : fichier identique'
   - url: https://www.contrelecancer.ma/site_media/uploaded_files/Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VF_MAJ.pdf
     label: 'Copie de la Fondation Lalla Salma : fichier identique'
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-pnpcc-2020-2029-rhx25-fu-2q9ggead3y5a64g.pdf?sfvrsn=981683ec_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), fichier identique
   partners:
   - fls
 - id: plan-strategique-national-de-lutte-contre-le-sida-plan-dexte
@@ -1042,6 +1065,9 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-psnl-sida-extension-2023-rhx22-fu-pzg3iryrtrygatr.pdf?sfvrsn=e28553e4_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
 - id: rapport-final-odis-1
   title: Rapport final_ODIS-1
   year: 2021
@@ -1146,6 +1172,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Documents/2020/12/Politique%20nationale%20int%C3%A9gr%C3%A9e%20de%20la%20sant%C3%A9%20de%20l'enfant.pdf
     label: Autre lien officiel (Documents Stratégiques)
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-politique-nationale-integree-de-la-sante-de-l-enfant-chx8-fu-ekb2nw9bgb2idiq.pdf?sfvrsn=49fda612_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), fichier identique
 - id: strategie-nationale-sur-les-droits-humains-et-le-vih-sida-20
   title: Stratégie Nationale sur les Droits Humains et le VIH_sida 2018-2021
   year: 2020
@@ -1159,6 +1187,9 @@ documents:
   sha256: 8d56ff97211d812fcd0248aa1ccb72232459eac0849d6b716d4ae769a5fc6e9c
   archived: '2026-12-12'
   lang: fr
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-strategie-nationale-sur-les-droits-humains-et-le-vih-sida-2018-2021-rhx22-fu-rx7wswygt7zdr4p.pdf?sfvrsn=3af91add_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), fichier identique
 - id: covid-19-l-organisation-et-la-prise-en-charge-de-la-grossess
   title: 'Covid-19: l''organisation et la prise en charge de la grossesse de l''accouchement et du post partum'
   year: 2020
@@ -1187,6 +1218,9 @@ documents:
   lang: fr
   guides2print: true
   pages: 38
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide-depistage--a-visee-diagnostique--vih-2019-rhx22-fu-mc4quixg95q64xe.pdf?sfvrsn=d369e9f7_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), fichier identique
 - id: guide-des-prelevementsbiologiques-pour-l-investigation-des-m
   title: Guide des PrélèvementsBiologiques pour L'investigation des Maladies à Caractère épidémique
   year: 2020
@@ -1202,6 +1236,9 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  mirrors:
+  - url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Guide_des_pr%C3%A9l%C3%A9vements_VF.pdf
+    label: Copie du site de l'INH (inh.ma), même texte
 - id: le-paquet-minimum-des-analyses-de-biologie-medicale-par-nive
   title: Le Paquet Minimum des Analyses de Biologie Médicale par niveau de Laboratoire Hospitalier
   year: 2020
@@ -1218,6 +1255,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/paquet_Minumum_VF_C%20.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/paquet_Minumum_VF_C%20.pdf
+    label: Copie du site de l'INH (inh.ma)
 - id: depistage-non-medicalise-a-base-communautaire-de-l-infection
   title: Dépistage non médicalisé à base communautaire de l'infection à VIH au Maroc
   year: 2019
@@ -1326,6 +1365,9 @@ documents:
   original_sha256: ac51e225e795b4b437eef03a9a4f6d18568cc9593f7dbe3ba918cea7e579e4da
   guides2print: true
   pages: 336
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide-urgences-pediatriques-cd-ccx21.pdf?sfvrsn=6460e64a_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
 - id: guide-national-de-reference
   title: Guide national de référence – Guide pratique de la thérapie de maintenance à la méthadone au Maroc (traitement de substitution aux opiacés)
   year: 2018
@@ -1436,6 +1478,9 @@ documents:
   lang: fr
   guides2print: true
   pages: 68
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/mar-ch-14-02-operationalguidance-2018-fra-monitoring-development-children-u5-algorithm.pdf?sfvrsn=9ff4aa44_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
 - id: prise-en-charge-integree-des-problemes-du-nouveau-ne
   title: PRISE EN CHARGE INTEGREE DES PROBLÈMES DU NOUVEAU-NÉ
   year: 2018
@@ -1451,9 +1496,12 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide-prise-en-charge-integree-des-problemes-du-nouveau-ne-mnx50-fu-enrz4xfrvi6yqtb.pdf?sfvrsn=3c703e7b_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
 - id: prise-en-charge-integree-de-lenfant
-  title: PRISE EN CHARGE INTEGREE DE L’ENFANT
-  year: null
+  title: 'Prise en charge intégrée de l''enfant : directives de prise en charge de l''enfant malade de moins de cinq ans (édition 2016)'
+  year: 2016
   theme: mere-enfant
   type: Guide
   source: Guides & Manuels
@@ -1466,6 +1514,8 @@ documents:
   lang: fr+ar
   guides2print: true
   pages: 134
+  note: 'Guide à l''usage des professionnels des établissements de soins de santé primaires (Ministère de la Santé, 1re édition 2016, dépôt légal 2016M03714, imprimé en 2017). L''édition la plus récente
+    de la PCIE : elle remplace l''algorithme PCIME de 2009 et les éditions 2004, 2006, 2012 et 2015.'
 - id: guide-daide-au-sevrage-tabagique
   title: Guide d’aide au sevrage tabagique
   year: 2018
@@ -1508,11 +1558,14 @@ documents:
     label: 'Copie OMS (NCD CCS) : fichier identique'
   - url: https://www.contrelecancer.ma/site_media/uploaded_files/Guide_de_detection_pre%C3%BCcoce_des_cancers_du_sein_et_du_col_de_lute%C3%BCrus.pdf
     label: 'Copie de la Fondation Lalla Salma : fichier identique'
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/mar-rh-47-02-guideline-2011-fra-guide-early-detection-cancer.pdf?sfvrsn=7148c14b_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), fichier identique
   pages: 81
   partners:
   - fls
   note: 'Guide national du Ministère de la Santé, élaboré avec l''appui de l''OMS et de la Fondation (alors Association) Lalla Salma : dépistage par examen clinique des seins et inspection visuelle du col
     à l''acide acétique (IVA), conduite à tenir, annexes TNM et FIGO. Mis en ligne sur sante.gov.ma en 2018 sous le nom Guide_Pratique_v3.pdf.'
+  superseded_by: guide-prestataire-detection-precoce-cancers-sein-col-2020
 - id: guide-de-detection-precoce-des-cancers-du-sein-et-du-col-de
   title: 'Programme national de détection précoce des cancers du sein et du col de l''utérus : stratégie de communication et référentiel de counseling'
   year: 2018
@@ -3596,6 +3649,9 @@ documents:
   lang: fr
   guides2print: true
   pages: 113
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/mar-rh-32-01-guideline-2007-fra-standards-fp-methods.pdf?sfvrsn=d0ed79bc_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), fichier identique
 - id: guide-des-activites-de-lutte-contre-les-leishmanioses
   title: Guide des activités de lutte contre les leishmanioses
   year: null
@@ -3703,6 +3759,9 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/plan-strategy/mar-gbv-19-02-plan-strategy-2017-fra-national-health-program-victims-of-violence.pdf?sfvrsn=dec75e24_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), fichier identique
 - id: guide-de-la-certification-des-causes-medicales-de-deces
   title: Guide de la certification des causes médicales de décès
   year: 2021
@@ -4465,13 +4524,14 @@ documents:
   lang: fr
 - id: nomenclature-nationale-des-medicaments-et-dispositifs-medica
   title: Nomenclature nationale des médicaments et dispositifs médicaux essentiels – LNM Essentiels édition 2019 (circulaire + listes)
-  year: 2024
+  year: 2020
   theme: pharmacie
   type: Protocole
   source: Recherche web (agent IA)
   url: https://www.sante.gov.ma/Documents/2024/07/2020%20DHSA%20-%20Nomenclature%20nationale%20MDM%20Essentiels%20%C3%A9d.2019%20-%20Circulaire%20+%20listes%20version%20int%C3%A9grale.pdf
   source_page: https://www.sante.gov.ma/Medicaments/PHCS/Pages/default.aspx
-  note: Circulaire DHSA et liste nationale des médicaments et DM essentiels
+  note: Circulaire DHSA du 22 janvier 2020 et liste nationale des médicaments et DM essentiels (6e édition de la LNME, version 2/2019). Mise en ligne sur sante.gov.ma en 2024 ; la copie de l'OMS garde la
+    première page de la circulaire.
   original_sha256: 37492e6ac77bc12b6ada1371cfbd4ce173c258e1ababcf972e71cc8a7c3ae30e
   file: archive/pharmacie/nomenclature-nationale-des-medicaments-et-dispositifs-medica.pdf
   size: 28340251
@@ -4480,6 +4540,9 @@ documents:
   lang: fr+ar
   guides2print: true
   pages: 48
+  mirrors:
+  - url: https://cdn.who.int/media/docs/default-source/essential-medicines/national-essential-medicines-lists-(neml)/emro_neml/morocco_neml_2019.pdf?sfvrsn=c403bf64_1
+    label: Copie OMS (listes nationales de médicaments essentiels), avec la 1re page de la circulaire (49 p.)
 - id: circulaire-liste-nationale-des-medicaments-et-dispositifs-me
   title: Circulaire – Liste nationale des médicaments et dispositifs médicaux essentiels (Commission nationale, 2024)
   year: 2024
@@ -4893,6 +4956,9 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  mirrors:
+  - url: https://cdn.who.int/media/docs/default-source/digital-health-documents/global-observatory-on-digital-health/morocco_plan_2008_2012.pdf?sfvrsn=a6a8373b_3
+    label: Copie OMS (observatoire mondial de la santé numérique), même texte
 - id: bulletin-epidemiologique-avril-2012
   title: Bulletin Epidémiologique – Avril 2012
   year: 2012
@@ -5295,6 +5361,9 @@ documents:
   lang: fr
   publisher: CAPM (MSPS)
   guides2print: true
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-manuel-pratique-vaccination-2016-221213-151212-230316-153143-mnx38-fu-4usmd67k34suttv.pdf?sfvrsn=fb9d5653_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
 - id: surveillance-grossesse-post-partum-2011
   title: Surveillance de la grossesse et du post-partum — manuel à l'usage des professionnels de santé
   year: 2011
@@ -5311,7 +5380,7 @@ documents:
   pages: 138
   bookmarks_added: true
   lang: fr
-  guides2print: true
+  superseded_by: surveillance-grossesse-post-partum-2021
 - id: dahir-n-1-23-84-du-16-joumada-i-1445-30-novembre-2023-portan
   title: Dahir n° 1-23-84 du 16 joumada I 1445 (30 novembre 2023) portant promulgation de la loi n° 07-22 relatif à la création de la haute autorité de la santé
   year: 2023
@@ -15601,6 +15670,9 @@ documents:
   pages: 97
   lang: fr
   bookmarks_added: true
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide-national--pec-vih-enfant-rhx22-fu-kvntrn78zh3f3a9.pdf?sfvrsn=e26b3bb9_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
 - id: guide-des-urgences-pediatriques-edition-2018
   title: Guide des urgences pédiatriques — édition 2018 (128 p.)
   year: 2018
@@ -18713,6 +18785,9 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 3
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-circulaire-certificat-de-deces-mnx63-fu-twrkk78nu3qm8r7.pdf?sfvrsn=a84de280_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), fichier identique
 - id: fiche-de-poche-remplir-le-certificat-de-deces-2019
   title: 'Fiche de poche : remplir le certificat de décès (2019)'
   year: 2019
@@ -22155,6 +22230,9 @@ documents:
   lang: fr
   bookmarks_added: true
   pages: 10
+  mirrors:
+  - url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Bulletin_INH_N_7.pdf
+    label: Copie du site de l'INH (inh.ma), même texte, mise en page de 12 p.
 - id: bulletin-de-l-institut-national-d-hygiene-inh-n-6
   title: Bulletin de l'Institut national d'hygiène (INH) n° 6
   year: 2018
@@ -22171,6 +22249,9 @@ documents:
   lang: fr
   bookmarks_added: true
   pages: 12
+  mirrors:
+  - url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Bulletin_INH_N6.pdf
+    label: Copie du site de l'INH (inh.ma), même texte
 - id: bulletin-de-l-institut-national-d-hygiene-inh-n-5
   title: Bulletin de l'Institut national d'hygiène (INH) n° 5
   year: 2018
@@ -22187,6 +22268,9 @@ documents:
   lang: fr
   bookmarks_added: true
   pages: 12
+  mirrors:
+  - url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Bulletin_INH_N5.pdf
+    label: Copie du site de l'INH (inh.ma)
 - id: bulletin-de-l-institut-national-d-hygiene-inh-n-4
   title: Bulletin de l'Institut national d'hygiène (INH) n° 4
   year: 2018
@@ -22203,6 +22287,9 @@ documents:
   lang: fr
   bookmarks_added: true
   pages: 12
+  mirrors:
+  - url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Bulletin_INH_N4.pdf
+    label: Copie du site de l'INH (inh.ma)
 - id: bulletin-de-l-institut-national-d-hygiene-inh-n-3
   title: Bulletin de l'Institut national d'hygiène (INH) n° 3
   year: 2018
@@ -22219,6 +22306,9 @@ documents:
   lang: fr
   bookmarks_added: true
   pages: 8
+  mirrors:
+  - url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Bulletin_INH_N3.pdf
+    label: Copie du site de l'INH (inh.ma)
 - id: bulletin-de-l-institut-national-d-hygiene-inh-n-2
   title: Bulletin de l'Institut national d'hygiène (INH) n° 2
   year: 2018
@@ -22235,6 +22325,9 @@ documents:
   lang: fr
   bookmarks_added: true
   pages: 8
+  mirrors:
+  - url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Bulletin_INH_N2.pdf
+    label: Copie du site de l'INH (inh.ma)
 - id: bulletin-de-l-institut-national-d-hygiene-inh-n-1
   title: Bulletin de l'Institut national d'hygiène (INH) n° 1
   year: 2018
@@ -22251,6 +22344,9 @@ documents:
   lang: fr
   bookmarks_added: true
   pages: 8
+  mirrors:
+  - url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Bulletin_INH_N1.pdf
+    label: Copie du site de l'INH (inh.ma)
 - id: enquete-confidentielle-sur-les-deces-maternels-de-2015-dans
   title: Enquête confidentielle sur les décès maternels de 2015 dans les six régions prioritaires (rapport, décembre 2015)
   year: 2015
@@ -22308,7 +22404,6 @@ documents:
   source: Bibliothèque SharePoint sante.gov.ma (API)
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/Algorithme_Enfant_Sain_Mars09.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents
-  guides2print: true
   original_sha256: 099604419e2ccb8ea93014cf8cd969e74e03b080fe53f1f4a65c48652cd4589e
   file: archive/mere-enfant/prise-en-charge-integree-de-l-enfant-algorithme-enfant-sain.pdf
   size: 1931232
@@ -22316,6 +22411,7 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 54
+  superseded_by: pcie-algorithme-enfant-sain-2012
 - id: prise-en-charge-integree-des-maladies-de-l-enfant-pcime-algo
   title: 'Prise en charge intégrée des maladies de l''enfant (PCIME) : algorithme enfant malade (mars 2009)'
   year: 2009
@@ -22324,7 +22420,6 @@ documents:
   source: Bibliothèque SharePoint sante.gov.ma (API)
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/Algorithm_PCIE_EnfantMalade_Mars09.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents
-  guides2print: true
   original_sha256: a88616d10089ae754bc3df827a4e28baf7efe0f32c51a170152f228e1dd5287d
   file: archive/mere-enfant/prise-en-charge-integree-des-maladies-de-l-enfant-pcime-algo.pdf
   size: 1594893
@@ -22332,6 +22427,10 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 50
+  superseded_by: prise-en-charge-integree-de-lenfant
+  mirrors:
+  - url: https://applications.emro.who.int/dsaf/libcat/EMRDOC_116_FR.pdf
+    label: Copie de la bibliothèque OMS EMRO, même texte (version de juin 2008)
 - id: gestion-des-produits-contraceptifs-module-de-formation-direc
   title: 'Gestion des produits contraceptifs : module de formation (Direction de la population)'
   year: 2006
@@ -22364,6 +22463,7 @@ documents:
   lang: fr
   pages: 22
   formation_continue: true
+  superseded_by: pcie-modules-formation-2015
 - id: pcime-module-2-evaluer-et-classer-l-enfant-malade
   title: 'PCIME : module 2, évaluer et classer l''enfant malade'
   year: 2008
@@ -22380,6 +22480,7 @@ documents:
   lang: fr
   pages: 128
   formation_continue: true
+  superseded_by: pcie-modules-formation-2015
 - id: lutte-contre-les-troubles-dus-aux-carences-en-micronutriment
   title: 'Lutte contre les troubles dus aux carences en micronutriments : manuel à l''usage des professionnels de santé'
   year: 2010
@@ -22430,6 +22531,7 @@ documents:
   lang: fr
   pages: 44
   formation_continue: true
+  superseded_by: pcie-modules-formation-2015
 - id: pcime-module-4-traiter-l-enfant
   title: 'PCIME : module 4, traiter l''enfant'
   year: 2008
@@ -22446,6 +22548,7 @@ documents:
   lang: fr
   pages: 120
   formation_continue: true
+  superseded_by: pcie-modules-formation-2015
 - id: pcime-module-5-conseiller-la-mere-juin-2008
   title: 'PCIME : module 5, conseiller la mère (juin 2008)'
   year: 2008
@@ -22463,6 +22566,7 @@ documents:
   bookmarks_added: true
   pages: 75
   formation_continue: true
+  superseded_by: pcie-modules-formation-2015
 - id: pcime-module-6-nourrisson-malade-age-de-0-a-2-mois-juin-2008
   title: 'PCIME : module 6, nourrisson malade âgé de 0 à 2 mois (juin 2008)'
   year: 2008
@@ -22479,6 +22583,7 @@ documents:
   lang: fr
   pages: 59
   formation_continue: true
+  superseded_by: pcie-modules-formation-2015
 - id: pcime-module-7-suivi-des-soins
   title: 'PCIME : module 7, suivi des soins'
   year: 2008
@@ -22495,6 +22600,7 @@ documents:
   lang: fr
   pages: 61
   formation_continue: true
+  superseded_by: pcie-modules-formation-2015
 - id: guide-des-activites-de-lutte-contre-l-hydatidose-echinococco
   title: Guide des activités de lutte contre l'hydatidose / échinococcose
   year: 2010
@@ -22647,6 +22753,7 @@ documents:
   lang: fr
   bookmarks_added: true
   pages: 152
+  superseded_by: pcie-classe-des-parents-2019
 - id: carnet-de-sante-de-l-enfant-a5-depot-legal-fevrier-2020
   title: Carnet de santé de l'enfant (A5, dépôt légal février 2020)
   year: 2020
@@ -23886,6 +23993,8 @@ documents:
     label: Version Word (.doc) MSPS (bibliothèque SharePoint)
   - url: https://www.sante.gov.ma/Reglementation/Cov_Med/Documents/AMO/arretes/Arr%C3%AAt%C3%A9%20n%C2%B0%202563-05.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/law/mar-cc-46-02-law-2006-fra-order-moh-health-insurance-child.pdf?sfvrsn=90d0e258_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même arrêté, mise en page de la base de données de la Direction de la réglementation
   original_sha256: d916b71ec5021c5534777d5d5ff8ffdc7a7b04dbdfc577dbf748fecba866e862
   file: archive/reglementation/arrete-du-ministre-de-la-sante-n-2563-05-du-5-septembre-2005.pdf
   size: 44669
@@ -25286,6 +25395,9 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 1
+  mirrors:
+  - url: http://cartesanitaire.sante.gov.ma/Fichiers/Abrevi/abrev.pdf
+    label: Autre copie MSPS (site de la Carte sanitaire, fichier identique ; ne répond plus qu'au Maroc)
 - id: carte-sanitaire-definitions-de-l-offre-de-soins-du-ministere
   title: 'Carte sanitaire : définitions de l''offre de soins du Ministère de la Santé (réseau des établissements de soins de santé primaires, réseau hospitalier)'
   year: 2009
@@ -25713,6 +25825,9 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 4
+  mirrors:
+  - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-arrete-2519-05-suivi-gsse-acct-et-ses-suites-ccx31-fu-jsh4ehzgghpvkkw.pdf?sfvrsn=1cee0ba1_2
+    label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
 - id: arrete-de-la-ministre-de-la-sante-n-477-09-du-20-fevrier-200
   title: Arrêté de la ministre de la santé n° 477-09 du 20 février 2009 complétant l'arrêté n° 2517-05 fixant la liste des médicaments admis au remboursement au titre de l'assurance maladie obligatoire
   year: 2009
@@ -28880,3 +28995,820 @@ documents:
   sha256: e90edb8f478afa65cc32ccf6ab93fab41b1f5d03079c0108a153390ad213701f
   archived: '2026-12-24'
   pages: 9
+- id: surveillance-grossesse-post-partum-2021
+  title: 'Surveillance de la grossesse et du post-partum : manuel à l''usage des professionnels de santé (édition 2021)'
+  year: 2021
+  theme: mere-enfant
+  type: Manuel
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide-de-surveillance-de-la-grossesse-et-du-post-partum-dv-mnx14-fu-dryb7qfi2yk544m.pdf?sfvrsn=b31f7fbe_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Nouvelle édition (décembre 2021) du manuel national du suivi prénatal, fondée sur le modèle OMS à huit contacts : examens et bilans à chaque contact, conduite à tenir devant les pathologies de
+    la grossesse et surveillance du post-partum.'
+  guides2print: true
+  lang: fr
+  pages: 207
+  original_sha256: 91f8dfa6750481ca73b85ad79d4721506937522ca58190c731169ef4b2ae832b
+  file: archive/mere-enfant/surveillance-grossesse-post-partum-2021.pdf
+  size: 15412263
+  sha256: 91f8dfa6750481ca73b85ad79d4721506937522ca58190c731169ef4b2ae832b
+  archived: '2026-12-24'
+- id: outil-aide-decision-planification-familiale-2011
+  title: Outil d'aide à la prise de décision à l'usage des prestataires de la planification familiale (édition 2011)
+  year: 2011
+  theme: mere-enfant
+  type: Guide
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/mar-rh-32-02-operationalguidance-2011-fra-manual-for-fp-service-providers.pdf?sfvrsn=f3d343d7_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Adaptation marocaine de l''outil OMS de counseling en planification familiale : pour le DIU, la pilule combinée, la pilule progestative, les injectables, le préservatif et la ligature des trompes,
+    mode d''emploi, efficacité, contre-indications, effets secondaires et leur prise en charge.'
+  guides2print: true
+  lang: fr
+  pages: 56
+  original_sha256: ae79846823e70d29131cebfc1fb67a6b3bf4582c5281b10856c5a2445c16ff39
+  file: archive/mere-enfant/outil-aide-decision-planification-familiale-2011.pdf
+  size: 11223752
+  sha256: ae79846823e70d29131cebfc1fb67a6b3bf4582c5281b10856c5a2445c16ff39
+  archived: '2026-12-24'
+- id: guide-formateur-diu-counseling-pf-2015
+  title: 'Programme national de planification familiale : guide du formateur, DIU et counseling (édition 2015)'
+  year: 2015
+  theme: mere-enfant
+  type: Manuel
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-doc-guide-formateurdiu-et-counseling-rhx17-fu-hvyv86kwcyic55t.pdf?sfvrsn=6e7e21b7_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Guide de formation de la Direction de la Population : rappels anatomophysiologiques, techniques d''insertion et de retrait du DIU, prévention de l''infection, puis étapes d''une consultation de
+    planification familiale et counseling.'
+  lang: fr
+  pages: 128
+  formation_continue: true
+  original_sha256: 9511ab423750b669b1833ffdb664d06f9feae0cbe19bae4a2cf1fc1b26dac7a1
+  file: archive/mere-enfant/guide-formateur-diu-counseling-pf-2015.pdf
+  size: 2730291
+  sha256: 9511ab423750b669b1833ffdb664d06f9feae0cbe19bae4a2cf1fc1b26dac7a1
+  archived: '2026-12-24'
+- id: pcpnc-soins-grossesse-accouchement-post-partum-nouveau-ne
+  title: 'Prise en charge intégrée de la grossesse et de l''accouchement : soins liés à la grossesse, à l''accouchement et à la période néonatale, guide de pratiques essentielles'
+  year: null
+  theme: mere-enfant
+  type: Guide
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide-pec-integree-grossesse-accouchement-soins-mnx23.pdf?sfvrsn=816a390b_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Adaptation marocaine (Ministère, OMS, UNFPA) du guide OMS de pratiques essentielles : tableaux de décision pour les soins prénatals (dépistage de la pré-éclampsie, de l''anémie, de la syphilis,
+    du VIH, problèmes en cours de grossesse), l''accouchement, le post-partum et le nouveau-né.'
+  lang: fr
+  pages: 204
+  original_sha256: e053e04d7b849e72010b95f92fd86d3d94c7e3218e4fa6cac9a0451f4224a57b
+  file: archive/mere-enfant/pcpnc-soins-grossesse-accouchement-post-partum-nouveau-ne.pdf
+  size: 9421769
+  sha256: e053e04d7b849e72010b95f92fd86d3d94c7e3218e4fa6cac9a0451f4224a57b
+  archived: '2026-12-24'
+- id: soins-essentiels-meres-nouveau-nes-2018
+  title: Soins essentiels aux mères et aux nouveau-nés (édition 2018)
+  year: 2018
+  theme: mere-enfant
+  type: Guide
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-soins-essentiels-pour-la-mere-et-le-nn-mnx38-fu-h48msgd8y2ahtjx.pdf?sfvrsn=d3a3a108_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Guide de la Direction de la Population : prévention de l''infection, accueil, pathologies maternelles, travail et accouchement, référence et transfert in utero, puis soins à donner au nouveau-né
+    dès la naissance.'
+  lang: fr
+  pages: 105
+  original_sha256: a1677b3af9bbdf4289e18ca1307b54d8a8d38a0fa0912734ff349511c8cc6b7d
+  file: archive/mere-enfant/soins-essentiels-meres-nouveau-nes-2018.pdf
+  size: 4856483
+  sha256: a1677b3af9bbdf4289e18ca1307b54d8a8d38a0fa0912734ff349511c8cc6b7d
+  archived: '2026-12-24'
+- id: paquet-interventions-essentielles-mere-nouveau-ne-2019
+  title: Paquet d'interventions essentielles pour la mère et le nouveau-né (édition 2019)
+  year: 2019
+  theme: mere-enfant
+  type: Référentiel
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-paquet-d-interventions-essentielles-mere-nne-mnx14-fu-vrss3cvu2rthpyi.pdf?sfvrsn=8ebd0d88_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Référentiel de la Direction de la Population, à l''usage des gestionnaires et des professionnels : soins immédiats et complications du nouveau-né, interventions recommandées en cas de naissance
+    prématurée et interventions essentielles pour la mère.'
+  lang: fr
+  pages: 83
+  original_sha256: 288d8a67205d9d27262e7cfcb314519ac5cb1571d8ac14532765bc05d6f7316a
+  file: archive/mere-enfant/paquet-interventions-essentielles-mere-nouveau-ne-2019.pdf
+  size: 2214830
+  sha256: 288d8a67205d9d27262e7cfcb314519ac5cb1571d8ac14532765bc05d6f7316a
+  archived: '2026-12-24'
+- id: surveillance-deces-maternels-modalites-pratiques-2009
+  title: Modalités pratiques de mise en place du système de surveillance des décès maternels (Plan d'action 2008-2012 pour l'accélération de la réduction de la mortalité maternelle et infantile, mai 2009)
+  year: 2009
+  theme: mere-enfant
+  type: Guide
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/plan-strategy/mar-mn-91-01-plan-strategy-2009-fra-national-plan-reduce-mmr-monitoring-surveillance-systems.pdf?sfvrsn=6c2734d_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Guide du système national de surveillance des décès maternels par enquêtes confidentielles : notification, circuit de l''information et rôle de chaque niveau, dont les établissements de soins de
+    santé primaires.'
+  lang: fr
+  pages: 46
+  original_sha256: 3a5f30de598e580f726586973843142106bc5ce77805a68e81ee617c7237ee9c
+  file: archive/mere-enfant/surveillance-deces-maternels-modalites-pratiques-2009.pdf
+  size: 3608323
+  sha256: 3a5f30de598e580f726586973843142106bc5ce77805a68e81ee617c7237ee9c
+  archived: '2026-12-24'
+- id: circulaire-24-2014-depistage-vih-femmes-enceintes
+  title: 'Note circulaire n° 24 du 9 mai 2014 : dépistage du VIH chez les femmes enceintes dans le cadre de la surveillance de la grossesse et de l''accouchement'
+  year: 2014
+  theme: mere-enfant
+  type: Circulaire
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-na--24-du-9-mai-2014-depistage-du-vih-chez-la-femmes-enceinte-mnx38-fu-fsquacahtqnf5fp.pdf?sfvrsn=e6b8ea5c_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: Instruction ministérielle sur le dépistage du VIH par test rapide chez la femme enceinte pendant le suivi de la grossesse et l'accouchement (prévention de la transmission mère-enfant), avec la note
+    de présentation de la DELM.
+  lang: fr
+  pages: 12
+  original_sha256: fa0851e6df6e3947096d14892834ba9eea2be347df30bbb653737010d9bc6fec
+  file: archive/mere-enfant/circulaire-24-2014-depistage-vih-femmes-enceintes.pdf
+  size: 690281
+  sha256: fa0851e6df6e3947096d14892834ba9eea2be347df30bbb653737010d9bc6fec
+  archived: '2026-12-24'
+- id: circulaire-2012-gratuite-examens-prenatals
+  title: Circulaire relative à la gratuité des examens biologiques prénatals au niveau des hôpitaux (2012)
+  year: 2012
+  theme: mere-enfant
+  type: Circulaire
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/policy/mar-cc-37-01-policy-2012-fra-ministerial-circular-free-prenatal-examinations.pdf?sfvrsn=4ab17257_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Instaure, dans les laboratoires des hôpitaux provinciaux, préfectoraux et régionaux, la gratuité des examens prénatals de base pour toute femme enceinte : groupage et Rhésus, VDRL et TPHA, glycémie
+    à jeun, albuminurie si bandelette positive, numération avec hémoglobine.'
+  lang: fr
+  pages: 2
+  original_sha256: 2e1cddd70d2c9634c72a56729c313bb649fca4be9fe7dccae2bf56c86fe3a9f5
+  file: archive/mere-enfant/circulaire-2012-gratuite-examens-prenatals.pdf
+  size: 114204
+  sha256: 2e1cddd70d2c9634c72a56729c313bb649fca4be9fe7dccae2bf56c86fe3a9f5
+  archived: '2026-12-24'
+- id: circulaire-2008-gratuite-accouchement-cesarienne
+  title: 'Circulaire de décembre 2008 : instauration de la gratuité de l''accouchement et de la césarienne au niveau des hôpitaux'
+  year: 2008
+  theme: mere-enfant
+  type: Circulaire
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-gratuite-de-l-accouchement-et-de-la-cesarienne-ccx26-fu-ipd9h28zdbp4pyr.pdf?sfvrsn=7236f322_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: Rend gratuits l'accouchement et la césarienne dans les hôpitaux publics, pour lever l'obstacle financier à l'accès aux soins obstétricaux et néonatals d'urgence.
+  lang: fr
+  pages: 2
+  original_sha256: 2b87c21812a16d2528c19b4d12badeefe6b828b89bec20991e81d61df12d5a02
+  file: archive/mere-enfant/circulaire-2008-gratuite-accouchement-cesarienne.pdf
+  size: 81508
+  sha256: 2b87c21812a16d2528c19b4d12badeefe6b828b89bec20991e81d61df12d5a02
+  archived: '2026-12-24'
+- id: guide-prestataire-detection-precoce-cancers-sein-col-2020
+  title: 'Programme national de détection précoce des cancers du sein et du col de l''utérus : guide du prestataire de soins (2020)'
+  year: 2020
+  theme: mnt
+  type: Guide
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide--du-ps-pndpcsc-rhx25-fu-r64j6fkuvcr6mmy.pdf?sfvrsn=70b40712_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Guide du prestataire des ESSP : facteurs de risque, examen clinique des seins, dépistage du col de l''utérus et conduite à tenir après l''examen, selon la stratégie du programme national.'
+  guides2print: true
+  lang: fr
+  pages: 40
+  original_sha256: 02d09b7654d1a2a69e05754a1ef9c63b72aafa70dca4f6afd9b76b022ca44c53
+  file: archive/mnt/guide-prestataire-detection-precoce-cancers-sein-col-2020.pdf
+  size: 15277097
+  sha256: 02d09b7654d1a2a69e05754a1ef9c63b72aafa70dca4f6afd9b76b022ca44c53
+  archived: '2026-12-24'
+- id: pcie-algorithme-enfant-sain-2012
+  title: 'Prise en charge intégrée de l''enfant : algorithme enfant sain pour le personnel infirmier (édition 2012)'
+  year: 2012
+  theme: mere-enfant
+  type: Logigramme
+  source: Bibliothèque OMS EMRO (documents du Ministère déposés)
+  url: https://applications.emro.who.int/dsaf/libcat/EMRDOC_94_EN.pdf
+  source_page: null
+  note: 'Édition 2012 (Direction de la Population) de l''algorithme de consultation de l''enfant sain : surveillance de la croissance et du développement, état nutritionnel, alimentation, supplémentation
+    et vaccination.'
+  guides2print: true
+  lang: fr
+  pages: 56
+  original_sha256: 1acbdc62608e218584cb8ddeddd539ca7fc2ee2feae27e89f045017fb498eecd
+  file: archive/mere-enfant/pcie-algorithme-enfant-sain-2012.pdf
+  size: 14626147
+  sha256: 1acbdc62608e218584cb8ddeddd539ca7fc2ee2feae27e89f045017fb498eecd
+  archived: '2026-12-24'
+- id: recommandations-nutritionnelles-enfants-moins-5-ans-2019
+  title: Recommandations de bonnes pratiques nutritionnelles des enfants de moins de 5 ans (2019)
+  year: 2019
+  theme: nutrition
+  type: Référentiel
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide-bonnes-pratiques-nutritionnelles-enfants-moins-5-ans-2019-chx8.pdf?sfvrsn=bcbd9a3c_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: Recommandations du Ministère sur l'allaitement maternel du nouveau-né à terme et de faible poids, la diversification alimentaire, la supplémentation et les dépistages nutritionnels des enfants de
+    0 à 5 ans.
+  guides2print: true
+  lang: fr
+  pages: 75
+  original_sha256: 87082a8b8687fb9b407c720774e112152c6352917955c0215f581a5f2adc83d5
+  file: archive/nutrition/recommandations-nutritionnelles-enfants-moins-5-ans-2019.pdf
+  size: 27430412
+  sha256: 87082a8b8687fb9b407c720774e112152c6352917955c0215f581a5f2adc83d5
+  archived: '2026-12-24'
+- id: pcie-classe-des-parents-2019
+  title: 'Prise en charge intégrée de l''enfant : classe des parents au service de la petite enfance, guide à l''usage des professionnels de santé (édition 2019)'
+  year: 2019
+  theme: mere-enfant
+  type: Guide
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-classe-parents-service-petite-enfance-chx37.pdf?sfvrsn=78c22220_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Guide pour animer au centre de santé des séances collectives pour les parents : soins et alimentation du jeune enfant, vaccination, infections, développement, surpoids.'
+  lang: fr
+  pages: 158
+  original_sha256: 854030ff23f463e6572b47677672c66bb48ea20141413c3443f8785f3b5c5103
+  file: archive/mere-enfant/pcie-classe-des-parents-2019.pdf
+  size: 25050431
+  sha256: 854030ff23f463e6572b47677672c66bb48ea20141413c3443f8785f3b5c5103
+  archived: '2026-12-24'
+- id: pcie-modules-formation-2015
+  title: 'Prise en charge intégrée de l''enfant : modules de formation adaptés pour le Maroc (édition 2015)'
+  year: 2015
+  theme: mere-enfant
+  type: Manuel
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/mar-ch-14-operationalguidance-2015-fra-imci-guidelines.pdf?sfvrsn=1b9fcac6_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Édition 2015 des modules de formation PCIE de la Direction de la Population, en un seul fichier : organisation de la consultation de l''enfant de moins de 5 ans, évaluation et classification, traitement,
+    conseil à la mère, nourrisson, suivi.'
+  lang: fr
+  pages: 525
+  formation_continue: true
+  original_sha256: beba66ab8662e87d123408532fa0d875e4ce2b2d57791b42c1215ad9d5290d47
+  file: archive/mere-enfant/pcie-modules-formation-2015.pdf
+  size: 28884277
+  sha256: beba66ab8662e87d123408532fa0d875e4ce2b2d57791b42c1215ad9d5290d47
+  archived: '2026-12-24'
+- id: pcie-affiches-formation-clinique-2015
+  title: 'Prise en charge intégrée de l''enfant : affiches de formation clinique pour les professionnels des ESSP (édition 2015)'
+  year: 2015
+  theme: mere-enfant
+  type: Affiche / Dépliant
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/mar-ch-23-operationalguidance-2015-fra-imci-chartbooklet.pdf?sfvrsn=3cd50657_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: Tableaux muraux (adaptation marocaine des affiches OMS) pour évaluer et classer l'enfant malade de 2 mois à 5 ans. Le guide PCIE de 2016 du catalogue est plus récent.
+  lang: fr
+  pages: 4
+  affiche: true
+  formation_continue: true
+  superseded_by: prise-en-charge-integree-de-lenfant
+  original_sha256: 3ab618358fdd27104f48247847c7d6da2d1a289ad862c89f3d4321101ce1b0d9
+  file: archive/mere-enfant/pcie-affiches-formation-clinique-2015.pdf
+  size: 45438841
+  sha256: 3ab618358fdd27104f48247847c7d6da2d1a289ad862c89f3d4321101ce1b0d9
+  archived: '2026-12-24'
+- id: pcie-algorithme-enfant-malade-2012
+  title: 'Prise en charge intégrée de l''enfant : algorithme enfant malade (édition 2012)'
+  year: 2012
+  theme: mere-enfant
+  type: Logigramme
+  source: Bibliothèque OMS EMRO (documents du Ministère déposés)
+  url: https://applications.emro.who.int/dsaf/libcat/EMRDOC_117_FR.pdf
+  source_page: null
+  note: Algorithme de la Direction de la Population pour évaluer, classer et traiter l'enfant malade de moins de 5 ans. Édition intermédiaire entre l'algorithme de 2009 et le guide PCIE de 2016 du catalogue.
+  lang: fr
+  pages: 53
+  superseded_by: prise-en-charge-integree-de-lenfant
+  original_sha256: d48929f263ba9b32e68bdf427a71e639faedcfe8f3d54cb23e3bcfcdc26f1fee
+  file: archive/mere-enfant/pcie-algorithme-enfant-malade-2012.pdf
+  size: 13319667
+  sha256: d48929f263ba9b32e68bdf427a71e639faedcfe8f3d54cb23e3bcfcdc26f1fee
+  archived: '2026-12-24'
+- id: pcime-tableaux-2006
+  title: 'La prise en charge intégrée des maladies de l''enfant : tableaux, évaluer et classer l''enfant malade (édition 2006)'
+  year: 2006
+  theme: mere-enfant
+  type: Logigramme
+  source: Bibliothèque OMS EMRO (documents du Ministère déposés)
+  url: https://applications.emro.who.int/dsaf/libcat/EMRDOC_12_FR.pdf
+  source_page: null
+  note: Ancienne édition (2006) du livret de tableaux PCIME du Ministère, avec l'OMS et l'UNICEF, pour l'enfant malade de 2 mois à 5 ans et le nourrisson.
+  lang: fr
+  pages: 40
+  superseded_by: prise-en-charge-integree-de-lenfant
+  original_sha256: 0cc38e51a64ed3e524b481cac323c3a38043c4753d95c0c74fabdbe3b971de42
+  file: archive/mere-enfant/pcime-tableaux-2006.pdf
+  size: 2290885
+  sha256: 0cc38e51a64ed3e524b481cac323c3a38043c4753d95c0c74fabdbe3b971de42
+  archived: '2026-12-24'
+- id: pcime-tableaux-2004
+  title: 'La prise en charge intégrée des maladies de l''enfant : tableaux, évaluer et classer l''enfant malade (édition 2004)'
+  year: 2004
+  theme: mere-enfant
+  type: Logigramme
+  source: Bibliothèque OMS EMRO (documents du Ministère déposés)
+  url: https://applications.emro.who.int/dsaf/libcat/EMRDOC_13_FR.pdf
+  source_page: null
+  note: Première édition diffusée (2004) du livret de tableaux PCIME du Ministère, avec l'OMS et l'UNICEF.
+  lang: fr
+  pages: 40
+  superseded_by: prise-en-charge-integree-de-lenfant
+  original_sha256: 927b254601e4ed04b1834ad53355650b03b0430e5a2ca6a42c367516a53299f8
+  file: archive/mere-enfant/pcime-tableaux-2004.pdf
+  size: 348086
+  sha256: 927b254601e4ed04b1834ad53355650b03b0430e5a2ca6a42c367516a53299f8
+  archived: '2026-12-24'
+- id: politique-sante-enfant-analyse-situation-2005
+  title: 'Politique de santé de l''enfant au Maroc : analyse de situation (octobre 2005)'
+  year: 2005
+  theme: mere-enfant
+  type: Rapport
+  source: Bibliothèque OMS EMRO (documents du Ministère déposés)
+  url: https://applications.emro.who.int/dsaf/libcat/EMRDOC_6_FR.pdf
+  source_page: null
+  note: 'Analyse de situation de la Direction de la Population, avec l''OMS EMRO : état de santé des enfants, programmes et services de santé de l''enfant en 2005.'
+  lang: fr
+  pages: 121
+  original_sha256: e1eca0c6bb16e74cb4d6a7847b73ce39de849275e8e83d4533925a6208ef9573
+  file: archive/mere-enfant/politique-sante-enfant-analyse-situation-2005.pdf
+  size: 1906365
+  sha256: e1eca0c6bb16e74cb4d6a7847b73ce39de849275e8e83d4533925a6208ef9573
+  archived: '2026-12-24'
+- id: sante-jeunes-adolescents-principes-de-base-2006
+  title: 'Santé des jeunes et des adolescents : principes de base (avril 2006)'
+  year: 2006
+  theme: mere-enfant
+  type: Manuel
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/mar-ad-25-01-operationalguidance-2006-fra-adolescent-health-basic-principles.pdf?sfvrsn=6bbc5b66_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Manuel du Ministère sur la santé des 10-24 ans : développement de l''adolescent, principaux problèmes de santé et risques, et rôle des Espaces Santé Jeunes.'
+  lang: fr
+  pages: 219
+  original_sha256: 2bb9d4f81cc594ab524aface6f9362861a293b9d8c24f94cf6b4f61a696e2599
+  file: archive/mere-enfant/sante-jeunes-adolescents-principes-de-base-2006.pdf
+  size: 1293777
+  sha256: 2bb9d4f81cc594ab524aface6f9362861a293b9d8c24f94cf6b4f61a696e2599
+  archived: '2026-12-24'
+- id: manuel-espaces-sante-jeunes-2020
+  title: Manuel d'organisation et de fonctionnement des Espaces Santé Jeunes (2020)
+  year: 2020
+  theme: organisation
+  type: Manuel
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-manuel-organisation-fonctionnement-espaces-sante-jeunes-2020-ccx21.pdf?sfvrsn=fc2c699e_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: Organisation, missions, prestations et gestion des Espaces Santé Jeunes, structures d'accueil des adolescents et des jeunes rattachées au réseau de soins de santé primaires.
+  lang: fr
+  pages: 35
+  original_sha256: 18b25e65a25f983315800165a3da4d0b02b46fb26dc8138326ffe1d9f62e492a
+  file: archive/organisation/manuel-espaces-sante-jeunes-2020.pdf
+  size: 23907892
+  sha256: 18b25e65a25f983315800165a3da4d0b02b46fb26dc8138326ffe1d9f62e492a
+  archived: '2026-12-24'
+- id: strategie-nationale-sante-scolaire-universitaire-2011
+  title: Stratégie nationale de la santé scolaire et universitaire (mars 2011)
+  year: 2011
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/plan-strategy/mar-ad-17-01-plan-strategy-2011-fra-national-strategy-health-school-university.pdf?sfvrsn=d851d21c_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: Analyse de situation de la santé en milieu scolaire et axes stratégiques de la santé scolaire et universitaire en 2011, avant le recueil de directives de 2023 du catalogue.
+  lang: fr
+  pages: 46
+  original_sha256: e81c235fcbcf829d790bb2add22ab49b830081e5d93fca3d4fbfba609d186fca
+  file: archive/mere-enfant/strategie-nationale-sante-scolaire-universitaire-2011.pdf
+  size: 12176035
+  sha256: e81c235fcbcf829d790bb2add22ab49b830081e5d93fca3d4fbfba609d186fca
+  archived: '2026-12-24'
+- id: education-sante-competences-psychosociales-jeunes-2017-ar
+  title: 'التربية من أجل الصحة عبر تطوير الكفايات النفس-اجتماعية لدى المراهقين والشباب : المقاربة ومرتكزاتها (أبريل 2017)'
+  year: 2017
+  theme: mere-enfant
+  type: Guide
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/mar-ad-25-03-operationalguidance-2017-are-youth-health-development-psychosocial-skills.pdf?sfvrsn=48ee1fe5_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Document de la Direction de la Population sur l''éducation pour la santé des adolescents et des jeunes par le développement des compétences psychosociales : approche et fondements.'
+  lang: ar
+  pages: 72
+  original_sha256: eb2c0d9be9fe12ee35119130390a42d4183f73d59162af2425eeca74f72c646f
+  file: archive/mere-enfant/education-sante-competences-psychosociales-jeunes-2017-ar.pdf
+  size: 1630758
+  sha256: eb2c0d9be9fe12ee35119130390a42d4183f73d59162af2425eeca74f72c646f
+  archived: '2026-12-24'
+- id: normes-standards-prise-en-charge-femmes-enfants-victimes-violence
+  title: 'Guide de référence : normes et standards pour la prise en charge des femmes et des enfants survivants à la violence'
+  year: null
+  theme: mere-enfant
+  type: Guide
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/srh-policy-documents/mar-vaw-care-reference-guide.pdf?sfvrsn=6c72d152_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: Normes et standards du Ministère pour l'accueil, la prise en charge et l'orientation des femmes et des enfants victimes de violence dans les structures de santé.
+  lang: fr
+  pages: 171
+  original_sha256: 7528bccfb3892332dd2e2fd3ea0c6056e2708c0bc781758c0023d5dd4efa7323
+  file: archive/mere-enfant/normes-standards-prise-en-charge-femmes-enfants-victimes-violence.pdf
+  size: 14738869
+  sha256: 7528bccfb3892332dd2e2fd3ea0c6056e2708c0bc781758c0023d5dd4efa7323
+  archived: '2026-12-24'
+- id: directives-prise-en-charge-syndromique-ist-2012
+  title: Nouvelles directives en matière de prise en charge syndromique des IST et nouveaux algorithmes (DELM, mai 2012)
+  year: 2012
+  theme: infectieux
+  type: Document
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-nouvelles-directives-pec-des-ist-2012-rhx22-fu-2m3hi34m9m49b6x.pdf?sfvrsn=b55d9e3f_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: 'Présentation de la DELM à l''atelier des gestionnaires du programme IST/sida (mai 2012) : algorithmes révisés de prise en charge syndromique des IST. Seule source du Ministère trouvée sur ces algorithmes.'
+  lang: fr
+  pages: 29
+  original_sha256: fa7ba9f2c392fdebb7615823533a7d65658a4e87d687652fabe1b36498c527e3
+  file: archive/infectieux/directives-prise-en-charge-syndromique-ist-2012.pdf
+  size: 2678881
+  sha256: fa7ba9f2c392fdebb7615823533a7d65658a4e87d687652fabe1b36498c527e3
+  archived: '2026-12-24'
+- id: plan-sante-2025-document-complet
+  title: 'Plan Santé 2025 : le citoyen au cœur de notre système de santé (septembre 2018)'
+  year: 2018
+  theme: organisation
+  type: Stratégie / Plan
+  source: Base OMS MNCAH (documents déposés par le Maroc)
+  url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-plan-santei-2025---vf-mnx63-fu-ah8bz6i96dbcqbh.pdf?sfvrsn=b327718e_2
+  source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
+  note: Document complet du Plan Santé 2025 (piliers, axes et actions détaillés), alors que le catalogue n'a que la synthèse de 11 pages.
+  lang: fr
+  pages: 79
+  original_sha256: 85a6843897e9621f7424a203d88e05cf0e71dfd533547d477a8d245abf37d5e0
+  file: archive/organisation/plan-sante-2025-document-complet.pdf
+  size: 2970791
+  sha256: 85a6843897e9621f7424a203d88e05cf0e71dfd533547d477a8d245abf37d5e0
+  archived: '2026-12-24'
+- id: who-aims-sante-mentale-maroc-2006
+  title: WHO-AIMS report on mental health system in Morocco (2006)
+  year: 2006
+  theme: addictologie-sante-mentale
+  type: Rapport
+  source: Site OMS (who.int, rapports pays WHO-AIMS)
+  url: https://cdn.who.int/media/docs/default-source/mental-health/who-aims-country-reports/morocco_who_aims_report.pdf?sfvrsn=2473c5b_3
+  source_page: null
+  note: 'Rapport du Ministère de la Santé avec l''OMS sur le système de santé mentale en 2006 : politique et législation, services, place des soins primaires, ressources humaines et médicaments psychotropes
+    disponibles.'
+  lang: en
+  pages: 25
+  original_sha256: 6a6a0d837c449b448258378d171085eda0181f92443aee49cbacd073ca3f6461
+  file: archive/addictologie-sante-mentale/who-aims-sante-mentale-maroc-2006.pdf
+  size: 126710
+  sha256: 6a6a0d837c449b448258378d171085eda0181f92443aee49cbacd073ca3f6461
+  archived: '2026-12-24'
+- id: bulletin-de-l-institut-national-d-hygiene-inh-n-8
+  title: Bulletin de l'Institut national d'hygiène (INH) n° 8
+  year: 2017
+  theme: infectieux
+  type: Bulletin
+  source: Institut national d'hygiène (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Bulletin_INH_N8.pdf
+  source_page: https://inh.ma/?page_id=103
+  note: Numéro de juin-décembre 2017, consacré à la légionellose (germe, sources hydriques, diagnostic au laboratoire), avec les publications de l'INH.
+  lang: fr
+  pages: 8
+  original_sha256: 9c25aaaecc8b0f297afeae47bcb0a27e6020e3e790c731756fc52bb45b760daa
+  file: archive/infectieux/bulletin-de-l-institut-national-d-hygiene-inh-n-8.pdf
+  size: 556143
+  sha256: 9c25aaaecc8b0f297afeae47bcb0a27e6020e3e790c731756fc52bb45b760daa
+  archived: '2026-12-24'
+- id: bulletin-de-l-institut-national-d-hygiene-inh-n-9
+  title: Bulletin de l'Institut national d'hygiène (INH) n° 9
+  year: 2018
+  theme: infectieux
+  type: Bulletin
+  source: Institut national d'hygiène (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Bullettin_N_9.pdf
+  source_page: https://inh.ma/?page_id=103
+  note: Numéro de janvier-juin 2018, consacré aux leucémies et à leur diagnostic par cytométrie à l'INH, avec les publications du semestre.
+  lang: fr
+  pages: 8
+  original_sha256: 6ca3c85fd3ec5233bcd6c1a772e6d74407d3c1ec5849f3adbd151c1414b9f959
+  file: archive/infectieux/bulletin-de-l-institut-national-d-hygiene-inh-n-9.pdf
+  size: 358144
+  sha256: 6ca3c85fd3ec5233bcd6c1a772e6d74407d3c1ec5849f3adbd151c1414b9f959
+  archived: '2026-12-24'
+- id: liste-essp-2025
+  title: Répartition des établissements de soins de santé primaires (ESSP) par région, province, commune et catégorie — situation fin 2025
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/0977885b-7596-4499-9880-bf9f375e3c72/resource/9468f3c1-8721-401e-8ed3-bb2ea693f297/download/essp-2025.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020
+  note: Liste nominative des 3 248 établissements de soins de santé primaires publics (CSU-1, CSU-2, CSR-1, CSR-2, dispensaires ruraux, CRSR, CDTMR, laboratoires de santé publique), classés par région,
+    province et commune. Permet au médecin généraliste de situer les centres de santé et structures de référence de son territoire.
+  lang: fr
+  original_sha256: b8fb8f60e610b218480f332cc348c7b17b058a62abd123eaf2c731a8270dfb82
+  file: archive/statistiques/liste-essp-2025.xlsx
+  size: 115783
+  sha256: b8fb8f60e610b218480f332cc348c7b17b058a62abd123eaf2c731a8270dfb82
+  archived: '2026-12-24'
+- id: liste-essp-2024
+  title: Établissements de soins de santé primaires (ESSP) par région, province, commune et catégorie — situation 2024
+  year: 2024
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/2932e8a4-272c-4101-80ef-85519de47e7c/resource/eedbf07a-29fb-4442-b504-37c152ba9402/download/etablissements-de-soins-de-sante-primaire-2024.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/la-liste-des-hopitaux
+  note: 'Édition 2024 de la liste nominative des établissements de soins de santé primaires (3 224 lignes : centres de santé urbains et ruraux, dispensaires, CRSR, CDTMR, LSP), par région, province et commune.
+    Publiée par erreur dans le jeu « Liste des hôpitaux » de data.gov.ma.'
+  lang: fr
+  original_sha256: 26ecbe11e6bf6fbcc1d9725db0f596dddf1bd7732bf0d913d8975639d9bbdbd6
+  file: archive/statistiques/liste-essp-2024.xlsx
+  size: 121895
+  sha256: 26ecbe11e6bf6fbcc1d9725db0f596dddf1bd7732bf0d913d8975639d9bbdbd6
+  archived: '2026-12-24'
+- id: liste-essp-2022
+  title: Établissements de soins de santé primaires (ESSP) par région, province, commune et catégorie — situation 2022
+  year: 2022
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/0977885b-7596-4499-9880-bf9f375e3c72/resource/a7fd81b2-09d9-4691-98ff-cbc15464a0e1/download/etablissements-de-soins-de-sante-primaire-2022.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020
+  note: 'Édition 2022 (feuille « RESSP 2022 », intitulée « 2020 » sur le portail) de la liste nominative des établissements de soins de santé primaires : 3 174 lignes par région, province, commune et catégorie,
+    avec la liste des abréviations.'
+  lang: fr
+  original_sha256: 6f922b1a08e804a569ffb18c4773cf1db1fcaa9fec96c75415ab2a01553b994a
+  file: archive/statistiques/liste-essp-2022.xlsx
+  size: 119881
+  sha256: 6f922b1a08e804a569ffb18c4773cf1db1fcaa9fec96c75415ab2a01553b994a
+  archived: '2026-12-24'
+- id: liste-hopitaux-publics-2025
+  title: Liste des hôpitaux publics par région, province et catégorie — situation fin 2025
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/2932e8a4-272c-4101-80ef-85519de47e7c/resource/17bc72a8-99b0-45ad-af61-10e06c58c4ba/download/liste-des-hopitaux-2025.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/la-liste-des-hopitaux
+  note: Liste nominative des 184 établissements hospitaliers publics (hôpitaux provinciaux, régionaux, interrégionaux, de proximité, psychiatriques, centres d'oncologie, centres psychiatriques universitaires)
+    avec région, province et commune. Utile pour connaître l'hôpital de référence de chaque province.
+  lang: fr
+  original_sha256: 4f1f5645b2f89165b5973e74094b6c3a25c63a51604d4a38a502875a996ef1d3
+  file: archive/statistiques/liste-hopitaux-publics-2025.xlsx
+  size: 17522
+  sha256: 4f1f5645b2f89165b5973e74094b6c3a25c63a51604d4a38a502875a996ef1d3
+  archived: '2026-12-24'
+- id: liste-hopitaux-publics-2024
+  title: Liste nominative des établissements hospitaliers par région et province — 2024
+  year: 2024
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/0977885b-7596-4499-9880-bf9f375e3c72/resource/f7e1d345-e95f-4438-aeb0-027153656695/download/repartition-des-hopitaux-par-region-et-province-2024.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020
+  note: Édition 2024 de la liste des hôpitaux publics (177 établissements) par région, délégation, commune et catégorie, avec la liste des abréviations (HP, HR, HIR, HPr, CRO, HPsy…).
+  lang: fr
+  original_sha256: b6f964ec53e180d710b84d9867b0222fe04cac2b756089e511022e494560c07c
+  file: archive/statistiques/liste-hopitaux-publics-2024.xlsx
+  size: 16573
+  sha256: b6f964ec53e180d710b84d9867b0222fe04cac2b756089e511022e494560c07c
+  archived: '2026-12-24'
+- id: liste-hopitaux-publics-2022
+  title: Liste nominative des établissements hospitaliers par région et province — 2022
+  year: 2022
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/2932e8a4-272c-4101-80ef-85519de47e7c/resource/7ac78092-9ef1-4389-a54f-06ac95efae8e/download/repartition-des-hopitaux-par-region-et-province-2022.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/la-liste-des-hopitaux
+  note: Édition 2022 de la liste des hôpitaux publics (170 établissements) par région, délégation, commune et catégorie, avec la liste des abréviations.
+  lang: fr
+  original_sha256: f13b26fc5bde2d762c3276542f8be978971467e998a2b033c2224e13c153ca1b
+  file: archive/statistiques/liste-hopitaux-publics-2022.xlsx
+  size: 16315
+  sha256: f13b26fc5bde2d762c3276542f8be978971467e998a2b033c2224e13c153ca1b
+  archived: '2026-12-24'
+- id: liste-hopitaux-publics-2020
+  title: Liste nominative des établissements hospitaliers par catégorie — 2020
+  year: 2020
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/07861840-3919-43d6-a3ed-7d82ea9f7038/resource/dcf32088-3052-4cfa-9bb5-9dd5c2423fc7/download/repartition-des-hopitaux-par-region-et-province-2020.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/liste-nominative-des-etablissements-hospitaliers-par-categorie-2020
+  note: Édition 2020 de la liste des hôpitaux publics (162 établissements) par région, délégation et commune, avec la liste des abréviations (dont clinique du jour et centre d'hémodialyse).
+  lang: fr
+  original_sha256: 6c10a71bc3bda9e49efc3bddb0699596e22ec0647fdf6ca11a614c5ab32b8496
+  file: archive/statistiques/liste-hopitaux-publics-2020.xlsx
+  size: 17176
+  sha256: 6c10a71bc3bda9e49efc3bddb0699596e22ec0647fdf6ca11a614c5ab32b8496
+  archived: '2026-12-24'
+- id: infrastructures-sante-secteur-prive-2025
+  title: Infrastructures de santé du secteur privé — situation fin 2025
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/a5853684-b12a-4108-acb1-4a5879cc91e1/resource/b7101f21-e9f4-45d4-bab6-d0e9bc58cd6d/download/infrastructures-privees-2025.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/infrastructures-privees-2020
+  note: 'Effectifs nationaux du secteur privé en 2025 : 475 cliniques, 15 399 cabinets de consultation, 6 552 cabinets dentaires, 386 cabinets de radiologie, 300 centres d''hémodialyse, 1 093 centres de
+    kinésithérapie, 859 laboratoires, 10 596 officines, 682 infirmeries (chiffres de la Carte sanitaire 2025).'
+  lang: fr
+  original_sha256: 37d29f67eabc7dd7735839bb5923fb3c9c88e8054bd5b314861b484752e7d9e9
+  file: archive/statistiques/infrastructures-sante-secteur-prive-2025.xlsx
+  size: 10091
+  sha256: 37d29f67eabc7dd7735839bb5923fb3c9c88e8054bd5b314861b484752e7d9e9
+  archived: '2026-12-24'
+- id: infrastructures-sante-secteur-prive-2024
+  title: Infrastructures de santé du secteur privé — 2024
+  year: 2024
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/a5853684-b12a-4108-acb1-4a5879cc91e1/resource/233f1d5b-2e3d-4d95-9fe5-4b0df1d715de/download/infrastructures-privees-2024.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/infrastructures-privees-2020
+  note: Effectifs nationaux 2024 des cliniques, cabinets médicaux et dentaires, cabinets de radiologie, centres d'hémodialyse et de kinésithérapie, laboratoires, officines et infirmeries privés (9 lignes).
+  lang: fr
+  original_sha256: aeb813a681e2dfbe30b2783dbc72fa97514558eea5d20729f7c2a11fc6820dd3
+  file: archive/statistiques/infrastructures-sante-secteur-prive-2024.xlsx
+  size: 9251
+  sha256: aeb813a681e2dfbe30b2783dbc72fa97514558eea5d20729f7c2a11fc6820dd3
+  archived: '2026-12-24'
+- id: infrastructures-sante-secteur-prive-2022
+  title: Infrastructures de santé du secteur privé — 2022
+  year: 2022
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/a5853684-b12a-4108-acb1-4a5879cc91e1/resource/280f655a-9326-46a6-9ad5-3768b9ed5e0a/download/infrastructures-privees-2022.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/infrastructures-privees-2020
+  note: 'Effectifs nationaux 2022 (intitulés « 2020 » sur le portail) des infrastructures privées : 408 cliniques, 12 240 cabinets de consultation, 9 776 officines, etc.'
+  lang: fr
+  original_sha256: b4866e9de41aefaccc70d6c0598e3e1ce7e62ff3ea1037140ed7663c99c2e601
+  file: archive/statistiques/infrastructures-sante-secteur-prive-2022.xlsx
+  size: 9190
+  sha256: b4866e9de41aefaccc70d6c0598e3e1ce7e62ff3ea1037140ed7663c99c2e601
+  archived: '2026-12-24'
+- id: liste-centres-de-sante-2011
+  title: Liste des centres de santé par province et commune — 2011
+  year: 2011
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/0e19504c-2f0f-4edc-9ad7-77e2bfa6c389/resource/5d171104-f1ab-402c-ad03-920f92f2717d/download/liste-des-centres-de-sante-2011.xls
+  source_page: https://data.gov.ma/data/fr/dataset/liste-des-centres-de-sante-2011
+  note: Ancienne liste nominative (2011) d'environ 2 740 établissements de soins de santé de base par province et commune, selon l'ancienne nomenclature (CSU, CSUA, CSC, CSCA, DR, CDTMR, LEHM). Intérêt
+    surtout historique.
+  lang: fr
+  original_sha256: e67028ffde84d4afba83dce0381bac7b1131bf53b7b7f50caf9a61a627c27483
+  file: archive/statistiques/liste-centres-de-sante-2011.xls
+  size: 299520
+  sha256: e67028ffde84d4afba83dce0381bac7b1131bf53b7b7f50caf9a61a627c27483
+  archived: '2026-12-24'
+- id: offre-de-soins-privee-2013
+  title: Offre de soins privée — nombre d'établissements en 2013
+  year: 2013
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/fr/dataset/6d420f70-6e7d-4a31-95b6-61adfb308f4c/resource/b2b42ecf-6d0d-43df-a71d-1591f0dc5958/download/offre-de-soins-privees-ms-2013.xls
+  source_page: https://data.gov.ma/data/fr/dataset/offre-de-soins-privees
+  note: 'Tableau de 2013 (source ANAM) : cliniques privées, polycliniques CNSS, hôpitaux militaires, centres d''oncologie, de cardiologie, d''hémodialyse, de radiologie, laboratoires et chirurgiens-dentistes.
+    Même contenu que le jeu « Données sur l''offre de soins privées » (offre-privees-2013.xls).'
+  lang: fr
+  original_sha256: fb1202abd74d9d39ed2b490dead872fc617801722fb5d4bfe5ea07f4ab74255f
+  file: archive/statistiques/offre-de-soins-privee-2013.xls
+  size: 35328
+  sha256: fb1202abd74d9d39ed2b490dead872fc617801722fb5d4bfe5ea07f4ab74255f
+  archived: '2026-12-24'
+- id: carte-sanitaire-fiche-nationale-2021
+  title: Carte Sanitaire — Fiche nationale sur l'offre de soins de santé existante, année 2021 (4e trimestre)
+  year: 2021
+  theme: statistiques
+  type: Statistiques
+  source: Carte Sanitaire
+  url: https://web.archive.org/web/20230401141830/http://cartesanitaire.sante.gov.ma/ftnrd?p_idniveau=5
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Fiche technique nationale de la Carte sanitaire : découpage et population, réseau des ESSP, hôpitaux et lits, hémodialyse, urgences (RISUM), établissements médico-sociaux, secteur privé, ressources
+    humaines publiques et privées, équipements lourds et ratios de desserte (habitants par ESSP, lit, médecin, infirmier). Page officielle http://cartesanitaire.sante.gov.ma/ftnrd?p_idniveau=5 (elle affiche
+    aujourd''hui l''année en cours) ; copie capturée le 2023-04-01, retrouvée dans Common Crawl et identique à la capture de la Wayback Machine.'
+  lang: fr
+  snapshot: true
+  file: archive/statistiques/carte-sanitaire-fiche-nationale-2021.pdf
+  size: 231933
+  sha256: 991104c6e9c20f6ed2b4d302e856f3aa31e14abd7cc128f8247b9decc475f3d2
+  archived: '2026-12-24'
+  pages: 4
+- id: carte-sanitaire-fiche-nationale-2020
+  title: Carte Sanitaire — Fiche nationale sur l'offre de soins de santé existante, année 2020
+  year: 2020
+  theme: statistiques
+  type: Statistiques
+  source: Carte Sanitaire
+  url: https://web.archive.org/web/20211025042235/http://cartesanitaire.sante.gov.ma/ftnrd?p_idniveau=5
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Même fiche technique nationale pour l''année 2020 : ESSP, hôpitaux et lits, urgences, secteur privé, ressources humaines, équipements lourds et indicateurs de desserte. Page officielle http://cartesanitaire.sante.gov.ma/ftnrd?p_idniveau=5
+    (elle affiche aujourd''hui l''année en cours) ; copie capturée le 2021-10-25, retrouvée dans Common Crawl et identique à la capture de la Wayback Machine.'
+  lang: fr
+  snapshot: true
+  file: archive/statistiques/carte-sanitaire-fiche-nationale-2020.pdf
+  size: 232185
+  sha256: 1df864e4a1fb2506bfa2d2677785583f326f3f12d0a2f47a08ee245269ca8f70
+  archived: '2026-12-24'
+  pages: 5
+- id: carte-sanitaire-fiche-nationale-2019
+  title: Carte Sanitaire — Fiche nationale sur l'offre de soins de santé existante, année 2019 (4e trimestre)
+  year: 2019
+  theme: statistiques
+  type: Statistiques
+  source: Carte Sanitaire
+  url: https://web.archive.org/web/20210511112320/http://cartesanitaire.sante.gov.ma/fn
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Fiche technique nationale 2019 (ancienne adresse /fn) : infrastructures publiques et privées, ressources humaines par réseau (hospitalier, ESSP, urgences, médico-social), équipements lourds et
+    ratios habitants/ESSP, lit, médecin et infirmier. Page officielle http://cartesanitaire.sante.gov.ma/fn (elle affiche aujourd''hui l''année en cours) ; copie capturée le 2021-05-11, retrouvée dans Common
+    Crawl et identique à la capture de la Wayback Machine.'
+  lang: fr
+  snapshot: true
+  file: archive/statistiques/carte-sanitaire-fiche-nationale-2019.pdf
+  size: 225056
+  sha256: 91f035cd48c1ef8b334f8682af0e07fc7a56638a067449b952c9199620204354
+  archived: '2026-12-24'
+  pages: 3
+- id: carte-sanitaire-fiche-nationale-2017
+  title: Carte Sanitaire — Fiche nationale sur l'offre de soins de santé existante, année 2017 (4e trimestre)
+  year: 2017
+  theme: statistiques
+  type: Statistiques
+  source: Carte Sanitaire
+  url: https://web.archive.org/web/20190919153018/http://cartesanitaire.sante.gov.ma/fn
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Fiche technique nationale 2017 : nombre d''ESSP par catégorie, hôpitaux et lits, hémodialyse, urgences, établissements médico-sociaux, secteur privé, personnel et indicateurs de desserte. Page
+    officielle http://cartesanitaire.sante.gov.ma/fn (elle affiche aujourd''hui l''année en cours) ; copie capturée le 2019-09-19, retrouvée dans Common Crawl et identique à la capture de la Wayback Machine.'
+  lang: fr
+  snapshot: true
+  file: archive/statistiques/carte-sanitaire-fiche-nationale-2017.pdf
+  size: 218330
+  sha256: ee438a0e681d42898949295988a0c8a933bdc8c00770918b1424359a62bc9cbd
+  archived: '2026-12-24'
+  pages: 3
+- id: carte-sanitaire-fiche-regionale-guelmim-oued-noun-2022
+  title: Carte Sanitaire — Fiche régionale sur l'offre de soins, région Guelmim-Oued Noun, année 2022 (4e trimestre)
+  year: 2022
+  theme: statistiques
+  type: Statistiques
+  source: Carte Sanitaire
+  url: https://web.archive.org/web/20230607023613/http://cartesanitaire.sante.gov.ma/ftnrd?p_idniveau=4&p_idreg=10
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Fiche technique régionale (Guelmim-Oued Noun) : population, ESSP par catégorie, hôpitaux et lits, urgences, secteur privé, personnel et équipements de la région. Seule fiche régionale retrouvée
+    dans les archives ; les 11 autres régions (p_idreg=1 à 12) restent à enregistrer depuis le Maroc. Page officielle http://cartesanitaire.sante.gov.ma/ftnrd?p_idniveau=4&p_idreg=10 (elle affiche aujourd''hui
+    l''année en cours) ; copie capturée le 2023-06-07, retrouvée dans Common Crawl et identique à la capture de la Wayback Machine.'
+  lang: fr
+  snapshot: true
+  file: archive/statistiques/carte-sanitaire-fiche-regionale-guelmim-oued-noun-2022.pdf
+  size: 236988
+  sha256: d0ab79e9f45c02025cf7525eafce249d5461e81a5ed641272100f758c26e5316
+  archived: '2026-12-24'
+  pages: 4
+- id: carte-sanitaire-fiche-provinciale-taroudant-2019
+  title: Carte Sanitaire — Fiche provinciale sur l'offre de soins, province de Taroudant, année 2019 (4e trimestre)
+  year: 2019
+  theme: statistiques
+  type: Statistiques
+  source: Carte Sanitaire
+  url: https://web.archive.org/web/20200811092612/http://cartesanitaire.sante.gov.ma/fd?p_iddel=541
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Fiche technique de la délégation de Taroudant : population urbaine et rurale, circonscriptions et secteurs de santé, ESSP par catégorie, hôpitaux, secteur privé, personnel et indicateurs de desserte
+    de la province. Page officielle http://cartesanitaire.sante.gov.ma/fd?p_iddel=541 (elle affiche aujourd''hui l''année en cours) ; copie capturée le 2020-08-11, retrouvée dans Common Crawl et identique
+    à la capture de la Wayback Machine.'
+  lang: fr
+  snapshot: true
+  file: archive/statistiques/carte-sanitaire-fiche-provinciale-taroudant-2019.pdf
+  size: 220229
+  sha256: a7c3b06c0d85fb68ae53cfe7ce4a4cc1a127314c8eb622ee83421cd97caf4151
+  archived: '2026-12-24'
+  pages: 3
+- id: carte-sanitaire-organisation-offre-de-soins-2021
+  title: Carte Sanitaire — Cadre juridique et organisation de l'offre de soins (page « À propos », version 2021)
+  year: 2021
+  theme: organisation
+  type: Référentiel
+  source: Carte Sanitaire
+  url: https://web.archive.org/web/20220818145204/http://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2021.html
+  source_page: https://cartesanitaire.sante.gov.ma/
+  note: 'Définitions officielles de l''offre de soins selon la loi-cadre 34-09 et le décret 2-14-562 : découpage sanitaire, catégories d''ESSP (CSR-1, CSR-2, DR, CSU-1, CSU-2, CRSR, CDTMR, LSP), établissements
+    hospitaliers, urgences (UMP, SMUR, UMH) et réseau médico-social. Complète l''entrée « Découpage sanitaire » déjà au catalogue. Page officielle http://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2021.html
+    (elle affiche aujourd''hui l''année en cours) ; copie capturée le 2022-08-18, retrouvée dans Common Crawl et identique à la capture de la Wayback Machine.'
+  lang: fr
+  snapshot: true
+  file: archive/organisation/carte-sanitaire-organisation-offre-de-soins-2021.pdf
+  size: 132299
+  sha256: a30c77ea2c340932f3ddc189c5c7dc10513597e1a611123e73e416a871e1eef7
+  archived: '2026-12-24'
+  pages: 3
