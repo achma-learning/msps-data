@@ -12,7 +12,7 @@ Les guides, protocoles, stratégies, enquêtes et bulletins publiés par le **Mi
     - [Tous les documents](tous.md) — un seul tableau filtrable (ex. `tuberculose 2024 guide`).
     - [Par année](annees.md) · [Par tag](tags.md) — retrouver les nouveautés 2024, 2025, 2026…
     - Médecin généraliste en centre de santé : [Le centre de santé en pratique](centre-de-sante.md) (documents par activité) · [Guides2print](guides2print.md) (guides à imprimer).
-    - Documents absents de sante.gov.ma : [les bases de l'OMS où le Ministère dépose ses documents](liens-officiels.md#7-bases-de-loms-et-de-ses-partenaires-documents-deposes-par-le-ministere) (liens directs, copies archivées et recherche de secours).
+    - Documents absents de sante.gov.ma : [les bases de l'OMS où le Ministère dépose ses documents](liens-officiels.md#8-bases-de-loms-et-de-ses-partenaires-documents-deposes-par-le-ministere) (liens directs, copies archivées et recherche de secours).
 
 ## Thèmes
 

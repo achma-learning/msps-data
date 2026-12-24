@@ -132,6 +132,34 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**Laboratory: the INH's manuals.** The Ministry's national hygiene institute (INH) publishes its manuals on inh.ma, which turns away scripts that do not look like a browser. 12 added, among them:
+- the **sampling manual**: for each test, which tube, how to keep and send the sample, the request form
+- the TB network's **microscopy (bacilloscopie)**, culture and drug-susceptibility manuals
+- the drinking-water analyses guide and the environment sampling manual (water, food, surfaces)
+- the lab metrology (2025), construction (2018) and supervision guides, the glossary, the lab emergency manual, the INH's strategic plan 2017-2021
+
+**Pregnancy, family planning, child health, youth: 30 Ministry documents found in WHO's databases.** Morocco deposits its own guides with WHO; reading those deposits gave:
+- **new editions** that replace what the catalogue had: the prenatal follow-up manual **2021** (eight-contact model, replaces 2011), the breast and cervical screening **provider guide 2020** (replaces 2011), the healthy-child algorithm 2012, the PCIE training modules 2015 and the *Classe des parents* 2019. Guides2print moves to the newest edition; the old one is marked *ancienne version*
+- the family-planning **decision tool** for providers (2011) and the **DIU trainer's guide** (2015), essential mother-newborn care (2018), nutrition recommendations for children under 5 (2019), three circulars (free prenatal tests, free delivery and caesarean, HIV screening in pregnancy), the violence-against-women-and-children guide, the 2012 revised **STI syndromic algorithms**, the Espaces Santé Jeunes manual, the full Plan Santé 2025, the WHO-AIMS mental-health report and two INH bulletins
+- 35 more official addresses for documents we hold (`mirrors`), and two fixes: the PCIE guide is the 2016 edition, and the *Guide de planification familiale* is the *Critères de recevabilité* of 2019
+
+**Where the health centres and hospitals are: the Carte sanitaire's own tables.** The Carte Sanitaire site answers only from Morocco, but its data is elsewhere:
+- on **data.gov.ma**, the Ministry's spreadsheets: every primary-care facility (3,248 ESSP, end 2025) and every public hospital (184) by region, province and commune with its category, the private sector's counts, and the 2024, 2022, 2020, 2013 and 2011 versions
+- in **Common Crawl**, old server-rendered *Fiches sur l'offre de soins* (national 2017-2021, one region, one province): staff, beds, heavy equipment and coverage ratios, and the official definition of each kind of facility. A new script, `scripts/commoncrawl.py`, fetches such old copies when the Wayback Machine does not answer
+
+**Nutrition and food law: six joint orders signed by the minister of Health.** Read from WHO's nutrition-policy base (GIFNA) and the ONSSA regulation pages:
+- **salt iodisation**: the first text (1996), the salt specifications (2010) and the iodine content, 20-40 mg/kg at the factory and at least 15 mg/kg on sale (2009)
+- **flour fortified with iron and folic acid** (2019): against iron-deficiency anaemia and neural-tube defects
+- **nutrition labelling** of pre-packed foods (2016): useful for teaching diabetic, hypertensive or obese patients to read a label
+- **medical surveillance of food handlers** (2013): what the hiring check includes (chest X-ray, stool culture and parasitology, throat swab), the check every six months, and the diseases that keep a worker off the job. The text behind the aptitude certificate a GP signs
+
+**Formation continue: every faculty of medicine, its DU/DIU page, and a new tag.** The *Liens officiels* page has a new section 5:
+- the **21 faculties of medicine** of Morocco, 13 public (Rabat, Casablanca, Fès, Marrakech, Oujda, Agadir, Tanger, Laâyoune, Béni Mellal, Guelmim, Errachidia, Kénitra, Settat) and 8 private or non-profit (UM6SS, UIASS, UIR, UM6P, UEMF, UPM, UPSSA, UIC), each with **two links**: its site, and the page where it announces its DU, DIU and certificates
+- the **DU/DIU a GP needs**, in the order GPs name their training needs: emergencies, ultrasound (including Fès's obstetric ultrasound DU *for GPs*), diabetes, mental health and psychotropics, dermatology, pregnancy and contraception, prescribing, then ECG, pain, nutrition, sport, occupational health, geriatrics, vaccinology, family medicine
+- a new tag **formation-continue** on the Ministry's own training material (PCIME modules 1-7, the vaccination training manual, the contraceptive logistics module, the cholera and food-safety training guides, the diabetes patient-education courseware)
+
+**HCP: 17 census and survey files for denominators.** Population and households **for each of the 33,189 rural douars** (with the distance to the health centre: the catchment area of a rural CS), indicators by commune, the RGPH 2024 summary, the 2024-2060 projections, elderly people, disability, the mortality table and the 2025 family survey (fertility, contraception).
+
 **Cancer: 12 documents from the Fondation Lalla Salma's library, and a new tag.** The foundation ([contrelecancer.ma](https://www.contrelecancer.ma/fr/)) makes the cancer plans, screening guides and registries with the Ministry. From its [document library](https://www.contrelecancer.ma/fr/documents/):
 - the **Grand Casablanca cancer registry** reports for 2004, 2008-2012, 2013-2017 and 2018-2021 (the 2005-2007 one was already here): incidence by age, sex and site
 - the national **palliative-care guide** for cancer patients (2018), the IARC evaluation of the **breast and cervical screening programme** (2019), the 2010 list of **tobacco-cessation clinics**, and the five 2009 study volumes behind the 2010-2019 cancer plan
