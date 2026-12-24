@@ -42,9 +42,13 @@ Ce sont les pages d'où viennent les documents du wiki (champ *Rubrique d'origin
 |---|---|---|
 | **CAPM** (Centre Antipoison et de Pharmacovigilance) | [conduites à tenir](https://www.capm-sante.ma/conduites) · [manuels](https://www.capm-sante.ma/manuel) · [alertes](https://www.capm-sante.ma/alerte) · [*Revue Toxicologie Maroc*](https://www.capm-sante.ma/revue/1) · [pharmacovigilance](https://www.capm-sante.ma/pv-pharmacovigilance) · [vaccinovigilance](https://www.capm-sante.ma/vsn) · [laboratoire](https://www.capm-sante.ma/labo-fiche) | oui (53 numéros de la revue, alertes, formulaires) |
 | **صحتي Sehati** | [articles et infos pratiques](https://sehati.gov.ma/thematiques) · [supports (affiches, dépliants, FAQ)](https://sehati.gov.ma/support/index) | oui (249 pages sauvegardées en PDF) |
-| **Carte Sanitaire** | [tableau de bord](https://cartesanitaire.sante.gov.ma/) : offre de soins, chiffres clés, fiches par région et province (le site ne répond souvent que depuis le Maroc) | chiffres clés 2025, fiches nationales 2017-2021, définitions officielles des établissements, et les listes Excel des ESSP et des hôpitaux (§ 9) |
+| **Carte Sanitaire** | [tableau de bord](https://cartesanitaire.sante.gov.ma/) : offre de soins, chiffres clés, fiches par région et province (le site ne répond souvent que depuis le Maroc) | chiffres clés 2025, tableaux détaillés 2025 (personnel par établissement et spécialité, lits, équipements, secteur privé), fiches nationales 2017-2021, définitions officielles des établissements, et les listes Excel des ESSP et des hôpitaux (§ 9) |
 | **INH** — Institut national d'hygiène (laboratoire national de référence) | [documents](https://inh.ma/?page_id=148) : manuel de prélèvement, bacilloscopie et culture de la tuberculose, analyses de l'eau · [bulletins](https://inh.ma/?page_id=103) | oui (12 manuels, 9 bulletins) |
 | **Santé des jeunes** — santé scolaire et universitaire, Espaces Santé Jeunes | [santejeunes.ma](https://santejeunes.ma/) : guide des évictions scolaires, guide des activités de santé scolaire, hygiène du milieu scolaire et des camps, santé bucco-dentaire | en partie : 5 documents (circulaires Espaces Santé Jeunes 2012 et santé universitaire 2005, brochure poux…) ; le site refuse les téléchargements automatiques |
+| **AMMPS** — Agence marocaine du médicament et des produits de santé | [répertoire des médicaments génériques](https://www.ammps.gov.ma/repertoire-medicaments-generiques) (princeps et génériques par DCI) · [liste marocaine des médicaments](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments) · [médicaments retirés](https://www.ammps.gov.ma/basesdedonnes/medicaments-retires) · [alertes et rappels](https://www.ammps.gov.ma/alertes-et-rappels) · [vigilances](https://www.ammps.gov.ma/pages/vigilances_sanitaires) · [toutes ses bases de données](https://www.ammps.gov.ma/rubrique/pagedata) | le répertoire des génériques (édition projet de janvier 2026, 2 450 médicaments) |
+
+!!! note "Sites non officiels utiles (à recouper avec l'AMMPS)"
+    [medicament.ma](https://medicament.ma/) et [asafar.net](https://asafar.net/) : recherche d'un médicament par nom ou par composition, prix, équivalents, classe ATC. Pratiques en consultation, mais **ce ne sont pas des sites de l'État** : pour une décision (substitution, retrait, alerte), vérifier sur le site de l'AMMPS.
 
 ## 4. CHU : centres hospitaliers universitaires
 
@@ -174,7 +178,8 @@ Classés par besoin de formation. Entre parenthèses : la date de l'annonce ou d
 | Partenaire | Liens | Dans le wiki |
 |---|---|---|
 | **[Fondation Lalla Salma](https://www.contrelecancer.ma/fr/)** — Prévention et traitement des cancers (aujourd'hui Association Lalla Salma de lutte contre le cancer) | [documents](https://www.contrelecancer.ma/fr/documents/) (registres des cancers, plans nationaux, guides) · [liens utiles](https://www.contrelecancer.ma/fr/liens_utiles_documentation) | oui : tag **Fondation Lalla Salma** (plans cancer, guides de dépistage, de soins palliatifs et de sevrage tabagique, registres des cancers du Grand Casablanca) |
-| **ONSSA** — Office national de sécurité sanitaire des produits alimentaires | [réglementation](https://www.onssa.gov.ma/reglementation/) : arrêtés conjoints avec le ministre de la Santé (sel iodé, farine enrichie en fer et acide folique, étiquetage nutritionnel, surveillance médicale des manipulateurs de denrées) | oui : 6 arrêtés (thème *Réglementation*) |
+| **[ONSSA](https://www.onssa.gov.ma/)** — Office national de sécurité sanitaire des produits alimentaires | [réglementation](https://www.onssa.gov.ma/reglementation/) : arrêtés conjoints avec le ministre de la Santé (sel iodé, farine enrichie en fer et acide folique, étiquetage nutritionnel, surveillance médicale des manipulateurs de denrées) | oui : 6 arrêtés (thème *Réglementation*) |
+| **SOMIPEV** — Société marocaine d'infectiologie pédiatrique et de vaccinologie (société savante) | [somipev.ma](https://somipev.ma/) : recommandations (bronchiolite, diarrhées, infections urinaires, méningites, pneumonies, infections ostéo-articulaires), guide d'antibiothérapie pédiatrique (2023), calendrier vaccinal (2025), rattrapage vaccinal, tuberculose de l'enfant (2025) ; publie aussi un *Guide pratique de vaccinologie* et un calendrier vaccinal (édition 2027) qui ajoute au calendrier national les vaccins du secteur libéral. Ce sont des textes de la société, pas du Ministère : pour le calendrier officiel, voir le [calendrier national de vaccination](documents/calendrier-national-de-vaccination-2025.md) | le guide de prise en charge du VIH chez l'enfant, écrit avec le Ministère (2021) ; ses autres textes ne sont pas dans le wiki |
 
 <a id="bases-de-loms-et-de-ses-partenaires-documents-deposes-par-le-ministere"></a>
 <a id="7-bases-de-loms-et-de-ses-partenaires-documents-deposes-par-le-ministere"></a>
@@ -215,7 +220,15 @@ Les estimations du CIRC et de l'IHME sont **des modèles** ; les registres du Gr
 | Source | Dans le wiki |
 |---|---|
 | [data.gov.ma — jeux de données du Ministère](https://data.gov.ma/data/fr/organization/ministere-de-la-sante) : liste de tous les établissements de soins de santé primaires (ESSP) et des hôpitaux publics par commune, avec leur catégorie ; effectifs du secteur privé | oui : situations fin 2025, 2024, 2022 (Excel, thème *Statistiques*) |
-| [Carte Sanitaire](https://cartesanitaire.sante.gov.ma/) : fiches nationale, régionales et provinciales (personnel, lits, équipements, ratios) | fiches 2017-2021 ; les fiches 2025 restent à sauvegarder |
+| [Carte Sanitaire](https://cartesanitaire.sante.gov.ma/) : fiches nationale, régionales et provinciales (personnel, lits, équipements, ratios) | tableaux détaillés 2025 (un zip : chaque établissement avec son personnel, ses lits et ses équipements), fiches 2017-2021 ; les fiches 2025 restent à sauvegarder |
+
+### VIH et vaccination
+
+| Source | Ce qu'on y trouve |
+|---|---|
+| [OMS — vaccination au Maroc (tableau de bord)](https://immunizationdata.who.int/dashboard/regions/eastern-mediterranean-region/MAR) | couvertures vaccinales (estimations OMS-UNICEF jusqu'en 2025), cas déclarés de maladies évitables par la vaccination, vaccins introduits dans le calendrier national |
+| [ONUSIDA — page du Maroc](https://www.unaids.org/fr/regionscountries/countries/morocco) · [AIDSinfo](https://aidsinfo.unaids.org/) | estimations du VIH au Maroc (personnes vivant avec le VIH, nouvelles infections, traitement) ; dans AIDSinfo, choisir *Morocco* |
+| Dans le wiki | [logigrammes, formulaires et tableaux du guide VIH de l'enfant](affiches.md#extraits) prêts à imprimer ; [calendrier national de vaccination 2025](documents/calendrier-national-de-vaccination-2025.md) ; [guide national des accidents d'exposition au sang (2023)](documents/guide-national-de-la-prise-en-charge-des-accidents-dexpositi.md) |
 
 ### Population (dénominateurs des indicateurs)
 

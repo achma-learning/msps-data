@@ -777,11 +777,6 @@ documents:
   lang: fr
   guides2print: true
   pages: 86
-  mirrors:
-  - url: https://www.sante.gov.ma/Documents/2023/03/Protocoles%20Fili%C3%A8res%20DE%20SOINS%20UNCV.pdf
-    label: Autre copie MSPS (bibliothèque SharePoint)
-  - url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_S23_Protocoles%20Fili%c3%a8res%20DE%20SOINS%20UNCV.pdf
-    label: 'Copie OMS (NCD CCS) : version voisine (86 p., texte identique à ~70 %)'
 - id: avc-orientation-et-prise-en-charge
   title: 'AVC: Orientation et prise en charge'
   year: 2023
@@ -5111,12 +5106,12 @@ documents:
   url: null
   source_page: null
   file: archive/ressources-humaines/guide-procedures-actes-grh-services-deconcentres-2022.pdf
-  size: 942070
-  sha256: 69c18b416bb21b6326a3d5b57aaf674fc3490528ef6247b37388c258b8efaf77
+  size: 824207
+  sha256: 9e51f7d761027949a339cae84e7a797d399b249b5dbe71b0ba3b91dba492300f
   archived: '2026-12-12'
   pages: 29
-  bookmarks_added: true
   lang: fr
+  original_sha256: 9e51f7d761027949a339cae84e7a797d399b249b5dbe71b0ba3b91dba492300f
 - id: guide-sante-bucco-dentaire
   title: Guide de santé bucco-dentaire (Stratégie de développement du secteur bucco-dentaire 2015-2025)
   year: null
@@ -5211,13 +5206,13 @@ documents:
   source_page: null
   publisher: OMS / MSPS
   file: archive/infectieux/guide-pratique-maladies-respiratoires-pal-2002.pdf
-  size: 441778
-  sha256: 52190ad5e148523313d0493fba5d4a1e4dad4a4bc9c9fef64ca79372b8a6f3de
+  size: 456704
+  sha256: 15cb65fed1bd544a44ce307a8cfa3e4e3d786f40615da337e590abd010ed2118
   archived: '2026-12-12'
   pages: 62
-  bookmarks_added: true
   lang: fr
   guides2print: true
+  original_sha256: 15cb65fed1bd544a44ce307a8cfa3e4e3d786f40615da337e590abd010ed2118
 - id: strategie-multisectorielle-mnt-2016-2025
   title: Stratégie Multisectorielle de Prévention et de Contrôle des Maladies Non Transmissibles 2016-2025
   year: 2016
@@ -5227,15 +5222,15 @@ documents:
   url: null
   source_page: null
   file: archive/mnt/strategie-multisectorielle-mnt-2016-2025.pdf
-  size: 2569586
-  sha256: d5848d82ed5c75217f51c6f96a9b71d9fa1fee28c63b1086bcfc52965e1abfc2
+  size: 2630504
+  sha256: 27e3fa772fa0a738a0f9401037c0f1d4d27758eaf14fb190b4fb06e873bb443f
   archived: '2026-12-12'
   pages: 57
-  bookmarks_added: true
   lang: fr
   mirrors:
   - url: https://extranet.who.int/ncdccs/Data/MAR_NCD_MAR_B3_4-Strategie-Multisectorielle-de-Prevention-et-de-Controle-MNT-des-version-finale-14-mars-2016.pdf
     label: 'Copie OMS (NCD CCS) : même texte'
+  original_sha256: 27e3fa772fa0a738a0f9401037c0f1d4d27758eaf14fb190b4fb06e873bb443f
 - id: plan-sante-2025
   title: Plan « Santé 2025 » — 3 piliers, 25 axes, 125 actions
   year: 2018
@@ -5372,15 +5367,14 @@ documents:
   source: Fichier personnel
   url: null
   source_page: null
-  compressed: true
   file: archive/mere-enfant/surveillance-grossesse-post-partum-2011.pdf
-  size: 5589717
-  sha256: 73ea30b997ef859607cad96e458df237f45b6f4720e810f1f9a04cf180181718
+  size: 11838932
+  sha256: 608495582b46a8f8f38b5ea998e38b4d177540b02abc340d6f072d774d90adb8
   archived: '2026-12-12'
   pages: 138
-  bookmarks_added: true
   lang: fr
   superseded_by: surveillance-grossesse-post-partum-2021
+  original_sha256: 608495582b46a8f8f38b5ea998e38b4d177540b02abc340d6f072d774d90adb8
 - id: dahir-n-1-23-84-du-16-joumada-i-1445-30-novembre-2023-portan
   title: Dahir n° 1-23-84 du 16 joumada I 1445 (30 novembre 2023) portant promulgation de la loi n° 07-22 relatif à la création de la haute autorité de la santé
   year: 2023
@@ -15664,15 +15658,21 @@ documents:
   url: null
   source_page: null
   file: archive/infectieux/guide-national-prise-en-charge-vih-enfant-2021.pdf
-  size: 8267097
-  sha256: 549aa866a661945269a3b2ae15a1683d6eb4ca407f85331adf2df8975b70509b
+  size: 8143252
+  sha256: bfa5b8db9f81e5d1e7edf2c1280ef208f549f2386a2c9704fa0ba9956ff4ad98
   archived: '2026-12-16'
   pages: 97
   lang: fr
-  bookmarks_added: true
   mirrors:
   - url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide-national--pec-vih-enfant-rhx22-fu-kvntrn78zh3f3a9.pdf?sfvrsn=e26b3bb9_2
     label: Copie OMS (base MNCAH des documents déposés par le Maroc), même texte
+  original_sha256: bfa5b8db9f81e5d1e7edf2c1280ef208f549f2386a2c9704fa0ba9956ff4ad98
+  note: 'Ministère de la Santé (Direction de l''Épidémiologie et de Lutte contre les Maladies) avec la SOMIPEV, 2021. Pour le généraliste : circonstances qui doivent faire chercher le VIH chez un enfant,
+    algorithmes de diagnostic avant et après 18 mois, traitement antirétroviral de 1re et 2e ligne, suivi, effets indésirables et conduite à tenir, prise en charge du nouveau-né exposé, vaccins de l''enfant
+    vivant avec le VIH, et la liste des centres référents (annexe 2). Fichier original rendu par le propriétaire du dépôt le 24 décembre 2026 : l''ancienne copie avait des signets ajoutés. Les logigrammes,
+    les formulaires de l''annexe 6 et les tableaux utiles au généraliste sont découpés plus bas, prêts à imprimer. Restent seulement dans le guide : annexe 2, adresses et contacts des centres référents
+    en 2021 (p. 79-83, à vérifier avant d''adresser) ; annexe 3, posologies des ARV seuls et combinés (p. 84-85) ; tableaux VII à IX, XIII et XIV à XVI, schémas et doses d''ARV (p. 46-48, 55, 61-62), prescrits
+    par le centre référent ; tableau XVIII, douleur chez l''enfant (p. 72) ; chapitre 13, premiers soins après un accident d''exposition au sang (p. 69-70).'
 - id: guide-des-urgences-pediatriques-edition-2018
   title: Guide des urgences pédiatriques — édition 2018 (128 p.)
   year: 2018
@@ -30101,3 +30101,302 @@ documents:
   sha256: b645d03459108508807214ffbb2f210c937ef5ede5f0534095fc4aed286e3900
   archived: '2026-12-24'
   pages: 6
+- id: carte-sanitaire-donnees-detaillees-2025
+  title: 'Carte Sanitaire 2025 : données détaillées de l''offre de soins publique et privée (tableaux des services web, copies des pages)'
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: Carte Sanitaire
+  url: https://cartesanitaire.sante.gov.ma/ws/ws_etab_ressp.ashx
+  source_page: https://cartesanitaire.sante.gov.ma/
+  lang: fr
+  note: 'Archive zip des données que le tableau de bord de la Carte Sanitaire (année 2025, 1er trimestre) charge depuis ses services web, telles que servies, avec la liste des adresses (urls.txt). Établissements
+    : liste des 3 773 établissements publics géolocalisés (3 248 ESSP, 367 du réseau hospitalier, 149 médico-sociaux, 9 du réseau des urgences) avec catégorie (CSR-1, CSU-1, CSR-2, CSU-2, dispensaire rural,
+    CHD…), commune et coordonnées ; rattachement des 1 538 communes et des 999 circonscriptions sanitaires à leur centre de santé ; maternités, unités mobiles et préfabriqués de 1 786 ESSP ; 1 455 moyens
+    de transport (1 353 ambulances de transport sanitaire, 102 SMUR). Personnel public par établissement et spécialité : médecins (15 631), paramédicaux (41 792), administratifs (2 717), techniques (8 141
+    : techniciens, aides-soignants, ambulanciers, ingénieurs). Hôpitaux : lits fonctionnels, blocs et salles de radiologie de 180 hôpitaux ; 5 536 équipements lourds (31 types). Secteur privé : 18 542 médecins
+    par spécialité, 475 cliniques, et par circonscription 15 399 cabinets de consultation, 10 596 officines, 6 552 cabinets dentaires, 1 093 centres de kinésithérapie, 859 laboratoires, 386 cabinets de
+    radiologie, 300 centres d''hémodialyse, 606 ambulances. Ratios habitants par médecin, infirmier, lit, ESSP et officine par région et province (2019, 2020, 2021, 2024) ; contours des régions et provinces
+    (GeoJSON). Contient aussi les copies PDF des 22 pages du tableau de bord (premier écran de chaque page). Ce sont des effectifs et des nombres, sans aucun nom de personne. Le site ne répond que depuis
+    le Maroc : fichiers enregistrés depuis le poste du propriétaire du dépôt le 24 décembre 2026 (deux envois réunis). Les fiches régionales et provinciales (agregat) n''ont pas pu être enregistrées : leurs
+    adresses répondent 404.'
+  original_sha256: 9681762e2aaa2f5df5acf15b8d0f06a3b4a52abbf9b87dd470128f5b05e077bb
+  file: archive/statistiques/carte-sanitaire-donnees-detaillees-2025.zip
+  size: 8428070
+  sha256: 9681762e2aaa2f5df5acf15b8d0f06a3b4a52abbf9b87dd470128f5b05e077bb
+  archived: '2026-12-24'
+- id: ammps-repertoire-medicaments-generiques-2026-01
+  title: 'Répertoire marocain des médicaments génériques (RMMG), édition projet de janvier 2026 : données (JSON)'
+  year: 2026
+  theme: pharmacie
+  type: Référentiel
+  source: AMMPS — bases de données (export)
+  url: https://www.ammps.gov.ma/repertoire-medicaments-generiques
+  source_page: https://www.ammps.gov.ma/rubrique/pagedata
+  lang: fr
+  publisher: AMMPS
+  note: 'Agence marocaine du médicament et des produits de santé : 2 450 médicaments de 312 substances en 674 groupes génériques (même DCI, même dosage, même forme), chacun avec sa voie d''administration,
+    la spécialité de référence (215 princeps, 8 innovateurs, 13 biosimilaires) puis ses génériques (2 214). Sert à trouver le générique d''un princeps, ou l''inverse. Le site n''offre pas de fichier : export
+    de ses 16 pages fait par le propriétaire du dépôt le 24 décembre 2026 avec le userscript scripts/userscripts/ammps-rmmg-scraper.user.js (aucune page en échec ; 312 substances, comme le site l''annonce).
+    Ni code EAN ni laboratoire dans cet export. « Édition projet » : la liste n''est pas encore définitive.'
+  original_sha256: c4b120d88151c225afa1ce75085b4857234511051c35d48ec1cbcf86d52c0d3c
+  file: archive/pharmacie/ammps-repertoire-medicaments-generiques-2026-01.json
+  size: 487744
+  sha256: c4b120d88151c225afa1ce75085b4857234511051c35d48ec1cbcf86d52c0d3c
+  archived: '2026-12-24'
+- id: plateformes-digitales-ministere-2023
+  title: Les plateformes digitales du Ministère de la Santé et de la Protection sociale (présentation, Conférence africaine Sud-Sud sur la réduction des risques en santé, Marrakech, septembre 2023)
+  year: 2023
+  theme: organisation
+  type: Document
+  source: Fichier personnel
+  url: null
+  source_page: null
+  lang: fr
+  note: 'Présentation du Ministère (36 diapositives, images sans couche texte) faite à la Conférence africaine Sud-Sud sur la réduction des risques en santé (Marrakech, 27-29 septembre 2023). Elle décrit
+    les services numériques du Ministère : portails Sehati et Santé Jeunes, Liqah Corona (rendez-vous, pass vaccinal, déclaration des effets indésirables), Yakada Liqah (suivi après vaccination), Chikaya
+    Santé (réclamations des usagers des établissements publics), vaccinodromes intégrés, télémédecine (téléconsultation, téléexpertise, suivi à distance des maladies chroniques), Carte Sanitaire, système
+    d''information hospitalier (4 solutions déployées dans les 12 régions), GMAO des équipements, dossier patient partagé avec identifiant patient unique, interopérabilité avec la CNSS et la CNOPS. Fichier
+    envoyé par le propriétaire du dépôt le 24 décembre 2026 (en deux parties, réunies sans modification).'
+  original_sha256: 4427078bd7e08cf099aac526068d07694f2ee5199341694370ee84fe32e37d8c
+  file: archive/organisation/plateformes-digitales-ministere-2023.pdf
+  size: 42573251
+  sha256: 4427078bd7e08cf099aac526068d07694f2ee5199341694370ee84fe32e37d8c
+  archived: '2026-12-24'
+  pages: 36
+- id: circulaire-07-delm-2026-diabetiques-ramadan
+  title: 'Circulaire n° 07 DELM/24 du 19 janvier 2026 : prise en charge des personnes diabétiques pendant le mois de Ramadan 1447 / 2026'
+  year: 2026
+  theme: mnt
+  type: Circulaire
+  source: Fichier personnel
+  url: null
+  source_page: null
+  legal: true
+  lang: fr
+  note: 'Circulaire du ministre de la Santé et de la Protection sociale aux directeurs régionaux et au directeur du groupement sanitaire de territoire de Tanger-Tétouan-Al Hoceima. Le jeûne du diabétique
+    se décide avec le médecin traitant après une évaluation individuelle : évaluation médicale avant le Ramadan avec un score de risque de jeûne (recommandations de la Fédération internationale du diabète
+    et de l''Alliance internationale Diabète et Ramadan, 2025), adaptation du traitement (insuline, personnes âgées, complications), consultations de suivi pendant le mois. Le tableau du score de risque
+    (pages 3 et 4) est imprimé à l''envers dans le fichier.'
+  original_sha256: b10421679db075d5d181ac68956de90d4bd8d87edd8cf803e7e390238137ded5
+  file: archive/mnt/circulaire-07-delm-2026-diabetiques-ramadan.pdf
+  size: 1547858
+  sha256: b10421679db075d5d181ac68956de90d4bd8d87edd8cf803e7e390238137ded5
+  archived: '2026-12-24'
+  pages: 4
+- id: guide-national-raa-maladies-cardiaques-rhumatismales-2026
+  title: Guide national de diagnostic et de prise en charge du rhumatisme articulaire aigu (RAA) et des maladies cardiaques rhumatismales (MCR), édition 2026
+  year: 2026
+  theme: mnt
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  lang: fr
+  note: 'Ministère de la Santé et de la Protection sociale (Direction de l''Épidémiologie et de Lutte contre les Maladies), avec l''appui de l''OMS. Écrit pour les ESSP en particulier : définitions, lien
+    entre angine à streptocoque et RAA, manifestations cliniques, critères de diagnostic et protocoles thérapeutiques actualisés, prophylaxie. Il répond à l''évaluation du programme faite en 2021 (angines
+    mal traitées, prophylaxie secondaire prescrite à tort, définition des cas). Fichier « version finale » du 14 mai 2026.'
+  original_sha256: 221c2365a54c76e8043ac88066d12e24c0681540eb49cdfec77f172ec95af9ef
+  file: archive/mnt/guide-national-raa-maladies-cardiaques-rhumatismales-2026.pdf
+  size: 3541274
+  sha256: 221c2365a54c76e8043ac88066d12e24c0681540eb49cdfec77f172ec95af9ef
+  archived: '2026-12-24'
+  pages: 81
+  guides2print: true
+- id: revue-ministere-sante-n2-2022-2023
+  title: 'Revue du Ministère de la Santé et de la Protection sociale n° 2 : réalisations phares 2022-2023, « la refonte en progrès »'
+  year: 2023
+  theme: organisation
+  type: Revue
+  source: Fichier personnel
+  url: null
+  source_page: null
+  lang: fr
+  note: 'Deuxième numéro de la revue du Ministère (40 pages, images sans couche texte) : bilan des réalisations de 2022-2023 dans la refonte du système de santé et la généralisation de la protection sociale
+    (assurance maladie obligatoire, AMO solidaire, registres de la population).'
+  original_sha256: 09b2d8728f7add5482103a706ed7c3a42d76bc50aac9cc1be9ee34980071e6b1
+  file: archive/organisation/revue-ministere-sante-n2-2022-2023.pdf
+  size: 23656945
+  sha256: 09b2d8728f7add5482103a706ed7c3a42d76bc50aac9cc1be9ee34980071e6b1
+  archived: '2026-12-24'
+  pages: 40
+- id: guide-procedures-actes-grh-services-deconcentres-2022-ar
+  title: دليل التصرفات الإدارية المفوضة المتعلقة بتدبير شؤون الموظفين بالمصالح اللاممركزة (guide des procédures des actes de GRH délégués aux services déconcentrés, version arabe)
+  year: 2022
+  theme: ressources-humaines
+  type: Guide
+  source: Fichier personnel
+  url: null
+  source_page: null
+  lang: ar
+  note: 'Version arabe du guide de la Direction des ressources humaines (fichier de janvier 2022, comme la version française) : recrutement régional, autorisations, congés administratifs (annuels, exceptionnels,
+    absences), chaque acte avec ses textes de référence et sa procédure.'
+  original_sha256: 67dedd53836d228828c1edc1f23c671509ed04f736ef9fc8da02108cb7a1bfb6
+  file: archive/ressources-humaines/guide-procedures-actes-grh-services-deconcentres-2022-ar.pdf
+  size: 868126
+  sha256: 67dedd53836d228828c1edc1f23c671509ed04f736ef9fc8da02108cb7a1bfb6
+  archived: '2026-12-24'
+  pages: 27
+- id: filieres-de-soins-urgences-neuro-cardiovasculaires-2023-03
+  title: Filières de soins et protocoles thérapeutiques des urgences neuro-cardiovasculaires (première version, mars 2023)
+  year: 2023
+  theme: mnt
+  type: Protocole
+  source: Bibliothèque SharePoint sante.gov.ma (API)
+  url: https://www.sante.gov.ma/Documents/2023/03/Protocoles%20Fili%C3%A8res%20DE%20SOINS%20UNCV.pdf
+  source_page: https://www.sante.gov.ma/Documents
+  superseded_by: filieres-de-soins-et-protocoles-therapeutiques-des-urgences
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_S23_Protocoles%20Fili%c3%a8res%20DE%20SOINS%20UNCV.pdf
+    label: Copie OMS (NCD CCS), même fichier
+  lang: fr
+  note: 'Première version du document (fichier d''octobre 2022, publié en mars 2023), remplacée par l''édition 2023-2024 de novembre 2023 : environ 70 % du texte est commun. Le fichier est identique à la
+    copie déposée à l''OMS. Retrouvé dans les fichiers du propriétaire du dépôt ; il était jusqu''ici présenté à tort comme une copie de l''édition 2023-2024.'
+  original_sha256: 12f51c2047099ff3f20301d5613dd86bb219fa553fb1c9d9bcd9c8ed9d9eed04
+  file: archive/mnt/filieres-de-soins-urgences-neuro-cardiovasculaires-2023-03.pdf
+  size: 2403484
+  sha256: 12f51c2047099ff3f20301d5613dd86bb219fa553fb1c9d9bcd9c8ed9d9eed04
+  archived: '2026-12-24'
+  pages: 86
+- id: decret-2-26-342-2026-etudiants-medecine-pharmacie-dentaire
+  title: مرسوم رقم 2.26.342 صادر في 12 من ذي القعدة 1447 (30 أبريل 2026) في شأن وضعية طلبة كليات الطب والصيدلة وطب الأسنان المتدربين (décret n° 2-26-342 du 30 avril 2026 relatif à la situation des étudiants
+    stagiaires des facultés de médecine, de pharmacie et de médecine dentaire)
+  year: 2026
+  theme: reglementation
+  type: Décret
+  source: Fichier personnel
+  url: null
+  source_page: null
+  legal: true
+  lang: ar
+  note: 'Bulletin officiel n° 7505 (édition arabe, 2026). Statut des étudiants stagiaires : observateurs, externes, internes et résidents. Pris sur la base de la loi-cadre 06-22 relative au système national
+    de santé ; contresigné par le ministre de la Santé et de la Protection sociale, avec ceux de l''Enseignement supérieur, du Budget et de la Transition numérique.'
+  original_sha256: 2097e58f67767295852d43975340ea72b04aa969f012adaeaaabf2045763b4a3
+  file: archive/reglementation/decret-2-26-342-2026-etudiants-medecine-pharmacie-dentaire.pdf
+  size: 178500
+  sha256: 2097e58f67767295852d43975340ea72b04aa969f012adaeaaabf2045763b4a3
+  archived: '2026-12-24'
+  pages: 7
+- id: loi-33-21-modifiant-loi-131-13-exercice-medecine-fr
+  title: Dahir n° 1-21-92 du 15 hija 1442 (26 juillet 2021) portant promulgation de la loi n° 33-21 modifiant et complétant la loi n° 131-13 relative à l'exercice de la médecine
+  year: 2021
+  theme: reglementation
+  type: Loi / Dahir
+  source: Fichier personnel
+  url: null
+  source_page: null
+  legal: true
+  lang: fr
+  note: 'Bulletin officiel n° 7010 du 5 août 2021 (édition de traduction officielle). La loi remplace notamment les articles 27 et 28 de la loi 131-13 sur l''exercice de la médecine par des médecins étrangers
+    (inscription au tableau de l''Ordre, conditions). Ses décrets d''application : 2-21-640 et 2-21-641.'
+  original_sha256: aa41babda697a7d3b7ba79c9a4368e6fa0d63140ced3f8b37e3383f46b40d95d
+  file: archive/reglementation/loi-33-21-modifiant-loi-131-13-exercice-medecine-fr.pdf
+  size: 2256977
+  sha256: aa41babda697a7d3b7ba79c9a4368e6fa0d63140ced3f8b37e3383f46b40d95d
+  archived: '2026-12-24'
+  pages: 4
+- id: loi-33-21-modifiant-loi-131-13-exercice-medecine-ar
+  title: ظهير شريف رقم 1.21.92 صادر في 15 من ذي الحجة 1442 (26 يوليو 2021) بتنفيذ القانون رقم 33.21 القاضي بتغيير وتتميم القانون رقم 131.13 المتعلق بمزاولة مهنة الطب (loi n° 33-21, arabe)
+  year: 2021
+  theme: reglementation
+  type: Loi / Dahir
+  source: Fichier personnel
+  url: null
+  source_page: null
+  legal: true
+  lang: ar
+  note: Version arabe, Bulletin officiel n° 7007 du 26 juillet 2021.
+  original_sha256: 6d76d5f0ecb99b773244d023d078ae2d8e358bbe69022a7321fdeeb2b2c600e7
+  file: archive/reglementation/loi-33-21-modifiant-loi-131-13-exercice-medecine-ar.pdf
+  size: 1201233
+  sha256: 6d76d5f0ecb99b773244d023d078ae2d8e358bbe69022a7321fdeeb2b2c600e7
+  archived: '2026-12-24'
+  pages: 3
+- id: decrets-2-21-640-et-2-21-641-du-25-aout-2021-fr
+  title: Décret n° 2-21-640 du 25 août 2021 modifiant et complétant le décret n° 2-15-447 pris pour l'application de la loi n° 131-13, et décret n° 2-21-641 du 25 août 2021 relatif à la commission de suivi
+    de l'exercice de la médecine par des étrangers au Maroc
+  year: 2021
+  theme: reglementation
+  type: Décret
+  source: Fichier personnel
+  url: null
+  source_page: null
+  legal: true
+  lang: fr
+  note: 'Bulletin officiel n° 7018 du 2 septembre 2021 (édition de traduction officielle) : version française des deux décrets d''application de la loi 33-21. La version arabe est dans le BO n° 7016 (entrée
+    « Décret n° 2.21.640… »).'
+  original_sha256: f652371641157f20300a8c9bab47582c63ef43b8890016c3a103e7fd33de7d97
+  file: archive/reglementation/decrets-2-21-640-et-2-21-641-du-25-aout-2021-fr.pdf
+  size: 3095378
+  sha256: f652371641157f20300a8c9bab47582c63ef43b8890016c3a103e7fd33de7d97
+  archived: '2026-12-24'
+  pages: 5
+- id: decret-2-15-447-application-loi-131-13-ar
+  title: مرسوم رقم 2.15.447 صادر في 6 جمادى الآخرة 1437 (16 مارس 2016) بتطبيق القانون رقم 131.13 المتعلق بمزاولة مهنة الطب (décret n° 2-15-447, arabe)
+  year: 2016
+  theme: reglementation
+  type: Décret
+  source: Fichier personnel
+  url: null
+  source_page: null
+  legal: true
+  lang: ar
+  note: Version arabe du décret d'application de la loi 131-13 (pages du Bulletin officiel). La version française est déjà dans le wiki.
+  original_sha256: cf969f2f0cffb0cdb41ea0c4191154145790b2909efcbe6c44354a82b0ce6d53
+  file: archive/reglementation/decret-2-15-447-application-loi-131-13-ar.pdf
+  size: 522539
+  sha256: cf969f2f0cffb0cdb41ea0c4191154145790b2909efcbe6c44354a82b0ce6d53
+  archived: '2026-12-24'
+  pages: 9
+- id: loi-65-00-code-couverture-medicale-de-base-ar
+  title: ظهير شريف رقم 1.02.296 صادر في 25 من رجب 1423 (3 أكتوبر 2002) بتنفيذ القانون رقم 65.00 بمثابة مدونة التغطية الصحية الأساسية (loi n° 65-00, arabe)
+  year: 2002
+  theme: reglementation
+  type: Loi / Dahir
+  source: Fichier personnel
+  url: null
+  source_page: null
+  legal: true
+  lang: ar
+  note: Version arabe du code de la couverture médicale de base (assurance maladie obligatoire et RAMED), Bulletin officiel n° 5058 du 21 novembre 2002. La version française est déjà dans le wiki.
+  original_sha256: 92ba0bc4bbe8a799f5187ae66abd536c74e274731a9dfcf475505f4d8eaf0c09
+  file: archive/reglementation/loi-65-00-code-couverture-medicale-de-base-ar.pdf
+  size: 5836555
+  sha256: 92ba0bc4bbe8a799f5187ae66abd536c74e274731a9dfcf475505f4d8eaf0c09
+  archived: '2026-12-24'
+  pages: 19
+- id: loi-08-12-ordre-national-medecins-ar
+  title: ظهير شريف رقم 1.13.16 بتنفيذ القانون رقم 08.12 المتعلق بالهيئة الوطنية للطبيبات والأطباء (loi n° 08-12 relative à l'Ordre national des médecins, arabe)
+  year: 2013
+  theme: reglementation
+  type: Loi / Dahir
+  source: Fichier personnel
+  url: null
+  source_page: null
+  legal: true
+  lang: ar
+  note: Numéro entier du Bulletin officiel n° 6142 (édition arabe, 2013) qui publie la loi ; le fichier est une image sans texte exploitable. La version française est déjà dans le wiki.
+  original_sha256: 937785b95a3560394f88a61577c7ab50e031830e42933b94866207de30895549
+  file: archive/reglementation/loi-08-12-ordre-national-medecins-ar.pdf
+  size: 931639
+  sha256: 937785b95a3560394f88a61577c7ab50e031830e42933b94866207de30895549
+  archived: '2026-12-24'
+  pages: 31
+- id: arrete-827-12-actes-hors-nomenclature-biologie-medicale-2012
+  title: Arrêté du ministre de la santé n° 827-12 du 8 rabii II 1433 (1er mars 2012) validant l'assimilation des actes hors nomenclature d'analyses de biologie médicale
+  year: 2012
+  theme: reglementation
+  type: Arrêté
+  source: Fichier personnel
+  url: null
+  source_page: null
+  legal: true
+  lang: fr
+  note: 'Bulletin officiel n° 6044 du 3 mai 2012. Sur proposition de la Commission nationale de nomenclature, les analyses de biologie absentes de la nomenclature (arrêté 1796-03) sont assimilées à des
+    actes qui y figurent : l''annexe donne, pour chaque analyse, l''acte retenu et sa cotation.'
+  original_sha256: 92b2ebd89b6d6532ad8693ea83d46c9edf128f090e2165f627aac477e1fb46cc
+  file: archive/reglementation/arrete-827-12-actes-hors-nomenclature-biologie-medicale-2012.pdf
+  size: 774855
+  sha256: 92b2ebd89b6d6532ad8693ea83d46c9edf128f090e2165f627aac477e1fb46cc
+  archived: '2026-12-24'
+  pages: 7

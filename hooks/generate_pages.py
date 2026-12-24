@@ -52,6 +52,9 @@ LANGS = {"fr": "Français", "ar": "العربية (arabe)", "en": "English", "fr
 VERSIONS = {}   # id -> {"latest": id, "group": [ids, newest first]} — filled in on_files
 BY_ID = {}
 IA = {}         # id -> row of data/ia_items.tsv (archive.org item), written by scripts/ia_upload.py
+EXTRAITS = {}   # id -> extracts to print cut from that document (data/extraits.yml, scripts/make_extraits.py)
+EXTRAIT_KINDS = {"logigramme": ":material-sitemap: Logigramme", "formulaire": ":material-form-select: Formulaire, registre",
+                 "tableau": ":material-table: Tableau, fiche"}
 WAYBACK = {}    # id -> row of data/wayback_saved.tsv (capture of the official address), by scripts/wayback_save.py
 
 REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"}  # set from mkdocs.yml in on_config
@@ -92,6 +95,36 @@ def _tsv(config, name):
         return {}
     with path.open(encoding="utf-8", newline="") as f:
         return {r["id"]: r for r in csv.DictReader(f, delimiter="\t")}
+
+def _load_extraits(config):
+    """Extracts by document id, defaults merged in, with the size of each built file."""
+    root = Path(config["config_file_path"]).parent
+    path = root / "data" / "extraits.yml"
+    out = defaultdict(list)
+    if not path.exists():
+        return out
+    spec = yaml.safe_load(path.read_text(encoding="utf-8"))
+    for e in spec.get("extraits") or []:
+        e = {**(spec.get("defaults") or {}).get(e["doc"], {}), **e}
+        e["file"] = f"extraits/{e['doc']}/{e['slug']}.pdf"
+        f = root / e["file"]
+        e["size"] = f.stat().st_size if f.exists() else None
+        if not f.exists():
+            log.warning(f"extract {e['file']} is missing: run scripts/make_extraits.py")
+        out[e["doc"]].append(e)
+    return out
+
+def _extraits_table(items, rel=""):
+    rows = []
+    for e in items:
+        size = f" ({e['size'] / 2**10:.0f} ko)" if e.get("size") else ""
+        warn = f"<br>:material-alert: **{_md(e['warning'])}**" if e.get("warning") else ""
+        if e.get("newer") in BY_ID:
+            warn += f" [Voir la version actuelle]({rel}{e['newer']}.md)."
+        pages = f"p. {e['printed']}" if e.get("printed") else "p. " + ", ".join(map(str, e["pages"]))
+        rows.append(f"| {EXTRAIT_KINDS.get(e['kind'], e['kind'])} | **{_md(e['title'])}**{warn} | {pages} | {_md(e['gp'])} | "
+                    f"[:material-file-pdf-box: PDF A4{size}]({_gh(e)}) · [voir]({_gh(e, 'blob')}) |")
+    return ("| Type | Extrait | Page | Pour le médecin généraliste | Fichier |\n|---|---|---|---|---|\n" + "\n".join(rows) + "\n")
 
 def _ia_url(d):
     r = IA.get(d["id"])
@@ -257,6 +290,11 @@ def _doc_page(d):
             here = " ← cette page" if i == d["id"] else ""
             rows.append(f"| {_year(o)} | [{_md(o['title'])}]({i}.md) | {mark}{here} |")
         lines.append("\n## Versions de ce document\n\n| Année | Titre | Statut |\n|---|---|---|\n" + "\n".join(rows) + "\n")
+    if EXTRAITS.get(d["id"]):
+        lines.append("\n## :material-printer: Extraits à imprimer\n\n"
+                     "Pages originales de ce document, découpées et mises au format A4 (affiche, formulaire ou tableau), "
+                     "sans rien redessiner ni retaper. Chaque fichier porte la source, la page et la version. "
+                     "Toujours vérifier qu'aucune recommandation plus récente n'existe.\n\n" + _extraits_table(EXTRAITS[d["id"]]))
     notes = []
     if d.get("file"):
         notes.append(f"Copie de sauvegarde archivée le {d.get('archived', '?')} dans le dépôt GitHub (`{d['file']}`), au cas où le fichier disparaîtrait de sante.gov.ma.")
@@ -295,6 +333,9 @@ def on_files(files, config):
     BY_ID.clear(); BY_ID.update({d["id"]: d for d in alldocs})
     IA.clear(); IA.update(_tsv(config, "ia_items.tsv"))
     WAYBACK.clear(); WAYBACK.update(_tsv(config, "wayback_saved.tsv"))
+    EXTRAITS.clear(); EXTRAITS.update(_load_extraits(config))
+    for k in EXTRAITS:
+        assert k in BY_ID and not BY_ID[k].get("duplicate_of"), f"data/extraits.yml: unknown document {k}"
     for d in alldocs:
         if d.get("duplicate_of"):
             assert d["duplicate_of"] in BY_ID and not BY_ID[d["duplicate_of"]].get("duplicate_of"), \
@@ -340,6 +381,13 @@ def on_files(files, config):
         items = [d for d in aff if d["theme"] == slug]
         if items:
             body += f"## {icon} {label}\n\n" + _table(items, "") + "\n"
+    n = sum(len(v) for v in EXTRAITS.values())
+    if n:
+        body += ("## :material-content-cut: Extraits à imprimer {#extraits}\n\n"
+                 f"{n} logigrammes, formulaires et tableaux découpés dans des guides du Ministère : la page originale, "
+                 "mise au format A4, sans rien redessiner ni retaper, avec la source, la page et la version.\n\n")
+        for k, items in EXTRAITS.items():
+            body += f"### [{_md(BY_ID[k]['title'])}](documents/{k}.md) ({_year(BY_ID[k])})\n\n" + _extraits_table(items, "documents/") + "\n"
     files.append(File.generated(config, "affiches.md", content=body))
     files.append(File.generated(config, "guides2print.md", content=_guides2print_page(docs)))
     _exports(files, config, docs)
@@ -370,7 +418,7 @@ def _guides2print_page(docs):
 
 EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche", "guides2print", "formation_continue", "oms_ncdccs", "partners",
                  "version", "latest_version", "official_url", "backup_url", "ia_url", "ia_original", "wayback_url",
-                 "compact_url", "interactive_url",
+                 "compact_url", "interactive_url", "extraits",
                  "page_url", "source", "source_page",
                  "pages", "size", "sha256", "snapshot", "from_wayback", "note"]
 
@@ -386,6 +434,7 @@ def _record(d, site):
         "official_url": d.get("url"), "backup_url": _gh(d) if d.get("file") else None,
         "ia_url": _ia_url(d), "ia_original": _ia_original(d), "wayback_url": _wayback_url(d),
         "compact_url": _bundle_url(d, "compact"), "interactive_url": _bundle_url(d, "interactive"),
+        "extraits": " ; ".join(_gh(e) for e in EXTRAITS.get(d["id"], [])) or None,
         "page_url": f"{site}documents/{d['id']}/", "source": d.get("source"), "source_page": d.get("source_page"),
         "pages": d.get("pages"), "size": d.get("size"), "sha256": d.get("sha256"),
         "snapshot": bool(d.get("snapshot")), "from_wayback": bool(d.get("from_wayback")), "note": d.get("note"),
