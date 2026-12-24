@@ -50,6 +50,7 @@ Les documents du wiki rangés par **activité d'un centre de santé de niveau 1*
 ## IST / VIH
 
 - :material-stethoscope: [Dépistage du VIH (2020)](documents/guide-national-du-depistage-a-visee-diagnostique-de-l-infect.md) · [Prise en charge VIH (2021)](documents/guide-national-de-prise-en-charge-vih.md) · [Accidents d'exposition au sang (2023)](documents/guide-national-de-la-prise-en-charge-des-accidents-dexpositi.md)
+- :material-printer: VIH de l'enfant : [guide national (2021)](documents/guide-national-prise-en-charge-vih-enfant-2021.md) et ses [extraits à imprimer](affiches.md#extraits) — algorithmes de diagnostic avant et après 18 mois, nouveau-né exposé, déclaration d'un cas chez l'enfant de moins de 15 ans, vaccination de l'enfant vivant avec le VIH ; [affiche AES (2023)](https://github.com/achma-learning/msps-data/raw/main/extraits/guide-national-de-la-prise-en-charge-des-accidents-dexpositi/01-affiche-cat-devant-un-aes.pdf) pour la salle de soins
 
 ## Maladies à déclaration obligatoire (MDO)
 

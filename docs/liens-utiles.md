@@ -179,7 +179,7 @@ Classés par besoin de formation. Entre parenthèses : la date de l'annonce ou d
 |---|---|---|
 | **[Fondation Lalla Salma](https://www.contrelecancer.ma/fr/)** — Prévention et traitement des cancers (aujourd'hui Association Lalla Salma de lutte contre le cancer) | [documents](https://www.contrelecancer.ma/fr/documents/) (registres des cancers, plans nationaux, guides) · [liens utiles](https://www.contrelecancer.ma/fr/liens_utiles_documentation) | oui : tag **Fondation Lalla Salma** (plans cancer, guides de dépistage, de soins palliatifs et de sevrage tabagique, registres des cancers du Grand Casablanca) |
 | **[ONSSA](https://www.onssa.gov.ma/)** — Office national de sécurité sanitaire des produits alimentaires | [réglementation](https://www.onssa.gov.ma/reglementation/) : arrêtés conjoints avec le ministre de la Santé (sel iodé, farine enrichie en fer et acide folique, étiquetage nutritionnel, surveillance médicale des manipulateurs de denrées) | oui : 6 arrêtés (thème *Réglementation*) |
-| **SOMIPEV** — Société marocaine d'infectiologie pédiatrique et de vaccinologie (société savante) | [somipev.ma](https://somipev.ma/) : recommandations (bronchiolite, diarrhées, infections urinaires, méningites, pneumonies, infections ostéo-articulaires), guide d'antibiothérapie pédiatrique (2023), calendrier vaccinal (2025), rattrapage vaccinal, tuberculose de l'enfant (2025). Ce sont des textes de la société, pas du Ministère | le guide de prise en charge du VIH chez l'enfant, écrit avec le Ministère (2021) ; ses autres textes ne sont pas dans le wiki |
+| **SOMIPEV** — Société marocaine d'infectiologie pédiatrique et de vaccinologie (société savante) | [somipev.ma](https://somipev.ma/) : recommandations (bronchiolite, diarrhées, infections urinaires, méningites, pneumonies, infections ostéo-articulaires), guide d'antibiothérapie pédiatrique (2023), calendrier vaccinal (2025), rattrapage vaccinal, tuberculose de l'enfant (2025) ; publie aussi un *Guide pratique de vaccinologie* et un calendrier vaccinal (édition 2027) qui ajoute au calendrier national les vaccins du secteur libéral. Ce sont des textes de la société, pas du Ministère : pour le calendrier officiel, voir le [calendrier national de vaccination](documents/calendrier-national-de-vaccination-2025.md) | le guide de prise en charge du VIH chez l'enfant, écrit avec le Ministère (2021) ; ses autres textes ne sont pas dans le wiki |
 
 <a id="bases-de-loms-et-de-ses-partenaires-documents-deposes-par-le-ministere"></a>
 <a id="7-bases-de-loms-et-de-ses-partenaires-documents-deposes-par-le-ministere"></a>
@@ -221,6 +221,14 @@ Les estimations du CIRC et de l'IHME sont **des modèles** ; les registres du Gr
 |---|---|
 | [data.gov.ma — jeux de données du Ministère](https://data.gov.ma/data/fr/organization/ministere-de-la-sante) : liste de tous les établissements de soins de santé primaires (ESSP) et des hôpitaux publics par commune, avec leur catégorie ; effectifs du secteur privé | oui : situations fin 2025, 2024, 2022 (Excel, thème *Statistiques*) |
 | [Carte Sanitaire](https://cartesanitaire.sante.gov.ma/) : fiches nationale, régionales et provinciales (personnel, lits, équipements, ratios) | tableaux détaillés 2025 (un zip : chaque établissement avec son personnel, ses lits et ses équipements), fiches 2017-2021 ; les fiches 2025 restent à sauvegarder |
+
+### VIH et vaccination
+
+| Source | Ce qu'on y trouve |
+|---|---|
+| [OMS — vaccination au Maroc (tableau de bord)](https://immunizationdata.who.int/dashboard/regions/eastern-mediterranean-region/MAR) | couvertures vaccinales (estimations OMS-UNICEF jusqu'en 2025), cas déclarés de maladies évitables par la vaccination, vaccins introduits dans le calendrier national |
+| [ONUSIDA — page du Maroc](https://www.unaids.org/fr/regionscountries/countries/morocco) · [AIDSinfo](https://aidsinfo.unaids.org/) | estimations du VIH au Maroc (personnes vivant avec le VIH, nouvelles infections, traitement) ; dans AIDSinfo, choisir *Morocco* |
+| Dans le wiki | [logigrammes, formulaires et tableaux du guide VIH de l'enfant](affiches.md#extraits) prêts à imprimer ; [calendrier national de vaccination 2025](documents/calendrier-national-de-vaccination-2025.md) ; [guide national des accidents d'exposition au sang (2023)](documents/guide-national-de-la-prise-en-charge-des-accidents-dexpositi.md) |
 
 ### Population (dénominateurs des indicateurs)
 

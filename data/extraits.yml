@@ -1,0 +1,185 @@
+# Extracts to print: original pages cut out of a catalogued document (owner, 2026-12-24).
+# Built by scripts/make_extraits.py into extraits/<doc>/<slug>.pdf. Each page is placed on an A4 sheet,
+# upright and cropped to its content, with no other change, plus a source line (document, page, version).
+# Nothing is redrawn or retyped. A document's page lists its extracts; so does the « Affiches » page.
+#
+# Fields: doc (catalogue id), slug, kind (logigramme | formulaire | tableau), title, pages (PDF pages, from 1),
+# printed (page number printed in the document), clip ([y0, y1] in points, the band of the page to keep;
+# default = the page without its header and page number), rotate (degrees clockwise, for pages printed sideways),
+# version (date of this content), warning (shown on the sheet and on the wiki), newer (catalogue id of the newer
+# recommendation, linked on the wiki), gp (use for a GP, one line).
+# The wiki reads each file's size from extraits/ when it builds.
+defaults:
+  guide-national-prise-en-charge-vih-enfant-2021:
+    source: "Guide national de prise en charge de l'infection à VIH chez l'enfant, Ministère de la Santé, 2021"
+    version: "2021"
+    clip: [62, 645]
+  guide-national-de-la-prise-en-charge-des-accidents-dexpositi:
+    source: "Guide national de la prise en charge des accidents d'exposition au sang et sexuelle, Ministère de la Santé, 2023"
+    version: "novembre 2023"
+extraits:
+  # --- Guide VIH de l'enfant 2021: logigrammes ---
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 01-algorithme-diagnostic-vih-enfant-moins-18-mois
+    kind: logigramme
+    title: "Figure 6 : Algorithme de diagnostic du VIH chez l'enfant de moins de 18 mois"
+    pages: [31]
+    printed: "30"
+    gp: "Nourrisson né de mère VIH+ (TROD ou Elisa positifs chez la mère) : quand faire la PCR et que faire selon l'allaitement."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 02-approche-diagnostique-vih-enfant-plus-18-mois
+    kind: logigramme
+    title: "Figure 7 : Approche diagnostique chez l'enfant de plus de 18 mois"
+    pages: [33]
+    printed: "32"
+    clip: [112, 352]
+    gp: "Enfant de plus de 18 mois : test de dépistage, confirmation et cas de l'enfant encore allaité."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 03-echec-therapeutique-criteres-et-conduite-a-tenir
+    kind: logigramme
+    title: "Figures 8 et 9 : Critères de l'échec thérapeutique (OMS 2016) et conduite à tenir (OMS 2017)"
+    pages: [55]
+    printed: "54"
+    gp: "Enfant suivi sous ARV : reconnaître un échec (virologique, immunologique, clinique) pour l'adresser au centre référent."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 04-ptme-prophylaxie-arv-salle-accouchement
+    kind: logigramme
+    title: "Encadré 12 et figure 10 : PTME et démarche de prophylaxie ARV en salle d'accouchement"
+    pages: [64]
+    printed: "63"
+    gp: "Accouchement d'une femme VIH+ ou de statut inconnu (maison d'accouchement, maternité) : test, prophylaxie du nouveau-né, délais."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 05-diagnostic-vih-nouveau-ne-expose
+    kind: logigramme
+    title: "Figure 11 : Stratégie de diagnostic de l'infection VIH chez le nouveau-né exposé (moins de 18 mois)"
+    pages: [65]
+    printed: "64"
+    clip: [62, 460]
+    gp: "Suivi du nouveau-né exposé jusqu'à 18 mois : calendrier des PCR, PCR disponible ou non."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 06-annexe-5-algorithme-aes-exposition-sexuelle-2016
+    kind: logigramme
+    title: "Annexe 5 : Algorithme de la prophylaxie de l'infection à VIH après accident d'exposition au sang ou exposition sexuelle (version 1/2016)"
+    pages: [88]
+    printed: "87"
+    clip: [100, 645]
+    rotate: 90
+    version: "version 1/2016 (reprise dans le guide de 2021)"
+    newer: guide-national-de-la-prise-en-charge-des-accidents-dexpositi
+    warning: "Version 1/2016. Plus récent : Guide national de la prise en charge des AES et de l'exposition sexuelle (Ministère de la Santé, novembre 2023), à suivre en priorité ; son affiche est l'extrait « Affiche de la CAT devant un AES »."
+    gp: "Piqûre, morsure, exposition sexuelle (enfant ou adulte) : premiers soins, évaluation du risque, délai de 72 h, prophylaxie."
+  # --- Guide AES 2023: the current recommendation ---
+  - doc: guide-national-de-la-prise-en-charge-des-accidents-dexpositi
+    slug: 01-affiche-cat-devant-un-aes
+    kind: logigramme
+    title: "Annexe 9 : Affiche de la conduite à tenir devant un AES"
+    pages: [60]
+    printed: "60"
+    clip: [82, 606]
+    gp: "À afficher en salle de soins : conduite à tenir immédiate devant un accident d'exposition au sang (recommandation de 2023)."
+  # --- Guide VIH de l'enfant 2021: registres et formulaires (annexe 6) ---
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 10-declaration-vih-sida-enfant-moins-15-ans-v3
+    kind: formulaire
+    title: "Déclaration des cas de VIH/Sida chez l'enfant de moins de 15 ans (V3)"
+    pages: [95]
+    printed: "94"
+    gp: "Déclaration obligatoire d'un cas d'infection à VIH chez un enfant de moins de 15 ans (cachet et signature du médecin déclarant)."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 11-fiche-de-liaison-reference-contre-reference-nouveau-ne-expose
+    kind: formulaire
+    title: "Fiche de liaison : référence pour le suivi du nouveau-né exposé au VIH, et contre-référence"
+    pages: [90, 91]
+    printed: "89-90"
+    gp: "Adresser un nouveau-né exposé au VIH au centre référent, et recevoir son retour (contre-référence)."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 12-registre-parturiente-seropositive-et-nouveau-ne
+    kind: formulaire
+    title: "Registre de la parturiente séropositive et son nouveau-né"
+    pages: [89]
+    printed: "88"
+    clip: [118, 645]
+    rotate: 90
+    gp: "Maternité, maison d'accouchement : registre des femmes VIH+ qui accouchent et de leurs nouveau-nés."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 13-registre-centre-referent-pediatrique
+    kind: formulaire
+    title: "Registre du centre référent pédiatrique (couverture et page du registre)"
+    pages: [92, 93]
+    printed: "91-92"
+    rotate: 90
+    gp: "Tenu par le centre référent ; utile pour savoir ce que le centre attend de la référence."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 14-rapport-mensuel-centre-referent-pediatrique
+    kind: formulaire
+    title: "Rapport mensuel du centre référent pédiatrique (élimination de la transmission mère-enfant)"
+    pages: [94]
+    printed: "93"
+    gp: "Rempli par le centre référent ; montre les indicateurs suivis pour la transmission mère-enfant."
+  # --- Guide VIH de l'enfant 2021: tableaux utiles au médecin généraliste ---
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 20-circonstances-de-decouverte-vih-enfant
+    kind: tableau
+    title: "Chapitre 3 : Circonstances de découverte de l'infection à VIH chez l'enfant"
+    pages: [25, 26]
+    printed: "24-25"
+    gp: "Quand penser au VIH et proposer le test chez un enfant : signes cliniques, hémogramme, radiographie, situations particulières."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 21-classification-clinique-oms-2007
+    kind: tableau
+    title: "Tableau II : Classification clinique de l'OMS (2007)"
+    pages: [27]
+    printed: "26"
+    gp: "Stades cliniques 1 à 4 de l'OMS chez l'enfant."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 22-diagnostic-presomptif-moins-18-mois
+    kind: tableau
+    title: "Tableau III : Critères de diagnostic présomptif d'infection à VIH chez l'enfant de moins de 18 mois (OMS 2010)"
+    pages: [32]
+    printed: "31"
+    gp: "Nourrisson malade quand la PCR n'est pas disponible : critères pour suspecter une infection à VIH sévère."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 23-cotrimoxazole-prophylaxie-et-dose-curative
+    kind: tableau
+    title: "Cotrimoxazole : prophylaxie, prévention secondaire et tableau V (dose curative selon le poids et l'âge)"
+    pages: [39]
+    printed: "38"
+    clip: [62, 546]
+    gp: "Doses de cotrimoxazole par tranche de poids ou d'âge, telles qu'imprimées dans le guide."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 24-suivi-enfant-sous-tarv-et-cd4
+    kind: tableau
+    title: "Tableau X : Suivi de l'enfant vivant avec le VIH sous TARV, et tableau XI : spécificités pédiatriques des CD4"
+    pages: [51]
+    printed: "50"
+    gp: "Calendrier du suivi clinique et biologique d'un enfant sous traitement."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 25-effets-indesirables-arv-conduite-a-tenir
+    kind: tableau
+    title: "Tableau XII : Principaux effets indésirables des ARV et conduite à tenir"
+    pages: [53]
+    printed: "52"
+    gp: "Enfant sous ARV vu en consultation : reconnaître un effet indésirable et savoir quand adresser."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 26-annexe-4-arv-preventif-nouveau-ne-selon-risque
+    kind: tableau
+    title: "Annexe 4 : Traitement antirétroviral préventif chez le nouveau-né en fonction du risque de transmission mère-enfant"
+    pages: [87]
+    printed: "86"
+    clip: [214, 645]
+    gp: "Nouveau-né de mère VIH+ : prophylaxie selon le risque (faible, accru, statut maternel inconnu)."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 27-vaccination-enfant-vivant-avec-le-vih
+    kind: tableau
+    title: "Chapitre 11 : Vaccination de l'enfant vivant avec le VIH, et tableau XVII : indication des vaccins"
+    pages: [67, 68]
+    printed: "66-67"
+    gp: "Centre de santé : quels vaccins donner, reporter ou éviter (BCG, vaccins vivants) chez l'enfant exposé ou infecté."
+  - doc: guide-national-prise-en-charge-vih-enfant-2021
+    slug: 28-centres-referents-evvih-carte
+    kind: tableau
+    title: "Figure 4 : Centres référents de prise en charge de l'enfant vivant avec le VIH (2021)"
+    pages: [22]
+    printed: "21"
+    clip: [186, 484]
+    gp: "Où adresser un enfant : les 11 centres référents pédiatriques et les 21 centres pour adultes (2021)."

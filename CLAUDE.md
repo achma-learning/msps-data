@@ -14,6 +14,7 @@ The owner often sends many requests and files in a row, sometimes while you are 
 ## Rules that are easy to break
 
 - Keep originals byte for byte in `archive/`: never compress them or write bookmarks into them.
+- A poster, form or table found inside a guide is an extract (`data/extraits.yml`, `scripts/make_extraits.py`): the original page, never redrawn or retyped; check every sheet by eye.
 - Scope is MSPS only (see `CONTEXT.md` §1). No duplicates: a second address goes in `mirrors`.
 - Never write personal data (the owner's email, names from document metadata or from the owner's folders) into files, commits or requests.
 - Before committing: `NO_MKDOCS_2_WARNING=1 python3 -m mkdocs build --strict` and `python3 -m unittest discover -s tests`.
