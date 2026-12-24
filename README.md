@@ -132,6 +132,14 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**Medicines: the AMMPS.** The medicines agency's *Répertoire des médicaments génériques* (draft edition of January 2026) is in the wiki as data: 2,450 medicines in 674 groups, each reference brand with its generics, so a GP can find the generic of a brand or the other way round. The site offers no file; the owner exported its 16 pages with a userscript, kept in `scripts/userscripts/` so the export can be redone. *Liens utiles* now lists the AMMPS databases (generics, the Moroccan medicines list, withdrawn medicines, alerts, vigilance), two unofficial but handy drug sites (medicament.ma, asafar.net, to check against the AMMPS), and the SOMIPEV, the paediatric infectious-disease society.
+
+**The owner's OneDrive, first pass.** Claude on the owner's PC listed about 50,000 files and sent the 56 official ones the wiki lacked by checksum. 13 are new: the Ministry's January 2026 circular on diabetic patients fasting during Ramadan (risk score before Ramadan, treatment changes), the 2026 national guide on acute rheumatic fever and rheumatic heart disease, the Ministry's review n° 2 (2022-2023), the first version of the neuro-cardiovascular emergency pathways (it had been filed by mistake as a copy of the 2023-2024 edition), the Arabic GRH guide, law 33-21 (foreign doctors) in French and Arabic with its two decrees, the Arabic texts of laws 08-12 and 65-00 and of decree 2-15-447, the April 2026 decree on the status of medical, pharmacy and dental students, and order 827-12 on lab tests outside the nomenclature. 4 more were the lost originals of files the wiki only held in modified form; they now replace them. 17 were already on archive.org byte for byte, and the rest were duplicates, extracts or texts of other ministries.
+
+**Also from the owner, 24 December:** the Ministry's presentation of its digital platforms (Sehati, Santé Jeunes, Chikaya Santé, telemedicine, shared patient record; Marrakech, 2023), and the original file of the 2021 paediatric HIV guide, which replaces a copy that had bookmarks written into it (8 originals are still missing).
+
+**Carte Sanitaire 2025: the whole dataset.** The Carte Sanitaire answers only from Morocco. Claude on the owner's PC saved the 2025 dashboard and the 16 tables behind it: the 3,773 public facilities with their category and coordinates, public staff by facility and specialty (15,631 doctors, 41,792 paramedical, 2,717 administrative, 8,141 technical), hospital beds and theatres, 5,536 pieces of heavy equipment, 1,455 ambulances and SMUR, the private sector (18,542 doctors by specialty, 475 clinics, 10,596 pharmacies, 859 labs), and population ratios by province. One zip entry, theme *Statistiques*; the files are kept as the site served them.
+
 **« Liens officiels » becomes « Liens utiles ».** The page lists more than the Ministry's own sites (CHU, faculties, health insurance, WHO bases, data), so *Liens utiles*, the usual French name, fits it. Old links still work: the old address forwards to the new one. New rows:
 - the **INH** (lab manuals, bulletins) and **santejeunes.ma** (school and youth health) among the Ministry's sites
 - the **ONSSA**, for the joint orders signed with the minister of Health (iodised salt, fortified flour, food labelling)
@@ -236,7 +244,7 @@ They sit on one page, **Documents → Guides2print**, sorted by theme with page 
 ## Later
 
 Planned, not started (details in [`to-do.md`](./to-do.md)):
-- **The last 9 originals.** Of the 224 older backups that were compressed or got bookmarks, 215 originals were found again; 9 are still missing (`manual-assistance.txt`).
+- **The last 9 originals.** Of the 224 older backups that were compressed or got bookmarks, 220 originals were found again; 4 are still missing (`manual-assistance.txt`).
 - Large files hosted on the Internet Archive only, once the repo nears 4.5 GB.
 - AI search over the whole collection (RAG, issue #15).
 

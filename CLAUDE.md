@@ -1,0 +1,19 @@
+# CLAUDE.md
+
+Read [`CONTEXT.md`](CONTEXT.md) first: it is this project's memory (what the wiki is, its rules, how to build and test, what is left).
+
+## Working rule (owner, 2026-12-24)
+
+The owner often sends many requests and files in a row, sometimes while you are still working.
+
+- Add **every** request to a to-do list (the session's task list) as soon as it arrives. A request that arrives mid-task joins the list; it is not dropped.
+- Do the tasks **in order**, and update the list after each step, so nothing is missed.
+- At the end, say which tasks are done, which were skipped (and why), and which are left.
+- Independent tasks may run in parallel agents.
+
+## Rules that are easy to break
+
+- Keep originals byte for byte in `archive/`: never compress them or write bookmarks into them.
+- Scope is MSPS only (see `CONTEXT.md` §1). No duplicates: a second address goes in `mirrors`.
+- Never write personal data (the owner's email, names from document metadata or from the owner's folders) into files, commits or requests.
+- Before committing: `NO_MKDOCS_2_WARNING=1 python3 -m mkdocs build --strict` and `python3 -m unittest discover -s tests`.
