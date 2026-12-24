@@ -132,6 +132,12 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**Nutrition and food law: six joint orders signed by the minister of Health.** Read from WHO's nutrition-policy base (GIFNA) and the ONSSA regulation pages:
+- **salt iodisation**: the first text (1996), the salt specifications (2010) and the iodine content, 20-40 mg/kg at the factory and at least 15 mg/kg on sale (2009)
+- **flour fortified with iron and folic acid** (2019): against iron-deficiency anaemia and neural-tube defects
+- **nutrition labelling** of pre-packed foods (2016): useful for teaching diabetic, hypertensive or obese patients to read a label
+- **medical surveillance of food handlers** (2013): what the hiring check includes (chest X-ray, stool culture and parasitology, throat swab), the check every six months, and the diseases that keep a worker off the job. The text behind the aptitude certificate a GP signs
+
 **Formation continue: every faculty of medicine, its DU/DIU page, and a new tag.** The *Liens officiels* page has a new section 5:
 - the **21 faculties of medicine** of Morocco, 13 public (Rabat, Casablanca, Fès, Marrakech, Oujda, Agadir, Tanger, Laâyoune, Béni Mellal, Guelmim, Errachidia, Kénitra, Settat) and 8 private or non-profit (UM6SS, UIASS, UIR, UM6P, UEMF, UPM, UPSSA, UIC), each with **two links**: its site, and the page where it announces its DU, DIU and certificates
 - the **DU/DIU a GP needs**, in the order GPs name their training needs: emergencies, ultrasound (including Fès's obstetric ultrasound DU *for GPs*), diabetes, mental health and psychotropics, dermatology, pregnancy and contraception, prescribing, then ECG, pain, nutrition, sport, occupational health, geriatrics, vaccinology, family medicine

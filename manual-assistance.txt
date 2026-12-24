@@ -76,3 +76,4 @@ TODO | wayback_harvest posters (sante.gov.ma) | list of archived JPEG images | h
 ## The owner's own folders
 
 TODO | onedrive-edu inventory | official MSPS documents in « OneDrive edu » not yet in the catalogue (sha256 check against data/documents.yml), copied out with inventory.tsv, zipped — requested from the owner's PC session 2026-12-24 | E:\OneDrive - uca.ac.ma\OneDrive edu
+TODO | pc-session santejeunes.ma | santejeunes.ma (Ministry youth-health site) puts robots through a check, then answers 401 to this sandbox: ask the PC session to save the school-catering guidelines *Référentiel 1* (2025) and list the site's other PDFs | https://santejeunes.ma/wp-content/uploads/2026/03/directives-dietetiques-scolaires-referetiel-1.pdf

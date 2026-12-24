@@ -28769,3 +28769,114 @@ documents:
   archived: '2026-12-24'
   pages: 47
   lang: fr+ar
+- id: arrete-conjoint-441-19-farine-enrichie-fer-vitamines
+  title: Arrêté conjoint du ministre de l’agriculture, de la pêche maritime, du développement rural et des eaux et forêts et du ministre de la santé n°441-19 du 9 kaada 1440 (12 juillet 2019) fixant les
+    caractéristiques des farines de blé tendre enrichies d’un composé fer-vitamines.
+  year: 2019
+  theme: reglementation
+  type: Arrêté
+  source: ONSSA — réglementation (textes co-signés par le ministre de la Santé)
+  url: https://www.onssa.gov.ma/wp-content/uploads/Reglementation/Réglementation%20Sectorielle/Produits%20Alimentaires/Produits%20d’origine%20Végétale/Produits%20de%20la%20Minoterie/ARR.441-19.FR.pdf
+  source_page: https://www.onssa.gov.ma/produits-dorigine-vegetale/
+  note: Farine de blé tendre enrichie au composé « NaFeEDTA-acide folique » (250 g par tonne ; 16,9 à 32,7 mg de fer par kg de farine), en application du décret 2-19-144 de 2019. Remplace l'arrêté 2232-06
+    pris pour le décret 2-04-52 de 2005. Prévention de l'anémie ferriprive et des anomalies du tube neural.
+  legal: true
+  lang: fr
+  original_sha256: 23d6d43058c2337fa851273f7f82233c83e0988a91073f9b3680b2d9934d38cd
+  file: archive/reglementation/arrete-conjoint-441-19-farine-enrichie-fer-vitamines.pdf
+  size: 143719
+  sha256: 23d6d43058c2337fa851273f7f82233c83e0988a91073f9b3680b2d9934d38cd
+  archived: '2026-12-24'
+  pages: 1
+- id: arrete-conjoint-863-10-caracteristiques-sel-alimentaire
+  title: Arrêté conjoint du ministre de l'agriculture et de la pêche maritime, de la ministre de la santé et du ministre de l’industrie, du commerce et des nouvelles technologies n°863-10 du 24 rabii I
+    1431 (11 mars 2010) définissant les caractéristiques auxquelles doit répondre le sel destiné à l'alimentation humaine.
+  year: 2010
+  theme: reglementation
+  type: Arrêté
+  source: ONSSA — réglementation (textes co-signés par le ministre de la Santé)
+  url: https://www.onssa.gov.ma/wp-content/uploads/Reglementation/Réglementation%20Sectorielle/Produits%20Alimentaires/Sel%20Alimentaire/ARR.863-10.FR.pdf
+  source_page: https://www.onssa.gov.ma/produits-dorigine-vegetale/
+  note: Le sel alimentaire doit répondre à la norme marocaine NM 08.5.130. Pris en application du décret 2-08-362 sur l'iodation du sel ; les teneurs en iode sont dans l'arrêté 1486-09.
+  legal: true
+  lang: fr
+  original_sha256: eec947f1517081ce8aeb8008c11b3d3be6a16f07a90baabea1e4fca3900879b4
+  file: archive/reglementation/arrete-conjoint-863-10-caracteristiques-sel-alimentaire.pdf
+  size: 63175
+  sha256: eec947f1517081ce8aeb8008c11b3d3be6a16f07a90baabea1e4fca3900879b4
+  archived: '2026-12-24'
+  pages: 1
+- id: arrete-conjoint-1486-09-concentration-iode-sel
+  title: Arrêté conjoint de la ministre de la santé et du ministre de l'agriculture et de la pêche maritime n°1486-09 du 29 chaoual 1430 (19 octobre 2009) fixant la concentration de l'iode dans le sel à
+    la fabrication et à la distribution.
+  year: 2009
+  theme: reglementation
+  type: Arrêté
+  source: ONSSA — réglementation (textes co-signés par le ministre de la Santé)
+  url: https://www.onssa.gov.ma/wp-content/uploads/Reglementation/Réglementation%20Sectorielle/Produits%20Alimentaires/Sel%20Alimentaire/ARR.1486-09.FR.pdf
+  source_page: https://www.onssa.gov.ma/produits-dorigine-vegetale/
+  note: '« Sel iodé » : 20 à 40 mg d''iode par kg (iodate de potassium) à la fabrication, au moins 15 mg/kg à la distribution. Base de la lutte contre les troubles dus à la carence en iode (goitre).'
+  legal: true
+  lang: fr
+  original_sha256: d1d8aeb84ca683a26e2d8508c630d4b95dfbdbff64f459c3b4398cfc99b19e31
+  file: archive/reglementation/arrete-conjoint-1486-09-concentration-iode-sel.pdf
+  size: 62269
+  sha256: d1d8aeb84ca683a26e2d8508c630d4b95dfbdbff64f459c3b4398cfc99b19e31
+  archived: '2026-12-24'
+  pages: 1
+- id: arrete-conjoint-2029-96-iodation-sel
+  title: Arrêté conjoint du ministre de la santé publique et de ministre de l’énergie et des mines n°2029-96 du 2 Joumada II 1417 (15 octobre 1996) fixant les conditions de déclaration pour la fabrication
+    du sel alimentaire, les spécifications de ce sel et du matériel utilisé pour son iodation.
+  year: 1996
+  theme: reglementation
+  type: Arrêté
+  source: ONSSA — réglementation (textes co-signés par le ministre de la Santé)
+  url: https://www.onssa.gov.ma/wp-content/uploads/Reglementation/Réglementation%20Sectorielle/Produits%20Alimentaires/Sel%20Alimentaire/ARR.2029-96.FR.pdf
+  source_page: https://www.onssa.gov.ma/produits-dorigine-vegetale/
+  note: 'Premier texte sur l''iodation du sel (1996) : déclaration des fabricants, spécifications du sel alimentaire et du matériel d''iodation.'
+  legal: true
+  lang: fr
+  original_sha256: f9d5517b5faa1bb8d98537ab5a8f1e0dc1db546e5963fc93d8140529ee27a1ba
+  file: archive/reglementation/arrete-conjoint-2029-96-iodation-sel.pdf
+  size: 97064
+  sha256: f9d5517b5faa1bb8d98537ab5a8f1e0dc1db546e5963fc93d8140529ee27a1ba
+  archived: '2026-12-24'
+  pages: 3
+- id: arrete-conjoint-983-13-surveillance-medicale-personnel-alimentaire
+  title: Arrêté conjoint du ministre de l'agriculture et de la pêche maritime et du ministre de la santé n°983-13 du 9 joumada I 1434 (21 mars 2013) fixant les formes et modalités de la surveillance médicale
+    du personnel des établissements et entreprises du secteur alimentaire ainsi que la liste des maladies et infections susceptibles de contaminer les produits alimentaires.
+  year: 2013
+  theme: reglementation
+  type: Arrêté
+  source: ONSSA — réglementation (textes co-signés par le ministre de la Santé)
+  url: https://www.onssa.gov.ma/wp-content/uploads/2022/06/Reglementation/A.Reglementation-Transversale/3.%20Securite-Sanitaire/3.2.%20Agréments%20et%20Autorisations/ARR.983-13.FR.pdf
+  source_page: https://www.onssa.gov.ma/reglementation-transversale/
+  note: 'Surveillance médicale des manipulateurs de denrées alimentaires : à l''embauche, examen clinique, radiographie pulmonaire, coproculture, parasitologie des selles et prélèvement de gorge ; contrôle
+    tous les six mois ; examen de reprise après une infection digestive ou respiratoire. Liste des maladies qui écartent du poste. Le texte de référence pour leur certificat d''aptitude.'
+  legal: true
+  lang: fr
+  original_sha256: 18209bbc826c20a44593c93f2f8007e939dc3c1a170c20dc63cca27ba967c18d
+  file: archive/reglementation/arrete-conjoint-983-13-surveillance-medicale-personnel-alimentaire.pdf
+  size: 56616
+  sha256: 18209bbc826c20a44593c93f2f8007e939dc3c1a170c20dc63cca27ba967c18d
+  archived: '2026-12-24'
+  pages: 2
+- id: arrete-conjoint-281-16-etiquetage-nutritionnel
+  title: Arrêté conjoint du ministre de l'agriculture et de la pêche maritime et du ministre de la santé n°281-16 du 21 rabii II 1437 (1er février 2016) fixant les prescriptions et modalités d'indication
+    des informations nutritionnelles dans l'étiquetage des produits alimentaires préemballés.
+  year: 2016
+  theme: reglementation
+  type: Arrêté
+  source: ONSSA — réglementation (textes co-signés par le ministre de la Santé)
+  url: https://www.onssa.gov.ma/wp-content/uploads/2022/06/Reglementation/A.Reglementation-Transversale/4.%20Conformite-des-Produits/4.1.%20Etiquetage/ARR.281-16.FR.pdf
+  source_page: https://www.onssa.gov.ma/reglementation-transversale/
+  note: 'Étiquetage nutritionnel des aliments préemballés : valeur énergétique, matières grasses, sucres, sel, avec les apports de référence. Aide à l''éducation nutritionnelle des patients (diabète, HTA,
+    obésité).'
+  legal: true
+  lang: fr
+  original_sha256: e90edb8f478afa65cc32ccf6ab93fab41b1f5d03079c0108a153390ad213701f
+  file: archive/reglementation/arrete-conjoint-281-16-etiquetage-nutritionnel.pdf
+  size: 343535
+  sha256: e90edb8f478afa65cc32ccf6ab93fab41b1f5d03079c0108a153390ad213701f
+  archived: '2026-12-24'
+  pages: 9
