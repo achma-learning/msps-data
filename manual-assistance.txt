@@ -78,6 +78,10 @@ TODO | wayback_harvest capm-sante.ma | list of archived PDFs | https://web.archi
 TODO | wayback_harvest sehati.gov.ma | list of archived PDFs | https://web.archive.org/cdx/search/cdx?url=sehati.gov.ma&matchType=domain&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp,length&limit=5000
 TODO | wayback_harvest posters (sante.gov.ma) | list of archived JPEG images | https://web.archive.org/cdx/search/cdx?url=sante.gov.ma&matchType=domain&filter=statuscode:200&filter=mimetype:image/jpeg&collapse=urlkey&fl=original,timestamp,length&limit=5000
 
+## Legal texts every doctor must know (issue #33)
+
+TODO | adala-ai-essential-laws | ask the legal chatbot you use ("Adala AI") for the laws every GP must know, with the prompt in issue #33 (French or Arabic), and paste its answer in the chat; Claude checks each text against an official copy (Bulletin officiel, Adala, sante.gov.ma) before adding it, and skips those already in the wiki | https://github.com/achma-learning/msps-data/issues/33
+
 ## The owner's own folders
 
 TODO | onedrive-edu inventory | official MSPS documents in « OneDrive edu » not yet in the catalogue (sha256 check against data/documents.yml), copied out with inventory.tsv, zipped — requested from the owner's PC session 2026-12-24 | E:\OneDrive - uca.ac.ma\OneDrive edu
