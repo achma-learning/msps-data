@@ -60,6 +60,9 @@ REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"} 
 # can be 850 MB: no one-click download); the exports give the direct asset URLs.
 BUNDLES = "/releases/latest"
 # WHO NCD Country Capacity Survey document base: files the ministry itself deposited (search.md, method 8).
+# Training material for health professionals in post (field `formation_continue: true`), the same tag as the DU/DIU section of
+# liens-officiels.md: the owner's name for it, kept as written.
+FORMATION_CONTINUE = "formation-continue"
 OMS_NCDCCS = ("https://extranet.who.int/ncdccs/", "https://extranet.who.int/ncdccs/documents/Db", "Base OMS NCD CCS")
 # Partners named in a document (field `partners: [key]`): key -> (tag, website, what the row says). A key, not the
 # name, is stored, so a partner that changes its name (the foundation now signs « Association Lalla Salma de lutte
@@ -184,6 +187,8 @@ def _doc_page(d):
         tags.append("Affiche")
     if d.get("guides2print"):
         tags.append("Guides2print")
+    if d.get("formation_continue"):
+        tags.append(FORMATION_CONTINUE)
     if _oms_ncdccs(d):
         tags.append(OMS_NCDCCS[2])
     tags += [p[0] for p in _partners(d)]
@@ -213,6 +218,9 @@ def _doc_page(d):
         lines.append("| **Format** | :material-printer: Affiche — document conçu pour être imprimé et affiché ou distribué |")
     if d.get("guides2print"):
         lines.append("| **Usage** | :material-stethoscope: [Guides2print](../guides2print.md) — guide de référence du médecin généraliste en centre de santé (ESSP), à imprimer et garder au cabinet |")
+    if d.get("formation_continue"):
+        lines.append(f"| **Formation continue** | :material-school-outline: support de formation des professionnels de santé — voir aussi les "
+                     "[DU / DIU des facultés de médecine](../liens-officiels.md#formation-continue) |")
     if _oms_ncdccs(d):
         lines.append(f"| **Aussi à l'OMS** | :material-earth: [{OMS_NCDCCS[2]}]({OMS_NCDCCS[1]}) — déposé par le Ministère dans la base de l'OMS sur les maladies non transmissibles (recherche « Morocco ») |")
     for name, site, what in _partners(d):
@@ -360,7 +368,7 @@ def _guides2print_page(docs):
         body += "\n"
     return body
 
-EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche", "guides2print", "oms_ncdccs", "partners",
+EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche", "guides2print", "formation_continue", "oms_ncdccs", "partners",
                  "version", "latest_version", "official_url", "backup_url", "ia_url", "ia_original", "wayback_url",
                  "compact_url", "interactive_url",
                  "page_url", "source", "source_page",
@@ -372,7 +380,7 @@ def _record(d, site):
         "id": d["id"], "title": d["title"], "year": d.get("year"), "theme": d["theme"],
         "theme_label": THEMES[d["theme"]][0], "type": d.get("type"), "lang": d.get("lang"),
         "publisher": d.get("publisher", "MSPS"), "legal": bool(d.get("legal")), "affiche": bool(d.get("affiche")),
-        "guides2print": bool(d.get("guides2print")), "oms_ncdccs": _oms_ncdccs(d), "partners": "; ".join(p[0] for p in _partners(d)) or None,
+        "guides2print": bool(d.get("guides2print")), "formation_continue": bool(d.get("formation_continue")), "oms_ncdccs": _oms_ncdccs(d), "partners": "; ".join(p[0] for p in _partners(d)) or None,
         "version": ("latest" if v["latest"] == d["id"] else "old") if v else None,
         "latest_version": v["latest"] if v and v["latest"] != d["id"] else None,
         "official_url": d.get("url"), "backup_url": _gh(d) if d.get("file") else None,

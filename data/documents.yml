@@ -3378,6 +3378,7 @@ documents:
   sha256: 3c592f6e5a15505a0bce765fd9ffb44fa67a85efdb4f88385b6896055880ccb2
   archived: '2026-12-12'
   lang: fr
+  formation_continue: true
 - id: fiches-intercalaires-education-therapeutique
   title: Fiches intercalaires – Éducation thérapeutique
   year: 2024
@@ -5259,6 +5260,7 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Documents/Manuel_PNI_29Juin2013_VersionImprime_SIPAMA.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  formation_continue: true
 - id: aide-memoire-eipv
   title: Événements indésirables post-vaccinaux (EIPV) — généralités et modalités pratiques de gestion (aide-mémoire)
   year: null
@@ -18368,6 +18370,7 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 80
+  formation_continue: true
 - id: depliant-la-rage
   title: 'Dépliant : la rage'
   year: 2018
@@ -19906,6 +19909,7 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 43
+  formation_continue: true
 - id: enquete-entomologique-sur-les-vecteurs-des-arbovirus-zika-de
   title: 'Enquête entomologique sur les vecteurs des arbovirus (Zika, dengue, chikungunya) au Maroc : rapport final n° 2'
   year: 2023
@@ -22343,6 +22347,7 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 74
+  formation_continue: true
 - id: pcime-module-1-introduction-juin-2008
   title: 'PCIME : module 1, introduction (juin 2008)'
   year: 2008
@@ -22358,6 +22363,7 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 22
+  formation_continue: true
 - id: pcime-module-2-evaluer-et-classer-l-enfant-malade
   title: 'PCIME : module 2, évaluer et classer l''enfant malade'
   year: 2008
@@ -22373,6 +22379,7 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 128
+  formation_continue: true
 - id: lutte-contre-les-troubles-dus-aux-carences-en-micronutriment
   title: 'Lutte contre les troubles dus aux carences en micronutriments : manuel à l''usage des professionnels de santé'
   year: 2010
@@ -22422,6 +22429,7 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 44
+  formation_continue: true
 - id: pcime-module-4-traiter-l-enfant
   title: 'PCIME : module 4, traiter l''enfant'
   year: 2008
@@ -22437,6 +22445,7 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 120
+  formation_continue: true
 - id: pcime-module-5-conseiller-la-mere-juin-2008
   title: 'PCIME : module 5, conseiller la mère (juin 2008)'
   year: 2008
@@ -22453,6 +22462,7 @@ documents:
   lang: fr
   bookmarks_added: true
   pages: 75
+  formation_continue: true
 - id: pcime-module-6-nourrisson-malade-age-de-0-a-2-mois-juin-2008
   title: 'PCIME : module 6, nourrisson malade âgé de 0 à 2 mois (juin 2008)'
   year: 2008
@@ -22468,6 +22478,7 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 59
+  formation_continue: true
 - id: pcime-module-7-suivi-des-soins
   title: 'PCIME : module 7, suivi des soins'
   year: 2008
@@ -22483,6 +22494,7 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 61
+  formation_continue: true
 - id: guide-des-activites-de-lutte-contre-l-hydatidose-echinococco
   title: Guide des activités de lutte contre l'hydatidose / échinococcose
   year: 2010
@@ -23090,6 +23102,7 @@ documents:
   compressed: true
   lang: fr
   pages: 71
+  formation_continue: true
 - id: bulletin-epidemiologique-n-1
   title: Bulletin épidémiologique n° 1
   year: 1990

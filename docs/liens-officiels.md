@@ -1,3 +1,8 @@
+---
+tags:
+  - formation-continue
+---
+
 # Liens officiels du MSPS
 
 Les sites utiles au médecin généraliste, **du plus utile au moins utile**. Chaque ligne dit ce qu'on y trouve et si ses documents sont déjà dans le wiki.
@@ -53,7 +58,10 @@ Hôpitaux de recours des centres de santé : services, rendez-vous, et parfois l
 
 Les CHU d'Oujda, d'Agadir et de Laâyoune n'ont pas encore de site confirmé dans cette liste.
 
-## 5. Assurance maladie
+<a id="formation-continue"></a>
+<!-- FACULTES -->
+
+## 6. Assurance maladie
 
 | Organisme | Rôle | Site |
 |---|---|---|
@@ -61,15 +69,16 @@ Les CHU d'Oujda, d'Agadir et de Laâyoune n'ont pas encore de site confirmé dan
 | **CNSS** — Caisse nationale de sécurité sociale | AMO du secteur privé, des indépendants et AMO Tadamon (ex-RAMED) | [cnss.ma](https://www.cnss.ma/) |
 | **CNOPS** — Caisse nationale des organismes de prévoyance sociale | AMO du secteur public | [cnops.org.ma](https://www.cnops.org.ma/) |
 
-## 6. Partenaires qui publient avec le Ministère
+## 7. Partenaires qui publient avec le Ministère
 
 | Partenaire | Liens | Dans le wiki |
 |---|---|---|
 | **[Fondation Lalla Salma](https://www.contrelecancer.ma/fr/)** — Prévention et traitement des cancers (aujourd'hui Association Lalla Salma de lutte contre le cancer) | [documents](https://www.contrelecancer.ma/fr/documents/) (registres des cancers, plans nationaux, guides) · [liens utiles](https://www.contrelecancer.ma/fr/liens_utiles_documentation) | oui : tag **Fondation Lalla Salma** (plans cancer, guides de dépistage, de soins palliatifs et de sevrage tabagique, registres des cancers du Grand Casablanca) |
 
 <a id="bases-de-loms-et-de-ses-partenaires-documents-deposes-par-le-ministere"></a>
+<a id="7-bases-de-loms-et-de-ses-partenaires-documents-deposes-par-le-ministere"></a>
 
-## 7. Bases de l'OMS et de ses partenaires : documents déposés par le Ministère
+## 8. Bases de l'OMS et de ses partenaires : documents déposés par le Ministère
 
 Le Ministère envoie certains de ses documents à l'OMS. Une partie d'entre eux **n'existe nulle part ailleurs**, pas même sur sante.gov.ma : recommandations ALD, logigrammes, affiches HTA, plans nationaux.
 
@@ -84,7 +93,7 @@ Le Ministère envoie certains de ses documents à l'OMS. Une partie d'entre eux 
 ??? note "Si une base change d'adresse"
     Les adresses de l'OMS changent (la CPCD a déjà changé de chemin ; MiNDbank, la base santé mentale, ne répond plus). Le lien *copie archivée* ouvre la dernière capture de la Wayback Machine. Sinon, chercher : « WHO NCD document repository », « WHO Country Planning Cycle Database Morocco », « WHO library of national action plans antimicrobial resistance », « ICCP portal Morocco ». Les fichiers marocains ont des noms en `MAR_…`.
 
-## 8. Données sur le Maroc
+## 9. Données sur le Maroc
 
 ### Cancer
 
@@ -109,13 +118,13 @@ La source officielle est le **Haut-Commissariat au Plan (HCP)**. Les documents H
 | [RGPH 2024 — résultats interactifs](https://resultats2024.rgphapps.ma/) | non (application) |
 | [HCP — population et démographie](https://www.hcp.ma/Population-demographie_r513.html) · [site du HCP](https://www.hcp.ma/) | — |
 
-## 9. Réseaux sociaux du Ministère
+## 10. Réseaux sociaux du Ministère
 
 Repris de [linktr.ee/msps_gov_ma](https://linktr.ee/msps_gov_ma) (relevé le 12/12/2026) : :fontawesome-brands-whatsapp: [WhatsApp](https://whatsapp.com/channel/0029Va94XzXEwEjzdhb1Hm1I) · :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/msps.gov.ma) · :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/msps_gov_ma/) · :fontawesome-brands-linkedin: [LinkedIn](https://www.linkedin.com/company/msps_gov_ma/) · :fontawesome-brands-x-twitter: [X](https://twitter.com/msps_gov_ma) · :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/c/Minist%C3%A8redelaSant%C3%A9etdelaProtectionSociale?sub_confirmation=1)
 
 La liste complète des sites surveillés (revérifiés tous les 6 mois) est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt).
 
-## 10. Outil : corriger les liens `auth-`
+## 11. Outil : corriger les liens `auth-`
 
 Le site renvoie souvent vers `https://auth-www.sante.gov.ma/…` (lien mort). Remplacez `auth-www` par `www`, ou installez le userscript :
 [**Sante.gov.ma – Fix auth- broken links**](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) — retire `auth-` de tous les `href`, `src` et `action`, y compris des liens ajoutés dynamiquement.
