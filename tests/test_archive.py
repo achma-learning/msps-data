@@ -250,3 +250,14 @@ class ArchiveExt(unittest.TestCase):
         # a query string is not part of the extension
         self.assertEqual(af.ext_for("https://cdn.x.org/docs/report-final.pdf?sfvrsn=d0_3&download=true", "binary/octet-stream"), "pdf")
         self.assertEqual(af.ext_for("https://x.org/f/Loi.DOC", ""), "doc")
+        # hcp.ma /file/NNN/ links: RTF by its first bytes, Office files by the folder inside the zip
+        self.assertEqual(af.ext_for("https://www.hcp.ma/attachment/2234078/", "application/octet-stream", b"{\\rtf1\\an"), "rtf")
+        import tempfile, zipfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as td:
+            for inner, want in (("xl/workbook.xml", "xlsx"), ("word/document.xml", "docx"), ("data.csv", "zip")):
+                z = Path(td) / want
+                with zipfile.ZipFile(z, "w") as f:
+                    f.writestr("[Content_Types].xml", "<x/>")
+                    f.writestr(inner, "<x/>")
+                self.assertEqual(af.ext_for("https://www.hcp.ma/file/245768/", "application/octet-stream", z.read_bytes()[:8], z), want)

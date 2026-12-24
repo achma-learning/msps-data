@@ -96,7 +96,7 @@ Header: Accept: application/json;odata=nometadata
 
 ## 6. Other official sites, by hand
 
-- **HCP** (hcp.ma, population denominators): 3 files (RGPH 2024). `/file/<n>/` links have no extension: check with `file`.
+- **HCP** (hcp.ma, population denominators; answers from the sandbox): 20 files. The downloads page `https://www.hcp.ma/downloads/RGPH-2024_t22752.html` lists every RGPH 2024 file (79): population légale, **population et ménages par douar** (the rural catchment area of a health centre, with the distance to the health centre), indicators by commune (Excel), note de synthèse, fiche démographie, elderly people, disability. Also the 2024-2060 projections, the 2009-2010 mortality table and the ENF 2025 family survey (fertility, contraception). Section pages (`Sante-et-personnes-a-besoins-specifiques_r589.html`, `Mortalite-et-esperance-de-vie_r559.html`, `Naissances-et-fecondite_r554.html`, `Vieillissement-de-la-population_r569.html`) link the articles; each article links its `/file/<n>/` or `/attachment/<n>/` files. Those links have no extension and come as `application/octet-stream`: `archive_files.py` now tells PDF, RTF and Excel/Word apart by content. Left out: economy (CEE), housing, transport, migration, regional notes, slides, and the 459 MB provincial atlas (too big for git, link only).
 - **Carte Sanitaire** (cartesanitaire.sante.gov.ma): unreachable from the sandbox; the owner saves the pages, Playwright turns them into PDF (`snapshot: true`). 2 pages so far.
 
 ---
@@ -170,7 +170,7 @@ Terms of reference (TDR) for consultants, posted by the ministry on tanmia.ma an
 |---|---|
 | `drh.sante.gov.ma` (DRH circulars) | no answer from the sandbox |
 | `web.archive.org` | connection reset from the sandbox (works from a normal computer) |
-| `cartesanitaire.sante.gov.ma` | no answer from the sandbox |
+| `cartesanitaire.sante.gov.ma` | no answer from the sandbox, nor from GitHub's runners (Azure, 2026-12-24 probe): it seems to answer only Moroccan connections, so it is fetched from the owner's own computer |
 | Subdomains found in certificate logs (crt.sh): `av.`, `dmpeservices.`, `surveil.sdgripal.sante.gov.ma` | no answer |
 | Common Crawl index | no answer |
 | `guides2print.com/.ma/.org/.net/.fr` | not a website (502): "Guides2print" is our own label, not a source |

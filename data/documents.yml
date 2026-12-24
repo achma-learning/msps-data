@@ -28463,3 +28463,296 @@ documents:
   archived: '2026-12-24'
   pages: 2
   lang: en
+- id: hcp-population-menages-douars-rgph-2024-excel
+  title: Population et ménages par douars selon les résultats du recensement général de la population et de l'habitat de 2024 — base de données Excel (octobre 2025)
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/245768/
+  source_page: https://www.hcp.ma/downloads/RGPH-2024_t22752.html
+  publisher: HCP
+  note: 'Pour chacun des 33 189 douars ruraux : ménages, population, sexe, âge (moins de 15 ans, 15-59 ans, 60 ans et plus) et distance moyenne des logements au centre de santé ou à l''hôpital. C''est la
+    population de l''aire de responsabilité d''un centre de santé rural, douar par douar.'
+  lang: fr+ar
+  original_sha256: b04fa4f479aa77a4fbd741c50b734fc80e42be3786ea8a94e2adb085fc5ae1b6
+  file: archive/statistiques/hcp-population-menages-douars-rgph-2024-excel.xlsx
+  size: 12303333
+  sha256: b04fa4f479aa77a4fbd741c50b734fc80e42be3786ea8a94e2adb085fc5ae1b6
+  archived: '2026-12-24'
+- id: hcp-population-menages-douars-rgph-2024
+  title: Population et ménages par douars selon les résultats du recensement général de la population et de l'habitat de 2024 (octobre 2025)
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/245763/
+  source_page: https://www.hcp.ma/downloads/RGPH-2024_t22752.html
+  publisher: HCP
+  note: 'Note de présentation de la base des douars : définitions (douar groupé, éclaté, dispersé), répartition des douars, des ménages et de la population par région, et distance aux équipements de base,
+    dont le dispensaire ou l''établissement de santé.'
+  original_sha256: 3556a90e54da4fd1fed89faa08e264afb697b78dab6264da46c4fe3df985cedd
+  file: archive/statistiques/hcp-population-menages-douars-rgph-2024.pdf
+  size: 609612
+  sha256: 3556a90e54da4fd1fed89faa08e264afb697b78dab6264da46c4fe3df985cedd
+  archived: '2026-12-24'
+  pages: 9
+  lang: fr
+- id: hcp-population-menages-douars-rgph-2024-ar
+  title: السكان والأسر حسب الدواوير وفقا لنتائج الإحصاء العام للسكان والسكنى لسنة 2024 (Population et ménages par douars, RGPH 2024 — version arabe)
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/245764/
+  source_page: https://www.hcp.ma/downloads/RGPH-2024_t22752.html
+  publisher: HCP
+  note: Version arabe de la note de présentation de la base des douars du RGPH 2024.
+  original_sha256: dd39473cb65b8e876024028b3007df1dabc6b6def310ec9fb7562eed91290012
+  file: archive/statistiques/hcp-population-menages-douars-rgph-2024-ar.pdf
+  size: 528381
+  sha256: dd39473cb65b8e876024028b3007df1dabc6b6def310ec9fb7562eed91290012
+  archived: '2026-12-24'
+  pages: 9
+  lang: ar
+- id: hcp-indicateurs-demographiques-rgph-2024-excel
+  title: Indicateurs démographiques et socioéconomiques du Royaume du Maroc selon les résultats du RGPH 2024 (tableaux Excel)
+  year: 2024
+  theme: statistiques
+  type: Statistiques
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/242671/
+  source_page: https://www.hcp.ma/downloads/RGPH-2024_t22752.html
+  publisher: HCP
+  note: 'Pour chaque région, province, cercle, commune et arrondissement, en urbain et en rural : population par âge quinquennal et sexe, indice synthétique de fécondité, prévalence du handicap, scolarisation
+    et ménages. On y calcule les populations cibles de la commune du centre de santé (moins de 5 ans, femmes de 15 à 49 ans, 60 ans et plus).'
+  lang: fr
+  original_sha256: f3d96fcae3c10a2c194b2fe97ee8352a242fb3f36b1b63d4d2a7006176dc7c3e
+  file: archive/statistiques/hcp-indicateurs-demographiques-rgph-2024-excel.xlsx
+  size: 7597863
+  sha256: f3d96fcae3c10a2c194b2fe97ee8352a242fb3f36b1b63d4d2a7006176dc7c3e
+  archived: '2026-12-24'
+- id: hcp-note-synthese-rgph-2024
+  title: Note sur les principaux résultats — Caractéristiques démographiques et socioéconomiques de la population, RGPH 2024 (décembre 2024)
+  year: 2024
+  theme: statistiques
+  type: Rapport
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/242663/
+  source_page: https://www.hcp.ma/downloads/RGPH-2024_t22752.html
+  publisher: HCP
+  note: 'Les grands chiffres du recensement 2024 par région : 36,8 millions d''habitants, croissance, urbanisation, structure par âge, fécondité (1,97 enfant par femme), prévalence du handicap (4,8 %),
+    instruction, activité et habitat.'
+  original_sha256: 2ef3271b4d899b565bd5a0d6f84fcb6647791fefc42a9ced4af8ac59b7ae4142
+  file: archive/statistiques/hcp-note-synthese-rgph-2024.pdf
+  size: 9470640
+  sha256: 2ef3271b4d899b565bd5a0d6f84fcb6647791fefc42a9ced4af8ac59b7ae4142
+  archived: '2026-12-24'
+  pages: 24
+  lang: fr
+- id: hcp-note-synthese-rgph-2024-ar
+  title: 'مذكرة حول النتائج الرئيسية: الخصائص الديموغرافية والاجتماعية والاقتصادية للسكان، الإحصاء العام للسكان والسكنى 2024 (Note de synthèse des résultats du RGPH 2024 — version arabe)'
+  year: 2024
+  theme: statistiques
+  type: Rapport
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/242662/
+  source_page: https://www.hcp.ma/downloads/RGPH-2024_t22752.html
+  publisher: HCP
+  note: Version arabe de la note sur les principaux résultats du RGPH 2024.
+  original_sha256: 10ff39eb74ea7d13d41fabf000f062c61e4db4c5c22d60cbbe33611af49d4894
+  file: archive/statistiques/hcp-note-synthese-rgph-2024-ar.pdf
+  size: 14819837
+  sha256: 10ff39eb74ea7d13d41fabf000f062c61e4db4c5c22d60cbbe33611af49d4894
+  archived: '2026-12-24'
+  pages: 24
+  lang: ar
+- id: hcp-fiche-demographie-rgph-2024
+  title: 'RGPH 2024 — Fiche démographie : le Maroc vers une transition démographique accélérée'
+  year: 2024
+  theme: statistiques
+  type: Statistiques
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/242668/
+  source_page: https://www.hcp.ma/downloads/RGPH-2024_t22752.html
+  publisher: HCP
+  note: 'Fiche de 2 pages : population et ménages en 2024, accroissement, urbanisation, fécondité (1,77 enfant par femme en ville, 2,37 à la campagne) et part des 60 ans et plus (13,8 %).'
+  original_sha256: 3edc66050eabe75a6a9505dcef3f1ea33ce459f09378b186a08633a4bcf69b0b
+  file: archive/statistiques/hcp-fiche-demographie-rgph-2024.pdf
+  size: 4026853
+  sha256: 3edc66050eabe75a6a9505dcef3f1ea33ce459f09378b186a08633a4bcf69b0b
+  archived: '2026-12-24'
+  pages: 2
+  lang: fr
+- id: hcp-projections-population-2024-2060
+  title: Projections de la population du Maroc 2024-2060 (rapport)
+  year: 2026
+  theme: statistiques
+  type: Rapport
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/248421/
+  source_page: https://www.hcp.ma/Projections-de-la-population-du-Maroc-2024-2060_a4332.html
+  publisher: HCP
+  note: Population projetée par âge, sexe et milieu de résidence de 2024 à 2060 (36,8 à 43,3 millions selon le scénario moyen), avec les hypothèses de fécondité et d'espérance de vie. Sert à estimer les
+    populations cibles des années entre deux recensements.
+  original_sha256: 7b02402d134bd9655c51907df10d0626306ec0c8a0976d9469b15ba82021f149
+  file: archive/statistiques/hcp-projections-population-2024-2060.pdf
+  size: 2411514
+  sha256: 7b02402d134bd9655c51907df10d0626306ec0c8a0976d9469b15ba82021f149
+  archived: '2026-12-24'
+  pages: 58
+  lang: fr
+- id: hcp-projections-population-2024-2060-synthese
+  title: Projections de la population du Maroc 2024-2060 — synthèse (français et arabe)
+  year: 2026
+  theme: statistiques
+  type: Rapport
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/248420/
+  source_page: https://www.hcp.ma/Projections-de-la-population-du-Maroc-2024-2060_a4332.html
+  publisher: HCP
+  note: 'Synthèse bilingue en 5 pages des projections 2024-2060 : effectifs, groupes d''âge (enfants, actifs, personnes âgées) et vieillissement.'
+  original_sha256: 683af268329ec4fb76f0e0174c3443fe254e061fa943eec665063a9ebd167dcc
+  file: archive/statistiques/hcp-projections-population-2024-2060-synthese.pdf
+  size: 649830
+  sha256: 683af268329ec4fb76f0e0174c3443fe254e061fa943eec665063a9ebd167dcc
+  archived: '2026-12-24'
+  pages: 5
+  lang: fr+ar
+- id: hcp-personnes-agees-rgph-2024
+  title: 'Les personnes âgées au Maroc : analyse issue du RGPH de 2024 (décembre 2025)'
+  year: 2025
+  theme: statistiques
+  type: Rapport
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/246236/
+  source_page: https://www.hcp.ma/Les-personnes-agees-au-Maroc-Analyse-issue-du-RGPH-de-2024-Decembre-2025_a4229.html
+  publisher: HCP
+  note: 'Les 5 millions de personnes de 60 ans et plus (près de 14 % de la population) par région et milieu : vie en ménage, instruction, handicap et dépendance, assurance maladie, lieu de soins en cas
+    de maladie, projections jusqu''en 2050.'
+  original_sha256: f1354b41129585344867daf20a76ab7fa00d9cb6e6782421c8c56c0d2318bd8e
+  file: archive/statistiques/hcp-personnes-agees-rgph-2024.pdf
+  size: 1044215
+  sha256: f1354b41129585344867daf20a76ab7fa00d9cb6e6782421c8c56c0d2318bd8e
+  archived: '2026-12-24'
+  pages: 46
+  lang: fr
+- id: hcp-personnes-agees-rgph-2024-ar
+  title: 'الأشخاص المسنون في المغرب: دراسة مستخلصة من نتائج الإحصاء العام للسكان والسكنى لسنة 2024 (Les personnes âgées au Maroc, RGPH 2024 — version arabe)'
+  year: 2025
+  theme: statistiques
+  type: Rapport
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/246440/
+  source_page: https://www.hcp.ma/Les-personnes-agees-au-Maroc-Analyse-issue-du-RGPH-de-2024-Decembre-2025_a4229.html
+  publisher: HCP
+  note: Version arabe de l'analyse des personnes âgées au Maroc issue du RGPH 2024.
+  original_sha256: 3977cedceb4a5dc98899a8cc194bfb9bf4cf8809a95f28e62c6cde5295aa85d3
+  file: archive/statistiques/hcp-personnes-agees-rgph-2024-ar.pdf
+  size: 691037
+  sha256: 3977cedceb4a5dc98899a8cc194bfb9bf4cf8809a95f28e62c6cde5295aa85d3
+  archived: '2026-12-24'
+  pages: 46
+  lang: ar
+- id: hcp-handicap-rgph-2024
+  title: 'Les personnes en situation de handicap au Maroc : analyse issue du RGPH de 2024 (mars 2026)'
+  year: 2026
+  theme: statistiques
+  type: Rapport
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/247343/
+  source_page: https://www.hcp.ma/Les-personnes-en-situation-de-handicap-au-Maroc-Analyse-issue-du-RGPH-de-2024-Mars-2026_a4269.html
+  publisher: HCP
+  note: '1,73 million de personnes en situation de handicap en 2024 (prévalence 4,8 %, plus élevée en rural) : incapacités par domaine fonctionnel et degré de sévérité, selon l''âge, le sexe, le milieu
+    et la région.'
+  original_sha256: 49bd6824465163e5cf6a28e20ba79dfe0a78c78ada3e7593dbc8d6760af4bae3
+  file: archive/statistiques/hcp-handicap-rgph-2024.pdf
+  size: 1597867
+  sha256: 49bd6824465163e5cf6a28e20ba79dfe0a78c78ada3e7593dbc8d6760af4bae3
+  archived: '2026-12-24'
+  pages: 42
+  lang: fr
+- id: hcp-handicap-rgph-2024-ar
+  title: 'الأشخاص في وضعية إعاقة بالمغرب: دراسة مستخلصة من نتائج الإحصاء العام للسكان والسكنى لسنة 2024 (Les personnes en situation de handicap au Maroc, RGPH 2024 — version arabe)'
+  year: 2026
+  theme: statistiques
+  type: Rapport
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/247342/
+  source_page: https://www.hcp.ma/Les-personnes-en-situation-de-handicap-au-Maroc-Analyse-issue-du-RGPH-de-2024-Mars-2026_a4269.html
+  publisher: HCP
+  note: Version arabe de l'analyse des personnes en situation de handicap au Maroc issue du RGPH 2024.
+  original_sha256: 1d5d33c38800f417f3abe014389910d956c77f663470127d9086bba335182e38
+  file: archive/statistiques/hcp-handicap-rgph-2024-ar.pdf
+  size: 1633603
+  sha256: 1d5d33c38800f417f3abe014389910d956c77f663470127d9086bba335182e38
+  archived: '2026-12-24'
+  pages: 40
+  lang: ar
+- id: hcp-table-mortalite-2009-2010
+  title: La table de mortalité au Maroc 2009-2010 (note d'information du Haut-Commissariat au Plan)
+  year: 2012
+  theme: statistiques
+  type: Statistiques
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/attachment/2234078/
+  source_page: https://www.hcp.ma/La-table-de-mortalite-au-Maroc-2009-2010_a970.html
+  publisher: HCP
+  note: 'Taux bruts de mortalité, quotients de mortalité par âge (infantile 30,2 ‰, infanto-juvénile 36,2 ‰) et espérance de vie selon le sexe et le milieu, tirés de l''enquête démographique à passages
+    répétés 2009-2010. Chiffres anciens : les projections 2024-2060 donnent l''espérance de vie actuelle ; fichier Word (RTF).'
+  lang: fr
+  original_sha256: 7a85b94df1a3eb681bd42c856feb7d7b7903f62da8ba80ed56a75f8d9bd28e31
+  file: archive/statistiques/hcp-table-mortalite-2009-2010.rtf
+  size: 3635142
+  sha256: 7a85b94df1a3eb681bd42c856feb7d7b7903f62da8ba80ed56a75f8d9bd28e31
+  archived: '2026-12-24'
+- id: hcp-table-mortalite-2009-2010-ar
+  title: جدول الوفيات بالمغرب 2009-2010 (La table de mortalité au Maroc 2009-2010 — version arabe)
+  year: 2012
+  theme: statistiques
+  type: Statistiques
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/attachment/2234079/
+  source_page: https://www.hcp.ma/La-table-de-mortalite-au-Maroc-2009-2010_a970.html
+  publisher: HCP
+  note: Version arabe de la note d'information sur la table de mortalité 2009-2010 (fichier Word, RTF).
+  lang: ar
+  original_sha256: 954b8a5ea60a461363103ec55ff40d120e360ee2bd5e4f298eeab47cf593c5ac
+  file: archive/statistiques/hcp-table-mortalite-2009-2010-ar.rtf
+  size: 3833708
+  sha256: 954b8a5ea60a461363103ec55ff40d120e360ee2bd5e4f298eeab47cf593c5ac
+  archived: '2026-12-24'
+- id: hcp-enquete-nationale-famille-2025
+  title: Enquête nationale sur la famille 2025 — rapport des premiers résultats
+  year: 2026
+  theme: statistiques
+  type: Enquête / Étude
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/247507/
+  source_page: https://www.hcp.ma/Conference-Debat-pour-la-presentation-des-principaux-resultats-de-l-ENF2025_a4293.html
+  publisher: HCP
+  note: Structure des familles et des ménages, solidarités, nuptialité et divorce, fécondité (1,98 enfant par femme), usage de la contraception et raisons de sa non-utilisation, vécu des personnes âgées.
+  original_sha256: 45c29c013ac0c5c0c33fb45a86c8f3777a6b9f6e360d740d19a71e5839e6e831
+  file: archive/statistiques/hcp-enquete-nationale-famille-2025.pdf
+  size: 3361290
+  sha256: 45c29c013ac0c5c0c33fb45a86c8f3777a6b9f6e360d740d19a71e5839e6e831
+  archived: '2026-12-24'
+  pages: 159
+  lang: fr
+- id: hcp-enquete-nationale-famille-2025-synthese
+  title: Enquête nationale sur la famille 2025 — synthèse des premiers résultats (français et arabe)
+  year: 2026
+  theme: statistiques
+  type: Enquête / Étude
+  source: HCP — Population & démographie
+  url: https://www.hcp.ma/file/247561/
+  source_page: https://www.hcp.ma/Synthese-des-premiers-resultats-de-l-enquete-Nationale-sur-la-Famille_a4289.html
+  publisher: HCP
+  note: Synthèse bilingue (français et arabe) des premiers résultats de l'enquête nationale sur la famille 2025.
+  original_sha256: ff04f332baa043ff74d5ee17b719c5e349cbb22508f8be991a64df74503842a2
+  file: archive/statistiques/hcp-enquete-nationale-famille-2025-synthese.pdf
+  size: 5331466
+  sha256: ff04f332baa043ff74d5ee17b719c5e349cbb22508f8be991a64df74503842a2
+  archived: '2026-12-24'
+  pages: 47
+  lang: fr+ar

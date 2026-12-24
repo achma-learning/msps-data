@@ -13,7 +13,7 @@ Per entry it writes back: file, size, sha256, archived (date), and compressed: t
 Ghostscript shrank the PDF (only kept if it saves >= 25 %; original stays on sante.gov.ma).
 Needs: curl, gs (ghostscript). Idempotent: entries that already have `file` are skipped.
 """
-import argparse, re, concurrent.futures as cf, datetime, hashlib, shutil, subprocess, sys, tempfile
+import argparse, re, concurrent.futures as cf, datetime, hashlib, shutil, subprocess, sys, tempfile, zipfile
 from pathlib import Path
 from urllib.parse import unquote
 import yaml
@@ -55,17 +55,28 @@ def compress_pdf(src, dst):
         return False
     return r.returncode == 0 and dst.exists() and dst.stat().st_size <= 0.75 * src.stat().st_size
 
-MAGIC = ((b"%PDF-", "pdf"), (b"\x89PNG", "png"), (b"\xff\xd8\xff", "jpg"))
+MAGIC = ((b"%PDF-", "pdf"), (b"\x89PNG", "png"), (b"\xff\xd8\xff", "jpg"), (b"{\\rtf", "rtf"))
+OOXML = (("xl/", "xlsx"), ("word/", "docx"), ("ppt/", "pptx"))  # Office files are zip archives: the folder inside says which
 
-def ext_for(url, ctype, head=b""):
-    """Extension from the server's type, else the URL (query string dropped), else the file's first bytes:
-    a link such as …/download/4062 served as application/octet-stream is still a PDF."""
+def ext_for(url, ctype, head=b"", path=None):
+    """Extension from the server's type, else the URL (query string dropped), else the file's content:
+    a link such as …/download/4062 or hcp.ma/file/245768/ served as application/octet-stream is still a PDF,
+    an RTF or an Excel file."""
     if ctype in EXT_BY_TYPE:
         return EXT_BY_TYPE[ctype]
     tail = unquote(url.split("?", 1)[0].rstrip("/").rsplit("/", 1)[-1]).rsplit(".", 1)
     if len(tail) == 2 and tail[1].isalnum() and len(tail[1]) <= 4:
         return tail[1].lower()
-    return next((e for sig, e in MAGIC if head.startswith(sig)), "bin")
+    e = next((e for sig, e in MAGIC if head.startswith(sig)), None)
+    if e:
+        return e
+    if head.startswith(b"PK\x03\x04") and path:
+        try:
+            names = zipfile.ZipFile(path).namelist()
+        except zipfile.BadZipFile:
+            return "bin"
+        return next((e for top, e in OOXML if any(n.startswith(top) for n in names)), "zip")
+    return "bin"
 
 def archive_one(d, compress):
     """Download one entry into archive/<theme>/<id>.<ext>. Returns the fields to merge into the entry."""
@@ -87,7 +98,7 @@ def archive_one(d, compress):
         if via is None:
             raise RuntimeError(" / ".join(errors))
         original_sha = sha256(raw)  # before compression: lets import_local.py spot identical personal copies
-        ext = ext_for(d["url"], ctype, raw.read_bytes()[:8])
+        ext = ext_for(d["url"], ctype, raw.read_bytes()[:8], raw)
         out, extra = raw, {}
         if ext == "pdf" and compress and raw.stat().st_size > COMPRESS_ABOVE:
             small = Path(td) / "small.pdf"
