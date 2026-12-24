@@ -693,6 +693,9 @@ documents:
   lang: fr
   guides2print: true
   pages: 2
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_s21_fiche%20A4%20calculateur%20logigramme%20de%20PEC.pdf
+    label: 'Copie OMS (NCD CCS) : même texte'
 - id: guide-devaluation-et-de-prise-en-charge-du-risque-cardiovasc
   title: GUIDE D’EVALUATION ET DE PRISE EN CHARGE DU RISQUE CARDIOVASCULAIRE
   year: 2023
@@ -756,6 +759,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Documents/2023/03/Protocoles%20Fili%C3%A8res%20DE%20SOINS%20UNCV.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_S23_Protocoles%20Fili%c3%a8res%20DE%20SOINS%20UNCV.pdf
+    label: 'Copie OMS (NCD CCS) : version voisine (86 p., texte identique à ~70 %)'
 - id: avc-orientation-et-prise-en-charge
   title: 'AVC: Orientation et prise en charge'
   year: 2023
@@ -772,6 +777,9 @@ documents:
   lang: fr+ar
   affiche: true
   guides2print: true
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_S23_Logigramme%20AVC.png
+    label: 'Copie OMS (NCD CCS) : fichier identique'
 - id: logigramme-filieres-de-soins-avc
   title: Logigramme filières de soins AVC
   year: 2023
@@ -788,6 +796,9 @@ documents:
   lang: fr+ar
   affiche: true
   guides2print: true
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_S23_Logigramme%20fili%c3%a8res%20de%20soins%20AVC.png
+    label: 'Copie OMS (NCD CCS) : fichier identique'
 - id: logigramme-filieres-de-soins-sca
   title: Logigramme filières de soins SCA
   year: 2023
@@ -804,6 +815,9 @@ documents:
   lang: fr
   affiche: true
   guides2print: true
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_S23_Logigramme%20fili%c3%a8res%20de%20soins%20SCA.png
+    label: 'Copie OMS (NCD CCS) : fichier identique'
 - id: logigramme-sca-st-negatif
   title: Logigramme SCA ST négatif
   year: 2023
@@ -820,6 +834,9 @@ documents:
   lang: fr
   affiche: true
   guides2print: true
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_S23_Logigramme%20SCA%20ST%20n%c3%a9gatif.png
+    label: 'Copie OMS (NCD CCS) : fichier identique'
 - id: logigramme-sca-st-positif
   title: Logigramme SCA ST positif
   year: 2023
@@ -836,6 +853,9 @@ documents:
   lang: fr
   affiche: true
   guides2print: true
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_S23_Logigramme%20SCA%20ST%20positif.png
+    label: 'Copie OMS (NCD CCS) : fichier identique'
 - id: referentiel-de-depistage-et-de-prise-en-charge-de-la-surdite
   title: Référentiel de Dépistage et de Prise en Charge de la Surdité Chez l’Enfant
   year: 2022
@@ -998,6 +1018,9 @@ documents:
   sha256: 0a86ffdefcd8589ebe473897b2aba55026078ec2ede06fff63c15dd6f1af5622
   archived: '2026-12-12'
   lang: fr
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B5_s21_Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VF.pdf
+    label: 'Copie OMS (NCD CCS) : fichier identique'
 - id: plan-strategique-national-de-lutte-contre-le-sida-plan-dexte
   title: Plan Stratégique National de Lutte contre le SIDA (Plan d’extension 2023)
   year: 2021
@@ -1217,6 +1240,9 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1bib_GUIDE%20Paquet%20Minimum%20Services%20EN%20ADDICTOLOGIE.pdf
+    label: 'Copie OMS (NCD CCS) : même guide, autre mise en page (88 p.)'
 - id: protocole-national-de-prevention-et-de-gestion-des-overdoses
   title: Protocole National de Prévention et de Gestion des Overdoses chez les Consommateurs de Drogues au MAROC
   year: 2019
@@ -1245,6 +1271,9 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr+ar
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B12_s21_PLAN%20STRATEGIQUE%20NATIONAL%20DE%20PREVENTION%20ET%20DE%20PRISE%20EN%20CHARGE%20DES%20TROUBLES%20ADDICTIFS%20(1).pdf
+    label: 'Copie OMS (NCD CCS) : même texte'
 - id: programme-national-de-nutrition
   title: Programme National de Nutrition
   year: 2019
@@ -1299,7 +1328,8 @@ documents:
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/10/Guide%20national%20de%20reference%20(1).pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
-  note: 'DELM, Programme national de lutte contre les addictions : inclusion, évaluation initiale, induction et suivi du traitement à la méthadone. Volet clinique ; le volet réglementaire est le « Guide de réglementation de la méthadone 2018 ».'
+  note: 'DELM, Programme national de lutte contre les addictions : inclusion, évaluation initiale, induction et suivi du traitement à la méthadone. Volet clinique ; le volet réglementaire est le « Guide
+    de réglementation de la méthadone 2018 ».'
   compressed: true
   file: archive/addictologie-sante-mentale/guide-national-de-reference.pdf
   size: 1301272
@@ -1310,6 +1340,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/10/Guide%20national%20de%20reference%20%20%281%29.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1bia_Guide%20national%20de%20reference%20Practical%20Guide%20to%20Methadone%20Maintenance%20Therapy%20in%20Morocco.pdf
+    label: 'Copie OMS (NCD CCS) : même texte'
 - id: guide-de-reglementation-de-la-methadone-2018
   title: GUIDE de REGLEMENTATION de la METHADONE 2018
   year: 2018
@@ -1443,6 +1475,9 @@ documents:
   lang: fr
   guides2print: true
   pages: 25
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1bib_Guide%20tabac%20complet%20Smoking%20cessation%20help%20guide.pdf
+    label: 'Copie OMS (NCD CCS) : fichier identique'
 - id: programme-national-de-detection-precocedes-cancers-du-sein-e
   title: Programme National de Détection Précocedes Cancers du Sein et du Col de l’utérus
   year: 2018
@@ -1459,6 +1494,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Documents/Guide_Pratique_v3.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1aic_guide%20de%20la%20detection%20cancer%20du%20sein%20et%20du%20col%20ut%c3%a9rin.pdf
+    label: 'Copie OMS (NCD CCS) : fichier identique'
 - id: guide-de-detection-precoce-des-cancers-du-sein-et-du-col-de
   title: GUIDE DE DÉTECTION PRÉCOCE DES CANCERS DU SEIN ET DU COL DE L’UTÉRUS
   year: 2018
@@ -3400,6 +3437,9 @@ documents:
   lang: fr
   guides2print: true
   pages: 85
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_D1_RBPM%20Hypertention%20arteri%C3%A9lle%20de%20l'adulte.pdf
+    label: 'Copie OMS (base NCD CCS) : version texte, 62 p.'
 - id: syndrome-nephrotique-recommandations-de-bonnes-pratiques-med
   title: 'Syndrome néphrotique : Recommandations de bonnes pratiques médicales'
   year: 2012
@@ -4792,6 +4832,9 @@ documents:
   archived: '2026-12-12'
   bookmarks_added: true
   lang: fr
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B3_Plan%20Strat%c3%a9gique%20MNT%20fin%20Multisectoral%20National%20Strategy%20for%20the%20Prevention%20and%20Control%20of%20Non-Communicable%20Diseases%202019%20-%202029.pdf
+    label: 'Copie OMS (NCD CCS) : fichier identique'
 - id: plan-d-action-national-multisectoriel-de-prevention-et-de-co
   title: Plan d'Action National Multisectoriel de Prévention et de Contrôle des MNT – rapport du bilan (version 09/06/2022)
   year: 2022
@@ -5098,6 +5141,9 @@ documents:
   pages: 57
   bookmarks_added: true
   lang: fr
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_NCD_MAR_B3_4-Strategie-Multisectorielle-de-Prevention-et-de-Controle-MNT-des-version-finale-14-mars-2016.pdf
+    label: 'Copie OMS (NCD CCS) : même texte'
 - id: plan-sante-2025
   title: Plan « Santé 2025 » — 3 piliers, 25 axes, 125 actions
   year: 2018
@@ -7038,7 +7084,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-1961-06-du-4-aout-2006-port
-  title: Arrêté du ministre de la santé n° 1961-06 du 4 aout 2006 portant approbation de la convention nationale conclue entre les organismes gestionnaires de l'assurance maladie obligatoire et les médecins et les établissements de soins du secteur privé
+  title: Arrêté du ministre de la santé n° 1961-06 du 4 aout 2006 portant approbation de la convention nationale conclue entre les organismes gestionnaires de l'assurance maladie obligatoire et les médecins
+    et les établissements de soins du secteur privé
   year: 1961
   theme: reglementation
   type: Arrêté
@@ -7060,7 +7107,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-239-07-du-6-mars-2007-porta
-  title: Arrêté du ministre de la santé n° 239-07 du 6 mars 2007 portant approbation de l’avenant n° 1 à la convention nationale conclue entre les organismes gestionnaires de l’assurance maladie obligatoire et les médecins et les établissements de soins
+  title: Arrêté du ministre de la santé n° 239-07 du 6 mars 2007 portant approbation de l’avenant n° 1 à la convention nationale conclue entre les organismes gestionnaires de l’assurance maladie obligatoire
+    et les médecins et les établissements de soins
   year: 2007
   theme: reglementation
   type: Arrêté
@@ -7080,7 +7128,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-2284-05-du-7-novembre-2005
-  title: Arrêté du ministre de la santé n° 2284-05 du 7 novembre 2005 fixant la liste des maladies donnant lieu à exonération de la rémunération des services et prestations rendus par les hôpitaux et services relevant du ministère de la santé
+  title: Arrêté du ministre de la santé n° 2284-05 du 7 novembre 2005 fixant la liste des maladies donnant lieu à exonération de la rémunération des services et prestations rendus par les hôpitaux et services
+    relevant du ministère de la santé
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -7102,7 +7151,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-n-2516-05-du-5-septembre-2005-fixant-la-liste-des-app
-  title: Arrêté n° 2516-05 du 5 septembre 2005 fixant la liste des appareils de prothèse et d'orthèse médicales, des dispositifs médicaux et implants admis au remboursement ou à la prise en charge au titre de l'AMO et implants....
+  title: Arrêté n° 2516-05 du 5 septembre 2005 fixant la liste des appareils de prothèse et d'orthèse médicales, des dispositifs médicaux et implants admis au remboursement ou à la prise en charge au titre
+    de l'AMO et implants....
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -7325,7 +7375,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-conjoint-du-ministre-de-la-sante-et-du-ministre-des-f
-  title: Arrêté conjoint du ministre de la santé et du ministre des finances et de la privatisation n° 10-04 fixant les tarifs des services et prestations rendus par les hôpitaux et services relevant du ministère de la santé
+  title: Arrêté conjoint du ministre de la santé et du ministre des finances et de la privatisation n° 10-04 fixant les tarifs des services et prestations rendus par les hôpitaux et services relevant du
+    ministère de la santé
   year: null
   theme: reglementation
   type: Arrêté
@@ -7693,7 +7744,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-conjoint-du-ministre-de-la-justice-et-du-ministre-de
-  title: Arrêté conjoint du ministre de la justice et du ministre de la santé n° 1317-04 du 29 juillet 2004 portant application des articles 10, 14 et 15 de la loi n° 16-98 relative au don, au prélèvement et à la transplantation d’organes
+  title: Arrêté conjoint du ministre de la justice et du ministre de la santé n° 1317-04 du 29 juillet 2004 portant application des articles 10, 14 et 15 de la loi n° 16-98 relative au don, au prélèvement
+    et à la transplantation d’organes
   year: 2004
   theme: reglementation
   type: Arrêté
@@ -7713,7 +7765,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-1318-04-du-29-juillet-2004
-  title: Arrêté du ministre de la santé n° 1318-04 du 29 juillet 2004 portant application de l’article 17 de la loi n° 16-98 relative au don, au prélèvement et à la transplantation d’organes et de tissus humains
+  title: Arrêté du ministre de la santé n° 1318-04 du 29 juillet 2004 portant application de l’article 17 de la loi n° 16-98 relative au don, au prélèvement et à la transplantation d’organes et de tissus
+    humains
   year: 2004
   theme: reglementation
   type: Arrêté
@@ -7733,7 +7786,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-conjoint-du-ministre-de-la-justice-et-du-ministre-de-2
-  title: Arrêté conjoint du ministre de la justice et du ministre de la santé n° 1319-04 du 29 juillet 2004 portant application de l’article 24 de la loi n° 16-98 relative au don, au prélèvement et à la transplantation d’organes et de tissus humains
+  title: Arrêté conjoint du ministre de la justice et du ministre de la santé n° 1319-04 du 29 juillet 2004 portant application de l’article 24 de la loi n° 16-98 relative au don, au prélèvement et à la
+    transplantation d’organes et de tissus humains
   year: 2004
   theme: reglementation
   type: Arrêté
@@ -7907,6 +7961,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Reglementation/ProtectionSante/Documents/loi%20n%20%C2%B0%2015-91.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://extranet.who.int/ncdccs/Data/Morocco_Law_n%c2%b015_1991_FR_Gazette.pdf
+    label: 'Copie OMS (NCD CCS) : Bulletin officiel n° 4318 du 2 août 1995'
   original_sha256: e2a74db38b1b48e25fe4e4cb603907158ceeecb2d6d70884572db69ab6c7dbae
   file: archive/reglementation/loi-n-15-91-promulgue-par-le-dahir-1-91-112-du-26-06-1995-re.pdf
   size: 86248
@@ -8064,7 +8120,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-publique-n-1341-77-du-2-mohar
-  title: Arrêté du ministre de la santé publique n° 1341-77 du 2 moharrem 1398 ( 13 décembre 1977 ) fixant la nomenclature générale des actes professionnelle des médecins, chirurgiens-dentistes, sages-femmes et auxiliaires médicaux
+  title: Arrêté du ministre de la santé publique n° 1341-77 du 2 moharrem 1398 ( 13 décembre 1977 ) fixant la nomenclature générale des actes professionnelle des médecins, chirurgiens-dentistes, sages-femmes
+    et auxiliaires médicaux
   year: 1977
   theme: reglementation
   type: Arrêté
@@ -8082,7 +8139,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-des-finances-et-de-la-privatisation-n-167
-  title: Arrêté du ministre des finances et de la privatisation n° 1670-03 du 20 joumada II 1424 ( 19 août 2003 ) fixant la nomenclature des pièces justificatives des propositions d'engagement des dépenses de l'Etat
+  title: Arrêté du ministre des finances et de la privatisation n° 1670-03 du 20 joumada II 1424 ( 19 août 2003 ) fixant la nomenclature des pièces justificatives des propositions d'engagement des dépenses
+    de l'Etat
   year: 2003
   theme: reglementation
   type: Arrêté
@@ -8518,7 +8576,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-des-finances-et-des-investissements-exter
-  title: Arrêté du ministre des finances et des investissements extérieurs n° 1542-96 du 5 rabii I 1417 ( 22 juillet 1996 ) excluant du champ d'application du Régime collectif d'allocation de retraite, une catégorie du personnel du centre hospitalier Ibn Sina
+  title: Arrêté du ministre des finances et des investissements extérieurs n° 1542-96 du 5 rabii I 1417 ( 22 juillet 1996 ) excluant du champ d'application du Régime collectif d'allocation de retraite,
+    une catégorie du personnel du centre hospitalier Ibn Sina
   year: 1996
   theme: reglementation
   type: Arrêté
@@ -8778,7 +8837,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: dahir-n-1-99-126-du-15-safar-1421-19-mai-2000-portant-public
-  title: Dahir n° 1-99-126 du 15 safar 1421 ( 19 mai 2000 ) portant publication de la convention commune sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs faite à Vienne le 29 septembre 1997
+  title: Dahir n° 1-99-126 du 15 safar 1421 ( 19 mai 2000 ) portant publication de la convention commune sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs
+    faite à Vienne le 29 septembre 1997
   year: 1997
   theme: reglementation
   type: Loi / Dahir
@@ -8798,7 +8858,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: dahir-n-1-96-92-du-24-novembre-2000-portant-publication-de-l
-  title: Dahir n° 1-96-92 du 24 novembre 2000 portant publication de la convention de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination faite à Bâle le 22 mars 1989
+  title: Dahir n° 1-96-92 du 24 novembre 2000 portant publication de la convention de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination faite à Bâle le 22 mars
+    1989
   year: 1989
   theme: reglementation
   type: Loi / Dahir
@@ -8829,6 +8890,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Reglementation/dechets/Documents/loi%20n%C2%B0%2028-00%20%28fr%29.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://www.sante.gov.ma/Reglementation/dechets/Documents/loi%20n%C2%B0%2028-00.pdf
+    label: Réglementation › Déchets (même texte)
   original_sha256: 1f32d43baa907c102f7dcf41786e3a84f4753a25340249659fc57d751d895e02
   file: archive/reglementation/loi-n-28-00-promulguee-par-le-dahir-n-1-06-153-du-22-11-2006.pdf
   size: 533661
@@ -8937,7 +9000,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: decret-n-2-84-31-du-21-janvier-1985-pris-pour-l-application
-  title: Décret n° 2-84-31 du 21 janvier 1985 pris pour l'application de la loi n° 22-82 relative au Laboratoire officiel d'analyses et de recherches chimiques de Casablanca, promulguée par dahir n° 1-83-179 du 5 octobre 1984.
+  title: Décret n° 2-84-31 du 21 janvier 1985 pris pour l'application de la loi n° 22-82 relative au Laboratoire officiel d'analyses et de recherches chimiques de Casablanca, promulguée par dahir n° 1-83-179
+    du 5 octobre 1984.
   year: 1984
   theme: reglementation
   type: Décret
@@ -9352,7 +9416,8 @@ documents:
   archived: '2026-12-13'
   lang: fr
 - id: arrete-du-ministre-de-la-sante-n-902-08-du-21-juillet-2008-f
-  title: Arrêté du ministre de la santé n° 902-08 du 21 juillet 2008 fixant les normes techniques d’installation, de salubrité et de surface relatives au local devant abriter une officine de pharmacie ainsi que les normes techniques relatives aux
+  title: Arrêté du ministre de la santé n° 902-08 du 21 juillet 2008 fixant les normes techniques d’installation, de salubrité et de surface relatives au local devant abriter une officine de pharmacie ainsi
+    que les normes techniques relatives aux
   year: 2008
   theme: reglementation
   type: Arrêté
@@ -17249,6 +17314,9 @@ documents:
   archived: '2026-12-19'
   lang: ar
   pages: 3
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/Morocco_Law_n%c2%b015_1991_AR.pdf
+    label: 'Copie OMS (NCD CCS) : Bulletin officiel, version arabe (5 p.)'
 - id: 554-65-decret-royal-n-554-65-declaration-obligatoire
   title: مرسوم ملكي رقم 554.65 بوجوب التصريح ببعض الأمراض (décret royal n° 554-65, déclaration obligatoire)
   year: 1967
@@ -22438,6 +22506,9 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 80
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B5_Plan%20Francais%202010-2019.pdf
+    label: 'Copie OMS (NCD CCS) : fichier identique'
 - id: populations-cibles-2013-fichier-excel
   title: Populations cibles 2013 (fichier Excel)
   year: 2013
@@ -22468,6 +22539,9 @@ documents:
   lang: fr
   bookmarks_added: true
   pages: 73
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B14_Guide%20Strat%c3%a9gie%20Nutrition-B14%20(1).pdf
+    label: 'Copie OMS (NCD CCS) : même texte (72 p.)'
 - id: directives-dietetiques-et-sanitaires-pour-la-preparation-des
   title: Directives diététiques et sanitaires pour la préparation des menus des cantines scolaires et internats
   year: 2017
@@ -23760,7 +23834,8 @@ documents:
   lang: fr
   pages: 4
 - id: arrete-n-830-06-du-20-avril-2006-fixant-le-cadre-conventionn
-  title: Arrêté n° 830-06 du 20 avril 2006 fixant le cadre conventionnel type pour les conventions nationales à conclure entre les organismes gestionnaires de l'Assurance maladie obligatoire de base et les conseils nationaux des ordres prof des médecins..........
+  title: Arrêté n° 830-06 du 20 avril 2006 fixant le cadre conventionnel type pour les conventions nationales à conclure entre les organismes gestionnaires de l'Assurance maladie obligatoire de base et
+    les conseils nationaux des ordres prof des médecins..........
   year: 2006
   theme: reglementation
   type: Arrêté
@@ -23781,7 +23856,8 @@ documents:
   lang: fr
   pages: 11
 - id: arrete-du-ministre-de-la-sante-n-313-07-du-16-fevrier-2007-a
-  title: Arrêté du ministre de la santé n° 313-07 du 16 février 2007 approuvant les tarifs nationaux de référence pour le remboursement ou la prise en charge des appareillages et dispositifs médicaux au titre de l’assurance maladie obligatoire
+  title: Arrêté du ministre de la santé n° 313-07 du 16 février 2007 approuvant les tarifs nationaux de référence pour le remboursement ou la prise en charge des appareillages et dispositifs médicaux au
+    titre de l’assurance maladie obligatoire
   year: 2007
   theme: reglementation
   type: Arrêté
@@ -23804,7 +23880,8 @@ documents:
   lang: fr
   pages: 7
 - id: arrete-conjoint-n-836-08-du-29-septembre-2008-fixant-les-var
-  title: Arrêté conjoint n° 836-08 du 29 septembre 2008 fixant les variables iées aux conditions de vie, les coefficients de pondération du revenu déclaré, les indices de calcul du score patrimonial, les indices de calcul des scores des conditions socioéconomique
+  title: Arrêté conjoint n° 836-08 du 29 septembre 2008 fixant les variables iées aux conditions de vie, les coefficients de pondération du revenu déclaré, les indices de calcul du score patrimonial, les
+    indices de calcul des scores des conditions socioéconomique
   year: 2008
   theme: reglementation
   type: Arrêté
@@ -23825,7 +23902,8 @@ documents:
   lang: fr
   pages: 5
 - id: arrete-conjoint-du-ministre-de-linterieur-du-ministre-de-lec
-  title: Arrêté conjoint du ministre de l’intérieur, du ministre de l’économie, de la ministre de la santé et du ministre de l’agriculture et n° 837-08 définissant le modèle du formulaire de demande du bénéfice du régime d’assistance médicale
+  title: Arrêté conjoint du ministre de l’intérieur, du ministre de l’économie, de la ministre de la santé et du ministre de l’agriculture et n° 837-08 définissant le modèle du formulaire de demande du
+    bénéfice du régime d’assistance médicale
   year: null
   theme: reglementation
   type: Arrêté
@@ -23846,7 +23924,8 @@ documents:
   lang: fr
   pages: 2
 - id: arrete-n-2517-05-du-5-septembre-2005-fixant-la-liste-des-med
-  title: Arrêté n° 2517-05 du 5 septembre 2005 fixant la liste des médicaments admis au remboursement au titre de l'AMO et la liste des médicaments donnant droit à exonération totale ou partielle des frais restant à la charge du bénéféciaire
+  title: Arrêté n° 2517-05 du 5 septembre 2005 fixant la liste des médicaments admis au remboursement au titre de l'AMO et la liste des médicaments donnant droit à exonération totale ou partielle des frais
+    restant à la charge du bénéféciaire
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -23867,7 +23946,8 @@ documents:
   lang: fr
   pages: 26
 - id: arrete-n-929-06-du-15-5-2006-completant-l-arrete-n-2517-05-f
-  title: Arrêté n° 929-06 du 15-5-2006 complétant l'Arrêté n° 2517-05 fixant la liste des médicaments admis au remboursement au titre de l'AMO et la liste des médicaments donnant droit à exonération totale ou partielle des frais restant à la charge du bénéficiair
+  title: Arrêté n° 929-06 du 15-5-2006 complétant l'Arrêté n° 2517-05 fixant la liste des médicaments admis au remboursement au titre de l'AMO et la liste des médicaments donnant droit à exonération totale
+    ou partielle des frais restant à la charge du bénéficiair
   year: 2006
   theme: reglementation
   type: Arrêté
@@ -25460,7 +25540,8 @@ documents:
   lang: fr
   pages: 12
 - id: arrete-de-la-ministre-de-la-sante-n-2315-08-du-25-decembre-2
-  title: Arrêté de la ministre de la santé n° 2315-08 du 25 décembre 2008 fixant la liste des appareils de prothèse et d'orthèse médicales, des dispositifs médicaux et implants admis au remboursement au titre de l'assurance maladie obligatoire
+  title: Arrêté de la ministre de la santé n° 2315-08 du 25 décembre 2008 fixant la liste des appareils de prothèse et d'orthèse médicales, des dispositifs médicaux et implants admis au remboursement au
+    titre de l'assurance maladie obligatoire
   year: 2008
   theme: reglementation
   type: Arrêté
@@ -25481,7 +25562,8 @@ documents:
   lang: fr
   pages: 89
 - id: arrete-de-la-ministre-de-la-sante-n-2314-08-du-25-decembre-2
-  title: Arrêté de la ministre de la santé n° 2314-08 du 25 décembre 2008 approuvant les tarifs nationaux de référence pour le remboursement des appareillages et dispositifs médicaux au titre de l'assurance maladie obligatoire
+  title: Arrêté de la ministre de la santé n° 2314-08 du 25 décembre 2008 approuvant les tarifs nationaux de référence pour le remboursement des appareillages et dispositifs médicaux au titre de l'assurance
+    maladie obligatoire
   year: 2008
   theme: reglementation
   type: Arrêté
@@ -25500,7 +25582,8 @@ documents:
   lang: fr
   pages: 53
 - id: arrete-du-ministre-des-finances-et-de-la-privatisation-n-229
-  title: Arrêté du ministre des finances et de la privatisation n° 2290-05 du 15 novembre 2005 relatif aux états financiers et statistiques exigibles des organismes gestionnaires de l'assurance maladie obligatoire de base
+  title: Arrêté du ministre des finances et de la privatisation n° 2290-05 du 15 novembre 2005 relatif aux états financiers et statistiques exigibles des organismes gestionnaires de l'assurance maladie
+    obligatoire de base
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -25519,7 +25602,8 @@ documents:
   lang: fr
   pages: 14
 - id: arrete-du-ministre-des-finances-et-de-la-privatisation-n--2
-  title: Arrêté du ministre des finances et de la privatisation n° 2291-05 du 15 novembre 2005 pris pour l'application des dispositions relatives à l'organisation financière de l'assurance maladie obligatoire de base
+  title: Arrêté du ministre des finances et de la privatisation n° 2291-05 du 15 novembre 2005 pris pour l'application des dispositions relatives à l'organisation financière de l'assurance maladie obligatoire
+    de base
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -25591,7 +25675,8 @@ documents:
   lang: fr
   pages: 1
 - id: loi-n-65-00-portant-code-de-la-couverture-medicale-de-base-v
-  title: ظهير شريف رقم 1.02.296 صادر في 25 من رجب 1423 (3 أكتوبر 2002) بتنفيذ القانون رقم 65.00 بمثابة مدونة التغطية الصحية الأساسية (Loi n° 65-00 portant code de la couverture médicale de base — version arabe)
+  title: ظهير شريف رقم 1.02.296 صادر في 25 من رجب 1423 (3 أكتوبر 2002) بتنفيذ القانون رقم 65.00 بمثابة مدونة التغطية الصحية الأساسية (Loi n° 65-00 portant code de la couverture médicale de base — version
+    arabe)
   year: 2002
   theme: reglementation
   type: Loi / Dahir
@@ -25629,7 +25714,8 @@ documents:
   lang: ar
   pages: 4
 - id: decret-n-2-05-733-du-18-juillet-2005-pris-pour-l-application
-  title: مرسوم رقم 2.05.733 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتطبيق القانون رقم 65.00 بمثابة مدونة التغطية الصحية الأساسية (Décret n° 2-05-733 du 18 juillet 2005 pris pour l'application de la loi n° 65-00 — version arabe)
+  title: مرسوم رقم 2.05.733 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتطبيق القانون رقم 65.00 بمثابة مدونة التغطية الصحية الأساسية (Décret n° 2-05-733 du 18 juillet 2005 pris pour l'application de
+    la loi n° 65-00 — version arabe)
   year: 2005
   theme: reglementation
   type: Décret
@@ -25648,7 +25734,8 @@ documents:
   lang: ar
   pages: 7
 - id: decret-n-2-05-734-du-18-juillet-2005-fixant-le-taux-de-cotis
-  title: مرسوم رقم 2.05.734 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد نسبة الاشتراك الواجب أداؤه للصندوق الوطني للضمان الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض (Décret n° 2-05-734 du 18 juillet 2005 fixant le taux de cotisation due à la CNSS au titre de l'AMO — version arabe)
+  title: مرسوم رقم 2.05.734 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد نسبة الاشتراك الواجب أداؤه للصندوق الوطني للضمان الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض (Décret n° 2-05-734
+    du 18 juillet 2005 fixant le taux de cotisation due à la CNSS au titre de l'AMO — version arabe)
   year: 2005
   theme: reglementation
   type: Décret
@@ -25669,7 +25756,8 @@ documents:
   lang: ar
   pages: 2
 - id: decret-n-2-05-735-du-18-juillet-2005-fixant-le-taux-de-cotis
-  title: مرسوم رقم 2.05.735 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد نسبة الاشتراك الواجب أداؤه للصندوق الوطني لمنظمات الاحتياط الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض (Décret n° 2-05-735 du 18 juillet 2005 fixant le taux de cotisation due à la CNOPS au titre de l'AMO — version arabe)
+  title: مرسوم رقم 2.05.735 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد نسبة الاشتراك الواجب أداؤه للصندوق الوطني لمنظمات الاحتياط الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض (Décret
+    n° 2-05-735 du 18 juillet 2005 fixant le taux de cotisation due à la CNOPS au titre de l'AMO — version arabe)
   year: 2005
   theme: reglementation
   type: Décret
@@ -25688,7 +25776,8 @@ documents:
   lang: ar
   pages: 2
 - id: decret-n-2-05-736-du-18-juillet-2005-fixant-les-taux-de-couv
-  title: مرسوم رقم 2.05.736 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد نسب تغطية الخدمات الطبية التي يتحملها الصندوق الوطني لمنظمات الاحتياط الاجتماعي (Décret n° 2-05-736 du 18 juillet 2005 fixant les taux de couverture des prestations médicales par la CNOPS — version arabe)
+  title: مرسوم رقم 2.05.736 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد نسب تغطية الخدمات الطبية التي يتحملها الصندوق الوطني لمنظمات الاحتياط الاجتماعي (Décret n° 2-05-736 du 18 juillet 2005
+    fixant les taux de couverture des prestations médicales par la CNOPS — version arabe)
   year: 2005
   theme: reglementation
   type: Décret
@@ -25707,7 +25796,8 @@ documents:
   lang: ar
   pages: 2
 - id: decret-n-2-05-737-du-18-juillet-2005-fixant-les-taux-de-couv
-  title: مرسوم رقم 2.05.737 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد نسب تغطية الخدمات الطبية التي يتحملها الصندوق الوطني للضمان الاجتماعي (Décret n° 2-05-737 du 18 juillet 2005 fixant les taux de couverture des prestations médicales par la CNSS — version arabe)
+  title: مرسوم رقم 2.05.737 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد نسب تغطية الخدمات الطبية التي يتحملها الصندوق الوطني للضمان الاجتماعي (Décret n° 2-05-737 du 18 juillet 2005 fixant les
+    taux de couverture des prestations médicales par la CNSS — version arabe)
   year: 2005
   theme: reglementation
   type: Décret
@@ -25726,7 +25816,8 @@ documents:
   lang: ar
   pages: 2
 - id: decret-n-2-05-738-du-18-juillet-2005-fixant-les-conditions-d
-  title: مرسوم رقم 2.05.738 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد شروط الانخراط والتسجيل في نظام التأمين الإجباري الأساسي عن المرض (Décret n° 2-05-738 du 18 juillet 2005 fixant les conditions d'affiliation et d'immatriculation à l'AMO — version arabe)
+  title: مرسوم رقم 2.05.738 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد شروط الانخراط والتسجيل في نظام التأمين الإجباري الأساسي عن المرض (Décret n° 2-05-738 du 18 juillet 2005 fixant les conditions
+    d'affiliation et d'immatriculation à l'AMO — version arabe)
   year: 2005
   theme: reglementation
   type: Décret
@@ -25745,7 +25836,8 @@ documents:
   lang: ar
   pages: 3
 - id: decret-n-2-05-739-du-18-juillet-2005-fixant-les-categories-d
-  title: مرسوم رقم 2.05.739 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد فئات الأعوان المياومين الخاضعين لنظام التأمين الإجباري الأساسي عن المرض (Décret n° 2-05-739 du 18 juillet 2005 fixant les catégories d'agents journaliers soumis à l'AMO — version arabe)
+  title: مرسوم رقم 2.05.739 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتحديد فئات الأعوان المياومين الخاضعين لنظام التأمين الإجباري الأساسي عن المرض (Décret n° 2-05-739 du 18 juillet 2005 fixant les
+    catégories d'agents journaliers soumis à l'AMO — version arabe)
   year: 2005
   theme: reglementation
   type: Décret
@@ -25764,7 +25856,8 @@ documents:
   lang: ar
   pages: 1
 - id: decret-n-2-05-740-du-18-juillet-2005-organisation-financiere
-  title: مرسوم رقم 2.05.740 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتطبيق أحكام القانون رقم 65.00 المتعلقة بالتنظيم المالي للتأمين الإجباري الأساسي عن المرض (Décret n° 2-05-740 du 18 juillet 2005, organisation financière de l'AMO — version arabe)
+  title: مرسوم رقم 2.05.740 صادر في 11 من جمادى الآخرة 1426 (18 يوليو 2005) بتطبيق أحكام القانون رقم 65.00 المتعلقة بالتنظيم المالي للتأمين الإجباري الأساسي عن المرض (Décret n° 2-05-740 du 18 juillet 2005,
+    organisation financière de l'AMO — version arabe)
   year: 2005
   theme: reglementation
   type: Décret
@@ -25783,7 +25876,8 @@ documents:
   lang: ar
   pages: 2
 - id: arrete-n-2284-05-du-7-novembre-2005-maladies-exonerees-a-l-h
-  title: قرار لوزير الصحة رقم 2284.05 صادر في 4 شوال 1426 (7 نوفمبر 2005) بتحديد قائمة الأمراض المعفاة من أداء أجرة عن الخدمات التي تقدمها المستشفيات (Arrêté n° 2284-05 du 7 novembre 2005, maladies exonérées à l'hôpital — version arabe)
+  title: قرار لوزير الصحة رقم 2284.05 صادر في 4 شوال 1426 (7 نوفمبر 2005) بتحديد قائمة الأمراض المعفاة من أداء أجرة عن الخدمات التي تقدمها المستشفيات (Arrêté n° 2284-05 du 7 novembre 2005, maladies exonérées
+    à l'hôpital — version arabe)
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -25802,7 +25896,8 @@ documents:
   lang: ar
   pages: 2
 - id: arrete-n-2290-05-du-15-novembre-2005-etats-financiers-des-or
-  title: قرار لوزير المالية والخوصصة رقم 2290.05 صادر في 12 من شوال 1426 (15 نوفمبر 2005) يتعلق بالقوائم المالية والإحصائية للهيئات المكلفة بتدبير التأمين الإجباري الأساسي عن المرض (Arrêté n° 2290-05 du 15 novembre 2005, états financiers des organismes de l'AMO — version arabe)
+  title: قرار لوزير المالية والخوصصة رقم 2290.05 صادر في 12 من شوال 1426 (15 نوفمبر 2005) يتعلق بالقوائم المالية والإحصائية للهيئات المكلفة بتدبير التأمين الإجباري الأساسي عن المرض (Arrêté n° 2290-05 du
+    15 novembre 2005, états financiers des organismes de l'AMO — version arabe)
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -25821,7 +25916,8 @@ documents:
   lang: ar
   pages: 14
 - id: arrete-n-2291-05-du-15-novembre-2005-organisation-financiere
-  title: قرار لوزير المالية والخوصصة رقم 2291.05 صادر في 12 من شوال 1426 (15 نوفمبر 2005) بتطبيق المقتضيات المتعلقة بالتنظيم المالي للتأمين الإجباري الأساسي عن المرض (Arrêté n° 2291-05 du 15 novembre 2005, organisation financière de l'AMO — version arabe)
+  title: قرار لوزير المالية والخوصصة رقم 2291.05 صادر في 12 من شوال 1426 (15 نوفمبر 2005) بتطبيق المقتضيات المتعلقة بالتنظيم المالي للتأمين الإجباري الأساسي عن المرض (Arrêté n° 2291-05 du 15 novembre 2005,
+    organisation financière de l'AMO — version arabe)
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -25840,7 +25936,8 @@ documents:
   lang: ar
   pages: 2
 - id: arrete-n-2515-05-du-5-septembre-2005-hopital-de-jour-version
-  title: قرار لوزير الصحة رقم 2515.05 صادر في 30 من رجب 1426 (5 سبتمبر 2005) بتحديد الخدمات التي يمكن تقديمها في إطار الاستشفاء بالنهار (Arrêté n° 2515-05 du 5 septembre 2005, hôpital de jour — version arabe)
+  title: قرار لوزير الصحة رقم 2515.05 صادر في 30 من رجب 1426 (5 سبتمبر 2005) بتحديد الخدمات التي يمكن تقديمها في إطار الاستشفاء بالنهار (Arrêté n° 2515-05 du 5 septembre 2005, hôpital de jour — version
+    arabe)
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -25859,7 +25956,8 @@ documents:
   lang: ar
   pages: 4
 - id: arrete-n-2516-05-du-5-septembre-2005-protheses-ortheses-et-d
-  title: قرار لوزير الصحة رقم 2516.05 صادر في 30 من رجب 1426 (5 سبتمبر 2005) بتحديد قائمة الأجهزة التعويضية والبدائل الطبية والآلات الطبية المقبول إرجاع مصاريفها (Arrêté n° 2516-05 du 5 septembre 2005, prothèses, orthèses et dispositifs médicaux remboursables — version arabe)
+  title: قرار لوزير الصحة رقم 2516.05 صادر في 30 من رجب 1426 (5 سبتمبر 2005) بتحديد قائمة الأجهزة التعويضية والبدائل الطبية والآلات الطبية المقبول إرجاع مصاريفها (Arrêté n° 2516-05 du 5 septembre 2005,
+    prothèses, orthèses et dispositifs médicaux remboursables — version arabe)
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -25878,7 +25976,8 @@ documents:
   lang: ar
   pages: 6
 - id: arrete-n-2517-05-du-5-septembre-2005-liste-des-medicaments-r
-  title: قرار لوزير الصحة رقم 2517.05 صادر في 30 من رجب 1426 (5 سبتمبر 2005) بتحديد قائمة الأدوية المقبول إرجاع مصاريفها برسم نظام التأمين الإجباري الأساسي عن المرض (Arrêté n° 2517-05 du 5 septembre 2005, liste des médicaments remboursables — version arabe)
+  title: قرار لوزير الصحة رقم 2517.05 صادر في 30 من رجب 1426 (5 سبتمبر 2005) بتحديد قائمة الأدوية المقبول إرجاع مصاريفها برسم نظام التأمين الإجباري الأساسي عن المرض (Arrêté n° 2517-05 du 5 septembre 2005,
+    liste des médicaments remboursables — version arabe)
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -25897,7 +25996,8 @@ documents:
   lang: ar
   pages: 32
 - id: arrete-n-2518-05-du-5-septembre-2005-ald-et-alc-version-arab
-  title: قرار لوزير الصحة رقم 2518.05 صادر في 30 من رجب 1426 (5 سبتمبر 2005) بتحديد قائمة الأمراض الخطيرة والأمراض التي يترتب عنها عجز يتطلب علاجا طويل الأمد أو باهظ الثمن (Arrêté n° 2518-05 du 5 septembre 2005, ALD et ALC — version arabe)
+  title: قرار لوزير الصحة رقم 2518.05 صادر في 30 من رجب 1426 (5 سبتمبر 2005) بتحديد قائمة الأمراض الخطيرة والأمراض التي يترتب عنها عجز يتطلب علاجا طويل الأمد أو باهظ الثمن (Arrêté n° 2518-05 du 5 septembre
+    2005, ALD et ALC — version arabe)
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -25916,7 +26016,8 @@ documents:
   lang: ar
   pages: 3
 - id: arrete-n-2519-05-du-5-septembre-2005-suivi-medical-de-la-gro
-  title: قرار لوزير الصحة رقم 2519.05 صادر في 30 من رجب 1426 (5 سبتمبر 2005) بتحديد شروط ومراحل التتبع الطبي للحمل والولادة وتوابعها (Arrêté n° 2519-05 du 5 septembre 2005, suivi médical de la grossesse et de l'accouchement — version arabe)
+  title: قرار لوزير الصحة رقم 2519.05 صادر في 30 من رجب 1426 (5 سبتمبر 2005) بتحديد شروط ومراحل التتبع الطبي للحمل والولادة وتوابعها (Arrêté n° 2519-05 du 5 septembre 2005, suivi médical de la grossesse
+    et de l'accouchement — version arabe)
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -25954,7 +26055,8 @@ documents:
   lang: ar
   pages: 4
 - id: arrete-n-929-06-du-15-mai-2006-completant-l-arrete-n-2517-05
-  title: قرار لوزير الصحة رقم 929.06 صادر في 17 من ربيع الآخر 1427 (15 ماي 2006) بتتميم القرار رقم 2517.05 المتعلق بقائمة الأدوية المقبول إرجاع مصاريفها (Arrêté n° 929-06 du 15 mai 2006 complétant l'arrêté n° 2517-05 — version arabe)
+  title: قرار لوزير الصحة رقم 929.06 صادر في 17 من ربيع الآخر 1427 (15 ماي 2006) بتتميم القرار رقم 2517.05 المتعلق بقائمة الأدوية المقبول إرجاع مصاريفها (Arrêté n° 929-06 du 15 mai 2006 complétant l'arrêté
+    n° 2517-05 — version arabe)
   year: 2006
   theme: reglementation
   type: Arrêté
@@ -25973,7 +26075,8 @@ documents:
   lang: ar
   pages: 7
 - id: arrete-conjoint-n-836-08-du-29-septembre-2008-ramed-variable
-  title: 'قرار مشترك رقم 836.08 صادر في 28 من رمضان 1429 (29 سبتمبر 2008) بتحديد المتغيرات المرتبطة بالظروف المعيشية للأسرة ومعاملات ترجيحها برسم نظام المساعدة الطبية (Arrêté conjoint n° 836-08 du 29 septembre 2008, RAMED : variables et coefficients d''éligibilité — version arabe)'
+  title: 'قرار مشترك رقم 836.08 صادر في 28 من رمضان 1429 (29 سبتمبر 2008) بتحديد المتغيرات المرتبطة بالظروف المعيشية للأسرة ومعاملات ترجيحها برسم نظام المساعدة الطبية (Arrêté conjoint n° 836-08 du 29 septembre
+    2008, RAMED : variables et coefficients d''éligibilité — version arabe)'
   year: 2008
   theme: reglementation
   type: Arrêté
@@ -25991,7 +26094,8 @@ documents:
   archived: '2026-12-19'
   lang: ar
 - id: arrete-conjoint-n-837-08-du-29-septembre-2008-formulaire-de
-  title: قرار مشترك رقم 837.08 صادر في 28 من رمضان 1429 (29 سبتمبر 2008) بتحديد نموذج استمارة طلب الاستفادة من نظام المساعدة الطبية (Arrêté conjoint n° 837-08 du 29 septembre 2008, formulaire de demande d'admission au RAMED — version arabe)
+  title: قرار مشترك رقم 837.08 صادر في 28 من رمضان 1429 (29 سبتمبر 2008) بتحديد نموذج استمارة طلب الاستفادة من نظام المساعدة الطبية (Arrêté conjoint n° 837-08 du 29 septembre 2008, formulaire de demande
+    d'admission au RAMED — version arabe)
   year: 2008
   theme: reglementation
   type: Arrêté
@@ -26009,7 +26113,8 @@ documents:
   archived: '2026-12-19'
   lang: ar
 - id: decret-n-2-08-177-du-29-septembre-2008-ramed-version-arabe
-  title: مرسوم رقم 2.08.177 صادر في 28 من رمضان 1429 (29 سبتمبر 2008) بتطبيق مقتضيات الكتاب الثالث من القانون رقم 65.00 المتعلق بنظام المساعدة الطبية (Décret n° 2-08-177 du 29 septembre 2008, RAMED — version arabe)
+  title: مرسوم رقم 2.08.177 صادر في 28 من رمضان 1429 (29 سبتمبر 2008) بتطبيق مقتضيات الكتاب الثالث من القانون رقم 65.00 المتعلق بنظام المساعدة الطبية (Décret n° 2-08-177 du 29 septembre 2008, RAMED — version
+    arabe)
   year: 2008
   theme: reglementation
   type: Décret
@@ -26024,7 +26129,8 @@ documents:
   archived: '2026-12-19'
   lang: ar
 - id: decret-n-2-03-535-du-28-juin-2003-portant-statut-particulier
-  title: مرسوم رقم 2.03.535 صادر في 27 من ربيع الآخر 1424 (28 يونيو 2003) بمثابة النظام الأساسي الخاص بمستخدمي المراكز الاستشفائية (Décret n° 2-03-535 du 28 juin 2003 portant statut particulier du personnel des centres hospitaliers — version arabe)
+  title: مرسوم رقم 2.03.535 صادر في 27 من ربيع الآخر 1424 (28 يونيو 2003) بمثابة النظام الأساسي الخاص بمستخدمي المراكز الاستشفائية (Décret n° 2-03-535 du 28 juin 2003 portant statut particulier du personnel
+    des centres hospitaliers — version arabe)
   year: 2003
   theme: reglementation
   type: Décret
@@ -26049,7 +26155,8 @@ documents:
   lang: ar
   pages: 19
 - id: decret-n-2-06-620-du-13-avril-2007-portant-statut-particulie
-  title: مرسوم رقم 2.06.620 صادر في 24 من ربيع الأول 1428 (13 أبريل 2007) في شأن النظام الأساسي الخاص بهيئة الممرضين بوزارة الصحة (Décret n° 2-06-620 du 13 avril 2007 portant statut particulier du corps des infirmiers du ministère de la santé — version arabe)
+  title: مرسوم رقم 2.06.620 صادر في 24 من ربيع الأول 1428 (13 أبريل 2007) في شأن النظام الأساسي الخاص بهيئة الممرضين بوزارة الصحة (Décret n° 2-06-620 du 13 avril 2007 portant statut particulier du corps
+    des infirmiers du ministère de la santé — version arabe)
   year: 2007
   theme: reglementation
   type: Décret
@@ -26070,7 +26177,8 @@ documents:
   lang: ar
   pages: 6
 - id: decret-n-2-06-623-du-13-avril-2007-relatif-aux-indemnites-de
-  title: مرسوم رقم 2.06.623 صادر في 24 من ربيع الأول 1428 (13 أبريل 2007) بشأن التعويض عن الحراسة والتعويض عن الخدمة الإلزامية المنجزة من طرف بعض موظفي وزارة الصحة (Décret n° 2-06-623 du 13 avril 2007 relatif aux indemnités de garde et de service obligatoire — version arabe)
+  title: مرسوم رقم 2.06.623 صادر في 24 من ربيع الأول 1428 (13 أبريل 2007) بشأن التعويض عن الحراسة والتعويض عن الخدمة الإلزامية المنجزة من طرف بعض موظفي وزارة الصحة (Décret n° 2-06-623 du 13 avril 2007 relatif
+    aux indemnités de garde et de service obligatoire — version arabe)
   year: 2007
   theme: reglementation
   type: Décret
@@ -26091,7 +26199,8 @@ documents:
   lang: ar
   pages: 4
 - id: arrete-n-1940-08-du-23-octobre-2008-pris-pour-l-application
-  title: قرار لوزيرة الصحة رقم 1940.08 صادر في 23 من شوال 1429 (23 أكتوبر 2008) بتطبيق المرسوم رقم 2.06.623 بشأن التعويض عن الحراسة والتعويض عن الخدمة الإلزامية (Arrêté n° 1940-08 du 23 octobre 2008 pris pour l'application du décret n° 2-06-623, indemnités de garde et de service obligatoire — version arabe)
+  title: قرار لوزيرة الصحة رقم 1940.08 صادر في 23 من شوال 1429 (23 أكتوبر 2008) بتطبيق المرسوم رقم 2.06.623 بشأن التعويض عن الحراسة والتعويض عن الخدمة الإلزامية (Arrêté n° 1940-08 du 23 octobre 2008 pris
+    pour l'application du décret n° 2-06-623, indemnités de garde et de service obligatoire — version arabe)
   year: 2008
   theme: reglementation
   type: Arrêté
@@ -26110,7 +26219,8 @@ documents:
   lang: ar
   pages: 6
 - id: arrete-n-2579-09-du-8-octobre-2009-portant-designation-des-s
-  title: قرار لوزيرة الصحة رقم 2579.09 صادر في 18 من شوال 1430 (8 أكتوبر 2009) بتعيين آمرين مساعدين بالصرف ونواب عنهم (Arrêté n° 2579-09 du 8 octobre 2009 portant désignation des sous-ordonnateurs et de leurs suppléants — version arabe)
+  title: قرار لوزيرة الصحة رقم 2579.09 صادر في 18 من شوال 1430 (8 أكتوبر 2009) بتعيين آمرين مساعدين بالصرف ونواب عنهم (Arrêté n° 2579-09 du 8 octobre 2009 portant désignation des sous-ordonnateurs et de
+    leurs suppléants — version arabe)
   year: 2009
   theme: reglementation
   type: Arrêté
@@ -26223,7 +26333,8 @@ documents:
   lang: fr
   pages: 12
 - id: arrete-du-ministre-de-la-sante-n-1797-05-du-8-septembre-2005
-  title: Arrêté du ministre de la santé n° 1797-05 du 8 septembre 2005 portant création de la section « techniciens de statistique sanitaire » au premier cycle des instituts de formation aux carrières de santé
+  title: Arrêté du ministre de la santé n° 1797-05 du 8 septembre 2005 portant création de la section « techniciens de statistique sanitaire » au premier cycle des instituts de formation aux carrières de
+    santé
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -26347,7 +26458,8 @@ documents:
   lang: fr
   pages: 3
 - id: arrete-du-ministre-de-la-sante-n-377-05-du-2-mars-2005-porta
-  title: Arrêté du ministre de la santé n° 377-05 du 2 mars 2005 portant création de la section de technicien en maintenance des équipements biomédicaux au premier cycle des instituts de formation aux carrières de santé
+  title: Arrêté du ministre de la santé n° 377-05 du 2 mars 2005 portant création de la section de technicien en maintenance des équipements biomédicaux au premier cycle des instituts de formation aux carrières
+    de santé
   year: 2005
   theme: reglementation
   type: Arrêté
@@ -26433,7 +26545,8 @@ documents:
   lang: fr
   pages: 21
 - id: decret-n-2-65-083-du-21-mai-1965-fixant-les-conditions-d-app
-  title: Décret n° 2-65-083 du 21 mai 1965 fixant les conditions d'application de l'article 8, alinéa 8 du dahir n° 1-59-367 portant réglementation de l'exercice des professions de médecin, pharmacien, chirurgien-dentiste, herboriste et sage-femme
+  title: Décret n° 2-65-083 du 21 mai 1965 fixant les conditions d'application de l'article 8, alinéa 8 du dahir n° 1-59-367 portant réglementation de l'exercice des professions de médecin, pharmacien,
+    chirurgien-dentiste, herboriste et sage-femme
   year: 1965
   theme: reglementation
   type: Décret
@@ -26561,7 +26674,8 @@ documents:
   lang: fr
   pages: 2
 - id: arrete-n-849-01-ministre-de-l-emploi-et-de-la-solidarite-200
-  title: Arrêté n° 849-01 (ministre de l'emploi et de la solidarité, 2002) fixant les tarifs des frais médicaux, biologiques, chirurgicaux, d'hospitalisation et pharmaceutiques en matière d'accidents du travail
+  title: Arrêté n° 849-01 (ministre de l'emploi et de la solidarité, 2002) fixant les tarifs des frais médicaux, biologiques, chirurgicaux, d'hospitalisation et pharmaceutiques en matière d'accidents du
+    travail
   year: 2002
   theme: reglementation
   type: Arrêté
@@ -26620,7 +26734,8 @@ documents:
   lang: fr
   pages: 2
 - id: arrete-du-13-juillet-2012-completant-l-arrete-n-1363-11-rela
-  title: قرار لوزير الصحة صادر في 13 يوليو 2012 بتتميم القرار رقم 1363.11 الصادر في 16 ماي 2011 بتحديد اختصاصات وتنظيم المصالح اللاممركزة لوزارة الصحة (Arrêté du 13 juillet 2012 complétant l'arrêté n° 1363-11 relatif aux services déconcentrés du ministère de la santé — version arabe)
+  title: قرار لوزير الصحة صادر في 13 يوليو 2012 بتتميم القرار رقم 1363.11 الصادر في 16 ماي 2011 بتحديد اختصاصات وتنظيم المصالح اللاممركزة لوزارة الصحة (Arrêté du 13 juillet 2012 complétant l'arrêté n° 1363-11
+    relatif aux services déconcentrés du ministère de la santé — version arabe)
   year: 2012
   theme: reglementation
   type: Arrêté
@@ -26678,7 +26793,8 @@ documents:
   lang: ar
   pages: 24
 - id: loi-n-28-00-relative-a-la-gestion-des-dechets-et-a-leur-elim
-  title: ظهير شريف رقم 1.06.153 صادر في 30 من شوال 1427 (22 نوفمبر 2006) بتنفيذ القانون رقم 28.00 المتعلق بتدبير النفايات والتخلص منها (Loi n° 28-00 relative à la gestion des déchets et à leur élimination — version arabe)
+  title: ظهير شريف رقم 1.06.153 صادر في 30 من شوال 1427 (22 نوفمبر 2006) بتنفيذ القانون رقم 28.00 المتعلق بتدبير النفايات والتخلص منها (Loi n° 28-00 relative à la gestion des déchets et à leur élimination
+    — version arabe)
   year: 2006
   theme: reglementation
   type: Loi / Dahir
@@ -26749,7 +26865,8 @@ documents:
   lang: fr
   pages: 2
 - id: loi-n-16-98-relative-au-don-au-prelevement-et-a-la-transplan
-  title: ظهير شريف رقم 1.99.208 صادر في 13 من جمادى الأولى 1420 (25 أغسطس 1999) بتنفيذ القانون رقم 16.98 المتعلق بالتبرع بالأعضاء والأنسجة البشرية وأخذها وزرعها (Loi n° 16-98 relative au don, au prélèvement et à la transplantation d'organes et de tissus humains — version arabe)
+  title: ظهير شريف رقم 1.99.208 صادر في 13 من جمادى الأولى 1420 (25 أغسطس 1999) بتنفيذ القانون رقم 16.98 المتعلق بالتبرع بالأعضاء والأنسجة البشرية وأخذها وزرعها (Loi n° 16-98 relative au don, au prélèvement
+    et à la transplantation d'organes et de tissus humains — version arabe)
   year: 1999
   theme: reglementation
   type: Loi / Dahir
@@ -26768,7 +26885,8 @@ documents:
   lang: ar
   pages: 11
 - id: arrete-n-1607-09-du-26-juin-2009-modifiant-la-liste-des-mala
-  title: قرار لوزيرة الصحة رقم 1607.09 صادر في 3 رجب 1430 (26 يونيو 2009) بتتميم وتغيير لائحة الأمراض المنصوص عليها في المادة 17 من المرسوم رقم 2.01.1643 (Arrêté n° 1607-09 du 26 juin 2009 modifiant la liste des maladies faisant obstacle au prélèvement d'organes et de tissus humains — version arabe)
+  title: قرار لوزيرة الصحة رقم 1607.09 صادر في 3 رجب 1430 (26 يونيو 2009) بتتميم وتغيير لائحة الأمراض المنصوص عليها في المادة 17 من المرسوم رقم 2.01.1643 (Arrêté n° 1607-09 du 26 juin 2009 modifiant la
+    liste des maladies faisant obstacle au prélèvement d'organes et de tissus humains — version arabe)
   year: 2009
   theme: reglementation
   type: Arrêté
@@ -26787,7 +26905,8 @@ documents:
   lang: ar
   pages: 2
 - id: arrete-conjoint-n-1317-04-du-29-juillet-2004-application-des
-  title: قرار مشترك لوزير العدل ووزير الصحة رقم 1317.04 صادر في 29 يوليو 2004 بتطبيق مواد من القانون رقم 16.98 المتعلق بالتبرع بالأعضاء والأنسجة البشرية (Arrêté conjoint n° 1317-04 du 29 juillet 2004, application des articles 10, 14 et 15 de la loi n° 16-98 — version arabe)
+  title: قرار مشترك لوزير العدل ووزير الصحة رقم 1317.04 صادر في 29 يوليو 2004 بتطبيق مواد من القانون رقم 16.98 المتعلق بالتبرع بالأعضاء والأنسجة البشرية (Arrêté conjoint n° 1317-04 du 29 juillet 2004, application
+    des articles 10, 14 et 15 de la loi n° 16-98 — version arabe)
   year: 2004
   theme: reglementation
   type: Arrêté
@@ -26806,7 +26925,8 @@ documents:
   lang: ar
   pages: 2
 - id: arrete-n-1318-04-du-29-juillet-2004-application-de-l-article
-  title: قرار لوزير الصحة رقم 1318.04 صادر في 29 يوليو 2004 بتطبيق المادة 17 من القانون رقم 16.98 المتعلق بالتبرع بالأعضاء والأنسجة البشرية (Arrêté n° 1318-04 du 29 juillet 2004, application de l'article 17 de la loi n° 16-98 — version arabe)
+  title: قرار لوزير الصحة رقم 1318.04 صادر في 29 يوليو 2004 بتطبيق المادة 17 من القانون رقم 16.98 المتعلق بالتبرع بالأعضاء والأنسجة البشرية (Arrêté n° 1318-04 du 29 juillet 2004, application de l'article
+    17 de la loi n° 16-98 — version arabe)
   year: 2004
   theme: reglementation
   type: Arrêté
@@ -26825,7 +26945,8 @@ documents:
   lang: ar
   pages: 2
 - id: arrete-conjoint-n-1319-04-du-29-juillet-2004-application-de
-  title: قرار مشترك لوزير العدل ووزير الصحة رقم 1319.04 صادر في 29 يوليو 2004 بتطبيق المادة 24 من القانون رقم 16.98 المتعلق بالتبرع بالأعضاء والأنسجة البشرية (Arrêté conjoint n° 1319-04 du 29 juillet 2004, application de l'article 24 de la loi n° 16-98 — version arabe)
+  title: قرار مشترك لوزير العدل ووزير الصحة رقم 1319.04 صادر في 29 يوليو 2004 بتطبيق المادة 24 من القانون رقم 16.98 المتعلق بالتبرع بالأعضاء والأنسجة البشرية (Arrêté conjoint n° 1319-04 du 29 juillet 2004,
+    application de l'article 24 de la loi n° 16-98 — version arabe)
   year: 2004
   theme: reglementation
   type: Arrêté
@@ -26844,7 +26965,8 @@ documents:
   lang: ar
   pages: 3
 - id: arrete-n-1638-03-du-10-novembre-2003-hopitaux-publics-agrees
-  title: قرار لوزير الصحة رقم 1638.03 صادر في 10 نوفمبر 2003 بتحديد لائحة المستشفيات العمومية المعتمدة للقيام بعمليات أخذ الأعضاء والأنسجة البشرية وزرعها (Arrêté n° 1638-03 du 10 novembre 2003, hôpitaux publics agréés pour les prélèvements et greffes — version arabe)
+  title: قرار لوزير الصحة رقم 1638.03 صادر في 10 نوفمبر 2003 بتحديد لائحة المستشفيات العمومية المعتمدة للقيام بعمليات أخذ الأعضاء والأنسجة البشرية وزرعها (Arrêté n° 1638-03 du 10 novembre 2003, hôpitaux
+    publics agréés pour les prélèvements et greffes — version arabe)
   year: 2003
   theme: reglementation
   type: Arrêté
@@ -26863,7 +26985,8 @@ documents:
   lang: ar
   pages: 1
 - id: arrete-n-1641-03-du-10-novembre-2003-signes-cliniques-et-par
-  title: قرار لوزير الصحة رقم 1641.03 صادر في 10 نوفمبر 2003 بتحديد العلامات السريرية وشبه السريرية المتطابقة لمعاينة الوفاة الدماغية (Arrêté n° 1641-03 du 10 novembre 2003, signes cliniques et paracliniques de la mort cérébrale — version arabe)
+  title: قرار لوزير الصحة رقم 1641.03 صادر في 10 نوفمبر 2003 بتحديد العلامات السريرية وشبه السريرية المتطابقة لمعاينة الوفاة الدماغية (Arrêté n° 1641-03 du 10 novembre 2003, signes cliniques et paracliniques
+    de la mort cérébrale — version arabe)
   year: 2003
   theme: reglementation
   type: Arrêté
@@ -26882,7 +27005,8 @@ documents:
   lang: ar
   pages: 7
 - id: arrete-n-2142-03-du-8-decembre-2003-agreant-l-hopital-cheikh
-  title: قرار لوزير الصحة رقم 2142.03 صادر في 8 ديسمبر 2003 باعتماد مستشفى الشيخ زايد ابن سلطان للقيام بعمليات أخذ الأعضاء والأنسجة البشرية وزرعها (Arrêté n° 2142-03 du 8 décembre 2003 agréant l'hôpital Cheikh Zaïd — version arabe)
+  title: قرار لوزير الصحة رقم 2142.03 صادر في 8 ديسمبر 2003 باعتماد مستشفى الشيخ زايد ابن سلطان للقيام بعمليات أخذ الأعضاء والأنسجة البشرية وزرعها (Arrêté n° 2142-03 du 8 décembre 2003 agréant l'hôpital
+    Cheikh Zaïd — version arabe)
   year: 2003
   theme: reglementation
   type: Arrêté
@@ -26958,7 +27082,8 @@ documents:
   lang: ar
   pages: 11
 - id: arrete-n-1291-01-du-26-juin-2001-completant-la-liste-des-per
-  title: قرار لوزير الصحة رقم 1291.01 بتتميم قائمة الأشخاص الذين لا يجوز لهم التبرع بدمهم (Arrêté n° 1291-01 du 26 juin 2001 complétant la liste des personnes ne pouvant pas faire don de leur sang — version arabe)
+  title: قرار لوزير الصحة رقم 1291.01 بتتميم قائمة الأشخاص الذين لا يجوز لهم التبرع بدمهم (Arrêté n° 1291-01 du 26 juin 2001 complétant la liste des personnes ne pouvant pas faire don de leur sang — version
+    arabe)
   year: 2001
   theme: reglementation
   type: Arrêté
@@ -27015,7 +27140,8 @@ documents:
   lang: ar
   pages: 3
 - id: arrete-conjoint-n-347-04-du-2-mars-2004-contenu-et-modalites
-  title: قرار مشترك لوزير العدل ووزير الصحة رقم 347.04 صادر في 2 مارس 2004 بتحديد مضمون وطريقة إصدار الشهادة الطبية (Arrêté conjoint n° 347-04 du 2 mars 2004, contenu et modalités de délivrance du certificat médical — version arabe)
+  title: قرار مشترك لوزير العدل ووزير الصحة رقم 347.04 صادر في 2 مارس 2004 بتحديد مضمون وطريقة إصدار الشهادة الطبية (Arrêté conjoint n° 347-04 du 2 mars 2004, contenu et modalités de délivrance du certificat
+    médical — version arabe)
   year: 2004
   theme: reglementation
   type: Arrêté
@@ -27247,3 +27373,435 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 2
+- id: guide-national-de-la-lutte-antituberculeuse-au-maroc-a-l-usa
+  title: Guide national de la lutte antituberculeuse au Maroc à l'usage des professionnels de la santé (2e édition, 2025)
+  year: 2025
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2026/12/Guide%20national%20de%20LAT%202025%20VF%202%C3%A8me%20%C3%A9dition.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  note: 'Programme national de lutte antituberculeuse (PNLAT), 2e édition 2025, mise en ligne en décembre 2026 : dépistage, diagnostic, traitement et suivi de la tuberculose, à l''usage des professionnels
+    de santé.'
+  original_sha256: 2fcb30bef6e191bf4e0bd649383ab09ac48c1667760ca1c7855db9387cd31c80
+  file: archive/infectieux/guide-national-de-la-lutte-antituberculeuse-au-maroc-a-l-usa.pdf
+  size: 18005878
+  sha256: 2fcb30bef6e191bf4e0bd649383ab09ac48c1667760ca1c7855db9387cd31c80
+  archived: '2026-12-24'
+  guides2print: true
+  pages: 218
+  lang: fr
+- id: recommandations-de-bonnes-pratiques-medicales-ald-6-diabete
+  title: 'Recommandations de bonnes pratiques médicales – ALD 6 : Diabète de type 2 (mars 2013)'
+  year: 2013
+  theme: mnt
+  type: Guide
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1_2.%20Diabetedetype2%5B1%5D.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'RBPM nationales (ALD 6, CIM-10 E11, code ANAM H011), Ministère de la Santé et ANAM, mars 2013. Absente de sante.gov.ma : copie déposée par le Maroc dans la base de l''OMS sur les maladies non transmissibles
+    (NCD CCS).'
+  original_sha256: 826a4ae5affa02735a4f5fc3cfd9b643b23db2d3b15ccc712a9612fba8312786
+  file: archive/mnt/recommandations-de-bonnes-pratiques-medicales-ald-6-diabete.pdf
+  size: 1447821
+  sha256: 826a4ae5affa02735a4f5fc3cfd9b643b23db2d3b15ccc712a9612fba8312786
+  archived: '2026-12-24'
+  publisher: ANAM
+  pages: 104
+  lang: fr
+  guides2print: true
+- id: guide-des-maladies-non-transmissibles-mnt-prevention-et-prog
+  title: 'Guide des maladies non transmissibles (MNT) : prévention et programmes nationaux, DELM (version finale, février 2016)'
+  year: 2016
+  theme: mnt
+  type: Guide
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1_guide%20MNT%20version%20finale%2026%20fevrier%2016%20(3).pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Guide destiné aux professionnels des établissements de soins de santé primaires (ESSP), par la Division des maladies non transmissibles (DELM) : mode de vie sain, facteurs de risque, programmes
+    nationaux (HTA, diabète, tabagisme, RAA, maladies rares…). Absent de sante.gov.ma : copie déposée par le Maroc dans la base de l''OMS (NCD CCS).'
+  original_sha256: 2a303f326e56d0d26495cbdfd1f3efbf399af09afd126d216bd90a83cddc727d
+  file: archive/mnt/guide-des-maladies-non-transmissibles-mnt-prevention-et-prog.pdf
+  size: 2869457
+  sha256: 2a303f326e56d0d26495cbdfd1f3efbf399af09afd126d216bd90a83cddc727d
+  archived: '2026-12-24'
+  pages: 82
+  lang: fr
+  guides2print: true
+- id: strategie-nationale-de-financement-de-la-sante-avril-2021
+  title: Stratégie nationale de financement de la santé (avril 2021)
+  year: 2021
+  theme: organisation
+  type: Stratégie / Plan
+  source: Base OMS CPCD (politiques et plans nationaux)
+  url: https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_Strat%C3%A9gie-Nationale-Financement-de-la-Sant%C3%A9_2021.pdf
+  source_page: https://extranet.who.int/cpcd/
+  note: 'Ministère de la Santé, avril 2021 : financement de la santé dans le cadre de la généralisation de la protection sociale. Absente de sante.gov.ma : copie de la base OMS des politiques et plans nationaux
+    (CPCD).'
+  original_sha256: a7776f56f65c17b8d43c8fe3a64f6769e8095ddb4f16c417339e34fd2b5a016e
+  file: archive/organisation/strategie-nationale-de-financement-de-la-sante-avril-2021.pdf
+  size: 54347049
+  sha256: a7776f56f65c17b8d43c8fe3a64f6769e8095ddb4f16c417339e34fd2b5a016e
+  archived: '2026-12-24'
+  pages: 37
+  lang: fr
+- id: recommandations-de-bonnes-pratiques-medicales-ald-9-diabete
+  title: 'Recommandations de bonnes pratiques médicales – ALD 9 : Diabète de type 1 (avril 2011)'
+  year: 2011
+  theme: mnt
+  type: Guide
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1aib_Diab%c3%a8te%20type1.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'RBPM nationales (ALD 9, CIM-10 E10, code ANAM H010), Ministère de la Santé et ANAM, avril 2011. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies non
+    transmissibles (NCD CCS).'
+  original_sha256: 04e3a35d60099e1b5bf039d01e89dffdeea6cc9d51934ccce842840609c55b01
+  file: archive/mnt/recommandations-de-bonnes-pratiques-medicales-ald-9-diabete.pdf
+  size: 337218
+  sha256: 04e3a35d60099e1b5bf039d01e89dffdeea6cc9d51934ccce842840609c55b01
+  archived: '2026-12-24'
+  publisher: ANAM
+  guides2print: true
+  pages: 27
+  lang: fr
+- id: recommandations-de-bonnes-pratiques-medicales-ald-39-cancer
+  title: 'Recommandations de bonnes pratiques médicales – ALD 39 : Cancer du col de l''utérus (décembre 2014)'
+  year: 2014
+  theme: mnt
+  type: Guide
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1aic_s21_CANCER%20COL_DEFINITIF%20(1).pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'RBPM nationales (ALD 39, CIM-10 C53, code ANAM J043), texte de décembre 2014. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies non transmissibles
+    (NCD CCS).'
+  original_sha256: c0fbb42bbd7590e315dcdc3ea974a10874193a5e14988466c6f9212b6ece4a36
+  file: archive/mnt/recommandations-de-bonnes-pratiques-medicales-ald-39-cancer.pdf
+  size: 553412
+  sha256: c0fbb42bbd7590e315dcdc3ea974a10874193a5e14988466c6f9212b6ece4a36
+  archived: '2026-12-24'
+  publisher: ANAM
+  pages: 34
+  lang: fr
+- id: protocole-therapeutique-ald-39-cancer-du-sein-juin-2015
+  title: 'Protocole thérapeutique – ALD 39 : Cancer du sein (juin 2015)'
+  year: 2015
+  theme: mnt
+  type: Protocole
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1aic_s21_Protocole%20ANAM%20cancer%20du%20sein.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Référentiel national de prise en charge du cancer du sein (ALD 39, CIM-10 C50, code ANAM J040), texte de juin 2015. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS
+    sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 9c4c8f7b9111d3935ad686aa15d0e2726ed1c8e07cbea6f301d543808d3013ba
+  file: archive/mnt/protocole-therapeutique-ald-39-cancer-du-sein-juin-2015.pdf
+  size: 976623
+  sha256: 9c4c8f7b9111d3935ad686aa15d0e2726ed1c8e07cbea6f301d543808d3013ba
+  archived: '2026-12-24'
+  publisher: ANAM
+  pages: 63
+  lang: fr
+- id: algorithme-diagnostique-de-l-hypertension-arterielle-fevrier
+  title: Algorithme diagnostique de l'hypertension artérielle (février 2017)
+  year: 2017
+  theme: mnt
+  type: Logigramme
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1_algorithme%20diagnostic%20HTA%20%20Finale%20fevrier%202017%20avec%20logo.png
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  affiche: true
+  note: 'Logigramme national : mesure hors structure de santé, mesure fortuite ou dépistage, confirmation du diagnostic d''HTA. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS
+    sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: c3dcd6216460e5a0c980b76c99817dc1a5e9f8d9b97bb72e8c0398702310bf6b
+  file: archive/mnt/algorithme-diagnostique-de-l-hypertension-arterielle-fevrier.png
+  size: 228965
+  sha256: c3dcd6216460e5a0c980b76c99817dc1a5e9f8d9b97bb72e8c0398702310bf6b
+  archived: '2026-12-24'
+  guides2print: true
+  pages: 1
+  lang: fr
+- id: logigramme-de-depistage-du-diabete-chez-les-personnes-a-risq
+  title: Logigramme de dépistage du diabète chez les personnes à risque (avril 2016)
+  year: 2016
+  theme: mnt
+  type: Logigramme
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1_2.%20Logigramme%20de%20d%c3%a9pistage%20du%20diab%c3%a8te%20chez%20les%20personnes%20%c3%a0%20%20risque%204%20avril%202016%20(3)%5B1%5D.doc
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  affiche: true
+  note: 'Qui dépister (surpoids, HTA, antécédents de diabète gestationnel ou familiaux…) et comment. Document sans en-tête, version du 4 avril 2016. Absent de sante.gov.ma : copie déposée par le Ministère
+    dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 0a62ed1dc7413df12779e72d81f4232cf0d1edc41ecc2ed779d64417253344a3
+  file: archive/mnt/logigramme-de-depistage-du-diabete-chez-les-personnes-a-risq.doc
+  size: 142336
+  sha256: 0a62ed1dc7413df12779e72d81f4232cf0d1edc41ecc2ed779d64417253344a3
+  archived: '2026-12-24'
+  guides2print: true
+  lang: fr
+- id: logigramme-de-prise-en-charge-du-diabete-de-type-2-passage-a
+  title: 'Logigramme de prise en charge du diabète de type 2 : passage à l''insuline (version validée)'
+  year: null
+  theme: mnt
+  type: Logigramme
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1aib_s21_logigramme%20PEC%20DT2%20valid%c3%a9e%20(3).pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  affiche: true
+  note: 'Mesures hygiéno-diététiques et traitement oral à dose maximale, puis insuline basale ou prémixée selon l''HbA1c. Document sans en-tête ni date ; déposé en 2021. Absent de sante.gov.ma : copie déposée
+    par le Ministère dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 7a652a5617f3956ff64b9095075e4efb8e9317a8bd8b069678886275926f6c4c
+  file: archive/mnt/logigramme-de-prise-en-charge-du-diabete-de-type-2-passage-a.pdf
+  size: 907591
+  sha256: 7a652a5617f3956ff64b9095075e4efb8e9317a8bd8b069678886275926f6c4c
+  archived: '2026-12-24'
+  guides2print: true
+  pages: 1
+  lang: fr
+- id: affiche-etapes-d-utilisation-du-calculateur-du-risque-cardio
+  title: 'Affiche : étapes d''utilisation du calculateur du risque cardiovasculaire OMS/ISH (2019)'
+  year: 2019
+  theme: mnt
+  type: Affiche / Dépliant
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_s21_affiche%20calculateur%20RCV%202019.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  affiche: true
+  note: 'Affiche du Ministère de la Santé (partenariat Union européenne) : 8 étapes pour estimer le risque cardiovasculaire à 10 ans. Absent de sante.gov.ma : copie déposée par le Ministère dans la base
+    de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 7b6a530a22065bbf73488ace5a8c47af814f35f15342325d1df5ac3c2be408cb
+  file: archive/mnt/affiche-etapes-d-utilisation-du-calculateur-du-risque-cardio.pdf
+  size: 726144
+  sha256: 7b6a530a22065bbf73488ace5a8c47af814f35f15342325d1df5ac3c2be408cb
+  archived: '2026-12-24'
+  guides2print: true
+  pages: 1
+  lang: fr
+- id: affiche-protocole-de-l-hypertension-arterielle-inhibiteurs-c
+  title: 'Affiche : protocole de l''hypertension artérielle, inhibiteurs calciques en première ligne'
+  year: null
+  theme: mnt
+  type: Affiche / Dépliant
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_s21_affiche%20PEC%20HTA%20inhibiteurs%20%20calciques.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  affiche: true
+  note: 'Affiche du Ministère de la Santé (partenariat Union européenne) : traitement de l''HTA par étapes, inhibiteur calcique en première intention. Déposée en 2021. Absent de sante.gov.ma : copie déposée
+    par le Ministère dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: a4fe7160daaea2c987ed2da9a9c243ab3a45273dc2f3772fb690a047527682af
+  file: archive/mnt/affiche-protocole-de-l-hypertension-arterielle-inhibiteurs-c.pdf
+  size: 854600
+  sha256: a4fe7160daaea2c987ed2da9a9c243ab3a45273dc2f3772fb690a047527682af
+  archived: '2026-12-24'
+  guides2print: true
+  pages: 1
+  lang: fr
+- id: affiche-protocole-de-prise-en-charge-de-l-hypertension-arter
+  title: 'Affiche : protocole de prise en charge de l''hypertension artérielle'
+  year: null
+  theme: mnt
+  type: Affiche / Dépliant
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1aia_s21_AFFICHE%20protocole%20de%20PEC%20HTA.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  affiche: true
+  note: 'Affiche du Ministère de la Santé (partenariat Union européenne) : objectifs, traitement, suivi, autosurveillance et observance. Déposée en 2021. Absent de sante.gov.ma : copie déposée par le Ministère
+    dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 84bb0ebdbbd667a37f7fffba7f6b897cc7969d9ffddeb5cce93d554e1cdb3258
+  file: archive/mnt/affiche-protocole-de-prise-en-charge-de-l-hypertension-arter.pdf
+  size: 826939
+  sha256: 84bb0ebdbbd667a37f7fffba7f6b897cc7969d9ffddeb5cce93d554e1cdb3258
+  archived: '2026-12-24'
+  guides2print: true
+  pages: 1
+  lang: fr
+- id: guide-pour-la-promotion-de-l-activite-physique-et-la-lutte-c
+  title: Guide pour la promotion de l'activité physique et la lutte contre les comportements sédentaires (décembre 2021)
+  year: 2021
+  theme: mnt
+  type: Guide
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_B17_S23_Livrable%204%20-%20Version%20finale%20du%20Guide%20sur%20la%20promotion%20de%20l'AP.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Guide destiné aux professionnels de santé pour prévenir et prendre en charge les MNT chez l''adulte, DELM avec l''OMS, décembre 2021. Absent de sante.gov.ma : copie déposée par le Ministère dans
+    la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 6596fb647ba27cb3560e7cbbf72f62e52337d672c8b9133af38cb2578930069a
+  file: archive/mnt/guide-pour-la-promotion-de-l-activite-physique-et-la-lutte-c.pdf
+  size: 2513976
+  sha256: 6596fb647ba27cb3560e7cbbf72f62e52337d672c8b9133af38cb2578930069a
+  archived: '2026-12-24'
+  guides2print: true
+  pages: 79
+  lang: fr
+- id: programme-national-de-lutte-contre-le-tabagisme-au-maroc-del
+  title: Programme national de lutte contre le tabagisme au Maroc (DELM)
+  year: null
+  theme: mnt
+  type: Fiche programme
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_B18_s21_Programme%20National%20de%20Lutte%20contre%20le%20tabagisme.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Présentation du programme par la Direction de l''épidémiologie et de lutte contre les maladies (8 p.). Déposé en 2021. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS
+    sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 5a69aee49bd6761e53886529ec617536564ec6ead2e1c934e24b2859259dec0b
+  file: archive/mnt/programme-national-de-lutte-contre-le-tabagisme-au-maroc-del.pdf
+  size: 1417785
+  sha256: 5a69aee49bd6761e53886529ec617536564ec6ead2e1c934e24b2859259dec0b
+  archived: '2026-12-24'
+  pages: 8
+  lang: fr
+- id: plan-sante-2025-plan-de-prevention-et-de-controle-des-maladi
+  title: 'Plan Santé 2025 : plan de prévention et de contrôle des maladies oculaires chroniques'
+  year: 2018
+  theme: mnt
+  type: Stratégie / Plan
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_B9_s21_Plan%20sant%c3%a9%202025-maladies%20oculaires%20chroniques.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Plan national 2018-2025 de lutte contre la cécité et les maladies oculaires chroniques (cataracte, glaucome, rétinopathie diabétique, trachome…). Absent de sante.gov.ma : copie déposée par le Ministère
+    dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 87db1ce4f6807a32741efb12bd4ce39a07011d3d6ff93802fb901c4301eeb29e
+  file: archive/mnt/plan-sante-2025-plan-de-prevention-et-de-controle-des-maladi.pdf
+  size: 1273215
+  sha256: 87db1ce4f6807a32741efb12bd4ce39a07011d3d6ff93802fb901c4301eeb29e
+  archived: '2026-12-24'
+  pages: 41
+  lang: fr
+- id: strategie-nationale-de-developpement-du-secteur-de-la-sante
+  title: Stratégie nationale de développement du secteur de la santé bucco-dentaire 2015-2025
+  year: 2014
+  theme: mnt
+  type: Stratégie / Plan
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_B8_s21_Strat%c3%a9gie%20sant%c3%a9%20bucco%20dentaire.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'DELM, 2014. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 068018fc9111e6c26997fbf22fc78a751c0198a0e1a2af47747fe05b1efe44ca
+  file: archive/mnt/strategie-nationale-de-developpement-du-secteur-de-la-sante.pdf
+  size: 1432159
+  sha256: 068018fc9111e6c26997fbf22fc78a751c0198a0e1a2af47747fe05b1efe44ca
+  archived: '2026-12-24'
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B8_S23_Strat%c3%a9gie%20Nationale%20de%20D%c3%a9veloppement%20du%20Secteur%20Bucco-Dentaire%202015-2025.docx
+    label: 'Copie OMS (NCD CCS) : version projet (.docx)'
+  pages: 30
+  lang: fr
+- id: programme-de-prevention-et-de-gestion-des-maladies-cardiovas
+  title: Programme de prévention et de gestion des maladies cardiovasculaires (version finale, mars 2018)
+  year: 2018
+  theme: mnt
+  type: Stratégie / Plan
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_B4_s21_programme%20MCV_version%20finale_11%20mars%202018%20daniel.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Programme national rédigé avec l''appui d''une consultation de l''OMS, version finale du 11 mars 2018. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies
+    non transmissibles (NCD CCS).'
+  original_sha256: 68003fc1935e43c1d17788d6dd7af749e8dbaa71b28baf09acd9d610e57c88de
+  file: archive/mnt/programme-de-prevention-et-de-gestion-des-maladies-cardiovas.pdf
+  size: 4193392
+  sha256: 68003fc1935e43c1d17788d6dd7af749e8dbaa71b28baf09acd9d610e57c88de
+  archived: '2026-12-24'
+  pages: 72
+  lang: fr
+- id: plan-national-de-prevention-et-de-controle-du-diabete-avril
+  title: Plan national de prévention et de contrôle du diabète (avril 2013)
+  year: 2013
+  theme: mnt
+  type: Stratégie / Plan
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_B6_Plan%20national%20%20Diab%c3%a8te%20avril%202013.docx
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Plan national du Ministère de la Santé (document Word). Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 0b8d49451e8d81343d76e2f19999b4c730c3adaa424bbcd9fa9704f8729b040e
+  file: archive/mnt/plan-national-de-prevention-et-de-controle-du-diabete-avril.docx
+  size: 231062
+  sha256: 0b8d49451e8d81343d76e2f19999b4c730c3adaa424bbcd9fa9704f8729b040e
+  archived: '2026-12-24'
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B6_44.%20Plan%20national%20de%20pr%c3%a9vention%20et%20de%20contr%c3%b4le%20du%20diab%c3%a8te.doc
+    label: 'Copie OMS (NCD CCS) : autre version de travail (.doc, texte identique à ~80 %)'
+  lang: fr
+- id: un-mode-de-vie-sain-pour-une-meilleure-sante-plan-d-action-d
+  title: '« Un mode de vie sain pour une meilleure santé » : plan d''action (DELM)'
+  year: null
+  theme: mnt
+  type: Stratégie / Plan
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_B14_PAM%20MVS.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Plan d''action de la DELM pour la promotion d''un mode de vie sain (alimentation, activité physique, tabac) contre les MNT. Cite des données jusqu''à 2020. Absent de sante.gov.ma : copie déposée
+    par le Ministère dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: ba25b2c15bf3bf5ea3c6a4ae12d72f9068f1ec2c62cd5bc4a3454820de78bd94
+  file: archive/mnt/un-mode-de-vie-sain-pour-une-meilleure-sante-plan-d-action-d.pdf
+  size: 479909
+  sha256: ba25b2c15bf3bf5ea3c6a4ae12d72f9068f1ec2c62cd5bc4a3454820de78bd94
+  archived: '2026-12-24'
+  pages: 40
+  lang: fr
+- id: dahir-n-1-03-53-du-20-moharrem-1424-24-mars-2003-portant-pro
+  title: Dahir n° 1-03-53 du 20 moharrem 1424 (24 mars 2003) portant promulgation de la loi n° 46-02 relative au régime des tabacs bruts et des tabacs manufacturés (version arabe)
+  year: 2003
+  theme: reglementation
+  type: Loi / Dahir
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/Morocco_Law_n%c2%b046.02_2003_AR.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Texte en arabe (Bulletin officiel). Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 792686971a82e7c779b283ac1ce857f3f24306480e90fb8a8b108d7a4d1350e5
+  file: archive/reglementation/dahir-n-1-03-53-du-20-moharrem-1424-24-mars-2003-portant-pro.pdf
+  size: 1816154
+  sha256: 792686971a82e7c779b283ac1ce857f3f24306480e90fb8a8b108d7a4d1350e5
+  archived: '2026-12-24'
+  pages: 7
+  lang: ar
+  legal: true
+- id: decret-n-2-17-642-du-21-rabii-ii-1439-9-janvier-2018-modifia
+  title: Décret n° 2-17-642 du 21 rabii II 1439 (9 janvier 2018) modifiant et complétant le décret n° 2-03-199 pris pour l'application de la loi n° 46-02 (version arabe)
+  year: 2018
+  theme: reglementation
+  type: Décret
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/Morocco_Law_n%c2%b046.02_2003_amendment_2018_AR.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Texte en arabe (Bulletin officiel). Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 14e6200c425e15bfd7186d353945c9587a954e2a0e93e50cf80f59f0a8849d4a
+  file: archive/reglementation/decret-n-2-17-642-du-21-rabii-ii-1439-9-janvier-2018-modifia.pdf
+  size: 516005
+  sha256: 14e6200c425e15bfd7186d353945c9587a954e2a0e93e50cf80f59f0a8849d4a
+  archived: '2026-12-24'
+  pages: 3
+  lang: ar
+  legal: true
+- id: decret-n-2-17-642-du-9-janvier-2018-modifiant-et-completant
+  title: Décret n° 2-17-642 du 9 janvier 2018 modifiant et complétant le décret n° 2-03-199 pris pour l'application de la loi n° 46-02 relative au régime des tabacs
+  year: 2018
+  theme: reglementation
+  type: Décret
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/Morocco_Law_n%c2%b046.02_2003_amendment_2018_FR.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Copie signée du décret, contresignée notamment par le ministre de la Santé. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies non transmissibles (NCD
+    CCS).'
+  original_sha256: 3e392d31f99a6dcd89b39a90006393eb73688cf64c908518f42ae05da7b79290
+  file: archive/reglementation/decret-n-2-17-642-du-9-janvier-2018-modifiant-et-completant.pdf
+  size: 196119
+  sha256: 3e392d31f99a6dcd89b39a90006393eb73688cf64c908518f42ae05da7b79290
+  archived: '2026-12-24'
+  pages: 3
+  lang: fr
+  legal: true
+- id: decret-n-2-21-235-du-30-moharrem-1443-8-septembre-2021-fixan
+  title: Décret n° 2-21-235 du 30 moharrem 1443 (8 septembre 2021) fixant les taux maximaux de goudron, nicotine et monoxyde de carbone des cigarettes
+  year: 2021
+  theme: reglementation
+  type: Décret
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/Morocco_Decree_n%c2%b02_21_235_2021_FR_Gazette.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Bulletin officiel n° 7028 du 7 octobre 2021, page 1942. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies non transmissibles (NCD CCS).'
+  original_sha256: 37b23da6d050c0fa4d6955411d0fb0d08de239c06ccbfb5c13217c7554c52013
+  file: archive/reglementation/decret-n-2-21-235-du-30-moharrem-1443-8-septembre-2021-fixan.pdf
+  size: 50058
+  sha256: 37b23da6d050c0fa4d6955411d0fb0d08de239c06ccbfb5c13217c7554c52013
+  archived: '2026-12-24'
+  pages: 1
+  lang: fr
+  legal: true
