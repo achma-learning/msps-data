@@ -17,6 +17,7 @@ id	url	status	timestamp	via	tries	last_try
 2012-2016	https://www.sante.gov.ma/Documents/annonces/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9%D9%8A%D8%A9%20%D9%84%D9%84%D8%B5%D8%AD%D8%A9%202012-2016.pdf	success	20240519085005	existing	0	2026-12-19
 2015-2021-plan-d-action-national-sante-et-handicap	https://www.sante.gov.ma/Documents/2015/%D9%85%D8%AE%D8%B7%D8%B7%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%20%D9%84%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%20%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%202015-2021.pdf	success	20220411175559	existing	0	2026-12-19
 2018-enpsf-2018-rapport-principal-arabe	https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2020/Enqu%C3%AAte%20Nationale%20sur%20la%20Population%20et%20la%20Sant%C3%A9%20Familiale%202018%20%28%C3%A9dition%20Mars%202020%29%28version%20Arabe%29.pdf	error:error:blocked-user			1	2026-12-19
+2020-2029-plan-national-de-prevention-et-de-controle-du-canc	https://www.iccp-portal.org/sites/default/files/plans/Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VA.pdf	success	20261120105347	existing	0	2026-12-24
 2380-09	https://www.sante.gov.ma/Documents/reglementation/%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5%20%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%D9%8A%D8%A9/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%84%D9%88%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%B1%D9%82%D9%85%202380.09.pdf	error:error:blocked-user			1	2026-12-19
 2eme-conference-nationale-sur-la-sante-1-3-juillet-2013-rapp	https://www.sante.gov.ma/Documents/2022/09/2%C3%A8me%20Conf%C3%A9rence%20Nationale%20sur%20la%20Sant%C3%A9%201er,%202%20et%203%20Juillet%202013%20Rapport%20G%C3%A9n%C3%A9ral.pdf	success	20240525173558	existing	0	2026-12-19
 3-1332	https://www.sante.gov.ma/Documents/reglementation/%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%203%20%D8%B4%D9%88%D8%A7%D9%84%201332%20%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B6%D8%B1%D8%A9%20%D8%A8%D8%A7%D9%84%D8%B5%D8%AD%D8%A9.pdf	error:HTTP 503			1	2026-12-19
@@ -47,12 +48,15 @@ affiche-covid-19	https://www.sante.gov.ma/Documents/2020/coronavirus/covid-19/af
 affiche-diabete-4060-arabe-prevenir-les-complications	https://www.sante.gov.ma/Documents/2016/04/Aff_diabete_40x60_Ar.pdf	success	20220411175551	existing	0	2026-12-19
 affiche-diabete-4060-arabe-version-2	https://www.sante.gov.ma/Documents/2016/04/Aff_diabete_40x60_02_Ar_vec.pdf	success	20220411175620	existing	0	2026-12-19
 affiche-droit-a-la-sante-mentale-nouveau-concept-nouveaux-ho	https://www.sante.gov.ma/Documents/affiche_2.pdf	error:error:blocked-user			1	2026-12-19
+affiche-etapes-d-utilisation-du-calculateur-du-risque-cardio	https://extranet.who.int/ncdccs/Data/MAR_D1aia_s21_affiche%20calculateur%20RCV%202019.pdf	error:blocked-user			0	2026-12-24
 affiche-femme-enceinte-covid-19	https://sehati.gov.ma/uploads/article_4_affiche_arabe_valide-01.jpg	success	20220717200802	existing	0	2026-12-19
 affiche-maladie-a-virus-ebola	https://www.sante.gov.ma/Documents/EBOLA/Ebola%20affiche.pdf	success	20211228221244	existing	0	2026-12-19
 affiche-nutrition-mere-enfant-1000-jours	https://sehati.gov.ma/uploads/Affiche-Nutrition_1000_jrs.png	error:HTTP 503			1	2026-12-19
 affiche-prevention-des-grossesses-non-desirees-2022	https://sehati.gov.ma/uploads/Affiche-01.png	success	20220717200845	existing	0	2026-12-19
 affiche-principales-realisations-du-ministere-de-la-sante-20	https://www.sante.gov.ma/Documents/affiche%20realisations%20du%20MS-%20fr.pdf	success	20150914201445	existing	0	2026-12-19
 affiche-procedure-de-detection-et-de-notification-d-un-cas-d	https://www.sante.gov.ma/Documents/corona%20virus/Affiche%20proc%C3%A9dure%20de%20D%C3%A9tection%20Coronavirus.pdf	success	20150914203659	existing	0	2026-12-19
+affiche-protocole-de-l-hypertension-arterielle-inhibiteurs-c	https://extranet.who.int/ncdccs/Data/MAR_D1aia_s21_affiche%20PEC%20HTA%20inhibiteurs%20%20calciques.pdf	error:blocked-user			0	2026-12-24
+affiche-protocole-de-prise-en-charge-de-l-hypertension-arter	https://extranet.who.int/ncdccs/Data/MAR_D1aia_s21_AFFICHE%20protocole%20de%20PEC%20HTA.pdf	error:blocked-user			0	2026-12-24
 affiche-raa-2022	https://sehati.gov.ma/uploads/affiche.png	success	20220717200816	existing	0	2026-12-19
 affiche-risquer-moins-drogues-2009	https://www.sante.gov.ma/Documents/affiche%20risquer%20moins%5B1%5D.pdf	error:error:blocked-user			1	2026-12-19
 affiche-stigmatisation-malades-psychiques	https://sehati.gov.ma/uploads/245512032_4765581790142817_5862007375085275052_n.jpg	success	20220717200852	existing	0	2026-12-19
@@ -61,8 +65,10 @@ aide-memoire-eipv	https://www.capm-sante.ma/uploads/documents/Aide-Memoire.pdf	s
 alerte-mondiale-monkeypox	https://www.sante.gov.ma/ActivitesImages/Alerte%20mondiale%20Monkeypox.pdf	success	20220813124255	existing	0	2026-12-19
 alertes-du-capm-toxicologie-maroc-n-24-1er-trimestre-2015	https://www.sante.gov.ma/Documents/Alertes%20CAPM.pdf	success	20220411175606	existing	0	2026-12-19
 algorithme-de-gestion-des-contacts-covid-19	https://www.sante.gov.ma/Documents/2020/coronavirus/PS/Algorithme%20de%20gestion%20des%20contacts.pdf	success	20240523030302	existing	0	2026-12-19
+algorithme-diagnostique-de-l-hypertension-arterielle-fevrier	https://extranet.who.int/ncdccs/Data/MAR_D1_algorithme%20diagnostic%20HTA%20%20Finale%20fevrier%202017%20avec%20logo.png	error:blocked-user			0	2026-12-24
 algorithmes-et-procedures-operationnelles-standards-de-prise	https://www.sante.gov.ma/Documents/2022/03/Algorithmes%20et%20POS%20de%20prise%20en%20charge%20de%20la%20TB%20VF%2013%20jan%202020.pdf	success	20220702223548	existing	0	2026-12-19
 an-overview-of-plants-causing-teratogenicity-fenugreek	https://www.capm-sante.ma/uploads/documents/Pub-Terato-2.pdf	success	20250315204620	existing	0	2026-12-19
+appui-a-la-mise-en-place-de-la-strategie-nationale-de-reduct	https://extranet.who.int/ncdccs/Data/MAR_B10_DOCUMENT%20D'ORIENTATION%20Strat%c3%a9gie%20-Alcool-Maroc.pdf	error:blocked-user			0	2026-12-24
 arabe	https://www.sante.gov.ma/PublishingImages/2023/09/Conseils-Voyageur/%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87.pdf	error:HTTP 503			1	2026-12-19
 arabe-2	https://www.sante.gov.ma/PublishingImages/2023/09/Conseils-Voyageur/Voyage-MAROC-ar.pdf	error:error:blocked-user			1	2026-12-19
 arrete-2380-19	https://www.sante.gov.ma/Reglementation/DELEGATIONDESIGNATURE/arr%C3%AAt%C3%A9%202380-19.docx	error:HTTP 503			1	2026-12-19
@@ -565,6 +571,7 @@ dahir-du-25-aout-1914-portant-reglementation-des-etablisseme	https://www.sante.g
 dahir-du-27-joumada-ii-1374-relatif-a-l-ordre-des-sages-femm	https://www.sante.gov.ma/Reglementation/ProfSante/Documents/ORDRE-SAGE.pdf	error:error:blocked-user			1	2026-12-19
 dahir-du-4-octobre-1954-relatif-a-la-reglementation-de-l-exe	https://www.sante.gov.ma/Reglementation/PRATIQUEDESMETIERSDESANTEDANSLESECTEURPRIVE/dahir.pdf	success	20160421194421	existing	0	2026-12-19
 dahir-n-1-02-252-du-3-octobre-2002-portant-promulgation-de-l	https://www.sante.gov.ma/Reglementation/PRATIQUEDESMETIERSDESANTEDANSLESECTEURPRIVE/La%20loi%20n%C2%B0%2012-01.pdf	success	20230926125512	existing	0	2026-12-19
+dahir-n-1-03-53-du-20-moharrem-1424-24-mars-2003-portant-pro	https://extranet.who.int/ncdccs/Data/Morocco_Law_n%c2%b046.02_2003_AR.pdf	error:blocked-user			0	2026-12-24
 dahir-n-1-03-59-du-12-mai-2003-portant-promulgation-de-la-lo	https://www.sante.gov.ma/Reglementation/ProtectionSante/Documents/loi%20n%C2%B0%2011-03.pdf	success	20220302113934	existing	0	2026-12-19
 dahir-n-1-03-60-du-12-mai-2003-portant-promulgation-de-la-lo	https://www.sante.gov.ma/Reglementation/ProtectionSante/Documents/loi%20n%C2%B0%2012-03.pdf	success	20220302114331	existing	0	2026-12-19
 dahir-n-1-03-61-du-12-mai-2003-portant-promulgation-de-la-lo	https://www.sante.gov.ma/Reglementation/ProtectionSante/Documents/loi%20n%C2%B0%2013-03.pdf	success	20220302114125	existing	0	2026-12-19
@@ -662,6 +669,8 @@ decret-n-2-15-447-du-16-mars-2016-pris-pour-l-application-de	https://www.sante.g
 decret-n-2-15-657-du-3-septembre-2015-pris-pour-lapplication	https://www.sante.gov.ma/Reglementation/ASSURANCEMALADIE/2-15-657.pdf	success	20230424225745	existing	0	2026-12-19
 decret-n-2-17-429-du-1er-mars-2019-relatif-a-la-bio-equivale	https://www.sante.gov.ma/Reglementation/REGLEMENTATIONAPPLICABLEAUPRODUITSDESANTE/d%C3%A9cret%20n%C2%B0%202-17-429%20relatif%20%C3%A0%20la%20bio%C3%A9quivalence%20des%20m%C3%A9dicaments%20g%C3%A9n%C3%A9riques.pdf	success	20220814162729	existing	0	2026-12-19
 decret-n-2-17-535-du-28-septembre-2017-portant-statut-partic	https://www.sante.gov.ma/Reglementation/STATUTDUPERSONNEL/decret_2.17.535_ar.pdf	error:error:blocked-user			1	2026-12-19
+decret-n-2-17-642-du-21-rabii-ii-1439-9-janvier-2018-modifia	https://extranet.who.int/ncdccs/Data/Morocco_Law_n%c2%b046.02_2003_amendment_2018_AR.pdf	error:blocked-user			0	2026-12-24
+decret-n-2-17-642-du-9-janvier-2018-modifiant-et-completant	https://extranet.who.int/ncdccs/Data/Morocco_Law_n%c2%b046.02_2003_amendment_2018_FR.pdf	error:blocked-user			0	2026-12-24
 decret-n-2-18-66-du-26-janvier-2018-relatif-aux-attributions	https://www.sante.gov.ma/Reglementation/DELEGATIONDESIGNATURE/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.18.66%20%20%D9%8A%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%D8%A7%D8%AA%20%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9.pdf	success	20220814162836	existing	0	2026-12-19
 decret-n-2-18-878-du-30-muharram-1443-8-septembre-2021-relat	https://www.sante.gov.ma/Reglementation/Guidesetmanuel/BO_7026_Ar.pdf	error:error:blocked-user			1	2026-12-19
 decret-n-2-18-967-du-20-decembre-2018-pris-pour-application	https://www.sante.gov.ma/Reglementation/ORDRESPROFESSIONNELS/d%C3%A9cret%20n%202-18-967.pdf	error:HTTP 503			1	2026-12-19
@@ -679,6 +688,7 @@ decret-n-2-20-526-du-7-aout-2020-portant-prorogation-de-la-d	https://www.sante.g
 decret-n-2-20-631-du-9-septembre-2020-portant-prorogation-de	https://www.sante.gov.ma/Reglementation/Actualits/d%C3%A9cret%202-20-631%20prolongation%20de%20l%E2%80%99%C3%A9tat%20d%E2%80%99urgence%20sanitaire%20%20%C2%AB%20Covid-19%20%C2%BB.pdf	success	20220814162147	existing	0	2026-12-19
 decret-n-2-20-706-modifiant-le-decret-royal-n-747-67-du-28-d	https://www.sante.gov.ma/Reglementation/STATUTDUPERSONNEL/BO_7028_Ar.pdf	error:error:blocked-user			1	2026-12-19
 decret-n-2-21-225-relatif-au-code-de-deontologie-medicale	https://www.sante.gov.ma/Reglementation/ORDRESPROFESSIONNELS/BO_7002_Ar-1.pdf	error:error:blocked-user			1	2026-12-19
+decret-n-2-21-235-du-30-moharrem-1443-8-septembre-2021-fixan	https://extranet.who.int/ncdccs/Data/Morocco_Decree_n%c2%b02_21_235_2021_FR_Gazette.pdf	error:blocked-user			0	2026-12-24
 decret-n-2-21-640-modifiant-et-completant-le-decret-n-2-15-4	https://www.sante.gov.ma/Reglementation/Guidesetmanuel/BO_7016_Ar.pdf	error:error:blocked-user			1	2026-12-19
 decret-n-2-22-190-du-26-shaaban-1443-29-mars-2022-portant-ap	https://www.sante.gov.ma/Reglementation/ASSURANCEMALADIE/BO_7080_Ar.pdf	error:error:blocked-user			1	2026-12-19
 decret-n-2-22-207-du-29-shaaban-1443-1er-avril-2022-modifian	https://www.sante.gov.ma/Reglementation/ASSURANCEMALADIE/BO_7082_Ar.pdf	error:error:blocked-user			1	2026-12-19
@@ -934,6 +944,7 @@ guide-de-vaccination-2008	https://www.sante.gov.ma/Publications/Guides-Manuels/D
 guide-des-activites-de-lutte-contre-l-hydatidose-echinococco	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/paludisme/Lutte%20contre%20l%27HydatidoseEchinococcose.pdf	success	20230202140900	existing	0	2026-12-19
 guide-des-activites-de-lutte-contre-les-leishmanioses	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/paludisme/Guide%20des%20activit%C3%A9s%20de%20lutte%20contre%20les%20leishmanioses.pdf	success	20220120114206	existing	0	2026-12-19
 guide-des-evictions-scolaires	https://www.sante.gov.ma/Documents/2023/11/Guide%20des%20%C3%A9victions%20scolaires.pdf	error:error:blocked-user			1	2026-12-19
+guide-des-maladies-non-transmissibles-mnt-prevention-et-prog	https://extranet.who.int/ncdccs/Data/MAR_D1_guide%20MNT%20version%20finale%2026%20fevrier%2016%20(3).pdf	error:blocked-user			0	2026-12-24
 guide-des-medicaments-remboursables	https://www.sante.gov.ma/Documents/Activite/guide%20mdcts%20remboursables.pdf	success	20170517095400	existing	0	2026-12-19
 guide-des-prelevementsbiologiques-pour-l-investigation-des-m	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Guide%20des%20pr%C3%A9l%C3%A9vements.pdf	success	20230202154137	existing	0	2026-12-19
 guide-des-urgences-pediatriques	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2019/02/Guide%20des%20Urgences%20P%C3%A9diatriques.pdf	success	20230202144516	existing	0	2026-12-19
@@ -942,6 +953,7 @@ guide-devaluation-et-de-prise-en-charge-du-risque-cardiovasc	https://www.sante.g
 guide-du-developpement-psychomoteur-de-la-petite-enfance	https://www.sante.gov.ma/Documents/2024/07/Guide%20DPM.pdf	error:error:blocked-user			1	2026-12-19
 guide-marocain-de-nutrition-a-l-usage-des-professionnels-de	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/GUIDE-M-P.pdf	success	20230202144231	existing	0	2026-12-19
 guide-national-de-diagnostic-et-de-prise-en-charge-du-rhumat	https://www.sante.gov.ma/Documents/2026/09/guide%20clinique%20RAA%20VERSION%20FINALE.pdf	error:HTTP 503			1	2026-12-19
+guide-national-de-la-lutte-antituberculeuse-au-maroc-a-l-usa	https://www.sante.gov.ma/Documents/2026/12/Guide%20national%20de%20LAT%202025%20VF%202%C3%A8me%20%C3%A9dition.pdf	error:blocked-user			0	2026-12-24
 guide-national-de-la-prise-en-charge-des-accidents-dexpositi	https://www.sante.gov.ma/Documents/2023/11/Guide%20AES.pdf	success	20260919221045	existing	0	2026-12-19
 guide-national-de-prise-en-charge-de-la-co-infection-tubercu	https://www.sante.gov.ma/Documents/2024/04/Guide%20national%20de%20p.e.c%20de%20la%20co-infection%20TB%20-VIH%20VF.pdf	success	20260816134751	existing	0	2026-12-19
 guide-national-de-prise-en-charge-de-la-tuberculose-chez-l-e	https://www.sante.gov.ma/Documents/2024/04/GUIDE%20NATIONAL%20DE%20PRISE%20EN%20CHARGE%20LA%20TB%20CHEZ%20L'ENFANT%20ET%20L'ADOSCENT%20VF.pdf	success	20261219040424	existing	0	2026-12-19
@@ -951,6 +963,7 @@ guide-national-de-prise-en-charge-vih	https://www.sante.gov.ma/Publications/Guid
 guide-national-de-reference	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/10/Guide%20national%20de%20reference%20(1).pdf	success	20230202145158	existing	0	2026-12-19
 guide-national-du-depistage-a-visee-diagnostique-de-l-infect	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Guide%20DAD%20(1).pdf	success	20261017201133	existing	0	2026-12-19
 guide-national-pour-la-prevention-de-la-transmission-mere-en	https://www.sante.gov.ma/Documents/2023/11/GUIDE%20NATIONAL%20PTME.pdf	error:error:blocked-user			1	2026-12-19
+guide-pour-la-promotion-de-l-activite-physique-et-la-lutte-c	https://extranet.who.int/ncdccs/Data/MAR_B17_S23_Livrable%204%20-%20Version%20finale%20du%20Guide%20sur%20la%20promotion%20de%20l'AP.pdf	error:blocked-user			0	2026-12-24
 guide-sur-les-aspects-sanitaires-dans-les-etudes-d-impact-su	https://www.sante.gov.ma/Documents/2023/2_Conf%C3%A9rence/Guide%20EIE%20sant%C3%A9%203%20mod%2060%20pages.pdf	error:error:blocked-user			1	2026-12-19
 habitudes-alimentaires-a-changer	https://sehati.gov.ma/article/habitudes_alimentaires_a_changer	error:error:blocked-user			1	2026-12-19
 hajj-2023-comment-utiliser-la-climatisation-pendant-les-rite	https://www.sante.gov.ma/Documents/2023/p%C3%A8lerinage/Hajj%20-%20Climatiseurs.pdf	error:error:blocked-user			1	2026-12-19
@@ -1180,6 +1193,9 @@ liste-nationale-des-medicaments-essentiels-version-mars-2012	https://www.sante.g
 livre-blanc	https://www.sante.gov.ma/Documents/annonces/Livre%20Blanc%20Arabe.pdf	success	20220303024241	existing	0	2026-12-19
 livret-de-prevention-des-drogues-arabe	https://www.sante.gov.ma/Documents/2018/07/Drogue%20AR%20%281%29.pdf	error:error:blocked-user			1	2026-12-19
 livret-journee-mondiale-du-sida-2017	https://www.sante.gov.ma/Documents/2017/11/JMS%202017%20livret%20Sida.pdf	success	20220411175554	existing	0	2026-12-19
+logigramme-d-adaptation-du-traitement-de-l-hypertension-arte	https://extranet.who.int/ncdccs/Data/MAR_D1_Logigramme%20adaptation%20%20TTT%20HTA%20Ai%20mars%202017%20avec%20logo%20MS.png	error:blocked-user			0	2026-12-24
+logigramme-de-depistage-du-diabete-chez-les-personnes-a-risq	https://extranet.who.int/ncdccs/Data/MAR_D1_2.%20Logigramme%20de%20d%c3%a9pistage%20du%20diab%c3%a8te%20chez%20les%20personnes%20%c3%a0%20%20risque%204%20avril%202016%20(3)%5B1%5D.doc	error:blocked-user			0	2026-12-24
+logigramme-de-prise-en-charge-du-diabete-de-type-2-passage-a	https://extranet.who.int/ncdccs/Data/MAR_D1aib_s21_logigramme%20PEC%20DT2%20valid%c3%a9e%20(3).pdf	error:blocked-user			0	2026-12-24
 logigramme-filieres-de-soins-avc	https://www.sante.gov.ma/Documents/2023/03/Logigramme%20fili%C3%A8res%20de%20soins%20AVC.png	error:error:blocked-user			1	2026-12-19
 logigramme-filieres-de-soins-sca	https://www.sante.gov.ma/Documents/2023/03/Logigramme%20fili%C3%A8res%20de%20soins%20SCA.png	error:HTTP 503			1	2026-12-19
 logigramme-sca-st-negatif	https://www.sante.gov.ma/Documents/2023/03/Logigramme%20SCA%20ST%20n%C3%A9gatif.png	error:HTTP 503			1	2026-12-19
@@ -1261,6 +1277,9 @@ monkeypox-faq	https://sehati.gov.ma/article/monkeypox_faq	success	20260611201254
 mpox-faq-arabe-2024	https://www.sante.gov.ma/PublishingImages/2024/08/MPox%20FAQ%20Ar.pdf	error:error:blocked-user			1	2026-12-19
 mpox-faq-francais-2024	https://www.sante.gov.ma/PublishingImages/2024/08/MPox%20FAQ%20Fr.pdf	error:error:blocked-user			1	2026-12-19
 mpox-procedures-de-veille-et-de-riposte	https://www.sante.gov.ma/PublishingImages/2024/08/Mpox.%20Proc%C3%A9dures%20Moaroc.pdf	error:HTTP 503			1	2026-12-19
+national-cancer-prevention-and-control-plan-2010-2019-englis	https://extranet.who.int/ncdccs/Data/MAR_B5_Plan%20Anglais%202010-2019%20National%20Cancer%20Prevention%20and%20Control%20Plan.pdf	error:blocked-user			0	2026-12-24
+national-strategic-plan-for-aids-control-2023-extension-plan	https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Moroco_National-Strategic-Plan-HIV_2020-2023.pdf	error:blocked-user			0	2026-12-24
+national-strategic-plan-for-tuberculosis-prevention-and-cont	https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_National-Strategic-Plan-TB_2024-2030.pdf	error:blocked-user			0	2026-12-24
 nomenclature-nationale-des-dispositifs-medicaux-essentiels-5	https://www.sante.gov.ma/Medicaments/Documents/Circulaire-sur-la-nomenclature-nationale-MDMx-Ess---version-integrale-23-juin-2017%2B%2B%2B-26-38.pdf	success	20240808202843	existing	0	2026-12-19
 nomenclature-nationale-des-medicaments-et-dispositifs-medica	https://www.sante.gov.ma/Documents/2024/07/2020%20DHSA%20-%20Nomenclature%20nationale%20MDM%20Essentiels%20%C3%A9d.2019%20-%20Circulaire%20+%20listes%20version%20int%C3%A9grale.pdf	error:HTTP 503			1	2026-12-19
 note-de-service-n-13-drh-00-du-25-juin-1998-relative-a-l-ouv	https://www.sante.gov.ma/Reglementation/ProfSante/Documents/Form-sanit.pdf	error:error:blocked-user			1	2026-12-19
@@ -1301,10 +1320,14 @@ plan-national-de-preparation-et-de-riposte-a-l-infection-par	https://www.sante.g
 plan-national-de-prevention-et-de-controle-du-cancer-2010-20	https://www.sante.gov.ma/Documents/Synthese_PNPCC_2010-1019.pdf	success	20230202153940	existing	0	2026-12-19
 plan-national-de-prevention-et-de-controle-du-cancer-2010-20-2	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/cancer/Plan%20Francais%202010-2019.pdf	success	20230202143344	existing	0	2026-12-19
 plan-national-de-prevention-et-de-controle-du-cancer-2020-20	https://www.sante.gov.ma/Documents/2021/03/Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VF.pdf	success	20260909165020	existing	0	2026-12-19
+plan-national-de-prevention-et-de-controle-du-diabete-avril	https://extranet.who.int/ncdccs/Data/MAR_B6_Plan%20national%20%20Diab%c3%a8te%20avril%202013.docx	error:blocked-user			0	2026-12-24
 plan-national-de-surveillance-et-de-riposte-au-monkeypox-2e	https://www.sante.gov.ma/ActivitesImages/2%20%C3%A8me%20mise%20%C3%A0%20jour%20du%20plan%20national%20de%20surveillance%20et%20de%20riposte%20auMonkeupox%20%281%29.pdf	error:error:blocked-user			1	2026-12-19
 plan-national-de-veille-et-de-riposte-a-l-infection-par-le-c	https://www.sante.gov.ma/Documents/2020/coronavirus/Plan%20national%20de%20veille%20et%20de%20riposte%20%C3%A0%20l%27infection%20par%20le%20Coronavirus%202019-nCoV.pdf	success	20260415155338	existing	0	2026-12-19
+plan-sante-2025-plan-de-prevention-et-de-controle-des-maladi	https://extranet.who.int/ncdccs/Data/MAR_B9_s21_Plan%20sant%c3%a9%202025-maladies%20oculaires%20chroniques.pdf	error:blocked-user			0	2026-12-24
+plan-strategique-de-prevention-et-de-controle-des-maladies-c	https://extranet.who.int/ncdccs/Data/MAR_B4_Plan%20strat%c3%a9gique%20de%20pr%c3%a9vention%20et%20de%20contr%c3%b4le%20des%20%20Maladies%20cardiovasculaires.doc	error:blocked-user			0	2026-12-24
 plan-strategique-national-de-lutte-contre-le-sida-plan-dexte	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/PSNL%20SIDA_EXE%20Edit%C3%A9.pdf	success	20261027003049	existing	0	2026-12-19
 plan-strategique-national-de-lutte-contre-les-hepatites-vira	https://www.sante.gov.ma/ActivitesImages/PLAN%20STRAT%C3%89GIQUE%20NATIONAL%20DE%20LUTTE%20CONTRE%20LES%20H%C3%89PATITES%20VIRALES%202022-2026.pdf	error:HTTP 503			1	2026-12-19
+plan-strategique-national-de-prevention-et-de-controle-de-la	https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/amr-spc-npm/nap-library/plan-strate%C3%AC-gique-national-version-finnnal.pdf?sfvrsn=e298171e_1&download=true	success	20250620075409	existing	0	2026-12-24
 plan-strategique-national-de-prevention-et-de-controle-du-rh	https://www.sante.gov.ma/Documents/2026/09/plan%20strate%CC%81gique%20RAA%20VERSION%20FINALE.pdf	error:error:blocked-user			1	2026-12-19
 plan-strategique-national-de-prevention-et-de-prise-en-charg	https://www.sante.gov.ma/Documents/2019/10/PLAN%20STRATEGIQUE%20NATIONAL%20DE%20PREVENTION%20ET%20DE%20PRISE%20EN%20CHARGE%20DES%20TROUBLES%20ADDICTIFS.pdf	error:HTTP 503			1	2026-12-19
 plan-strategique-national-integre-de-lutte-contre-le-sida-le	https://www.sante.gov.ma/Documents/2023/11/PSNI%202024-2030.pdf	error:HTTP 503			1	2026-12-19
@@ -1368,6 +1391,7 @@ programme-de-la-lutte-contre-les-vecteurs	https://www.sante.gov.ma/revuepresse/d
 programme-de-la-protection-de-la-sante-de-la-mere-maternite	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Protection%20Sante%20de%20la%20m%C3%A8re.pdf	error:error:blocked-user			1	2026-12-19
 programme-de-la-sante-des-adolescents-et-des-jeunes	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Sant%C3%A9%20des%20Adolescents%20et%20des%20jeunes.pdf	error:error:blocked-user			1	2026-12-19
 programme-de-la-surveillance-epidemiologique	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Programme%20de%20Surveillance%20%C3%A9pid%C3%A9miologique.pdf	error:HTTP 503			1	2026-12-19
+programme-de-prevention-et-de-gestion-des-maladies-cardiovas	https://extranet.who.int/ncdccs/Data/MAR_B4_s21_programme%20MCV_version%20finale_11%20mars%202018%20daniel.pdf	error:blocked-user			0	2026-12-24
 programme-de-prise-en-charge-integree-de-la-sante-de-l-enfan	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/PEC%20integree%20de%20la%20Sant%C3%A9%20de%20l'enfant.pdf	error:error:blocked-user			1	2026-12-19
 programme-de-rehabilitation-handicap-et-rehabilitation	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Handicap%20et%20Rehabilitation.pdf	error:error:blocked-user			1	2026-12-19
 programme-enfants-et-femmes-victimes-de-violence	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Sante%20des%20Enfants%20et%20femmes%20victimes%20de%20violence%5D.pdf	error:error:blocked-user			1	2026-12-19
@@ -1382,6 +1406,7 @@ programme-national-de-lutte-contre-l-hydatidose-echinococcos	https://www.sante.g
 programme-national-de-lutte-contre-la-cecite	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20les%20maladies%20oculaires%20c%C3%A9citantes.pdf	error:HTTP 503			1	2026-12-19
 programme-national-de-lutte-contre-la-toxicomanie	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20la%20Toxicomanie.pdf	error:error:blocked-user			1	2026-12-19
 programme-national-de-lutte-contre-le-tabagisme	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20le%20Tabagisme.pdf	error:error:blocked-user			1	2026-12-19
+programme-national-de-lutte-contre-le-tabagisme-au-maroc-del	https://extranet.who.int/ncdccs/Data/MAR_B18_s21_Programme%20National%20de%20Lutte%20contre%20le%20tabagisme.pdf	error:blocked-user			0	2026-12-24
 programme-national-de-lutte-contre-les-infections-sexuelleme	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20les%20IST-SIDA.pdf	error:error:blocked-user			1	2026-12-19
 programme-national-de-lutte-contre-les-leishmanioses	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20les%20Leishmanioses.pdf	error:HTTP 503			1	2026-12-19
 programme-national-de-lutte-contre-les-maladies-dermatologiq	https://www.sante.gov.ma/revuepresse/dossiersante/Documents/Lutte%20contre%20la%20L%C3%A8pre.pdf	error:HTTP 503			1	2026-12-19
@@ -1409,6 +1434,7 @@ protocole-national-covid-19-en-ambulatoire-affiche-version-j	https://www.sante.g
 protocole-national-covid-19-en-ambulatoire-aout-2021	https://www.sante.gov.ma/Documents/2021/Protocole%20National%20Covid%20Aout%202021.pdf	success	20210930090754	existing	0	2026-12-19
 protocole-national-de-prevention-et-de-gestion-des-overdoses	https://www.sante.gov.ma/Documents/2019/10/Protocole%20National%20et%20Kit%20de%20_Pr%C3%A9vention%20et%20de%20gestion%20des%20Overdoses%20Chez%20les%20PUD_.pdf	success	20230202152137	existing	0	2026-12-19
 protocole-national-therapeutique-covid-19	https://www.sante.gov.ma/Documents/2023/03/Affiche%20Protocole%20Covid-19.jpg	error:error:blocked-user			1	2026-12-19
+protocole-therapeutique-ald-39-cancer-du-sein-juin-2015	https://extranet.who.int/ncdccs/Data/MAR_D1aic_s21_Protocole%20ANAM%20cancer%20du%20sein.pdf	error:blocked-user			0	2026-12-24
 protocole-therapeutique-de-prise-en-charge-du-diabete-editio	https://www.sante.gov.ma/Documents/2024/11/PT%20Diabete%20(3).pdf	error:error:blocked-user			1	2026-12-19
 psnsi-2021-2025-delm	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2021/PSNSI%202021-2025%20(DELM).pdf	success	20261010140044	existing	0	2026-12-19
 punaises-de-lit-arabe	https://www.sante.gov.ma/Documents/2023/10/%D9%86%D8%B5%D8%A7%D8%A6%D8%AD%20%D9%88%D8%B2%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%B1%D9%8A%D9%86.pdf	error:error:blocked-user			1	2026-12-19
@@ -1470,11 +1496,15 @@ rapport-snfs-vd-avril-2021	https://www.sante.gov.ma/Documents/2021/rapport_SNFS%
 rapport-sur-la-cooperation-en-sante-biennie-2012-2013	https://www.sante.gov.ma/Style%20Library/Images/Activit%C3%A9s/rapportsante.pdf	success	20220810150253	existing	0	2026-12-19
 recommandations-de-bon-usage-des-antibiotiques	https://sehati.gov.ma/InfosPratique/show/recommandations_de_bon_usage_des_antibiotiques/	success	20260819020728	existing	0	2026-12-19
 recommandations-de-bonnes-pratiques-medicales-ald-14-l-hyper	https://www.sante.gov.ma/Publications/Documents/Hypertention%20art%C3%A9rielle%20de%20l'adulte.pdf	success	20230516041311	existing	0	2026-12-19
+recommandations-de-bonnes-pratiques-medicales-ald-39-cancer	https://extranet.who.int/ncdccs/Data/MAR_D1aic_s21_CANCER%20COL_DEFINITIF%20(1).pdf	error:blocked-user			0	2026-12-24
+recommandations-de-bonnes-pratiques-medicales-ald-6-diabete	https://extranet.who.int/ncdccs/Data/MAR_D1_2.%20Diabetedetype2%5B1%5D.pdf	error:blocked-user			0	2026-12-24
+recommandations-de-bonnes-pratiques-medicales-ald-9-diabete	https://extranet.who.int/ncdccs/Data/MAR_D1aib_Diab%c3%a8te%20type1.pdf	error:blocked-user			0	2026-12-24
 recommandations-de-la-conference-nationale-sur-le-financemen	https://www.sante.gov.ma/Documents/2019/06/recommandations%20conference%20nationale%20sur%20le%20financement%20de%20la%20sante%CC%81.pdf	error:error:blocked-user			1	2026-12-19
 recommandations-du-forum-national-sur-la-carte-sanitaire-rab	https://www.sante.gov.ma/SiteCollectionDocuments/Recommandations%20du%20Forum%20national%20sur%20la%20Carte%20Sanitaire.pdf	error:error:blocked-user			1	2026-12-19
 recommandations-du-forum-national-sur-la-carte-sanitaire-ver	https://www.sante.gov.ma/PublishingImages/forum/Recommandations%20du%20Forum%20national%20sur%20la%20Carte%20Sanitaire.doc	error:HTTP 503			1	2026-12-19
 recommandations-et-conseils-pour-nourir-lenfant	https://sehati.gov.ma/article/Les_soins_integres_de_la_sant_des_enfants	success	20260611192118	existing	0	2026-12-19
 recommandations-pour-le-bon-usage-du-paracetamol	https://sehati.gov.ma/article/recommandations_pour_le_bon_usage_du_paracetamol	success	20260215014212	existing	0	2026-12-19
+recommandations-relatives-au-suivi-de-l-hypertension-arterie	https://extranet.who.int/ncdccs/Data/MAR_D1_Logigramme%20suivi%20de%20l'HTA%20VF%20mars%202017%20avec%20logo.png	error:blocked-user			0	2026-12-24
 referentiel-de-depistage-de-diagnostic-et-de-prise-en-charge	https://www.sante.gov.ma/Documents/2023/11/R%C3%A9f%C3%A9rentiel%20de%20d%C3%A9pistage,%20de%20diagnostic%20et%20de%20prise%20en%20charge%20du%20Trouble%20du%20Spectre%20de%20l%E2%80%99Autisme.pdf	error:error:blocked-user			1	2026-12-19
 referentiel-de-depistage-et-de-prise-en-charge-de-la-surdite	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2022/Re%C4%9Bfe%C4%9Brnetiel%20de%C4%9Bpistage%20n%C3%A9onatal%20de%20la%20surdit%C3%A9%20chez%20l'enfant%20publi%C3%A9.pdf	success	20230202143020	existing	0	2026-12-19
 refugies-et-migrants-durant-la-pandemie-de-covid-19-acces-au	https://sehati.gov.ma/article/refugies_migrants_et_le_covid_19_au_maroc	error:error:blocked-user			1	2026-12-19
@@ -1591,6 +1621,8 @@ sommeil-cest-la-sante	https://sehati.gov.ma/article/sommeil_cest_la_sante	error:
 sphygmomanometres-et-risque-dexposition-au-mercure-10-2016	https://www.capm-sante.ma/alerte/details/9	success	20250617095523	existing	0	2026-12-19
 statut-du-personnel-temporaire-des-administrations-publiques	https://www.sante.gov.ma/Reglementation/Cov_Med/Documents/STATUTS/Statut%20du%20personnel%20temporaire.pdf	success	20220303015431	existing	0	2026-12-19
 strategie-nationale-de-depistage-et-de-confirmation-du-vih-2	https://www.sante.gov.ma/Documents/2023/11/strat%C3%A9gie%20d%C3%A9pistage%202021-2026.pdf	success	20260613152433	existing	0	2026-12-19
+strategie-nationale-de-developpement-du-secteur-de-la-sante	https://extranet.who.int/ncdccs/Data/MAR_B8_s21_Strat%c3%a9gie%20sant%c3%a9%20bucco%20dentaire.pdf	error:blocked-user			0	2026-12-24
+strategie-nationale-de-financement-de-la-sante-avril-2021	https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_Strat%C3%A9gie-Nationale-Financement-de-la-Sant%C3%A9_2021.pdf	error:blocked-user			0	2026-12-24
 strategie-nationale-de-la-sante-des-adolescents-et-des-jeune	https://www.sante.gov.ma/Documents/2024/11/SNSAJ%202022%202030.pdf	error:HTTP 503			1	2026-12-19
 strategie-nationale-de-la-sante-des-personnes-agees-2024-203	https://www.sante.gov.ma/Documents/2024/07/V.%20Document%20de%20cadrage%20Strat%C3%A9gie%20Nationale%20de%20la%20Sant%C3%A9%20des%20Personnes%20Ag%C3%A9es%202024-2030%20V-images-0-fusionn%C3%A9.pdf	error:error:blocked-user			1	2026-12-19
 strategie-nationale-de-la-sante-sexuelle-et-reproductive-202	https://www.sante.gov.ma/Documents/2023/04/SNSSR%202021-2030.pdf	success	20261008134321	existing	0	2026-12-19
@@ -1660,6 +1692,7 @@ tout-savoir-sur-le-coronavirus-sars-cov-2-enfants-francais	https://www.sante.gov
 trois-decrets-relatifs-au-systeme-d-assurance-maladie-obliga	https://www.sante.gov.ma/Reglementation/ASSURANCEMALADIE/BO_7056_Ar.pdf	error:HTTP 503			1	2026-12-19
 troubles-neurologiques-chez-lenfant-et-si-cetait-le-cannabis	https://www.capm-sante.ma/alerte/details/1	success	20250524054330	existing	0	2026-12-19
 tuberculose-types-symptomes-et-moyens-de-prevention	https://sehati.gov.ma/article/la_tuberculose_informations_et_conseils	success	20260701020341	existing	0	2026-12-19
+un-mode-de-vie-sain-pour-une-meilleure-sante-plan-d-action-d	https://extranet.who.int/ncdccs/Data/MAR_B14_PAM%20MVS.pdf	error:blocked-user			0	2026-12-24
 une-grande-avancee-dans-la-reduction-de-la-mortalite-materne	https://sehati.gov.ma/InfosPratique/show/une_grande_avancee_dans_la_reduction_de_la_mortalite_maternelle_au_maroc/	success	20260610123404	existing	0	2026-12-19
 vers-l-elimination-de-l-hvc-au-maroc-a-l-horizon-2030-modeli	https://www.sante.gov.ma/ActivitesImages/Vers%20l%E2%80%99e%CC%81limination%20de%20l%E2%80%99HVC%20au%20Maroc%20%281%29.pdf	error:error:blocked-user			1	2026-12-19
 vih-et-covid-19-connaissances-essentielles	https://sehati.gov.ma/article/vih_et_covid_19_connaissances_essentielles	success	20260118202851	existing	0	2026-12-19
