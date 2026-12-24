@@ -30008,3 +30008,96 @@ documents:
   sha256: ee137335c114761f7b7feddb98a9b26b79b78c48da918d1eab41edfebf91e154
   archived: '2026-12-24'
   pages: 76
+- id: circulaire-2079-2012-espaces-sante-jeunes
+  title: 'Circulaire n° 2079 du 2 janvier 2012 : renforcer la santé des jeunes, une nouvelle dynamique pour les Espaces Santé Jeunes'
+  year: 2012
+  theme: organisation
+  type: Circulaire
+  source: santejeunes.ma (copie Common Crawl)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/04-5.pdf
+  source_page: https://santejeunes.ma/
+  lang: ar
+  note: 'Circulaire de la ministre de la Santé aux directeurs régionaux et délégués provinciaux. Demande d''inscrire la santé des jeunes dans les plans d''action régionaux et provinciaux : créer de nouveaux
+    Espaces Santé Jeunes selon le manuel d''organisation, programmer leurs besoins en personnel et en matériel, les relier au reste du système de santé, les faire connaître des jeunes et des partenaires,
+    associer les jeunes et les associations. Fichier récupéré dans Common Crawl (collecte CC-MAIN-2024-33, capture du 10 août 2024), copie identique au fichier publié : santejeunes.ma refuse les téléchargements
+    automatisés.'
+  original_sha256: 0be773ff65cfe9acd5715dd5ffef90880217bd454a0e6c0c286afd0dc08a8d53
+  file: archive/organisation/circulaire-2079-2012-espaces-sante-jeunes.pdf
+  size: 1025674
+  sha256: 0be773ff65cfe9acd5715dd5ffef90880217bd454a0e6c0c286afd0dc08a8d53
+  archived: '2026-12-24'
+  pages: 2
+- id: circulaire-151-2005-couverture-sanitaire-universitaire
+  title: Circulaire n° 151 du 28 janvier 2005 relative à la couverture sanitaire universitaire
+  year: 2005
+  theme: organisation
+  type: Circulaire
+  source: santejeunes.ma (copie Common Crawl)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/07-1.pdf
+  source_page: https://santejeunes.ma/
+  lang: ar
+  note: 'Circulaire aux délégués du Ministère, dans le cadre du partenariat avec l''Enseignement supérieur. Activités du médecin du centre de santé universitaire : visite médicale obligatoire des étudiants
+    résidents et du personnel des cuisines au premier trimestre (résultats dans le carnet de santé), contrôle de l''hygiène des cités et restaurants universitaires avec rapport après chaque visite, information
+    et éducation pour la santé des étudiants ; programme annuel commun aux deux ministères. Fichier récupéré dans Common Crawl (collecte CC-MAIN-2025-33, capture du 6 août 2025), copie identique au fichier
+    publié : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 0ef0da7edd480a1b4ee147999f6fb6e526f1728c87bdc1474784c62bfb55e031
+  file: archive/organisation/circulaire-151-2005-couverture-sanitaire-universitaire.pdf
+  size: 3428664
+  sha256: 0ef0da7edd480a1b4ee147999f6fb6e526f1728c87bdc1474784c62bfb55e031
+  archived: '2026-12-24'
+  pages: 5
+- id: fiche-thematique-addiction-ecrans-jeux-video-2019-ar
+  title: 'Semaine nationale de la santé scolaire (avril 2019) : addiction aux écrans et aux jeux vidéo, fiche thématique'
+  year: 2019
+  theme: addictologie-sante-mentale
+  type: Document
+  source: santejeunes.ma (copie Common Crawl)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/fiche_tematique_jeux_video.pdf
+  source_page: https://santejeunes.ma/
+  lang: ar
+  note: 'Fiche d''appui pour les intervenants de la semaine nationale de santé scolaire 2019 : usage des écrans et des jeux vidéo chez l''enfant, symptômes de la dépendance, conséquences sur la santé et
+    la scolarité, rôle de la famille et prévention. Va avec le roll-up de la même semaine. Fichier récupéré dans Common Crawl (collecte CC-MAIN-2019-39, capture du 15 septembre 2019), copie identique au
+    fichier publié : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 365510a6391f8afb6e5993b96bb63ffbdcd6d27cf250bf59b51dd37370127ff0
+  file: archive/addictologie-sante-mentale/fiche-thematique-addiction-ecrans-jeux-video-2019-ar.pdf
+  size: 888705
+  sha256: 365510a6391f8afb6e5993b96bb63ffbdcd6d27cf250bf59b51dd37370127ff0
+  archived: '2026-12-24'
+  pages: 5
+- id: brochure-prevention-poux-milieu-scolaire-2026
+  title: Prévention des poux et des lentes en milieu préscolaire et scolaire (brochure, 2026)
+  year: 2026
+  theme: infectieux
+  type: Affiche / Dépliant
+  source: santejeunes.ma (copie Common Crawl)
+  url: https://santejeunes.ma/wp-content/uploads/2026/01/brochure-poux-fr.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  note: 'Ministère de la Santé et de la Protection sociale : transmission des poux de tête, signes, prévention (cheveux attachés, pas de partage de peignes, d''oreillers ni de serviettes, examen régulier
+    du cuir chevelu au peigne fin), traitement prescrit par le médecin, rôle de la famille et de l''école. L''école ne doit pas exclure un élève à cause des poux. Année d''après la date de mise en ligne
+    (janvier 2026). Fichier récupéré dans Common Crawl (collecte CC-MAIN-2026-25, capture du 9 juin 2026), copie identique au fichier publié : santejeunes.ma refuse les téléchargements automatisés.'
+  affiche: true
+  original_sha256: d20d61d5c8954d650b353bae774775f322862f665521f82fcaaa76fde4bcc95e
+  file: archive/infectieux/brochure-prevention-poux-milieu-scolaire-2026.pdf
+  size: 2465702
+  sha256: d20d61d5c8954d650b353bae774775f322862f665521f82fcaaa76fde4bcc95e
+  archived: '2026-12-24'
+  pages: 4
+- id: catalogue-supports-educatifs-semaine-sante-scolaire-2021-2022
+  title: 'Semaine nationale de santé scolaire 2021-2022 : catalogue des supports éducatifs'
+  year: 2022
+  theme: organisation
+  type: Document
+  source: santejeunes.ma (copie Common Crawl)
+  url: https://santejeunes.ma/wp-content/uploads/2022/05/catalogue-des-supports-finalis%C3%A9e.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  note: 'Supports d''éducation à la santé du Ministère et de ses partenaires, classés par thème (rhumatisme articulaire aigu, santé bucco-dentaire, activité physique, santé et environnement) : dépliants,
+    brochures et capsules vidéo, avec le public visé (parents, enseignants, élèves du préscolaire au lycée) et le contenu de chacun. Fichier récupéré dans Common Crawl (collecte CC-MAIN-2026-39, capture
+    du 7 septembre 2026), copie identique au fichier publié : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: b645d03459108508807214ffbb2f210c937ef5ede5f0534095fc4aed286e3900
+  file: archive/organisation/catalogue-supports-educatifs-semaine-sante-scolaire-2021-2022.pdf
+  size: 923230
+  sha256: b645d03459108508807214ffbb2f210c937ef5ede5f0534095fc4aed286e3900
+  archived: '2026-12-24'
+  pages: 6

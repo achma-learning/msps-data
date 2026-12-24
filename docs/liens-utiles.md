@@ -44,7 +44,7 @@ Ce sont les pages d'où viennent les documents du wiki (champ *Rubrique d'origin
 | **صحتي Sehati** | [articles et infos pratiques](https://sehati.gov.ma/thematiques) · [supports (affiches, dépliants, FAQ)](https://sehati.gov.ma/support/index) | oui (249 pages sauvegardées en PDF) |
 | **Carte Sanitaire** | [tableau de bord](https://cartesanitaire.sante.gov.ma/) : offre de soins, chiffres clés, fiches par région et province (le site ne répond souvent que depuis le Maroc) | chiffres clés 2025, fiches nationales 2017-2021, définitions officielles des établissements, et les listes Excel des ESSP et des hôpitaux (§ 9) |
 | **INH** — Institut national d'hygiène (laboratoire national de référence) | [documents](https://inh.ma/?page_id=148) : manuel de prélèvement, bacilloscopie et culture de la tuberculose, analyses de l'eau · [bulletins](https://inh.ma/?page_id=103) | oui (12 manuels, 9 bulletins) |
-| **Santé des jeunes** — santé scolaire et universitaire, Espaces Santé Jeunes | [santejeunes.ma](https://santejeunes.ma/) : guide des évictions scolaires, guide des activités de santé scolaire, hygiène du milieu scolaire et des camps, santé bucco-dentaire | en partie (le site refuse les visites automatiques : ouvrir à la main) |
+| **Santé des jeunes** — santé scolaire et universitaire, Espaces Santé Jeunes | [santejeunes.ma](https://santejeunes.ma/) : guide des évictions scolaires, guide des activités de santé scolaire, hygiène du milieu scolaire et des camps, santé bucco-dentaire | en partie : 5 documents (circulaires Espaces Santé Jeunes 2012 et santé universitaire 2005, brochure poux…) ; le site refuse les téléchargements automatiques |
 
 ## 4. CHU : centres hospitaliers universitaires
 

@@ -138,7 +138,7 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 - two WHO bases where the Ministry deposits documents: maternal, newborn, child and adolescent health policies, and **GIFNA** (nutrition)
 - a new *Offre de soins* block: data.gov.ma's lists of every primary-care facility and public hospital, and the Carte Sanitaire's fiches
 
-santejeunes.ma turns away scripts with a bot check. Web search, the owner's own Google search (`filetype:pdf OR filetype:docx site:santejeunes.ma/`) and the site's library pages give 28 files and pages the wiki lacks: they are listed in `manual-assistance.txt`, to download by hand. The *Chercher sur le web* page now has ready-made queries for the Ministry's other sites.
+santejeunes.ma turns away scripts with a bot check, but **Common Crawl** kept copies: 5 files added from it (the 2012 circular relaunching the Espaces Santé Jeunes, the 2005 university-health circular, the head-lice brochure for schools, the 2019 screen-addiction fiche, the 2021-2022 catalogue of school-health materials), and the site's library pages, which list its whole collection. The 39 documents the wiki still lacks (HEADSS adolescent interview, school-health circulars, 2025 school-catering guidelines, youth surveys) are listed in `manual-assistance.txt`, to download by hand. The *Chercher sur le web* page now has ready-made queries for the Ministry's other sites.
 
 **Laboratory: the INH's manuals.** The Ministry's national hygiene institute (INH) publishes its manuals on inh.ma, which turns away scripts that do not look like a browser. 12 added, among them:
 - the **sampling manual**: for each test, which tube, how to keep and send the sample, the request form
