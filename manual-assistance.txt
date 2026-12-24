@@ -80,7 +80,9 @@ TODO | wayback_harvest posters (sante.gov.ma) | list of archived JPEG images | h
 
 ## Legal texts every doctor must know (issue #33)
 
-TODO | adala-ai-essential-laws | ask the legal chatbot you use ("Adala AI") for the laws every GP must know, with the prompt in issue #33 (French or Arabic), and paste its answer in the chat; Claude checks each text against an official copy (Bulletin officiel, Adala, sante.gov.ma) before adding it, and skips those already in the wiki | https://github.com/achma-learning/msps-data/issues/33
+TODO | legal-ai-essential-laws | when the State's Legal AI opens (https://legal.ai.mmsp.gov.ma, « bientôt disponible » on 24 Dec. 2026), ask it for the laws every GP must know, with the prompt in issue #33 (French or Arabic), and paste its answer in the chat; Claude checks each text against an official copy (Bulletin officiel, Adala, sante.gov.ma) before adding it, and skips those already in the wiki | https://github.com/achma-learning/msps-data/issues/33
+
+TODO | idarati-ai-procedures | ask Idarati AI (https://chatbot.idarati.ma, open) for the health procedures and their official forms, with the prompt in issue #35, and paste its answer in the chat; type no personal data (name, CIN) in the chatbot | https://github.com/achma-learning/msps-data/issues/35
 
 ## The owner's own folders
 

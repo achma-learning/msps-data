@@ -71,6 +71,7 @@ _Last synced: 2026-12-24 (+ AMMPS databases exported, 2 originals restored, GST 
 - `search.md` — the search methods, their yield, dead ends, and the checklist for the next search.
 - `scripts/wayback_harvest.py` — Wayback CDX query for the MSPS domains → candidate list; `--import` merges the chosen ones with a Wayback mirror.
 - `scripts/commoncrawl.py` — old copies of a web page from Common Crawl when web.archive.org does not answer: `lookup` (binary search with range requests in each crawl's `cluster.idx` on `data.commoncrawl.org`) and `fetch` (the body of each HTTP 200 capture). Used for the Carte Sanitaire fiches (search.md §6).
+- `scripts/bo_search.py` — Bulletin Officiel Search (bo.ai.mmsp.gov.ma, the Arabic edition of the BO, page by page): `url` builds a search link as the app does (several `q` = OR, up to 12; `--must` = AND; `--from/--to`, `--preset`, `--source`, `--recent`, `--page`), `search` sends one query to the public API (sparingly). Operators and findings in `search.md` §6; GP guide on *Chercher sur le web*; `tests/test_bo_search.py`.
 - `scripts/detect_lang.py` — fills `lang` from the share of Arabic vs Latin letters (text layer → OCR of pages 1–2 → title).
 - `scripts/add_bookmarks.py` — builds a PDF outline from the PDF's own "Sommaire/Table des matières" (offset auto-detected). With `--catalogue` it refuses `--write` (archive files stay original). `enhance_pdf.py` reuses its TOC parser.
 - `scripts/import_local.py` — imports personal PDFs from a manifest (`attach_to`, new entry, or `skip`). Skips sha256 duplicates.
