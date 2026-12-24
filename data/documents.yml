@@ -5169,18 +5169,17 @@ documents:
   year: 2023
   theme: organisation
   type: Stratégie / Plan
-  source: Fichier personnel
-  url: null
-  source_page: null
+  source: OMS — IRIS (dépôt institutionnel)
+  url: https://iris.who.int/server/api/core/bitstreams/d1d851bb-fda0-4f72-a6ef-f453fd67f695/content
+  source_page: https://www.who.int/publications/i/item/9789292741006
   publisher: OMS / MSPS
-  compressed: true
   file: archive/organisation/strategie-cooperation-maroc-oms-2023-2027.pdf
-  size: 2339981
-  sha256: b16d77b8707fc941075fd269cd4a67e8012752d8cf61abefca8c2b3ace89a61d
+  size: 18604604
+  sha256: ee25c3356a5e4bf07751ffe6154d77d109f4056ae441762bb99f4bdd84ee2a18
   archived: '2026-12-12'
   pages: 72
-  bookmarks_added: true
   lang: fr
+  original_sha256: ee25c3356a5e4bf07751ffe6154d77d109f4056ae441762bb99f4bdd84ee2a18
 - id: lutte-antituberculeuse-progres-defis-perspectives-2019
   title: 'Lutte antituberculeuse au Maroc : progrès, défis et perspectives (présentation DELM)'
   year: 2019
@@ -10229,11 +10228,10 @@ documents:
   url: https://sehati.gov.ma/uploads/All_cible_VF.pdf
   source_page: https://sehati.gov.ma/support/index
   publisher: MSPS (Sehati)
-  compressed: true
   original_sha256: dffdef49470c12e0e116eb8d877796382436172ef84026d0c9f55f91bba295bf
   file: archive/infectieux/affiche-campagne-grippe-saisonniere.pdf
-  size: 3790507
-  sha256: dde522719b7af82b19cf1309efd0cc2106173818fe8d03f448c40216176ca7f6
+  size: 8957536
+  sha256: dffdef49470c12e0e116eb8d877796382436172ef84026d0c9f55f91bba295bf
   archived: '2026-12-13'
   lang: fr
   affiche: true
@@ -30143,6 +30141,62 @@ documents:
   file: archive/pharmacie/ammps-repertoire-medicaments-generiques-2026-01.json
   size: 487744
   sha256: c4b120d88151c225afa1ce75085b4857234511051c35d48ec1cbcf86d52c0d3c
+  archived: '2026-12-24'
+- id: ammps-liste-marocaine-des-medicaments-2026-12
+  title: 'Liste marocaine des médicaments (AMMPS) : prix, statut AMM et commercialisation, données au 24 décembre 2026 (JSON)'
+  year: 2026
+  theme: pharmacie
+  type: Référentiel
+  source: AMMPS — bases de données (export)
+  url: https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments
+  source_page: https://www.ammps.gov.ma/rubrique/pagedata
+  lang: fr
+  publisher: AMMPS
+  note: 'Agence marocaine du médicament et des produits de santé : 9 954 présentations de médicaments, chacune avec la spécialité, le dosage, la forme, la présentation, la substance active, l''établissement
+    pharmaceutique industriel (EPI), le statut AMM, le statut de commercialisation (4 094 « Commercialisé », 2 817 « Non Commercialisé », 1 015 « AMM Sans prix », 869 « Retiré du Marché », 851 « Commercialisé
+    AO », 165 « Commercialisé Export »), le type PP / GN / BS (3 362 princeps, 6 170 génériques, 161 biosimilaires, 105 vaccins) et les prix PPV (prix public de vente), PH (prix hôpital), PFHT et TVA ;
+    144 présentations ont un lien vers leur RCP ou notice. Sert à trouver le prix public d''un médicament, savoir s''il est commercialisé et trouver ses équivalents. Le site n''offre pas de fichier : export
+    de ses 498 pages fait depuis le dépôt le 24 décembre 2026 avec scripts/ammps_export.py (aucune page vide), qui écrit aussi un CSV pour Excel. La classe thérapeutique est vide sur le site.'
+  original_sha256: 189b4c462dc508ecd7d6f09091ae4d995184e27598cc89ccef758eb5d9f3ea18
+  file: archive/pharmacie/ammps-liste-marocaine-des-medicaments-2026-12.json
+  size: 5354748
+  sha256: 189b4c462dc508ecd7d6f09091ae4d995184e27598cc89ccef758eb5d9f3ea18
+  archived: '2026-12-24'
+- id: ammps-medicaments-retires-2026-12
+  title: 'Médicaments retirés du marché (AMMPS) : données au 24 décembre 2026 (JSON)'
+  year: 2026
+  theme: pharmacie
+  type: Référentiel
+  source: AMMPS — bases de données (export)
+  url: https://www.ammps.gov.ma/basesdedonnes/medicaments-retires
+  source_page: https://www.ammps.gov.ma/rubrique/pagedata
+  lang: fr
+  publisher: AMMPS
+  note: 'Agence marocaine du médicament et des produits de santé : 869 présentations retirées du marché, chacune avec la spécialité, la substance active, l''établissement pharmaceutique industriel, le dosage,
+    la forme, la présentation et les derniers prix PPV et PH. Sert à savoir pourquoi un médicament prescrit est introuvable en pharmacie, et à le remplacer (voir la Liste marocaine des médicaments et le
+    répertoire des génériques). Le site n''offre pas de fichier : export de ses 73 pages fait depuis le dépôt le 24 décembre 2026 avec scripts/ammps_export.py (aucune page vide).'
+  original_sha256: ffd050e5dc9c421df4dadd763b557358676b6963b13dbd3fa8cdd8f63854e77b
+  file: archive/pharmacie/ammps-medicaments-retires-2026-12.json
+  size: 387526
+  sha256: ffd050e5dc9c421df4dadd763b557358676b6963b13dbd3fa8cdd8f63854e77b
+  archived: '2026-12-24'
+- id: ammps-vaccins-liberes-2026-12
+  title: 'Vaccins libérés : certificats de libération de lots (AMMPS), données au 24 décembre 2026 (JSON)'
+  year: 2026
+  theme: pharmacie
+  type: Référentiel
+  source: AMMPS — bases de données (export)
+  url: https://www.ammps.gov.ma/basesdedonnes/vaccins-liberes
+  source_page: https://www.ammps.gov.ma/rubrique/pagedata
+  lang: fr
+  publisher: AMMPS
+  note: 'Agence marocaine du médicament et des produits de santé : 179 certificats de libération de lots de vaccins (numéro du certificat, vaccin, numéro de lot, laboratoire demandeur, nombre de doses libérées,
+    date de péremption, date de libération), tous de 2023 : le site ne montre que ceux-là le 24 décembre 2026. Sert à vérifier qu''un lot de vaccin a été libéré par l''AMMPS. Le site n''offre pas de fichier
+    : export de ses 9 pages fait depuis le dépôt le 24 décembre 2026 avec scripts/ammps_export.py.'
+  original_sha256: bd7b5a31bedd440cf47c72bbe71048816a50502d33e627ae2d83cf22dde65055
+  file: archive/pharmacie/ammps-vaccins-liberes-2026-12.json
+  size: 44167
+  sha256: bd7b5a31bedd440cf47c72bbe71048816a50502d33e627ae2d83cf22dde65055
   archived: '2026-12-24'
 - id: plateformes-digitales-ministere-2023
   title: Les plateformes digitales du Ministère de la Santé et de la Protection sociale (présentation, Conférence africaine Sud-Sud sur la réduction des risques en santé, Marrakech, septembre 2023)

@@ -1,0 +1,1625 @@
+{
+ "meta": {
+  "title": "Vaccins libérés (certificats de libération de lots)",
+  "publisher": "AMMPS — Agence marocaine du médicament et des produits de santé",
+  "source_url": "https://www.ammps.gov.ma/basesdedonnes/vaccins-liberes",
+  "exported": "2026-12-24",
+  "method": "scripts/ammps_export.py (pages HTML ?page=1..N, détails lus dans les fenêtres « Voir détail »)",
+  "pages": 9,
+  "pages_without_rows": [],
+  "records": 179
+ },
+ "records": [
+  {
+   "numero_certificat": "176/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O015",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 62315,
+   "date_peremption": "01/12/2025",
+   "date_liberation": "27/12/2023"
+  },
+  {
+   "numero_certificat": "177/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O016",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 89055,
+   "date_peremption": "01/12/2025",
+   "date_liberation": "27/12/2023"
+  },
+  {
+   "numero_certificat": "178/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O017",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 45240,
+   "date_peremption": "01/12/2025",
+   "date_liberation": "27/12/2023"
+  },
+  {
+   "numero_certificat": "179/23",
+   "nom_vaccin": "VACCIN COVID-19",
+   "numero_lot": "222323",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 32570,
+   "date_peremption": "02/06/2024",
+   "date_liberation": "27/12/2023"
+  },
+  {
+   "numero_certificat": "175/23",
+   "nom_vaccin": "HB",
+   "numero_lot": "0333L012A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 28500,
+   "date_peremption": "01/07/2026",
+   "date_liberation": "21/12/2023"
+  },
+  {
+   "numero_certificat": "174/23",
+   "nom_vaccin": "INFLUVAC TETRA",
+   "numero_lot": "G30",
+   "laboratoire_demandeur": "MAPHAR",
+   "nombre_doses_liberees": 15143,
+   "date_peremption": "01/06/2024",
+   "date_liberation": "20/12/2023"
+  },
+  {
+   "numero_certificat": "170/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D23026A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 51125,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "18/12/2023"
+  },
+  {
+   "numero_certificat": "171/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D23027A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 50000,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "18/12/2023"
+  },
+  {
+   "numero_certificat": "172/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D23027A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 51300,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "18/12/2023"
+  },
+  {
+   "numero_certificat": "173/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D23028A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 47575,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "18/12/2023"
+  },
+  {
+   "numero_certificat": "168/23",
+   "nom_vaccin": "TETADIF",
+   "numero_lot": "D2724",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 4770,
+   "date_peremption": "31/03/2026",
+   "date_liberation": "12/12/2023"
+  },
+  {
+   "numero_certificat": "169/23",
+   "nom_vaccin": "TETADIF",
+   "numero_lot": "D2726",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 13230,
+   "date_peremption": "31/03/2026",
+   "date_liberation": "12/12/2023"
+  },
+  {
+   "numero_certificat": "166/23",
+   "nom_vaccin": "DTC",
+   "numero_lot": "221100223A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 63562,
+   "date_peremption": "01/05/2025",
+   "date_liberation": "11/12/2023"
+  },
+  {
+   "numero_certificat": "167/23",
+   "nom_vaccin": "DTC",
+   "numero_lot": "221100223B",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 8438,
+   "date_peremption": "01/05/2025",
+   "date_liberation": "11/12/2023"
+  },
+  {
+   "numero_certificat": "164/23",
+   "nom_vaccin": "ROTATEQ",
+   "numero_lot": "X023580",
+   "laboratoire_demandeur": "MSD",
+   "nombre_doses_liberees": 2600,
+   "date_peremption": "15/06/2025",
+   "date_liberation": "05/12/2023"
+  },
+  {
+   "numero_certificat": "165/23",
+   "nom_vaccin": "PNEUMOVAX 23",
+   "numero_lot": "X023913",
+   "laboratoire_demandeur": "MSD",
+   "nombre_doses_liberees": 3579,
+   "date_peremption": "10/06/2025",
+   "date_liberation": "05/12/2023"
+  },
+  {
+   "numero_certificat": "163/23",
+   "nom_vaccin": "STAMARIL",
+   "numero_lot": "W3J421V",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 7500,
+   "date_peremption": "01/10/2025",
+   "date_liberation": "01/12/2023"
+  },
+  {
+   "numero_certificat": "162/23",
+   "nom_vaccin": "NIMENRIX",
+   "numero_lot": "HC9874",
+   "laboratoire_demandeur": "PFIZER",
+   "nombre_doses_liberees": 58732,
+   "date_peremption": "01/12/2026",
+   "date_liberation": "23/11/2023"
+  },
+  {
+   "numero_certificat": "160/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O014",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 37591,
+   "date_peremption": "01/10/2025",
+   "date_liberation": "21/11/2023"
+  },
+  {
+   "numero_certificat": "161/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O015",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 27949,
+   "date_peremption": "01/12/2025",
+   "date_liberation": "21/11/2023"
+  },
+  {
+   "numero_certificat": "152/23",
+   "nom_vaccin": "VPI",
+   "numero_lot": "2308005A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 1775,
+   "date_peremption": "26/11/2026",
+   "date_liberation": "16/11/2023"
+  },
+  {
+   "numero_certificat": "153/23",
+   "nom_vaccin": "VPI",
+   "numero_lot": "2307001A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 895,
+   "date_peremption": "17/01/2026",
+   "date_liberation": "16/11/2023"
+  },
+  {
+   "numero_certificat": "154/23",
+   "nom_vaccin": "VPI",
+   "numero_lot": "2329001A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 45315,
+   "date_peremption": "30/05/2023",
+   "date_liberation": "16/11/2023"
+  },
+  {
+   "numero_certificat": "155/23",
+   "nom_vaccin": "VPI",
+   "numero_lot": "2330004A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 641105,
+   "date_peremption": "18/07/2026",
+   "date_liberation": "16/11/2023"
+  },
+  {
+   "numero_certificat": "156/23",
+   "nom_vaccin": "VPI",
+   "numero_lot": "2330006A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 30535,
+   "date_peremption": "18/07/2026",
+   "date_liberation": "16/11/2023"
+  },
+  {
+   "numero_certificat": "157/23",
+   "nom_vaccin": "BCG",
+   "numero_lot": "0373MA009",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 31397,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "16/11/2023"
+  },
+  {
+   "numero_certificat": "158/23",
+   "nom_vaccin": "BCG",
+   "numero_lot": "0373MA010",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 8536,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "16/11/2023"
+  },
+  {
+   "numero_certificat": "159/23",
+   "nom_vaccin": "BCG",
+   "numero_lot": "0373MA011",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 10067,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "16/11/2023"
+  },
+  {
+   "numero_certificat": "144/23",
+   "nom_vaccin": "NIMENRIX",
+   "numero_lot": "HK 7058",
+   "laboratoire_demandeur": "PFIZER",
+   "nombre_doses_liberees": 28317,
+   "date_peremption": "01/02/2027",
+   "date_liberation": "13/11/2023"
+  },
+  {
+   "numero_certificat": "145/23",
+   "nom_vaccin": "VAXIGRIP TETRA",
+   "numero_lot": "X3G102V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 25000,
+   "date_peremption": "31/07/2024",
+   "date_liberation": "13/11/2023"
+  },
+  {
+   "numero_certificat": "146/23",
+   "nom_vaccin": "VAXIGRIP TETRA",
+   "numero_lot": "X3G272M",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 25000,
+   "date_peremption": "31/07/2024",
+   "date_liberation": "13/11/2023"
+  },
+  {
+   "numero_certificat": "147/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "W1B551V",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 3411,
+   "date_peremption": "01/08/2025",
+   "date_liberation": "13/11/2023"
+  },
+  {
+   "numero_certificat": "148/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1D891V",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 403,
+   "date_peremption": "01/08/2024",
+   "date_liberation": "13/11/2023"
+  },
+  {
+   "numero_certificat": "149/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "W1B072V",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 5138,
+   "date_peremption": "01/05/2025",
+   "date_liberation": "13/11/2023"
+  },
+  {
+   "numero_certificat": "150/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1D784V",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 692,
+   "date_peremption": "01/08/2024",
+   "date_liberation": "13/11/2023"
+  },
+  {
+   "numero_certificat": "151/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "W1B081V",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 1366,
+   "date_peremption": "01/05/2025",
+   "date_liberation": "13/11/2023"
+  },
+  {
+   "numero_certificat": "143/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O014",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 24734,
+   "date_peremption": "01/10/2025",
+   "date_liberation": "07/11/2023"
+  },
+  {
+   "numero_certificat": "139/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23012",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 29317,
+   "date_peremption": "01/07/2025",
+   "date_liberation": "31/10/2023"
+  },
+  {
+   "numero_certificat": "140/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23013",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 34702,
+   "date_peremption": "01/07/2025",
+   "date_liberation": "31/10/2023"
+  },
+  {
+   "numero_certificat": "141/23",
+   "nom_vaccin": "VAXIGRIPTETRA",
+   "numero_lot": "X4A151V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 100000,
+   "date_peremption": "31/07/2024",
+   "date_liberation": "31/10/2023"
+  },
+  {
+   "numero_certificat": "135/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23010",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 13159,
+   "date_peremption": "01/06/2025",
+   "date_liberation": "25/10/2023"
+  },
+  {
+   "numero_certificat": "136/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23012",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 10800,
+   "date_peremption": "01/07/2025",
+   "date_liberation": "25/10/2023"
+  },
+  {
+   "numero_certificat": "137/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23007",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 10010,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "25/10/2023"
+  },
+  {
+   "numero_certificat": "138/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23011",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 40116,
+   "date_peremption": "01/07/2025",
+   "date_liberation": "25/10/2023"
+  },
+  {
+   "numero_certificat": "129/23",
+   "nom_vaccin": "RR",
+   "numero_lot": "420603023A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 99900,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "24/10/2023"
+  },
+  {
+   "numero_certificat": "130/23",
+   "nom_vaccin": "RR",
+   "numero_lot": "420603123A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 611000,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "24/10/2023"
+  },
+  {
+   "numero_certificat": "131/23",
+   "nom_vaccin": "RR",
+   "numero_lot": "420603223A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 14100,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "24/10/2023"
+  },
+  {
+   "numero_certificat": "132/23",
+   "nom_vaccin": "DTwPHepBHib",
+   "numero_lot": "220104523A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 397620,
+   "date_peremption": "01/10/2025",
+   "date_liberation": "24/10/2023"
+  },
+  {
+   "numero_certificat": "133/23",
+   "nom_vaccin": "DTwPHepBHib",
+   "numero_lot": "220104723A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 52560,
+   "date_peremption": "01/10/2025",
+   "date_liberation": "24/10/2023"
+  },
+  {
+   "numero_certificat": "134/23",
+   "nom_vaccin": "DTwPHepBHib",
+   "numero_lot": "220104823A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 234820,
+   "date_peremption": "01/10/2025",
+   "date_liberation": "24/10/2023"
+  },
+  {
+   "numero_certificat": "125/23",
+   "nom_vaccin": "VAXIGRIPTETRA",
+   "numero_lot": "X3F573M",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 50000,
+   "date_peremption": "01/07/2024",
+   "date_liberation": "19/10/2023"
+  },
+  {
+   "numero_certificat": "124/23",
+   "nom_vaccin": "MENACTRA",
+   "numero_lot": "U7952AC",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 8000,
+   "date_peremption": "01/03/2025",
+   "date_liberation": "17/10/2023"
+  },
+  {
+   "numero_certificat": "126/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O011",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 49593,
+   "date_peremption": "01/10/2025",
+   "date_liberation": "16/10/2023"
+  },
+  {
+   "numero_certificat": "127/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O010",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 15947,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "16/10/2023"
+  },
+  {
+   "numero_certificat": "128/23",
+   "nom_vaccin": "VAXIGRIP TETRA",
+   "numero_lot": "X4A16",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 60020,
+   "date_peremption": "30/06/2024",
+   "date_liberation": "16/10/2023"
+  },
+  {
+   "numero_certificat": "123/23",
+   "nom_vaccin": "INFANRIX HEXA",
+   "numero_lot": "A21CE329D",
+   "laboratoire_demandeur": "GSK",
+   "nombre_doses_liberees": 10260,
+   "date_peremption": "01/10/2025",
+   "date_liberation": "11/10/2023"
+  },
+  {
+   "numero_certificat": "122/23",
+   "nom_vaccin": "BCG",
+   "numero_lot": "0372G047",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 2210,
+   "date_peremption": "01/11/2024",
+   "date_liberation": "03/10/2023"
+  },
+  {
+   "numero_certificat": "120/23",
+   "nom_vaccin": "INFLUVAC TETRA",
+   "numero_lot": "G30",
+   "laboratoire_demandeur": "MAPHAR",
+   "nombre_doses_liberees": 25000,
+   "date_peremption": "01/06/2024",
+   "date_liberation": "27/09/2023"
+  },
+  {
+   "numero_certificat": "121/23",
+   "nom_vaccin": "VAXIGRIPTETRA",
+   "numero_lot": "X3F26",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 31520,
+   "date_peremption": "30/06/2024",
+   "date_liberation": "27/09/2023"
+  },
+  {
+   "numero_certificat": "114/23",
+   "nom_vaccin": "GARDASIL",
+   "numero_lot": "W038514",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 93090,
+   "date_peremption": "25/05/2025",
+   "date_liberation": "25/09/2023"
+  },
+  {
+   "numero_certificat": "115/23",
+   "nom_vaccin": "GARDASIL",
+   "numero_lot": "X002197",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 6910,
+   "date_peremption": "22/09/2025",
+   "date_liberation": "25/09/2023"
+  },
+  {
+   "numero_certificat": "116/23",
+   "nom_vaccin": "VARIVAX",
+   "numero_lot": "X018536",
+   "laboratoire_demandeur": "MSD",
+   "nombre_doses_liberees": 8516,
+   "date_peremption": "02/05/2025",
+   "date_liberation": "25/09/2023"
+  },
+  {
+   "numero_certificat": "117/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23005",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 4571,
+   "date_peremption": "30/04/2025",
+   "date_liberation": "25/09/2023"
+  },
+  {
+   "numero_certificat": "118/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23006",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 4220,
+   "date_peremption": "30/04/2025",
+   "date_liberation": "25/09/2023"
+  },
+  {
+   "numero_certificat": "119/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23007",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 22839,
+   "date_peremption": "30/04/2025",
+   "date_liberation": "25/09/2023"
+  },
+  {
+   "numero_certificat": "113/23",
+   "nom_vaccin": "DT ADULTES",
+   "numero_lot": "2583I005E",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 9010,
+   "date_peremption": "01/02/2026",
+   "date_liberation": "21/09/2023"
+  },
+  {
+   "numero_certificat": "112/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23005",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 32410,
+   "date_peremption": "30/04/2025",
+   "date_liberation": "15/09/2023"
+  },
+  {
+   "numero_certificat": "111/23",
+   "nom_vaccin": "PREVENAR 13",
+   "numero_lot": "HC6033",
+   "laboratoire_demandeur": "PFIZER",
+   "nombre_doses_liberees": 4890,
+   "date_peremption": "01/03/2026",
+   "date_liberation": "13/09/2023"
+  },
+  {
+   "numero_certificat": "103/23",
+   "nom_vaccin": "EQUIRAB 1000UI/5ML",
+   "numero_lot": "A06823017",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 5490,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "06/09/2023"
+  },
+  {
+   "numero_certificat": "104/23",
+   "nom_vaccin": "EQUIRAB 1000UI/5ML",
+   "numero_lot": "A06823016",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 8530,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "06/09/2023"
+  },
+  {
+   "numero_certificat": "105/23",
+   "nom_vaccin": "AVAXIM 80",
+   "numero_lot": "V3N104V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 4800,
+   "date_peremption": "30/11/2024",
+   "date_liberation": "06/09/2023"
+  },
+  {
+   "numero_certificat": "106/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O010",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 527290,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "06/09/2023"
+  },
+  {
+   "numero_certificat": "107/23",
+   "nom_vaccin": "PENTAXIM",
+   "numero_lot": "X0A661M",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 4000,
+   "date_peremption": "01/10/2024",
+   "date_liberation": "06/09/2023"
+  },
+  {
+   "numero_certificat": "108/23",
+   "nom_vaccin": "DTPHBHI",
+   "numero_lot": "220102923A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 341850,
+   "date_peremption": "01/09/2025",
+   "date_liberation": "06/09/2023"
+  },
+  {
+   "numero_certificat": "109/23",
+   "nom_vaccin": "DTPHBHI",
+   "numero_lot": "220103623A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 458150,
+   "date_peremption": "01/10/2025",
+   "date_liberation": "06/09/2023"
+  },
+  {
+   "numero_certificat": "110/23",
+   "nom_vaccin": "PNEUMOVAX",
+   "numero_lot": "X015166",
+   "laboratoire_demandeur": "MSD",
+   "nombre_doses_liberees": 2178,
+   "date_peremption": "23/02/2025",
+   "date_liberation": "06/09/2023"
+  },
+  {
+   "numero_certificat": "101/23",
+   "nom_vaccin": "STAMARIL",
+   "numero_lot": "W3H98",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 2002,
+   "date_peremption": "30/09/2025",
+   "date_liberation": "25/08/2023"
+  },
+  {
+   "numero_certificat": "100/23",
+   "nom_vaccin": "PREVENAR 13",
+   "numero_lot": "GT1766",
+   "laboratoire_demandeur": "PFIZER",
+   "nombre_doses_liberees": 6683,
+   "date_peremption": "01/06/2025",
+   "date_liberation": "22/08/2023"
+  },
+  {
+   "numero_certificat": "97/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "W1B07",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 22210,
+   "date_peremption": "01/05/2025",
+   "date_liberation": "17/08/2023"
+  },
+  {
+   "numero_certificat": "98/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1D78",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 17850,
+   "date_peremption": "01/08/2024",
+   "date_liberation": "17/08/2023"
+  },
+  {
+   "numero_certificat": "99/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "W1B09",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 60000,
+   "date_peremption": "01/05/2025",
+   "date_liberation": "17/08/2023"
+  },
+  {
+   "numero_certificat": "96/23",
+   "nom_vaccin": "GARDASIL",
+   "numero_lot": "X015520",
+   "laboratoire_demandeur": "MSD",
+   "nombre_doses_liberees": 6549,
+   "date_peremption": "07/03/2026",
+   "date_liberation": "16/08/2023"
+  },
+  {
+   "numero_certificat": "93/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O009",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 65530,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "09/08/2023"
+  },
+  {
+   "numero_certificat": "94/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23004",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 20378,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "09/08/2023"
+  },
+  {
+   "numero_certificat": "95/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23005",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 3202,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "09/08/2023"
+  },
+  {
+   "numero_certificat": "84/23",
+   "nom_vaccin": "WEUPHORIA",
+   "numero_lot": "K202304018",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 59161,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "04/08/2023"
+  },
+  {
+   "numero_certificat": "85/23",
+   "nom_vaccin": "WEUPHORIA",
+   "numero_lot": "K202304017",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 135292,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "04/08/2023"
+  },
+  {
+   "numero_certificat": "86/23",
+   "nom_vaccin": "WEUPHORIA",
+   "numero_lot": "K202304016",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 104414,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "04/08/2023"
+  },
+  {
+   "numero_certificat": "87/23",
+   "nom_vaccin": "WEUPHORIA",
+   "numero_lot": "K202303014",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 112175,
+   "date_peremption": "01/03/2025",
+   "date_liberation": "04/08/2023"
+  },
+  {
+   "numero_certificat": "88/23",
+   "nom_vaccin": "WEUPHORIA",
+   "numero_lot": "K202303015",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 135090,
+   "date_peremption": "01/03/2025",
+   "date_liberation": "04/08/2023"
+  },
+  {
+   "numero_certificat": "89/23",
+   "nom_vaccin": "WEUPHORIA",
+   "numero_lot": "K202303013",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 134957,
+   "date_peremption": "01/03/2025",
+   "date_liberation": "04/08/2023"
+  },
+  {
+   "numero_certificat": "90/23",
+   "nom_vaccin": "WEUPHORIA",
+   "numero_lot": "K202303012",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 106842,
+   "date_peremption": "01/03/2025",
+   "date_liberation": "04/08/2023"
+  },
+  {
+   "numero_certificat": "91/23",
+   "nom_vaccin": "WEUPHORIA",
+   "numero_lot": "K202302011",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 119678,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "04/08/2023"
+  },
+  {
+   "numero_certificat": "92/23",
+   "nom_vaccin": "WEUPHORIA",
+   "numero_lot": "K202302010",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 92481,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "04/08/2023"
+  },
+  {
+   "numero_certificat": "79/23",
+   "nom_vaccin": "RR",
+   "numero_lot": "420601623A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 402000,
+   "date_peremption": "01/03/2025",
+   "date_liberation": "21/07/2023"
+  },
+  {
+   "numero_certificat": "80/23",
+   "nom_vaccin": "RR",
+   "numero_lot": "420601923A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 323000,
+   "date_peremption": "01/03/2025",
+   "date_liberation": "21/07/2023"
+  },
+  {
+   "numero_certificat": "81/23",
+   "nom_vaccin": "DT ADULTES",
+   "numero_lot": "2583I005E",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 30010,
+   "date_peremption": "01/02/2026",
+   "date_liberation": "21/07/2023"
+  },
+  {
+   "numero_certificat": "82/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O009",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 11810,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "21/07/2023"
+  },
+  {
+   "numero_certificat": "83/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O008",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 53730,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "21/07/2023"
+  },
+  {
+   "numero_certificat": "77/23",
+   "nom_vaccin": "PNEUMOVAX 23",
+   "numero_lot": "X012636",
+   "laboratoire_demandeur": "MSD",
+   "nombre_doses_liberees": 1366,
+   "date_peremption": "01/12/2024",
+   "date_liberation": "13/07/2023"
+  },
+  {
+   "numero_certificat": "78/23",
+   "nom_vaccin": "VACCIN HB",
+   "numero_lot": "0333L004",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 300000,
+   "date_peremption": "01/02/2026",
+   "date_liberation": "12/07/2023"
+  },
+  {
+   "numero_certificat": "76/23",
+   "nom_vaccin": "EQUIRAB 1000UI/5ML",
+   "numero_lot": "A06823012",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 16020,
+   "date_peremption": "01/03/2025",
+   "date_liberation": "06/07/2023"
+  },
+  {
+   "numero_certificat": "71/23",
+   "nom_vaccin": "AVAXIM 80",
+   "numero_lot": "V3M683V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 1700,
+   "date_peremption": "31/10/2024",
+   "date_liberation": "05/07/2023"
+  },
+  {
+   "numero_certificat": "72/23",
+   "nom_vaccin": "AVAXIM 160",
+   "numero_lot": "V3K483V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 100,
+   "date_peremption": "31/08/2024",
+   "date_liberation": "05/07/2023"
+  },
+  {
+   "numero_certificat": "73/23",
+   "nom_vaccin": "ADACEL POLIO",
+   "numero_lot": "V3G8110V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 5338,
+   "date_peremption": "01/03/2024",
+   "date_liberation": "03/07/2023"
+  },
+  {
+   "numero_certificat": "74/23",
+   "nom_vaccin": "ADACEL POLIO",
+   "numero_lot": "V3G815V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 662,
+   "date_peremption": "01/03/2024",
+   "date_liberation": "03/07/2023"
+  },
+  {
+   "numero_certificat": "75/23",
+   "nom_vaccin": "ADACEL POLIO",
+   "numero_lot": "W5D591V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 2000,
+   "date_peremption": "01/01/2026",
+   "date_liberation": "03/07/2023"
+  },
+  {
+   "numero_certificat": "67/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D23012A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 90250,
+   "date_peremption": "01/12/2024",
+   "date_liberation": "28/06/2023"
+  },
+  {
+   "numero_certificat": "68/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D23012A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 390000,
+   "date_peremption": "01/12/2024",
+   "date_liberation": "28/06/2023"
+  },
+  {
+   "numero_certificat": "69/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D23013A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 139000,
+   "date_peremption": "01/12/2024",
+   "date_liberation": "28/06/2023"
+  },
+  {
+   "numero_certificat": "70/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D23013A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 530000,
+   "date_peremption": "01/12/2024",
+   "date_liberation": "28/06/2023"
+  },
+  {
+   "numero_certificat": "65/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23001",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 36310,
+   "date_peremption": "31/03/2025",
+   "date_liberation": "27/06/2023"
+  },
+  {
+   "numero_certificat": "66/23",
+   "nom_vaccin": "ANTITOXINE TETANIQUE 1500UI BP",
+   "numero_lot": "77AT23002",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 40150,
+   "date_peremption": "31/03/2025",
+   "date_liberation": "27/06/2023"
+  },
+  {
+   "numero_certificat": "4/23",
+   "nom_vaccin": "HEXAXIM",
+   "numero_lot": "U3N232V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 8000,
+   "date_peremption": "30/06/2024",
+   "date_liberation": "24/06/2023"
+  },
+  {
+   "numero_certificat": "56/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1E28",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 66870,
+   "date_peremption": "30/09/2024",
+   "date_liberation": "19/06/2023"
+  },
+  {
+   "numero_certificat": "57/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "W1B55",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 17440,
+   "date_peremption": "31/08/2025",
+   "date_liberation": "19/06/2023"
+  },
+  {
+   "numero_certificat": "58/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1D89",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 25750,
+   "date_peremption": "31/08/2024",
+   "date_liberation": "19/06/2023"
+  },
+  {
+   "numero_certificat": "59/23",
+   "nom_vaccin": "DTP VACCINE",
+   "numero_lot": "221100622A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 500400,
+   "date_peremption": "01/10/2024",
+   "date_liberation": "19/06/2023"
+  },
+  {
+   "numero_certificat": "60/23",
+   "nom_vaccin": "DTP VACCINE",
+   "numero_lot": "221100622B",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 219600,
+   "date_peremption": "01/10/2024",
+   "date_liberation": "19/06/2023"
+  },
+  {
+   "numero_certificat": "61/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D23012A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 530000,
+   "date_peremption": "01/12/2024",
+   "date_liberation": "19/06/2023"
+  },
+  {
+   "numero_certificat": "62/23",
+   "nom_vaccin": "POLIO INJ",
+   "numero_lot": "2307002A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 191425,
+   "date_peremption": "17/01/2026",
+   "date_liberation": "19/06/2023"
+  },
+  {
+   "numero_certificat": "63/23",
+   "nom_vaccin": "POLIO INJ",
+   "numero_lot": "2307007A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 169775,
+   "date_peremption": "26/01/2026",
+   "date_liberation": "19/06/2023"
+  },
+  {
+   "numero_certificat": "64/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D23011A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 400750,
+   "date_peremption": "01/12/2024",
+   "date_liberation": "19/06/2023"
+  },
+  {
+   "numero_certificat": "52/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O007",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 31104,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "07/06/2023"
+  },
+  {
+   "numero_certificat": "53/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O008",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 34436,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "07/06/2023"
+  },
+  {
+   "numero_certificat": "54/23",
+   "nom_vaccin": "BCG vaccine",
+   "numero_lot": "0370MA062",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 528020,
+   "date_peremption": "01/01/2025",
+   "date_liberation": "07/06/2023"
+  },
+  {
+   "numero_certificat": "55/23",
+   "nom_vaccin": "BCG vaccine",
+   "numero_lot": "0370MA063",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 1361980,
+   "date_peremption": "01/01/2025",
+   "date_liberation": "07/06/2023"
+  },
+  {
+   "numero_certificat": "50/23",
+   "nom_vaccin": "EQUIRAB 1000UI/5ml",
+   "numero_lot": "A06822034",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 3841,
+   "date_peremption": "30/09/2024",
+   "date_liberation": "25/05/2023"
+  },
+  {
+   "numero_certificat": "51/23",
+   "nom_vaccin": "EQUIRAB 1000UI/5ml",
+   "numero_lot": "A06823006",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 1179,
+   "date_peremption": "31/01/2025",
+   "date_liberation": "25/05/2023"
+  },
+  {
+   "numero_certificat": "49/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O007",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 58910,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "23/05/2023"
+  },
+  {
+   "numero_certificat": "46/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O002",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 11531,
+   "date_peremption": "31/12/2024",
+   "date_liberation": "18/05/2023"
+  },
+  {
+   "numero_certificat": "47/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O006",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 54009,
+   "date_peremption": "31/12/2024",
+   "date_liberation": "18/05/2023"
+  },
+  {
+   "numero_certificat": "48/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O006",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 6630,
+   "date_peremption": "31/12/2024",
+   "date_liberation": "18/05/2023"
+  },
+  {
+   "numero_certificat": "44/23",
+   "nom_vaccin": "PREVENAR 13",
+   "numero_lot": "GM5302",
+   "laboratoire_demandeur": "PFIZER",
+   "nombre_doses_liberees": 5645,
+   "date_peremption": "01/06/2025",
+   "date_liberation": "15/05/2023"
+  },
+  {
+   "numero_certificat": "45/23",
+   "nom_vaccin": "TYPHIM Vi",
+   "numero_lot": "V1A22",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 68400,
+   "date_peremption": "29/02/2024",
+   "date_liberation": "15/05/2023"
+  },
+  {
+   "numero_certificat": "41/23",
+   "nom_vaccin": "TETRAXIM",
+   "numero_lot": "V3M891V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 7000,
+   "date_peremption": "01/10/2024",
+   "date_liberation": "11/05/2023"
+  },
+  {
+   "numero_certificat": "43/23",
+   "nom_vaccin": "VAXIGRIPTETRA",
+   "numero_lot": "W4A221V",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 27650,
+   "date_peremption": "31/07/2023",
+   "date_liberation": "09/05/2023"
+  },
+  {
+   "numero_certificat": "36/23",
+   "nom_vaccin": "ADACEL POLIO",
+   "numero_lot": "V3G8110V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 3500,
+   "date_peremption": "01/03/2024",
+   "date_liberation": "08/05/2023"
+  },
+  {
+   "numero_certificat": "37/23",
+   "nom_vaccin": "HEXAXIM",
+   "numero_lot": "V3D411V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 20000,
+   "date_peremption": "01/11/2024",
+   "date_liberation": "08/05/2023"
+  },
+  {
+   "numero_certificat": "38/23",
+   "nom_vaccin": "TYPHIM Vi",
+   "numero_lot": "W2A263V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 1500,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "08/05/2023"
+  },
+  {
+   "numero_certificat": "39/23",
+   "nom_vaccin": "DULTAVAX",
+   "numero_lot": "W3A095V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 2000,
+   "date_peremption": "01/10/2024",
+   "date_liberation": "08/05/2023"
+  },
+  {
+   "numero_certificat": "40/23",
+   "nom_vaccin": "ACT Hib",
+   "numero_lot": "W3B351V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 100,
+   "date_peremption": "01/01/2025",
+   "date_liberation": "08/05/2023"
+  },
+  {
+   "numero_certificat": "42/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1D89",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 40020,
+   "date_peremption": "01/08/2024",
+   "date_liberation": "08/05/2023"
+  },
+  {
+   "numero_certificat": "33/23",
+   "nom_vaccin": "ENGERIX B ADULTE",
+   "numero_lot": "AHBVD079AA",
+   "laboratoire_demandeur": "GSK",
+   "nombre_doses_liberees": 11600,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "04/05/2023"
+  },
+  {
+   "numero_certificat": "34/23",
+   "nom_vaccin": "SYNFLORIX",
+   "numero_lot": "ASPNB361AC",
+   "laboratoire_demandeur": "GSK",
+   "nombre_doses_liberees": 10170,
+   "date_peremption": "01/04/2026",
+   "date_liberation": "04/05/2023"
+  },
+  {
+   "numero_certificat": "35/23",
+   "nom_vaccin": "PRIORIX",
+   "numero_lot": "A69CF580A",
+   "laboratoire_demandeur": "GSK",
+   "nombre_doses_liberees": 13080,
+   "date_peremption": "01/11/2024",
+   "date_liberation": "04/05/2023"
+  },
+  {
+   "numero_certificat": "32/23",
+   "nom_vaccin": "STAMARIL",
+   "numero_lot": "W3D338V",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 6008,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "13/04/2023"
+  },
+  {
+   "numero_certificat": "28/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1A77",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 1260,
+   "date_peremption": "01/02/2024",
+   "date_liberation": "04/04/2023"
+  },
+  {
+   "numero_certificat": "29/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1A29",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 5030,
+   "date_peremption": "01/02/2024",
+   "date_liberation": "04/04/2023"
+  },
+  {
+   "numero_certificat": "25/23",
+   "nom_vaccin": "MENVEO",
+   "numero_lot": "AMVA868A",
+   "laboratoire_demandeur": "GSK",
+   "nombre_doses_liberees": 58821,
+   "date_peremption": "01/04/2025",
+   "date_liberation": "03/04/2023"
+  },
+  {
+   "numero_certificat": "26/23",
+   "nom_vaccin": "MENVEO",
+   "numero_lot": "AMVA857A",
+   "laboratoire_demandeur": "GSK",
+   "nombre_doses_liberees": 92460,
+   "date_peremption": "01/03/2025",
+   "date_liberation": "03/04/2023"
+  },
+  {
+   "numero_certificat": "27/23",
+   "nom_vaccin": "MENVEO",
+   "numero_lot": "AMVA860A",
+   "laboratoire_demandeur": "GSK",
+   "nombre_doses_liberees": 49465,
+   "date_peremption": "01/12/2024",
+   "date_liberation": "03/04/2023"
+  },
+  {
+   "numero_certificat": "30/23",
+   "nom_vaccin": "INOSERP",
+   "numero_lot": "2IT03001",
+   "laboratoire_demandeur": "PHARMAPROM",
+   "nombre_doses_liberees": null,
+   "date_peremption": "01/03/2025",
+   "date_liberation": "03/04/2023"
+  },
+  {
+   "numero_certificat": "31/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1A26",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 33770,
+   "date_peremption": "01/02/2024",
+   "date_liberation": "03/04/2023"
+  },
+  {
+   "numero_certificat": "20/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "U1G05",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 8440,
+   "date_peremption": "01/11/2023",
+   "date_liberation": "15/03/2023"
+  },
+  {
+   "numero_certificat": "21/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1A29",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 20500,
+   "date_peremption": "01/02/2024",
+   "date_liberation": "15/03/2023"
+  },
+  {
+   "numero_certificat": "22/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "U1F96",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 1220,
+   "date_peremption": "01/11/2023",
+   "date_liberation": "15/03/2023"
+  },
+  {
+   "numero_certificat": "23/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "U1G20",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 8970,
+   "date_peremption": "01/11/2023",
+   "date_liberation": "15/03/2023"
+  },
+  {
+   "numero_certificat": "24/23",
+   "nom_vaccin": "VERORAB",
+   "numero_lot": "V1A77",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 970,
+   "date_peremption": "01/02/2024",
+   "date_liberation": "15/03/2023"
+  },
+  {
+   "numero_certificat": "16/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D22026A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 88500,
+   "date_peremption": "01/11/2024",
+   "date_liberation": "10/03/2023"
+  },
+  {
+   "numero_certificat": "17/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D22033A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 951500,
+   "date_peremption": "01/11/2024",
+   "date_liberation": "10/03/2023"
+  },
+  {
+   "numero_certificat": "18/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D22034A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 1009250,
+   "date_peremption": "01/11/2024",
+   "date_liberation": "10/03/2023"
+  },
+  {
+   "numero_certificat": "19/23",
+   "nom_vaccin": "BIOPOLIO B1/3",
+   "numero_lot": "68D22033A",
+   "laboratoire_demandeur": "PNI",
+   "nombre_doses_liberees": 3075,
+   "date_peremption": "01/11/2024",
+   "date_liberation": "10/03/2023"
+  },
+  {
+   "numero_certificat": "12/24",
+   "nom_vaccin": "PNEUMOVAX 23",
+   "numero_lot": "W040165",
+   "laboratoire_demandeur": "MSD",
+   "nombre_doses_liberees": 1849,
+   "date_peremption": "08/06/2024",
+   "date_liberation": "03/03/2023"
+  },
+  {
+   "numero_certificat": "13/23",
+   "nom_vaccin": "VARIVAX",
+   "numero_lot": "W037877",
+   "laboratoire_demandeur": "MSD",
+   "nombre_doses_liberees": 15528,
+   "date_peremption": "19/09/2024",
+   "date_liberation": "03/03/2023"
+  },
+  {
+   "numero_certificat": "14/23",
+   "nom_vaccin": "HAVRIX 720",
+   "numero_lot": "AHAVC110AF",
+   "laboratoire_demandeur": "GSK",
+   "nombre_doses_liberees": 9792,
+   "date_peremption": "01/10/2024",
+   "date_liberation": "03/03/2023"
+  },
+  {
+   "numero_certificat": "15/23",
+   "nom_vaccin": "PRIORIX",
+   "numero_lot": "A69CF528A",
+   "laboratoire_demandeur": "GSK",
+   "nombre_doses_liberees": 5880,
+   "date_peremption": "01/08/2024",
+   "date_liberation": "03/03/2023"
+  },
+  {
+   "numero_certificat": "11/24",
+   "nom_vaccin": "DULTAVAX",
+   "numero_lot": "V3L425V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 1000,
+   "date_peremption": "31/08/2024",
+   "date_liberation": "13/02/2023"
+  },
+  {
+   "numero_certificat": "5/24",
+   "nom_vaccin": "ADACEL POLIO",
+   "numero_lot": "V3G815V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 2500,
+   "date_peremption": "01/03/2024",
+   "date_liberation": "10/02/2023"
+  },
+  {
+   "numero_certificat": "7/24",
+   "nom_vaccin": "TYPHIM VI",
+   "numero_lot": "V2A441V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 1500,
+   "date_peremption": "01/09/2024",
+   "date_liberation": "10/02/2023"
+  },
+  {
+   "numero_certificat": "6/24",
+   "nom_vaccin": "PENTAXIM",
+   "numero_lot": "W0B591M",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 2000,
+   "date_peremption": "01/02/2024",
+   "date_liberation": "08/02/2023"
+  },
+  {
+   "numero_certificat": "8/24",
+   "nom_vaccin": "TETRAXIM",
+   "numero_lot": "V3C141V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 3000,
+   "date_peremption": "01/12/2023",
+   "date_liberation": "08/02/2023"
+  },
+  {
+   "numero_certificat": "9/24",
+   "nom_vaccin": "AVAXIM 80",
+   "numero_lot": "U3P116V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 2500,
+   "date_peremption": "31/10/2023",
+   "date_liberation": "08/02/2023"
+  },
+  {
+   "numero_certificat": "10/24",
+   "nom_vaccin": "MENACTRA",
+   "numero_lot": "U7660AA",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 6250,
+   "date_peremption": "01/05/2024",
+   "date_liberation": "08/02/2023"
+  },
+  {
+   "numero_certificat": "3/23",
+   "nom_vaccin": "VAXIGRIPTETRA",
+   "numero_lot": "W3F641V",
+   "laboratoire_demandeur": "SANOFI",
+   "nombre_doses_liberees": 25000,
+   "date_peremption": "30/06/2023",
+   "date_liberation": "24/01/2023"
+  },
+  {
+   "numero_certificat": "2/23",
+   "nom_vaccin": "PREVENAR 13",
+   "numero_lot": "GL2554",
+   "laboratoire_demandeur": "PFIZER",
+   "nombre_doses_liberees": 3900,
+   "date_peremption": "01/01/2025",
+   "date_liberation": "23/01/2023"
+  },
+  {
+   "numero_certificat": "1/23",
+   "nom_vaccin": "PREVENAR 13",
+   "numero_lot": "GC7766",
+   "laboratoire_demandeur": "PFIZER",
+   "nombre_doses_liberees": 4829,
+   "date_peremption": "30/11/2024",
+   "date_liberation": "10/01/2023"
+  },
+  {
+   "numero_certificat": "102/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O009",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 128010,
+   "date_peremption": "01/02/2025",
+   "date_liberation": "-"
+  },
+  {
+   "numero_certificat": "142/23",
+   "nom_vaccin": "ROTASIIL",
+   "numero_lot": "1452O011",
+   "laboratoire_demandeur": "IPM",
+   "nombre_doses_liberees": 40806,
+   "date_peremption": "01/10/2025",
+   "date_liberation": "-"
+  }
+ ]
+}
