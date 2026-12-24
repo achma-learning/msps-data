@@ -94,7 +94,26 @@ TODO | santejeunes | دليل مرجعي للتربية الصحية لفائد�
 TODO | santejeunes | Couverture médicale des enfants du préscolaire | https://santejeunes.ma/couverture-medicale-des-enfants-du-prescolaire/
 TODO | santejeunes | Guide de promotion de la santé bucco-dentaire (16 MB; compare with guide-sante-bucco-dentaire, 38 p.) | https://santejeunes.ma/sante-bucco-dentaire-2/
 TODO | santejeunes | Catalogue des supports, Semaine nationale de santé scolaire 2021-2022 | https://santejeunes.ma/wp-content/uploads/2022/05/catalogue-des-supports-finalis%C3%A9e.pdf
-TODO | santejeunes | Techniques de conseil en santé des adolescents et des jeunes (training document, 2019) | https://santejeunes.ma/doc-formation/
+TODO | santejeunes | Techniques de conseil en santé des adolescents et des jeunes (training document, 2019) | https://santejeunes.ma/techniques-de-conseil-en-sante-des-adolescents-et-des-jeunes/
 TODO | santejeunes | Directives diététiques scolaires, référentiel 1 (2026) | https://santejeunes.ma/wp-content/uploads/2026/03/directives-dietetiques-scolaires-referetiel-1.pdf
+# Added 2026-12-24 from the owner's own Google search « filetype:pdf OR filetype:docx site:santejeunes.ma/ » (2 result pages). File names only, titles unknown until opened:
+TODO | santejeunes | Fiche thématique : jeux vidéo (2019) | https://santejeunes.ma/wp-content/uploads/2019/04/fiche_tematique_jeux_video.pdf
+TODO | santejeunes | 2019 document n° 07 | https://santejeunes.ma/wp-content/uploads/2019/04/07_.pdf
+TODO | santejeunes | 2019 document n° 09 | https://santejeunes.ma/wp-content/uploads/2019/04/09.pdf
+TODO | santejeunes | 2019 document n° 03-5 | https://santejeunes.ma/wp-content/uploads/2019/04/03-5.pdf
+TODO | santejeunes | 2019 document n° 03-6 | https://santejeunes.ma/wp-content/uploads/2019/04/03-6.pdf
+TODO | santejeunes | 2019 document n° 01-6 | https://santejeunes.ma/wp-content/uploads/2019/04/01-6.pdf
+TODO | santejeunes | 2019 document n° 04-5 | https://santejeunes.ma/wp-content/uploads/2019/04/04-5.pdf
+TODO | santejeunes | 2019 document n° 08-1 (French and Arabic; « la Santé, la Jeunesse et… »: maybe a joint convention) | https://santejeunes.ma/wp-content/uploads/2019/04/08-1.pdf
+TODO | santejeunes | Brochure (2022, Semaine nationale de santé scolaire?) | https://santejeunes.ma/wp-content/uploads/2022/05/brochure.pdf
+TODO | santejeunes | Brochure poux (French, 2026): head lice, prevention and treatment at home and at school | https://santejeunes.ma/wp-content/uploads/2026/01/brochure-poux-fr.pdf
+TODO | santejeunes | البرنامج الوطني للكفايات النفسية الاجتماعية المعززة للصحة لدى اليافعين والشباب (2026): may replace education-sante-competences-psychosociales-jeunes-2017-ar | https://santejeunes.ma/wp-content/uploads/2026/01/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%83%D9%81%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A%D8%A9.pdf
+TODO | santejeunes | Circulaire, Semaine nationale de santé scolaire 2018-2019 (Arabic) | https://santejeunes.ma/wp-content/uploads/2019/04/circulaire-SNSS-2018-2019.pdf
+# The site's own library pages list everything (open each, click every download button; or save the page with Ctrl+S and upload it):
+TODO | santejeunes | library: administrative documents and circulars (circulaire 1555/1997 infirmières scolaires, 151/2005 couverture sanitaire universitaire, 13440/2019…) | https://santejeunes.ma/biblio-doc-adm/
+TODO | santejeunes | library: strategy documents (plan stratégique national de promotion de la santé mentale des enfants, adolescents et jeunes, 2020…) | https://santejeunes.ma/docs-strategie/
+TODO | santejeunes | library: standards documents | https://santejeunes.ma/docs-normalisation/
+TODO | santejeunes | library: training documents | https://santejeunes.ma/doc-formation/
+TODO | santejeunes | GSHS 2016 full report (the wiki has only the 5-page results sheet) | https://santejeunes.ma/rapport-de-lenquete-mondiale-sur-la-sante-des-eleves-gshs/
 TODO | wayback_harvest santejeunes.ma | list of archived PDFs (open in your browser, save as .txt, upload) | https://web.archive.org/cdx/search/cdx?url=santejeunes.ma&matchType=domain&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp,length&limit=5000
 # Already in the wiki from sante.gov.ma or WHO: guide des évictions scolaires (2023), stratégie nationale SSU (2011), manuel ESJ (2020), recueil des directives SSU (2023).
