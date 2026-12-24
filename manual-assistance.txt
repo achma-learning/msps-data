@@ -55,6 +55,13 @@ TODO | carte-sanitaire agregat_2025 | Autres infrastructures: open, wait for the
 DONE 2026-12-16 | carte-sanitaire-decoupage-sanitaire | À propos → section « Découpage Sanitaire » only, from text the owner pasted | https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
 TODO | carte-sanitaire about_2025 | À propos, other sections (cadre juridique, référentiel): open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
 
+## Wayback captures to make by hand (Claude's sandbox cannot reach web.archive.org, and Save Page Now refuses the archive account for now)
+# Open https://web.archive.org/save, paste the address, tick nothing, click SAVE PAGE. Then mark the line DONE with the date.
+# These pages are listed on docs/liens-officiels.md with a "copie archivée" link that stays empty until captured.
+TODO | wayback | WHO CPCD, Morocco's planning-cycles page | https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/planning-cycles
+TODO | wayback | WHO CPCD, Morocco's "All plans" page | https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/all-plans
+TODO | wayback | ICCP portal, Morocco cancer plan 2020-2029 page | https://www.iccp-portal.org/resources/plan-national-de-prevention-et-de-controle-du-cancer-2020-2029
+
 ## Site-wide searches (documents that left the official sites)
 # Save each list as .txt and upload it: Claude keeps only the files the wiki doesn't have yet
 # and adds their direct Wayback links to this file as TODO lines.
