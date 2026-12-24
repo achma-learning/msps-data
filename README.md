@@ -132,6 +132,14 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**« Liens officiels » becomes « Liens utiles ».** The page lists more than the Ministry's own sites (CHU, faculties, health insurance, WHO bases, data), so *Liens utiles*, the usual French name, fits it. Old links still work: the old address forwards to the new one. New rows:
+- the **INH** (lab manuals, bulletins) and **santejeunes.ma** (school and youth health) among the Ministry's sites
+- the **ONSSA**, for the joint orders signed with the minister of Health (iodised salt, fortified flour, food labelling)
+- two WHO bases where the Ministry deposits documents: maternal, newborn, child and adolescent health policies, and **GIFNA** (nutrition)
+- a new *Offre de soins* block: data.gov.ma's lists of every primary-care facility and public hospital, and the Carte Sanitaire's fiches
+
+santejeunes.ma turns away scripts with a bot check: the 11 files the wiki lacks are listed in `manual-assistance.txt`, to download by hand.
+
 **Laboratory: the INH's manuals.** The Ministry's national hygiene institute (INH) publishes its manuals on inh.ma, which turns away scripts that do not look like a browser. 12 added, among them:
 - the **sampling manual**: for each test, which tube, how to keep and send the sample, the request form
 - the TB network's **microscopy (bacilloscopie)**, culture and drug-susceptibility manuals
@@ -153,7 +161,7 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 - **nutrition labelling** of pre-packed foods (2016): useful for teaching diabetic, hypertensive or obese patients to read a label
 - **medical surveillance of food handlers** (2013): what the hiring check includes (chest X-ray, stool culture and parasitology, throat swab), the check every six months, and the diseases that keep a worker off the job. The text behind the aptitude certificate a GP signs
 
-**Formation continue: every faculty of medicine, its DU/DIU page, and a new tag.** The *Liens officiels* page has a new section 5:
+**Formation continue: every faculty of medicine, its DU/DIU page, and a new tag.** The *Liens officiels* page (now *Liens utiles*) has a new section 5:
 - the **21 faculties of medicine** of Morocco, 13 public (Rabat, Casablanca, Fès, Marrakech, Oujda, Agadir, Tanger, Laâyoune, Béni Mellal, Guelmim, Errachidia, Kénitra, Settat) and 8 private or non-profit (UM6SS, UIASS, UIR, UM6P, UEMF, UPM, UPSSA, UIC), each with **two links**: its site, and the page where it announces its DU, DIU and certificates
 - the **DU/DIU a GP needs**, in the order GPs name their training needs: emergencies, ultrasound (including Fès's obstetric ultrasound DU *for GPs*), diabetes, mental health and psychotropics, dermatology, pregnancy and contraception, prescribing, then ECG, pain, nutrition, sport, occupational health, geriatrics, vaccinology, family medicine
 - a new tag **formation-continue** on the Ministry's own training material (PCIME modules 1-7, the vaccination training manual, the contraceptive logistics module, the cholera and food-safety training guides, the diabetes patient-education courseware)

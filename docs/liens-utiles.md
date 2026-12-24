@@ -1,0 +1,240 @@
+---
+tags:
+  - formation-continue
+---
+
+# Liens utiles
+
+Les sites utiles au médecin généraliste : ceux du Ministère d'abord, puis les CHU, les facultés, l'assurance maladie, les partenaires, les bases de l'OMS et les données, **du plus utile au moins utile**. Chaque ligne dit ce qu'on y trouve et si ses documents sont déjà dans le wiki.
+
+!!! tip "Un lien ne répond plus ?"
+    Mettez `web.archive.org/web/` devant l'adresse (exemple : `web.archive.org/web/https://www.sante.gov.ma/`) : la Wayback Machine ouvre la dernière copie archivée de la page. Les documents du wiki, eux, ont tous une copie de sauvegarde et ne dépendent pas de ces sites.
+
+## 1. L'essentiel
+
+<div class="grid cards" markdown>
+
+- :material-web: **[Site du Ministère](https://www.sante.gov.ma/Pages/Accueil.aspx)** — guides, stratégies, circulaires, bulletins
+- :material-hospital-box: **[صحتي Sehati](https://sehati.gov.ma/)** — portail santé : affiches, dépliants, fiches pratiques
+- :material-phone-alert: **[CAPM — Centre Antipoison](https://www.capm-sante.ma/conduites)** — conduites à tenir en cas d'intoxication, vigilances
+- :material-map-marker-radius: **[Carte Sanitaire](https://cartesanitaire.sante.gov.ma/)** — établissements, équipements et ressources humaines par région et province
+
+</div>
+
+## 2. Site du Ministère : les rubriques où sont publiés les documents
+
+Ce sont les pages d'où viennent les documents du wiki (champ *Rubrique d'origine*).
+
+| Rubrique | Ce qu'on y trouve | Dans le wiki |
+|---|---|---|
+| [Guides & Manuels](https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx) | guides de prise en charge, manuels de procédures | oui |
+| [Réglementation](https://www.sante.gov.ma/Reglementation/Pages/Accueil.aspx) | lois, décrets, arrêtés, circulaires | oui (tag *Texte juridique*) |
+| [Surveillance épidémiologique](https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx) | bulletins épidémiologiques ([tous les bulletins](https://www.sante.gov.ma/Publications/Bulletins/Pages/default.aspx)) | oui |
+| [Documents stratégiques](https://www.sante.gov.ma/Pages/Dossiers.aspx) | plans et stratégies nationaux | oui |
+| [Études & Enquêtes](https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx) | enquêtes nationales (ENPSF, STEPS…) | oui |
+| [Rapports](https://www.sante.gov.ma/Publications/Pages/Rapports.aspx) | rapports d'activité, comptes de la santé | oui |
+| [Dossiers santé](https://www.sante.gov.ma/revuepresse/dossiersante/Pages/default.aspx) | fiches programmes | oui (depuis un dossier personnel) |
+| [Guides et procédures](https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx) | — | aucun document trouvé dans la page |
+
+## 3. Autres sites du Ministère
+
+| Site | Ce qu'on y trouve | Dans le wiki |
+|---|---|---|
+| **CAPM** (Centre Antipoison et de Pharmacovigilance) | [conduites à tenir](https://www.capm-sante.ma/conduites) · [manuels](https://www.capm-sante.ma/manuel) · [alertes](https://www.capm-sante.ma/alerte) · [*Revue Toxicologie Maroc*](https://www.capm-sante.ma/revue/1) · [pharmacovigilance](https://www.capm-sante.ma/pv-pharmacovigilance) · [vaccinovigilance](https://www.capm-sante.ma/vsn) · [laboratoire](https://www.capm-sante.ma/labo-fiche) | oui (53 numéros de la revue, alertes, formulaires) |
+| **صحتي Sehati** | [articles et infos pratiques](https://sehati.gov.ma/thematiques) · [supports (affiches, dépliants, FAQ)](https://sehati.gov.ma/support/index) | oui (249 pages sauvegardées en PDF) |
+| **Carte Sanitaire** | [tableau de bord](https://cartesanitaire.sante.gov.ma/) : offre de soins, chiffres clés, fiches par région et province (le site ne répond souvent que depuis le Maroc) | chiffres clés 2025, fiches nationales 2017-2021, définitions officielles des établissements, et les listes Excel des ESSP et des hôpitaux (§ 9) |
+| **INH** — Institut national d'hygiène (laboratoire national de référence) | [documents](https://inh.ma/?page_id=148) : manuel de prélèvement, bacilloscopie et culture de la tuberculose, analyses de l'eau · [bulletins](https://inh.ma/?page_id=103) | oui (12 manuels, 9 bulletins) |
+| **Santé des jeunes** — santé scolaire et universitaire, Espaces Santé Jeunes | [santejeunes.ma](https://santejeunes.ma/) : guide des évictions scolaires, guide des activités de santé scolaire, hygiène du milieu scolaire et des camps, santé bucco-dentaire | en partie (le site refuse les visites automatiques : ouvrir à la main) |
+
+## 4. CHU : centres hospitaliers universitaires
+
+Hôpitaux de recours des centres de santé : services, rendez-vous, et parfois leurs propres protocoles. Le registre des cancers du Grand Casablanca est tenu au CHU Ibn Rochd.
+
+| CHU | Ville | Site |
+|---|---|---|
+| CHU Ibn Rochd | Casablanca | [chuibnrochd.ma](https://www.chuibnrochd.ma/) |
+| CHU Ibn Sina (dont l'Institut national d'oncologie) | Rabat | [chisrabat.ma](https://www.chisrabat.ma/) |
+| CHU Mohammed VI | Marrakech | [chumarrakech.ma](https://www.chumarrakech.ma/) |
+| CHU Hassan II | Fès | [chu-fes.ma](https://www.chu-fes.ma/) |
+| CHU Mohammed VI | Tanger | [chutanger.ma](https://chutanger.ma/) |
+
+Les CHU d'Oujda, d'Agadir et de Laâyoune n'ont pas encore de site confirmé dans cette liste.
+
+<a id="formation-continue"></a>
+## 5. Facultés de médecine et DU / DIU
+
+Les facultés de médecine du Maroc, avec pour chacune **deux liens** : son site, et la page où elle publie ses diplômes de formation continue (DU, DIU, certificats). Relevé du 24/12/2026.
+
+!!! info "Sigles"
+    **DIU** = diplôme **interuniversitaire** (rien à voir avec le dispositif intra-utérin). **DU** = diplôme d'université ; **CU** = certificat d'université. Ces diplômes sont en général payants ; durée, public admis et prix sont dans l'affiche de chacun.
+
+### Facultés publiques
+
+| Ville | Faculté | Université | Site | DU / DIU / formation continue |
+|---|---|---|---|---|
+| Rabat | FMPR — Faculté de Médecine et de Pharmacie | Mohammed V | [fmp.um5.ac.ma](https://fmp.um5.ac.ma/) | [DU & CU](https://fmp.um5.ac.ma/node/DU-CU) |
+| Casablanca | FMPC — Faculté de Médecine et de Pharmacie | Hassan II | [fmpc.ac.ma](https://www.fmpc.ac.ma/) | [catalogue](https://www.fmpc.ac.ma/formation-continue/) · [annonces](https://www.fmpc.ac.ma/category/formation-continue/) |
+| Fès | FMPDF — Faculté de Médecine, de Pharmacie et de Médecine Dentaire | Sidi Mohamed Ben Abdellah | [fmp-usmba.ac.ma](https://www.fmp-usmba.ac.ma/) | [DU](https://www.fmp-usmba.ac.ma/diplomes-universitaires/) · [CU](https://www.fmp-usmba.ac.ma/certificats-universitaires/) |
+| Marrakech | FMPM — Faculté de Médecine et de Pharmacie | Cadi Ayyad | [fmpm.uca.ma](https://fmpm.uca.ma/) | [développement professionnel continu](https://fmpm.uca.ma/?page_id=5268) |
+| Oujda | FMPO — Faculté de Médecine et de Pharmacie | Mohammed Premier | [fmpo.ump.ma](https://fmpo.ump.ma/) | [diplômes universitaires](https://fmpo.ump.ma/fr/diplome-universitaire) · [formation continue](https://fmpo.ump.ma/fr/formation-continue) |
+| Agadir | FMPA — Faculté de Médecine et de Pharmacie | Ibn Zohr | [fmpa.uiz.ac.ma](https://fmpa.uiz.ac.ma/) | [formation continue](https://fmpa.uiz.ac.ma/formation-continue/) · [inscription](https://fmpa.uiz.ac.ma/gdu) |
+| Tanger | FMPT — Faculté de Médecine et de Pharmacie | Abdelmalek Essaâdi | [fmpt.ac.ma](https://fmpt.ac.ma/website/) | [diplômes universitaires](https://fmpt.ac.ma/website/liste-des-diplomes-universitaires/) |
+| Laâyoune | FMPL — Faculté de Médecine et de Pharmacie | Ibn Zohr | [fmpl.uiz.ac.ma](https://fmpl.uiz.ac.ma/) | pas de page trouvée |
+| Béni Mellal | FMPBM — Faculté de Médecine et de Pharmacie | Sultan Moulay Slimane | [fmpbm.usms.ac.ma](https://fmpbm.usms.ac.ma/) | pas de page trouvée |
+| Guelmim | FMPG — Faculté de Médecine et de Pharmacie | Ibn Zohr | [fmpg.uiz.ac.ma](https://fmpg.uiz.ac.ma/) | pas de page trouvée |
+| Errachidia | FMPE — Faculté de Médecine et de Pharmacie | Moulay Ismaïl | [fmpe.umi.ac.ma](https://www.fmpe.umi.ac.ma/) | pas de page trouvée |
+| Kénitra | FMPMD — Faculté de Médecine, de Pharmacie et de Médecine Dentaire | Ibn Tofaïl | [fmpd.uit.ac.ma](https://fmpd.uit.ac.ma/) | pas de page trouvée |
+| Settat | Faculté de Médecine et de Pharmacie | Hassan Ier | [page sur uh1.ac.ma](https://www.uh1.ac.ma/faculte-de-medecine-et-de-pharmacie/) | pas de page trouvée |
+
+Les six dernières sont récentes (Laâyoune a ouvert en 2021, les autres ensuite) : aucune page de formation continue trouvée.
+
+### Facultés privées et à but non lucratif
+
+Les cinq premières dépendent d'universités à but non lucratif (fondations, ou partenariat avec l'État) ; les trois dernières, d'universités privées.
+
+| Ville | Faculté | Université | Site | DU / DIU / formation continue |
+|---|---|---|---|---|
+| Casablanca (annexes à Rabat, Dakhla, Agadir, Marrakech) | Faculté Mohammed VI de Médecine | UM6SS — Mohammed VI des Sciences et de la Santé | [fm6ss.ma](https://fm6ss.ma/fr/um6ss/faculte-mohammed-VI-de-medecine-casablanca) | [Centre Mohammed VI de formation continue](https://cfc.um6ss.ma/faculte-de-medecine/) |
+| Rabat | Faculté de Médecine Abulcasis | UIASS — Internationale Abulcasis des Sciences de la Santé | [uiass.ma](https://uiass.ma/) | [CFC — Centre de formation continue](https://c-f-c.ma/formation/medecine) |
+| Rabat | Faculté Internationale de Médecine de Rabat | UIR — Internationale de Rabat | [uir.ac.ma](https://www.uir.ac.ma/fr/pole/Faculte-Internationale-de-Medecine/presentation-de-la-fm) | pas de page propre à la faculté ; formation continue de l'université : [Executive Education](https://www.uir.ac.ma/fr/pole/executive-education) |
+| Benguérir | FMS — Faculté des Sciences Médicales | UM6P — Mohammed VI Polytechnique | [um6p.ma](https://um6p.ma/fr/faculty-medical-sciences) | pas de page trouvée |
+| Fès | FEM — Faculté Euromed de Médecine | UEMF — Euromed de Fès | [ueuromed.org](https://ueuromed.org/fr/etablissements/faculte-de-medecine) | pas de page trouvée |
+| Marrakech | FPMM — Faculté Privée de Médecine de Marrakech | UPM — Privée de Marrakech | [upm.ac.ma](https://upm.ac.ma/faculte-de-medecine/) | pas de page trouvée |
+| Agadir | Faculté Privée de Médecine d'Agadir | UPSSA — Privée de la Santé et des Sciences d'Agadir | [upssa.ac.ma](https://upssa.ac.ma/) | pas de page trouvée |
+| Casablanca | Faculté Privée de Médecine et de Pharmacie | UIC — Internationale de Casablanca | [uic.ac.ma](https://uic.ac.ma/faculte-privee-de-medecine-et-de-pharmacie/) | pas de page trouvée |
+
+### DU / DIU utiles au généraliste
+
+Classés par besoin de formation. Entre parenthèses : la date de l'annonce ou de la session. « Catalogue » = diplôme listé par la faculté, sans annonce datée.
+
+**:material-ambulance: Urgences**
+
+- DU de médecine d'urgence — FMPC ([annonce 2025](https://www.fmpc.ac.ma/diplome-universitaire-de-medecine-durgence-2/)) · FMPO ([2025-2026](https://fmpo.ump.ma/fr/diplome-universitaire))
+- CU de médecine d'urgence et d'oxyologie — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/))
+- DU des urgences et détresses vitales — UM6SS ([Rabat, janvier 2027](https://cfc.um6ss.ma/du-des-soins-durgences-et-detresses-vitales/) · [Marrakech, avril 2027](https://cfc.um6ss.ma/du-des-urgences-et-detresses-vitales/))
+- DU d'urgences pédiatriques — FMPO ([2024-2025](https://fmpo.ump.ma/fr/diplome-universitaire))
+
+**:material-monitor: Échographie**
+
+- CU d'échographie générale — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/)) · DU d'échographie générale — UIASS ([CFC](https://c-f-c.ma/formation/medecine/echographie-generale)) · UM6SS ([Rabat, janvier 2027](https://cfc.um6ss.ma/du-echographie-generale-rabat/) · [Casablanca, mai 2027](https://cfc.um6ss.ma/du-echographie-generale-2027-casablanca/) · [Marrakech, juin 2027](https://cfc.um6ss.ma/du-echographie-generale-marrakech/))
+- DU d'échographie en gynécologie-obstétrique **des médecins généralistes** — FMPDF ([annonce juin 2026](https://www.fmp-usmba.ac.ma/echographie-en-gynecologie-obstetrique-des-medecins-generalistes/))
+
+**:material-heart-pulse: Diabète, HTA, maladies chroniques**
+
+- DU de diabétologie — FMPC ([annonce 2025](https://www.fmpc.ac.ma/diplome-universitaire-de-diabetologie/)) · FMPA ([affiche 2025](https://fmpa.uiz.ac.ma/wp-content/uploads/2025/01/Diabetologie.pdf)) · UM6SS ([Rabat, décembre 2026](https://cfc.um6ss.ma/du-diabetologie-2/))
+- DU de médecine cardio-néphro-métabolique — UM6SS ([Casablanca, 2026](https://cfc.um6ss.ma/du-medecine-cardio-nephro-metabolique/))
+
+**:material-brain: Psychiatrie, psychotropes**
+
+- DU santé mentale et prescription de psychotropes — UM6SS ([Casablanca, octobre 2027](https://cfc.um6ss.ma/du-sante-mentale/))
+- DU de psychothérapie de l'enfant et de l'adolescent — FMPM ([2027](https://wd.fmpm.uca.ma/fmpmNew/diu/2027/pedopsy2027.pdf))
+
+**:material-bandage: Dermatologie**
+
+- DU de dermatologie pédiatrique — FMPM ([2027](https://wd.fmpm.uca.ma/fmpmNew/diu/2027/dudermato2027.pdf)) · DU de dermoscopie pratique — UM6SS ([Casablanca, avril 2027](https://cfc.um6ss.ma/du-dermoscopie-pratique/))
+
+**:material-human-pregnant: Grossesse, gynécologie, contraception**
+
+- DU de planification familiale et technologie contraceptive — FMPR ([liste DU & CU](https://fmp.um5.ac.ma/node/DU-CU))
+- Certificat de prise en charge des grossesses à haut risque — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/))
+
+**:material-pill: Prescription**
+
+- DU de bonnes pratiques de la prescription médicamenteuse — FMPC ([annonce 2026](https://www.fmpc.ac.ma/diplome-universitaire-bonnes-pratiques-de-la-prescription-medicamenteuse-2/))
+
+**:material-needle: Anesthésie locale**
+
+- DU d'anesthésie locorégionale et échographie — UM6SS ([Rabat, janvier 2027](https://cfc.um6ss.ma/du-anesthesie-locoregionale-et-echographie/)) · DU d'anesthésie locorégionale échoguidée — UIASS ([CFC](https://c-f-c.ma/formation/medecine/anesthesie-loco-regionale-echoguidee)) ; aucun DU sur l'anesthésie locale ou la petite chirurgie du généraliste n'a été trouvé.
+
+**:material-plus-circle: Autres**
+
+- ECG : certificat d'interprétation de l'électrocardiogramme — FMPO ([2024-2025](https://fmpo.ump.ma/fr/diplome-universitaire))
+- Douleur : CU d'évaluation et traitement de la douleur — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/)) · DU douleur et soins palliatifs — UIASS ([CFC](https://c-f-c.ma/formation/medecine/prise-en-charge-de-la-douleur-et-soins-palliatifs))
+- Nutrition : DU de nutrition et diététique clinique et thérapeutique — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/))
+- Sport : DU de traumatologie et de médecine du sport — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/)) · DU de médecine du sport — UIASS ([CFC](https://c-f-c.ma/formation/medecine/medecine-du-sport))
+- Médecine du travail : DU de santé au travail — FMPC ([préinscriptions jusqu'au 15/11/2026](https://www.fmpc.ac.ma/diplome-duniversite-de-sante-au-travail/))
+- Gériatrie : DU de gériatrie — FMPA ([affiche 2025](https://fmpa.uiz.ac.ma/wp-content/uploads/2025/01/Diplome-de-geriatrie.pdf)) · DU démences — FMPDF ([2027](https://www.fmp-usmba.ac.ma/demences-du-diagnostic-precoce-a-la-prise-en-charge-actualisee/))
+- Vaccination : DIU de vaccinologie — FMPM, avec des enseignants de Marrakech, Casablanca, Rabat et Fès ([2024-2025](https://wd.fmpm.uca.ma/fmpm/diu/vacc2025.pdf))
+- Médecine de famille : FMPR ([liste DU & CU](https://fmp.um5.ac.ma/node/DU-CU)) · UIASS ([CFC](https://c-f-c.ma/formation/medecine/medecine-de-famille)) · UM6SS ([formation continue](https://fm6ss.ma/fr/um6ss/formation-continue))
+- Pédagogie : DU de pédagogie médicale — FMPM ([2026](https://wd.fmpm.uca.ma/fmpmNew/diu/diuped2026.pdf) · [2027](https://wd.fmpm.uca.ma/fmpmNew/diu/2027/pedMed2027.pdf)) · FMPC ([2026-2027](https://www.fmpc.ac.ma/diplome-universitaire-de-pedagogie-medicale-annee-universitaire-2026-2027/))
+
+!!! note "Supports de formation du Ministère, dans le wiki (tag formation-continue)"
+    [PCIME, modules 1 à 7](documents/pcime-module-1-introduction-juin-2008.md) · [Vaccination : manuel de formation (PNI, 2013)](documents/pni-manuel-aspects-pratiques-vaccination-2013.md) · [Produits contraceptifs : module de formation (2006)](documents/gestion-des-produits-contraceptifs-module-de-formation-direc.md) · [Choléra : guide de formation (2018)](documents/la-prevention-et-le-controle-du-cholera-presentation-du-guid.md) · [Éducation thérapeutique du diabétique : didacticiel (2024)](documents/didacticiel-d-education-therapeutique-du-patient-etp-diabeti.md) · [Sécurité des aliments : guide du formateur (2023)](documents/les-cinq-cles-pour-des-aliments-plus-surs-guide-du-formateur.md) · [Certificat de décès : manuel de l'application (2021)](documents/systeme-d-information-sur-les-causes-de-deces-application-in.md)
+
+## 6. Assurance maladie
+
+| Organisme | Rôle | Site |
+|---|---|---|
+| **ANAM** — Agence nationale de l'assurance maladie | régulation de l'AMO, ALD, tarifs | [anam.ma](https://anam.ma/) |
+| **CNSS** — Caisse nationale de sécurité sociale | AMO du secteur privé, des indépendants et AMO Tadamon (ex-RAMED) | [cnss.ma](https://www.cnss.ma/) |
+| **CNOPS** — Caisse nationale des organismes de prévoyance sociale | AMO du secteur public | [cnops.org.ma](https://www.cnops.org.ma/) |
+
+## 7. Partenaires qui publient avec le Ministère
+
+| Partenaire | Liens | Dans le wiki |
+|---|---|---|
+| **[Fondation Lalla Salma](https://www.contrelecancer.ma/fr/)** — Prévention et traitement des cancers (aujourd'hui Association Lalla Salma de lutte contre le cancer) | [documents](https://www.contrelecancer.ma/fr/documents/) (registres des cancers, plans nationaux, guides) · [liens utiles](https://www.contrelecancer.ma/fr/liens_utiles_documentation) | oui : tag **Fondation Lalla Salma** (plans cancer, guides de dépistage, de soins palliatifs et de sevrage tabagique, registres des cancers du Grand Casablanca) |
+| **ONSSA** — Office national de sécurité sanitaire des produits alimentaires | [réglementation](https://www.onssa.gov.ma/reglementation/) : arrêtés conjoints avec le ministre de la Santé (sel iodé, farine enrichie en fer et acide folique, étiquetage nutritionnel, surveillance médicale des manipulateurs de denrées) | oui : 6 arrêtés (thème *Réglementation*) |
+
+<a id="bases-de-loms-et-de-ses-partenaires-documents-deposes-par-le-ministere"></a>
+<a id="7-bases-de-loms-et-de-ses-partenaires-documents-deposes-par-le-ministere"></a>
+
+## 8. Bases de l'OMS et de ses partenaires : documents déposés par le Ministère
+
+Le Ministère envoie certains de ses documents à l'OMS. Une partie d'entre eux **n'existe nulle part ailleurs**, pas même sur sante.gov.ma : recommandations ALD, logigrammes, affiches HTA, plans nationaux.
+
+| Base | Comment chercher | Liens | Dans le wiki |
+|---|---|---|---|
+| **OMS — NCD Document Repository** (maladies non transmissibles) | taper `Morocco` (ou `Maroc`) puis Entrée ; refaire la recherche dans l'onglet **Archives** | [site](https://extranet.who.int/ncdccs/documents/Db) · [copie archivée](https://web.archive.org/web/https://extranet.who.int/ncdccs/documents/Db) | 27 documents + 26 copies (tag **Base OMS NCD CCS**) |
+| **OMS — CPCD** (plans et stratégies nationaux) | la page du Maroc liste les plans ; onglet *All plans* | [page du Maroc](https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/planning-cycles) · [copie archivée](https://web.archive.org/web/https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/planning-cycles) | stratégie de financement 2021, plans TB et SIDA en anglais |
+| **OMS — plans nationaux contre la résistance aux antimicrobiens** | chercher *Morocco* | [fiche du plan marocain](https://www.who.int/publications/m/item/morocco-national-strategic-plan-for-prevention-and-control-of-antimicrobial-resistance-(fr)) · [bibliothèque](https://web.archive.org/web/https://www.who.int/teams/surveillance-prevention-control-AMR/national-action-plan-monitoring-evaluation/library-of-national-action-plans) | plan stratégique national RAM (2018) |
+| **OMS — base des microdonnées MNT** (enquêtes du Ministère : STEPS, santé scolaire GSHS, tabac chez les jeunes GYTS) | chaque enquête → onglet *Related materials* (rapports, fiches de résultats, questionnaires) | [enquêtes du Maroc](https://extranet.who.int/ncdsmicrodata/index.php/catalog?sk=morocco) · [copie archivée](https://web.archive.org/web/https://extranet.who.int/ncdsmicrodata/index.php/catalog?sk=morocco) | rapport STEPS avec annexes ; 13 rapports et fiches GYTS (2001-2016), GSHS (2006-2023), STEPS |
+| **Portail ICCP** (plans nationaux de lutte contre le cancer) | page *Morocco* | [plan 2020-2029](https://www.iccp-portal.org/resources/plan-national-de-prevention-et-de-controle-du-cancer-2020-2029) · [copie archivée](https://web.archive.org/web/https://www.iccp-portal.org/resources/plan-national-de-prevention-et-de-controle-du-cancer-2020-2029) | version arabe du plan 2020-2029 |
+| **OMS — politiques mère, nouveau-né, enfant, adolescent** (documents déposés par le Maroc) | onglet *National policy document repository*, filtrer *Morocco* | [base](https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository) · [copie archivée](https://web.archive.org/web/https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies) | 22 documents (suivi de la grossesse 2021, PCIE, planification familiale, circulaires de gratuité) + 22 copies de documents déjà présents |
+| **OMS — GIFNA** (politiques de nutrition, ex-GINA) | page du Maroc : 25 fiches (stratégies, textes sur le sel iodé et la farine enrichie) | [politiques du Maroc](https://gifna.who.int/countries/MAR/policies) · [copie archivée](https://web.archive.org/web/https://gifna.who.int/countries/MAR/policies) | la plupart de ses fiches sont déjà dans le wiki ; elles ont mené aux 6 arrêtés conjoints de l'ONSSA (§ 7) |
+
+??? note "Si une base change d'adresse"
+    Les adresses de l'OMS changent (la CPCD a déjà changé de chemin ; MiNDbank, la base santé mentale, ne répond plus). Le lien *copie archivée* ouvre la dernière capture de la Wayback Machine. Sinon, chercher : « WHO NCD document repository », « WHO Country Planning Cycle Database Morocco », « WHO library of national action plans antimicrobial resistance », « ICCP portal Morocco ». Les fichiers marocains ont des noms en `MAR_…`.
+
+## 9. Données sur le Maroc
+
+### Cancer
+
+| Source | Ce qu'on y trouve |
+|---|---|
+| [GLOBOCAN — fiche Maroc](https://gco.iarc.who.int/today/en/fact-sheets-populations/504/morocco) ([PDF, 2 p.](https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf)) | estimations 2024 du CIRC (OMS) : 47 944 nouveaux cas, 26 459 décès ; cancers les plus fréquents par sexe |
+| [GLOBOCAN — graphiques](https://gco.iarc.who.int/today/en/dataviz/pie?mode=population&group_populations=0) | répartition des cancers par localisation ; choisir *Morocco* |
+| [IHME — profil du Maroc](https://www.healthdata.org/research-analysis/health-by-location/profiles/morocco) | Charge mondiale de morbidité (GBD) : causes de décès et d'incapacité au Maroc |
+| [GBD Compare — cancer](https://vizhub.healthdata.org/gbd-compare/cancer) · [à propos de la GBD](https://www.healthdata.org/research-analysis/gbd) | graphiques interactifs ; choisir *Morocco* dans *Location* |
+| Registres des cancers du Grand Casablanca | dans le wiki : rapports 2004, 2005-2007, 2008-2012, 2013-2017 et 2018-2021 (thème *Maladies non transmissibles*) |
+
+Les estimations du CIRC et de l'IHME sont **des modèles** ; les registres du Grand Casablanca sont **des cas comptés** sur une région. Pour un chiffre national, citer la source et l'année.
+
+### Offre de soins (où orienter un patient)
+
+| Source | Dans le wiki |
+|---|---|
+| [data.gov.ma — jeux de données du Ministère](https://data.gov.ma/data/fr/organization/ministere-de-la-sante) : liste de tous les établissements de soins de santé primaires (ESSP) et des hôpitaux publics par commune, avec leur catégorie ; effectifs du secteur privé | oui : situations fin 2025, 2024, 2022 (Excel, thème *Statistiques*) |
+| [Carte Sanitaire](https://cartesanitaire.sante.gov.ma/) : fiches nationale, régionales et provinciales (personnel, lits, équipements, ratios) | fiches 2017-2021 ; les fiches 2025 restent à sauvegarder |
+
+### Population (dénominateurs des indicateurs)
+
+La source officielle est le **Haut-Commissariat au Plan (HCP)**. Les documents HCP du wiki portent l'éditeur *HCP*.
+
+| Source | Dans le wiki |
+|---|---|
+| [RGPH 2024 — population légale par région, province et commune](https://www.hcp.ma/Population-legale-du-Royaume-du-Maroc-repartie-par-regions-provinces-et-prefectures-et-communes-selon-les-resultats-du_a3974.html) | oui (PDF + tableaux Excel) |
+| [RGPH 2024 — rapport national (2026)](https://www.hcp.ma/Caracteristiques-demographiques-et-socio-economiques-de-la-population-selon-les-resultats-du-recensement-general-de-la_a4380.html) | oui |
+| [RGPH 2024 — résultats interactifs](https://resultats2024.rgphapps.ma/) | non (application) |
+| [HCP — population et démographie](https://www.hcp.ma/Population-demographie_r513.html) · [site du HCP](https://www.hcp.ma/) | — |
+
+## 10. Réseaux sociaux du Ministère
+
+Repris de [linktr.ee/msps_gov_ma](https://linktr.ee/msps_gov_ma) (relevé le 12/12/2026) : :fontawesome-brands-whatsapp: [WhatsApp](https://whatsapp.com/channel/0029Va94XzXEwEjzdhb1Hm1I) · :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/msps.gov.ma) · :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/msps_gov_ma/) · :fontawesome-brands-linkedin: [LinkedIn](https://www.linkedin.com/company/msps_gov_ma/) · :fontawesome-brands-x-twitter: [X](https://twitter.com/msps_gov_ma) · :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/c/Minist%C3%A8redelaSant%C3%A9etdelaProtectionSociale?sub_confirmation=1)
+
+La liste complète des sites surveillés (revérifiés tous les 6 mois) est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt).
+
+## 11. Outil : corriger les liens `auth-`
+
+Le site renvoie souvent vers `https://auth-www.sante.gov.ma/…` (lien mort). Remplacez `auth-www` par `www`, ou installez le userscript :
+[**Sante.gov.ma – Fix auth- broken links**](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) — retire `auth-` de tous les `href`, `src` et `action`, y compris des liens ajoutés dynamiquement.

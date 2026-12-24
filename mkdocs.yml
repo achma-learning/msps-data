@@ -59,6 +59,7 @@ extra_javascript: [javascripts/filter.js]
 
 not_in_nav: |
   /documents/*
+  /liens-officiels.md
 
 nav:
   - Accueil: index.md
@@ -82,7 +83,7 @@ nav:
       - themes/toxicologie.md
       - themes/reglementation.md
       - themes/ressources-humaines.md
-  - Liens officiels: liens-officiels.md
+  - Liens utiles: liens-utiles.md
   - Données (JSON, CSV, IA): donnees.md
   - Chercher sur le web: recherche-avancee.md
   - Contribuer: contribuer.md
