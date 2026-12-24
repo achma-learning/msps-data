@@ -63,7 +63,7 @@ TODO | carte-sanitaire about_2025 | À propos, other sections (cadre juridique, 
 
 ## Wayback captures to make by hand (Claude's sandbox cannot reach web.archive.org, and Save Page Now refuses the archive account for now)
 # Open https://web.archive.org/save, paste the address, tick nothing, click SAVE PAGE. Then mark the line DONE with the date.
-# These pages are listed on docs/liens-officiels.md with a "copie archivée" link that stays empty until captured.
+# These pages are listed on docs/liens-utiles.md with a "copie archivée" link that stays empty until captured.
 TODO | wayback | WHO CPCD, Morocco's planning-cycles page | https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/planning-cycles
 TODO | wayback | WHO CPCD, Morocco's "All plans" page | https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/all-plans
 TODO | wayback | ICCP portal, Morocco cancer plan 2020-2029 page | https://www.iccp-portal.org/resources/plan-national-de-prevention-et-de-controle-du-cancer-2020-2029
@@ -80,4 +80,50 @@ TODO | wayback_harvest posters (sante.gov.ma) | list of archived JPEG images | h
 ## The owner's own folders
 
 TODO | onedrive-edu inventory | official MSPS documents in « OneDrive edu » not yet in the catalogue (sha256 check against data/documents.yml), copied out with inventory.tsv, zipped — requested from the owner's PC session 2026-12-24 | E:\OneDrive - uca.ac.ma\OneDrive edu
-TODO | santejeunes.ma by hand | 401 from the sandbox and from the PC session's automated Chrome (2026-12-24). Open the PDF in your own Chrome; if it opens, save it and drag it into the cloud conversation | https://santejeunes.ma/wp-content/uploads/2026/03/directives-dietetiques-scolaires-referetiel-1.pdf
+
+## santejeunes.ma (Ministry youth-health site, Division de la santé scolaire et universitaire): open each address in your own Chrome, click the download button, drag the files into the cloud conversation
+# Scripts get a bot check (« One moment, please… », HTTP 200 with a reload script) then 401: the sandbox and the PC session's automated Chrome alike (2026-12-24).
+# Common Crawl has 4,224 captures of the site (2019-2026), most of them web pages; only 11 PDF captures, of which 5 complete files were added (DONE lines) and 2 cut off at the crawl's size limit.
+# The list below is the site's whole library (7 category pages, read from Common Crawl's copies), minus what the wiki already has, most useful to the GP first.
+DONE 2026-12-24 | santejeunes | from Common Crawl: circulaire-2079-2012-espaces-sante-jeunes, circulaire-151-2005-couverture-sanitaire-universitaire, fiche-thematique-addiction-ecrans-jeux-video-2019-ar, brochure-prevention-poux-milieu-scolaire-2026, catalogue-supports-educatifs-semaine-sante-scolaire-2021-2022 | -
+TODO | santejeunes | L'évaluation psychosociale individuelle HEADSS des adolescents et des jeunes (entretien du médecin avec l'adolescent) | https://santejeunes.ma/levaluation-psychosociale-individuelle-headss-des-adolescents-et-des-jeunes/
+TODO | santejeunes | Opération nationale de dépistage et de prise en charge (santé scolaire) | https://santejeunes.ma/operation-nationale-depistage-et-prise-en-charge/
+TODO | santejeunes | Circulaire n° D/1023 (2016) : gratuité de la prise en charge | https://santejeunes.ma/circulaire-nd-1023-2016-gratuite-pec/
+TODO | santejeunes | Circulaire n° 1555 (1997) : infirmières scolaires | https://santejeunes.ma/circulaire-n1555-1997-infirmieres-scolaires/
+TODO | santejeunes | Circulaire n° 13440 (2019) : « redynamisation activités EM » (site's wording) | https://santejeunes.ma/circulaire-n13440-redynamisation-activites-em/
+TODO | santejeunes | Circulaire n° 434 (2011) : « désignation PF » (site's wording) | https://santejeunes.ma/circulaire-n434-2011-designation-pf/
+TODO | santejeunes | Convention cadre de partenariat (2001), Santé et Éducation nationale | https://santejeunes.ma/convention-cadre-de-partenariat-2001/
+TODO | santejeunes | Référentiel 1 : directives diététiques, internats, cantines et restaurants scolaires (2025; the wiki has the 2017 edition) | https://santejeunes.ma/referentiel-1-directives-dietetiques-pour-la-preparation-des-menus-au-niveau-des-internats-cantines-et-restaurants-scolaires/
+TODO | santejeunes | Référentiel 2 : directives diététiques, enseignement supérieur (the wiki has the 2017 edition) | https://santejeunes.ma/referentiel-2-directives-dietetiques-pour-la-preparation-des-menus-au-niveau-des-internats-cantines-et-restaurants-relevant-des-etablissements-de-lenseignement-superieur/
+TODO | santejeunes | Sensibilisation à une alimentation scolaire saine, sûre et équilibrée | https://santejeunes.ma/sensibilisation-a-une-alimentation-scolaire-saine-sure-et-equilibree/
+TODO | santejeunes | Dossier pédagogique sur la sécurité sanitaire de l'alimentation scolaire | https://santejeunes.ma/dossier-pedagogique-sur-la-securite-sanitaire-de-lalimentation-scolaire/
+TODO | santejeunes | Plan stratégique national de promotion de la santé mentale des enfants, des adolescents et des jeunes (2020) | https://santejeunes.ma/%E2%80%A2plan-strategique-national-de-la-promotion-de-la-sante-mentale-des-enfants-des-adolescents-et-des-jeunes/
+TODO | santejeunes | Stratégie nationale de promotion de la santé des jeunes (2011): full text; the wiki has only the 2014 fiche | https://santejeunes.ma/strategie-nationale-de-promotion-de-la-sante-des-jeunes-2011/
+TODO | santejeunes | Baromètre santé des adolescents et jeunes (2026) | https://santejeunes.ma/barometre-sante-des-adolescents-jeunes/
+TODO | santejeunes | Enquête CAP des parents sur la santé et le développement des adolescents | https://santejeunes.ma/enquete-cap-des-parents-autour-de-la-sante-et-le-developpement-des-adolescents/
+TODO | santejeunes | Enquête CAP IST/sida chez les jeunes de 15 à 24 ans (2013) | https://santejeunes.ma/enquete-cap-en-matiere-dist-sida-chez-les-jeunes-de-15-a-24-ans-2013/
+TODO | santejeunes | Rapport GSHS 2010 (full report; the wiki has the results sheet) | https://santejeunes.ma/%E2%80%A2rapport-de-lenquete-mondiale-sur-la-sante-des-eleves-en-milieu-scolaire-au-maroc-gshs-2010/
+TODO | santejeunes | Rapport GSHS 2016 (full report; the wiki has the results sheet) | https://santejeunes.ma/rapport-de-lenquete-mondiale-sur-la-sante-des-eleves-gshs/
+TODO | santejeunes | Enquête GYTS 2006 (full report; the wiki has the results sheet) | https://santejeunes.ma/enquete-globale-sur-le-tabagisme-chez-les-eleves-de-13-a-15ans-gyts-2006/
+TODO | santejeunes | Manuel d'organisation des CRSSU | https://santejeunes.ma/manuel-dorganisation-des-crssu/
+TODO | santejeunes | Guide normatif d'organisation et de fonctionnement des centres médico-universitaires | https://santejeunes.ma/guide-normatif-dorganisation-et-de-fonctionnement-des-centres-medico-universitaires/
+TODO | santejeunes | Protocole sanitaire et riposte au SARS-CoV-2 dans les établissements d'enseignement | https://santejeunes.ma/le-protocole-sanitaire-et-les-mesures-de-riposte-contre-le-sars-cov-2-a-observer-au-niveau-des-etablissements-de-leducation-et-de-la-formation/
+TODO | santejeunes | Guide des activités du Programme national de santé scolaire et universitaire (2011) | https://santejeunes.ma/wp-content/uploads/2019/04/01-3.pdf
+TODO | santejeunes | Guide d'hygiène du milieu scolaire et universitaire, des camps et colonies de vacances | https://santejeunes.ma/wp-content/uploads/2019/04/04-4.pdf
+TODO | santejeunes | Manuel des Espaces Santé Jeunes, édition II (2012): older edition of manuel-espaces-sante-jeunes-2020 | https://santejeunes.ma/wp-content/uploads/2019/04/05-3.pdf
+TODO | santejeunes | Référentiel des directives sanitaires et de sécurité, établissements du préscolaire (2026) | https://santejeunes.ma/referentiel-des-directives-sanitaires-et-de-securite-a-observer-au-niveau-des-etablissements-du-prescolaire/
+TODO | santejeunes | Couverture médicale des enfants du préscolaire | https://santejeunes.ma/couverture-medicale-des-enfants-du-prescolaire/
+TODO | santejeunes | دليل مرجعي للتربية الصحية لفائدة أطفال التعليم الأولي (2026) | https://santejeunes.ma/%D8%AF%D9%84%D9%8A%D9%84-%D9%85%D8%B1%D8%AC%D8%B9%D9%8A-%D9%84%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7/
+TODO | santejeunes | البرنامج الوطني للكفايات النفسية الاجتماعية المعززة للصحة لدى اليافعين والشباب (2026): may replace education-sante-competences-psychosociales-jeunes-2017-ar | https://santejeunes.ma/wp-content/uploads/2026/01/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%83%D9%81%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A%D8%A9.pdf
+TODO | santejeunes | تعزيز صحة الشباب : دليل المربين | https://santejeunes.ma/%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D9%8A%D9%86/
+TODO | santejeunes | Référentiel d'éducation à la santé des jeunes (13 MB) | https://santejeunes.ma/referentiel-deducation-a-la-sante-des-jeunes/
+TODO | santejeunes | Techniques de conseil en santé des adolescents et des jeunes (training) | https://santejeunes.ma/techniques-de-conseil-en-sante-des-adolescents-et-des-jeunes/
+TODO | santejeunes | Technique de conseil en santé des jeunes (training) | https://santejeunes.ma/technique-de-conseil-en-sante-des-jeunes/
+TODO | santejeunes | Santé et développement des jeunes (training) | https://santejeunes.ma/sante-et-developpement-des-jeunes/
+TODO | santejeunes | Santé des jeunes et des adolescents (training; maybe the same as sante-jeunes-adolescents-principes-de-base-2006) | https://santejeunes.ma/sante-des-jeunes-et-des-adolescents/
+TODO | santejeunes | Guide de promotion de la santé bucco-dentaire (16 MB; compare with guide-sante-bucco-dentaire, 38 p.) | https://santejeunes.ma/sante-bucco-dentaire-2/
+TODO | santejeunes | Circulaire, Semaine nationale de santé scolaire 2018-2019 (Arabic) | https://santejeunes.ma/wp-content/uploads/2019/04/circulaire-SNSS-2018-2019.pdf
+TODO | santejeunes | Supports of the 2021-2022 school-health week linked from its catalogue: 3 PowerPoint files (rheumatic fever, oral health, physical activity), the RAA leaflet image, the brochure | https://santejeunes.ma/wp-content/uploads/2022/05/brochure.pdf
+TODO | santejeunes | Files listed by the owner's Google search, titles unknown (probably some of the above): 07_.pdf, 09.pdf, 03-5.pdf, 03-6.pdf, 01-6.pdf, 08-1.pdf | https://santejeunes.ma/wp-content/uploads/2019/04/
+TODO | wayback_harvest santejeunes.ma | list of archived PDFs (open in your browser, save as .txt, upload) | https://web.archive.org/cdx/search/cdx?url=santejeunes.ma&matchType=domain&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp,length&limit=5000
+# Already in the wiki (from sante.gov.ma or WHO): guide des évictions scolaires (2023), stratégie nationale SSU (2011), manuel ESJ (2020), recueil des directives SSU (2023), établissements d'enseignement supérieur sans tabac (2023), loi 15-91 (tabac), enquête MICS et santé des jeunes (2006), GSHS 2006/2010/2016 and GYTS 2006 results sheets. Out of scope: the WHO tobacco convention (2004).

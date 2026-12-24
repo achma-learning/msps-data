@@ -61,7 +61,7 @@ REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"} 
 BUNDLES = "/releases/latest"
 # WHO NCD Country Capacity Survey document base: files the ministry itself deposited (search.md, method 8).
 # Training material for health professionals in post (field `formation_continue: true`), the same tag as the DU/DIU section of
-# liens-officiels.md: the owner's name for it, kept as written.
+# liens-utiles.md: the owner's name for it, kept as written.
 FORMATION_CONTINUE = "formation-continue"
 OMS_NCDCCS = ("https://extranet.who.int/ncdccs/", "https://extranet.who.int/ncdccs/documents/Db", "Base OMS NCD CCS")
 # Partners named in a document (field `partners: [key]`): key -> (tag, website, what the row says). A key, not the
@@ -220,7 +220,7 @@ def _doc_page(d):
         lines.append("| **Usage** | :material-stethoscope: [Guides2print](../guides2print.md) — guide de référence du médecin généraliste en centre de santé (ESSP), à imprimer et garder au cabinet |")
     if d.get("formation_continue"):
         lines.append(f"| **Formation continue** | :material-school-outline: support de formation des professionnels de santé — voir aussi les "
-                     "[DU / DIU des facultés de médecine](../liens-officiels.md#formation-continue) |")
+                     "[DU / DIU des facultés de médecine](../liens-utiles.md#formation-continue) |")
     if _oms_ncdccs(d):
         lines.append(f"| **Aussi à l'OMS** | :material-earth: [{OMS_NCDCCS[2]}]({OMS_NCDCCS[1]}) — déposé par le Ministère dans la base de l'OMS sur les maladies non transmissibles (recherche « Morocco ») |")
     for name, site, what in _partners(d):
@@ -443,6 +443,6 @@ Read the catalogue files instead of crawling the HTML pages. To save tokens, fet
 ## Optional
 
 - [Source repository]({REPO['url']}): data/documents.yml is the source of truth; CONTEXT.md explains how to update it
-- [Official MSPS links]({site}liens-officiels/)
+- [Useful links: MSPS sites, CHU, faculties and DU/DIU, WHO bases, data]({site}liens-utiles/)
 """
     files.append(File.generated(config, "llms.txt", content=llms))
