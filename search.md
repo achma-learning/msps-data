@@ -97,7 +97,7 @@ Header: Accept: application/json;odata=nometadata
 ## 6. Other official sites, by hand
 
 - **HCP** (hcp.ma, population denominators; answers from the sandbox): 20 files. The downloads page `https://www.hcp.ma/downloads/RGPH-2024_t22752.html` lists every RGPH 2024 file (79): population légale, **population et ménages par douar** (the rural catchment area of a health centre, with the distance to the health centre), indicators by commune (Excel), note de synthèse, fiche démographie, elderly people, disability. Also the 2024-2060 projections, the 2009-2010 mortality table and the ENF 2025 family survey (fertility, contraception). Section pages (`Sante-et-personnes-a-besoins-specifiques_r589.html`, `Mortalite-et-esperance-de-vie_r559.html`, `Naissances-et-fecondite_r554.html`, `Vieillissement-de-la-population_r569.html`) link the articles; each article links its `/file/<n>/` or `/attachment/<n>/` files. Those links have no extension and come as `application/octet-stream`: `archive_files.py` now tells PDF, RTF and Excel/Word apart by content. Left out: economy (CEE), housing, transport, migration, regional notes, slides, and the 459 MB provincial atlas (too big for git, link only).
-- **Carte Sanitaire** (cartesanitaire.sante.gov.ma): unreachable from the sandbox; the owner saves the pages, Playwright turns them into PDF (`snapshot: true`). 2 pages so far.
+- **Carte Sanitaire** (cartesanitaire.sante.gov.ma): unreachable from the sandbox **and from GitHub's runners** (probe workflow, 2026-12-24): it seems to answer only from Morocco. Two pages came from the owner's saved copies (Playwright turns them into PDF, `snapshot: true`); the other 11 pages and their `ws/*.ashx` JSON were requested from the owner's PC session (method 9) on 2026-12-24.
 
 ---
 
@@ -177,8 +177,16 @@ Terms of reference (TDR) for consultants, posted by the ministry on tanmia.ma an
 | sante.gov.ma `robots.txt` / `sitemap.xml` / search API | 404 / 404 / 500 |
 | Arabic site `sante.gov.ma/sites/Ar/_api` | 401; its Guides page is filled by JavaScript (1,576 links, all communiqués, no files) |
 | Institutes' own sites (2026-12-24): `inh.ma` 403; `pasteur.ma`, `cnts.ma`, `ammps.sante.gov.ma`, `dmp.sante.gov.ma`, `ensp.ac.ma`, `ispits.sante.gov.ma`, `has.ma` | no answer from the sandbox |
+| Faculty sites (2026-12-24): `fmp.um5.ac.ma`, `ww2.fmp-usmba.ac.ma`, `fmpo.ump.ma`, `fmpt.uae.ac.ma`, `www.uir.ac.ma`, `fms.um6p.ma`; `fmpl.uiz.ac.ma` 403 | no answer from the sandbox: checked from the owner's PC (method 9). `fmpc.ac.ma`, `fmpm.uca.ma`, `fmpa.uiz.ac.ma`, `um6ss.ma`, `uiass.ma`, `um6p.ma`, `ueuromed.org`, `upm.ac.ma` answer |
 | `extranet.who.int/ncdccs/Data/` (directory listing) | 403: list files through the grid (method 8) |
 | Old WHO CPCD links `extranet.who.int/countryplanningcycles/…/public_file_rep/…` | 200 but an HTML page: use `/cpcd/…/public_file_repository/` |
+
+## 9. The owner's computer: sites that answer only from Morocco, and local folders
+
+- **Why:** some Moroccan sites give no answer to the cloud sandbox nor to GitHub's runners (Carte Sanitaire, several faculty and CHU sites, drh.sante.gov.ma). From a Moroccan connection they open.
+- **How (2026-12-24):** the owner runs a Claude session on their PC (Claude desktop app with Remote Control, Claude in Chrome). Once the owner has allowed this cloud session to reach it (a one-time card on a trusted device), send it a request with `send_message`: the exact URL, the document title, the file name, and what to save (PDF of the page once its figures have loaded — headless Chrome `--print-to-pdf --virtual-time-budget=20000` works — and the JSON of each `ws/*.ashx` call). It saves into one dedicated folder and zips it; the owner drags the zip into the cloud conversation. Its limits: opening pages and saving files; logging in, forms, installing software or pushing to GitHub need the owner's OK there.
+- **Local folders:** the same session can inventory a folder of the owner's (here `OneDrive edu`): it keeps official documents only, drops every file whose sha256 is already a `sha256`/`original_sha256` of the public `data/documents.yml` (raw GitHub URL of the working branch), and copies the rest out with an inventory TSV (name, path, size, pages, sha256, title, why official). Then add them with `scripts/import_local.py` (method 4).
+- `list_computer_folders` returned no folder (2026-12-24): a folder attach was not offered to the cloud session, so messages are the channel.
 
 ## Connectors
 
@@ -192,4 +200,5 @@ None is needed: `curl` and web search reach everything that is reachable. Cloud-
 3b. Re-read the WHO NCD grid for `Morocco` (method 8) and compare with the 48 files of 2026-12-24; check the watch list.
 4. `python3 scripts/coverage.py <url>` for each lead, then de-duplicate (sha256, then page count + text) before adding; same text at another address → `mirrors`; new edition → `superseded_by` on the old one.
 5. `archive_files.py` (stores the **original**, untouched: owner's rule, see `to-do.md`), `detect_lang.py` (needs `tesseract`), fill `pages`, `mkdocs build --strict`. Don't compress, and don't write bookmarks into `archive/`.
-6. Add a dated line to this file, refresh CONTEXT.md §7.
+6. Sites that answer only from Morocco, and the owner's local folders: a request to the owner's PC session (method 9).
+7. Add a dated line to this file, refresh CONTEXT.md §7.

@@ -14,6 +14,9 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 ## ✅ To Do
 
 ### Now
+- [ ] **T057** — Carte Sanitaire: the 11 dashboard pages left + their `ws/*.ashx` JSON, requested from the owner's PC session (search.md method 9) on 2026-12-24; meanwhile the Ministry's own tables on data.gov.ma (hospitals, ESSP, private sector) are being read · `(chat, PC session)`
+- [ ] **T058** — Owner's « OneDrive edu » folder: official documents not yet in the catalogue (sha256 check), requested from the owner's PC session on 2026-12-24 → `import_local.py` · `(chat, PC session)`
+- [ ] **T059** — Links page §5: every Moroccan faculty of medicine (public and private) with two links, home page and DU/DIU/formation continue page, then the DU/DIU a GP needs, in the order of the GPs' needs (CONTEXT.md) · `(chat, agent)`
 - [ ] **T041** — Every original on the Internet Archive: 270 items on 23 Dec. 2026, ≈ 1,430 to go; two runs a day at the pace archive.org's anti-spam check allows (found by the uploader itself) ≈ one to two weeks, nothing to press. Check the summary lines (gap, blocks) and tune the defaults. Originals of the 224 modified backups first: 215 found again, 9 still missing (`manual-assistance.txt`) · `(chat, Actions logs)`
 - [ ] **T049** — Owner: write to info@archive.org (draft in `manual-assistance.txt`) so the account is trusted (faster uploads) and Save Page Now unblocked (519 addresses wait for a capture); move the account to a lasting nameless e-mail · `(Actions logs)`
 - [ ] **T030** — Run `scripts/wayback_harvest.py` where web.archive.org is reachable (own computer, or a GitHub Actions workflow — needs the owner's OK), review `data/wayback_candidates.jsonl`, import + archive · `(chat)`
@@ -25,7 +28,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] **T056** — Fondation Lalla Salma library, left out for want of ministry authorship: nurses' oncology guide (INO, 2021), symposium recommendations 2017, Fagerström/Horn/Lagrue tests, childhood leukaemia booklet. Owner to decide whether partner-only documents belong in the wiki · `(owner)`
 - [ ] **T055** — Other WHO bases not yet read for Morocco: CPCD Health Legislation Repository (filter Morocco, compare with our 473 legal texts), GINA nutrition policy records, MiNDbank (offline? find the 2012-2016 mental-health plan elsewhere) · `(search loop)`
 - [ ] **T054** — Watch list of announced guides (PNLS HIV guide 2025, TB–diabetes, community TB, addiction programme management 2026, primary-care strategy): look for them at each crawl/SharePoint run (`search.md`, watch list) · `(search loop)`
-- [ ] **T013b** — drh.sante.gov.ma (DRH circulars): unreachable from the sandbox — try from another network · `(chat, agents)`
+- [ ] **T013b** — drh.sante.gov.ma (DRH circulars): unreachable from the sandbox — ask the owner's PC session (search.md method 9) · `(chat, agents)`
 - [ ] **T024** — Review auto-guessed types of the 253 legal texts (many "Texte juridique") · `(crawl)`
 - [ ] **T025** — Re-crawl `relevant-website.txt` sources on 2027-06-13 (6-month rule) or when asked: `python3 scripts/crawl_sources.py` · `(chat)`
 - [ ] **T014** — Link checker in CI: flag official URLs that die (the backup keeps the page useful) · `(chat)`
@@ -37,6 +40,8 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] **T017** — Migrate from Material for MkDocs to Zensical · start when: before 2027-05-05 EOL · `(build warning)`
 
 ## ✔️ Done (latest 10)
+- [x] **T061** — Tag **formation-continue** (owner's name): field `formation_continue: true` on 13 training documents (PCIME 1-7, vaccination training manual, contraceptive logistics module, cholera module, food-safety trainer's guide, diabetes ETP courseware, death-certificate system manual); the links page carries the same tag · `(chat)`
+- [x] **T060** — HCP, 2026-12-24: 17 census and survey files (douars with distance to the health centre, indicators by commune, RGPH 2024 note and demography sheet, projections 2024-2060, elderly, disability, mortality table, ENF 2025), FR and AR apart; `archive_files.py` now sniffs RTF and Office files; Carte Sanitaire found unreachable from GitHub's runners too · `(agent)`
 - [x] **T051** — Search loop, 2026-12-24: sante.gov.ma fully read (crawl + 3rd SharePoint pass → 2 new: national TB guide 2025, law 28-00 copy); WebSearch operators tested (only `allowed_domains` filters); **WHO databases** as a new method: NCD Document Repository (48 Moroccan files → 22 new, 22 mirrors, 4 out of scope) + CPCD (financing strategy 2021); 33 documents added in all (Archives tab of the NCD base, CPCD Morocco page, WHO AMR library, ICCP portal included), 14 Guides2print; both WHO links on the Liens officiels page; tag **Base OMS NCD CCS**; `scripts/coverage.py` gap audit · `(chat, WebSearch, Playwright)`
 - [x] **T019** — `/Documents/GuideFinal.pdf` identified: the oral-health guide, already in the catalogue · `(search loop)`
 - [x] **T050** — Pacing re-measured from the reliable `ok` timestamps (the old `FAIL` lines were unflushed): blocks of ~46 min after bursts of 5–23, short blips, speed as the trigger, so a fixed 330 s pace was too slow (~53 a run, below the old loop's 70–82). `ia_upload.py` now finds the pace itself (90 s start, −3 s per success down to 60 s, ×2 once per block), retries after 3 / 44 / 15 min (~2 refused requests per block instead of 50–80), stops after 120 min blocked; `ok` lines show the gap. `--memory 1.25` (never faster again than 1.25 × the gap that caused a block). Second daily run (15:17 UTC). 16 tests · `(chat, Actions logs)`
@@ -45,8 +50,6 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [x] **T042** — Whole-repo snapshot [msps-data-maroc-snapshot-2026-12-20](https://archive.org/details/msps-data-maroc-snapshot-2026-12-20) (2.25 GB); issue #20 closed · `(Actions)`
 - [x] **T046** — Owner ran the archive workflow (5-document test 19 Dec., then daily) · `(Actions)`
 - [x] **T018** — *Comptes nationaux de la santé 2010*: original recovered from its Wayback copy by GitHub's runner (checksum equal) · `(Actions)`
-- [x] **T010** — PR #2 merged on 2026-12-13 · `(GitHub)`
-- [x] **T047** — Second home for the originals: `ia_upload.py` (one archive.org item per document, `msps-maroc-<id>`; originals of the 224 modified backups re-downloaded and checked), `wayback_save.py` (a Wayback capture of each official address, as proof of publication), daily workflow `ia-originals.yml`, buttons "Original sur l'Internet Archive" and "Capture Wayback Machine" + export fields · `(chat)`
 
 ## ❌ Won't Do
 - **T029** — Non-MSPS documents (OMS, HAS, CDC, RecoMédicales…) — why not: owner chose MSPS-only (2026-12-13) · `(chat)`

@@ -40,6 +40,8 @@ DONE 2026-12-20 | ia-snapshot-2026-12 | whole repo zipped (2.25 GB) and uploaded
 DONE 2026-12-16 | carte-sanitaire-chiffres-cles-offre-de-soins-2025 | home page (key figures, Dec. 2025), from the owner's saved page | https://cartesanitaire.sante.gov.ma/dashboard/pages2/index_2025.html
 # The Carte Sanitaire pages fill their figures with JavaScript from web services under /ws/ (e.g. ws_chiffres_cles.ashx).
 # A page saved with Ctrl+S (complete) lets Claude find that page's web service; Ctrl+P → PDF keeps the figures as shown.
+# 2026-12-24: every TODO below was sent as one request to the owner's PC session (Claude on the owner's Windows PC, search.md method 9):
+#   it saves the PDFs + ws/*.ashx JSON in carte-sanitaire/, zips it, and the owner drags the zip into the cloud conversation.
 TODO | carte-sanitaire raw data | key figures as JSON: open, then Ctrl+S | https://cartesanitaire.sante.gov.ma/ws/ws_chiffres_cles.ashx
 TODO | carte-sanitaire ds_reg_2025 | Fiches signalétiques — 12 régions sanitaires: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/ds_reg_2025.html
 TODO | carte-sanitaire ds_prov_2025 | Fiches signalétiques — 82 provinces sanitaires: open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/ds_prov_2025.html
@@ -70,3 +72,7 @@ TODO | wayback_harvest sante.gov.ma (all sub-sites) | list of archived PDFs | ht
 TODO | wayback_harvest capm-sante.ma | list of archived PDFs | https://web.archive.org/cdx/search/cdx?url=capm-sante.ma&matchType=domain&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp,length&limit=5000
 TODO | wayback_harvest sehati.gov.ma | list of archived PDFs | https://web.archive.org/cdx/search/cdx?url=sehati.gov.ma&matchType=domain&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp,length&limit=5000
 TODO | wayback_harvest posters (sante.gov.ma) | list of archived JPEG images | https://web.archive.org/cdx/search/cdx?url=sante.gov.ma&matchType=domain&filter=statuscode:200&filter=mimetype:image/jpeg&collapse=urlkey&fl=original,timestamp,length&limit=5000
+
+## The owner's own folders
+
+TODO | onedrive-edu inventory | official MSPS documents in « OneDrive edu » not yet in the catalogue (sha256 check against data/documents.yml), copied out with inventory.tsv, zipped — requested from the owner's PC session 2026-12-24 | E:\OneDrive - uca.ac.ma\OneDrive edu
