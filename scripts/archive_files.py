@@ -7,7 +7,7 @@ Why: sante.gov.ma moves and deletes files. The wiki shows two buttons per docume
 Usage:
   python3 scripts/archive_files.py                 # download every entry that has a url but no file
   python3 scripts/archive_files.py --only ID ...   # just these ids
-  python3 scripts/archive_files.py --no-compress   # keep originals byte-for-byte
+  python3 scripts/archive_files.py --compress      # opt-in, lossy: never for archive/ (owner: keep the original)
 
 Per entry it writes back: file, size, sha256, archived (date), and compressed: true when
 Ghostscript shrank the PDF (only kept if it saves >= 25 %; original stays on sante.gov.ma).

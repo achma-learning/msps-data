@@ -1,6 +1,6 @@
 # search.md — how we found the documents
 
-_Last updated: 2026-12-19. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
+_Last updated: 2026-12-24. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
 
 The catalogue (`data/documents.yml`) was built with the methods below, ranked by yield. The **`source`** field of each entry says which method found it, so these counts can be recomputed at any time:
 
@@ -16,7 +16,8 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 | 4 | The owner's own files | `scripts/import_local.py` | 26 | `Fichier personnel` |
 | 5 | Internet Archive (Wayback Machine, archive.org) | `scripts/wayback_harvest.py`, by hand | 2 | `Internet Archive (archive.org)`, `from_wayback:` field |
 | 6 | Other official sites, by hand (HCP, Carte Sanitaire) | browser + Playwright | 5 | `HCP — Population & démographie`, `Carte Sanitaire` |
-| 7 | Field sources: what a GP actually uses (internship report, 2025) | reading + targeted search | gave the leads for arrêté 2519-05, the pharmacovigilance form and the hub page | (none: the documents found keep the `source` of the method that fetched them) |
+| 7 | Field sources and gap audit: what a GP actually uses | reading + `scripts/coverage.py` | gave the leads for arrêté 2519-05, the pharmacovigilance form and the hub page | (none: the documents found keep the `source` of the method that fetched them) |
+| 8 | **Partner databases where the ministry deposits its own files** (WHO NCD CCS, WHO CPCD) | Playwright (grid search) + checksum/text de-duplication | **23** new + 22 other addresses of known files (2026-12-24) | `Base OMS NCD CCS (documents déposés par le Maroc)`, `Base OMS CPCD (politiques et plans nationaux)` |
 
 ---
 
@@ -27,6 +28,7 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 - **Yield:** the bulk of the catalogue: 255 legal texts, 249 Sehati articles (saved as PDF by `snapshot_pages.py`), the CAPM journal (53 issues), guides, surveys, bulletins.
 - **Limit:** it only sees files that a page links. On sante.gov.ma most files are linked from nowhere (see method 2).
 - **Last run:** 2026-12-19 (`--all --dry-run`): 7 new links → 2 legal texts added, 4 Sehati links were dead HTML pages, 1 broken href on the Fès-Meknès map.
+- **Run of 2026-12-24** (`--all --dry-run`): 2 new links → the **Guide national de la lutte antituberculeuse, 2e édition 2025** (218 p., uploaded 22 Dec. 2026, Guides2print); the Fès-Meknès href is still broken (`https://documents/les%20centres/…`, a typo on the MSPS page; we hold the right file, `centres-antirabiques-fes-meknes`). Ignore it.
 
 ## 2. The SharePoint REST API of sante.gov.ma (`sharepoint_list.py`) — best yield per hour
 
@@ -58,18 +60,28 @@ Header: Accept: application/json;odata=nometadata
   5. Read by hand: 19 more were copies of catalogue texts (same number; annotated or `.doc` editions), 7 left out (contacts, staff lists, an internal note, a Global Fund call, a finance-ministry circular); **118 added, stored untouched** (owner's rule): 111 legal texts (48 Arabic versions: AMO decrees and arrêtés, RAMED, organ and blood donation; arrêté 2519-05 FR + AR; training institutes; health professions 1953–1996; environment and water laws; hospital-waste and transfusion circulars), the pharmacovigilance form, Carte sanitaire definitions and abbreviations, an AMO FAQ for professionals, the 2008-2012 sector strategy FR + AR, a 2009 flu bulletin.
   6. 222 more addresses as `mirrors`; 807 lines added to `data/sharepoint_skipped.txt`.
   - Text tools: `.doc` → `catdoc`; `.xls` → `xls2csv`; scans and Arabic files with a broken text layer → `tesseract -l ara` / `fra` with `OMP_THREAD_LIMIT=1` (in parallel it times out).
+- **Third run, 2026-12-24:** 226 sub-sites, 3,681 document files, **2 not in the catalogue**: the 2025 TB guide (also found by method 1) and a copy of law 28-00 in `/Reglementation/dechets/` (same 56 pages → `mirrors`). sante.gov.ma is now fully read: from here on, this run only shows what was uploaded since the last one.
 - **Dead ends (2026-12-19):** `/_api/web/webs` → 401 (use `GetSubwebsFilteredForCurrentUser`, above) · Arabic site `/sites/Ar/_api` → 401 (its pages are public: `sites/Ar/Publications/Pages/Dossiers.aspx` had 4 PDFs, all known) · `/_api/search/query` → 500 · `robots.txt`, `sitemap.xml` → 404.
 
 ## 3. Web search by an AI agent
 
 - **How:** give the agent the list of `known_urls` (every `url` in the YAML). Ask for JSONL `{title,url,year,source,source_page,note}`, each URL checked with `curl -I` (200 + the right content type), `auth-` stripped, **MSPS authorship only**. Merge with `make_catalogue.py`, then `archive_files.py`.
-- **Operators** (Google/Bing; the agent's WebSearch ignores `site:`, use `allowed_domains=["sante.gov.ma"]` instead):
-  - `guide site:sante.gov.ma/Documents/ filetype:pdf`
-  - `* site:sante.gov.ma filetype:pdf`, with `*` ∈ `guide`, `CAT`, `PEC`, `"prise en charge"`, `référentiel`, `protocole`, `"professionnels de santé"`, `"à l'usage des professionnels de la santé"`
-  - by year: `site:sante.gov.ma/Documents/2025/`
-  - Arabic: `دليل site:sante.gov.ma filetype:pdf`, `مذكرة وزارية`
+- **Operators: what works with the agent's WebSearch (tested 2026-12-24).**
+
+  | Operator | Effect | Use instead |
+  |---|---|---|
+  | `site:`, `inurl:`, `intitle:`, `filetype:` | **ignored** (the tool says so) | the `allowed_domains` parameter |
+  | `"exact phrase"` | ignored; quoting the full ministry name even made results worse (French and Senegalese ministries) | 3–6 plain keywords |
+  | `allowed_domains=["sante.gov.ma"]` | **the only real filter**: 10/10 results on the domain | one domain per search |
+  | `blocked_domains=[…]` | works (removes a domain) | to drop has-sante.fr, ansm.sante.fr when they swamp a topic |
+
+  - The query is read for its **meaning**, not matched word for word: short, specific keywords beat long strings. Search a concept's **neighbours** too: the HTA material is filed under "risque cardiovasculaire", diarrhoea under PCIME, anaemia under the Programme national de nutrition.
+  - Without `allowed_domains`, a topic search ("guide transfusion", "AMMPS bonnes pratiques", "rage Institut Pasteur") brings back France, Belgium, Senegal, Lebanon: nothing Moroccan.
+  - With a partner domain (`extranet.who.int`, `unicef.org`, `morocco.unfpa.org`, `applications.emro.who.int`) the same short query finds the ministry's files that sante.gov.ma does not have (method 8).
+  - The operators below still work in a normal browser (Google/Bing) for the owner: `guide site:sante.gov.ma/Documents/ filetype:pdf` · `* site:sante.gov.ma filetype:pdf` with `*` ∈ `guide`, `CAT`, `PEC`, `"prise en charge"`, `référentiel`, `protocole`, `"à l'usage des professionnels de la santé"` · by year `site:sante.gov.ma/Documents/2025/` · Arabic `دليل site:sante.gov.ma filetype:pdf`, `مذكرة وزارية`.
 - **Useful places found this way:** `/Publications/Programmes/` fiches, the `/Documents/AAAA/MM/` folders, `/Medicaments/Guides/`, the DELM and DPRF pages.
-- **Yield:** 102 documents in the first agent run (Dec. 2026), 4 more on 2026-12-19 (search for GP guides: TB algorithms final 2020, PNPCC 2010-2019 summary, 2 circulars). Most hits are now already known. Since method 2 exists, use web search mainly for **other MSPS sites** and for files deleted from sante.gov.ma.
+- **Yield:** 102 documents in the first agent run (Dec. 2026), 4 more on 2026-12-19 (search for GP guides: TB algorithms final 2020, PNPCC 2010-2019 summary, 2 circulars). Most hits are now already known. Since method 2 exists, use web search mainly for **other MSPS sites**, **partner domains** (method 8) and files deleted from sante.gov.ma.
+- **2026-12-24:** 6 gap searches on sante.gov.ma (anaemia, brucellosis/bilharzia, diarrhoea, growth charts, COPD/asthma, sterilisation): 60 results, 21 distinct files, **all 21 already in the catalogue**. sante.gov.ma is exhausted by method 2; web search on it now only confirms coverage.
 
 ## 4. The owner's own files
 
@@ -94,6 +106,48 @@ Header: Accept: application/json;odata=nometadata
 - **Method:** read a real account of work in a centre de santé (here the owner's 3rd-year immersion internship report, CSU level 1, 2025; **not stored in the repo, and no names published**) and list every text, register, form and guide it cites. Then look each one up in the catalogue, and search for the missing ones with methods 2 and 3.
 - **Yield (2026-12-19):** the hub page `docs/centre-de-sante.md`; arrêté **2519-05** (pregnancy follow-up: 4 prenatal visits, 3 after delivery) and the **pharmacovigilance form** found in the SharePoint libraries; arrêté 683-95 (notifiable diseases) made Guides2print. Not found anywhere: the blank SIS registers and monthly report forms (only PNLAT's are online), arrêté 2822-97.
 - **Why it works:** it searches by *need* rather than by *site*, so it finds gaps that crawling never reveals. Repeat it with other field sources (a CS2 or hospital report, a résidanat programme).
+- **Gap audit (2026-12-24): `python3 scripts/coverage.py`.** It counts the documents on 54 GP topics (accent-blind stems in titles and ids) and prints those with 0–1. `python3 scripts/coverage.py <url|words> …` says whether a lead is already known (url, mirrors or title words): run it **before** downloading anything.
+  - Gaps on 2026-12-24: anaemia, bilharzia, COPD, brucellosis, whooping cough, growth, diarrhoea/dehydration, sickle cell/thalassaemia, sterilisation (0); depression, malnutrition (1).
+  - **Limit:** it reads titles only. Several gaps are covered *inside* broader guides (diarrhoea and zinc in the PCIME guide, iron supplementation in the Programme national de nutrition, growth charts in the carnet de santé de l'enfant). A full-text index (the RAG issue) would close this blind spot.
+
+## 8. Partner databases: where the ministry deposits its own files
+
+Some MSPS documents exist **only** on a partner's server, because the ministry uploaded them there for a WHO survey or a plan review. Two WHO databases hold the most:
+
+| Database | Link | How to list Morocco | File address |
+|---|---|---|---|
+| **WHO NCD Document Repository** (NCD Country Capacity Survey) | https://extranet.who.int/ncdccs/documents/Db | type `Morocco` in the grid's search box (Enter), read every page | `https://extranet.who.int/ncdccs/Data/MAR_<section>_<file name>` (laws: `Morocco_Law_…`) |
+| **WHO Country Planning Cycle Database** (CPCD: national policies, strategies, plans) | https://extranet.who.int/cpcd/ | file repository, country Morocco | `https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_<title>_<year>.pdf` |
+
+- **The NCD grid is an ASP.NET page** (DevExpress): `curl` only gets the first page (Afghanistan, Albania). Drive it with Playwright, as in this sketch:
+
+  ```js
+  await page.goto('https://extranet.who.int/ncdccs/documents/Db', { waitUntil: 'networkidle' });
+  await page.fill('#ctl00_MainContent_ReportsGrid_DXSE_I', 'Morocco'); await page.press('#ctl00_MainContent_ReportsGrid_DXSE_I', 'Enter');
+  // collect a[href*="/Data/"] with their row text, click the pager's next button, repeat
+  ```
+- **Section codes in NCD file names:** `A3` laws · `B3` NCD strategy · `B4` cardiovascular · `B5` cancer · `B6` diabetes · `B8` oral health · `B9` eye health · `B12` addictions · `B14` nutrition · `B17` physical activity · `B18` tobacco · `D1` guidelines (`D1aia` cardiovascular, `D1aib` diabetes, `D1aic` cancer, `D1bia`/`D1bib` addiction). `s21`/`S23` = the survey round.
+- **Run of 2026-12-24:** 48 Moroccan files →
+  - 22 were other addresses of catalogue files → `mirrors`: 10 byte-identical, 6 the same text in another layout, 2 neighbouring versions (88 vs 80 p., ~70 % same text), 4 other copies of the same law or plan;
+  - 4 left out: a 1977 customs-tax dahir (finance), a food-labelling decree (agriculture/ONSSA), a 2017-2021 salt/sugar/fat action plan marked **DRAFT**, WHO's own *NCD targets* sheet;
+  - **22 added** (ALD 6 and the *guide MNT* were found by web search the same morning): RBPM **ALD 6** (type 2 diabetes, 2013), **ALD 9** (type 1 diabetes, 2011), **ALD 39** (cervical cancer 2014, breast cancer protocol 2015); the HTA diagnostic algorithm (2017); diabetes screening and insulin flowcharts; three HTA/cardiovascular-risk posters for professionals; the physical-activity guide for professionals (2021); the *guide MNT* for ESSP staff (2016); plans for diabetes (2013), cardiovascular diseases (2018), eye diseases (Santé 2025), oral health (2015-2025), tobacco, healthy lifestyle; tobacco law 46-02 (AR) and decrees 2-17-642 (FR + AR) and 2-21-235.
+  - CPCD gave the **Stratégie nationale de financement de la santé (April 2021)**, 37 p., 53 MB.
+  - All of them carry the tag **Base OMS NCD CCS** (derived from the url or a mirror, `hooks/generate_pages.py`, `_oms_ncdccs`), and the export field `oms_ncdccs`.
+- **De-duplication used** (scratch script, same rule as method 2): sha256 against `sha256`/`original_sha256`, then 4-word shingles, `|A∩B| / min(|A|,|B|)`, on the first 4 pages + the last page of every catalogue file (1,191 texts). ≥ 0.9 with the same page count = same document; 0.6–0.9 = another layout or version (look at both); low = read the first page. Scans and images: OCR (`tesseract -l fra/ara`) before deciding.
+- **Lessons:**
+  - **HTTP 200 is not a file.** WHO moved `countryplanningcycles/…/public_file_rep/` to `cpcd/…/public_file_repository/`; the old address answers 200 with an HTML page. Always check `file -b` (or the content type) before believing a download.
+  - **A neighbour's URL reveals the new pattern.** The new CPCD path came from a search result about the Comoros, not about Morocco.
+  - **The RBPM/ALD series has more to find.** MSPS and ANAM wrote RBPMs for the long-term illnesses (ALD, arrêté 2518-05). We now hold ALD 6, 9, 14, 39 (×2), nephrotic syndrome and glomerulonephritis. The other ALDs are on neither sante.gov.ma nor anam.ma: search WHO, the ANAM archive and Wayback for them.
+- **Other partner hosts worth a search** (`allowed_domains`): `unicef.org` (`/morocco/media/<n>/file/…`: ENPSF 2018 copy, surveys), `morocco.unfpa.org` (mostly UNFPA's own reports and TDRs), `applications.emro.who.int` (WHO profiles, not ministry files), `andp.unescwa.org`, `extranet.who.int/uhcpartnership` (UHC Partnership: CSV export of WHO support to Morocco, which names ministry work in progress).
+
+## Watch list: guides announced but not yet published
+
+Terms of reference (TDR) for consultants, posted by the ministry on tanmia.ma and by partners, announce guides **before** they exist. The TDRs themselves are out of scope (tenders); the guides they announce are leads. Check method 1–2 runs for these titles:
+
+- PNLS: national HIV guide (2025) and a revision of the HIV treatment protocol;
+- PNLAT: TB–diabetes guide; guide for community TB activities;
+- Addictions: programme management guide (2026);
+- WHO UHC Partnership (ongoing): an updated primary health care national strategy, with regional action plans (GST).
 
 ## Unreachable or useless (don't retry blindly)
 
@@ -106,6 +160,10 @@ Header: Accept: application/json;odata=nometadata
 | Common Crawl index | no answer |
 | `guides2print.com/.ma/.org/.net/.fr` | not a website (502): "Guides2print" is our own label, not a source |
 | sante.gov.ma `robots.txt` / `sitemap.xml` / search API | 404 / 404 / 500 |
+| Arabic site `sante.gov.ma/sites/Ar/_api` | 401; its Guides page is filled by JavaScript (1,576 links, all communiqués, no files) |
+| Institutes' own sites (2026-12-24): `inh.ma` 403; `pasteur.ma`, `cnts.ma`, `ammps.sante.gov.ma`, `dmp.sante.gov.ma`, `ensp.ac.ma`, `ispits.sante.gov.ma`, `has.ma` | no answer from the sandbox |
+| `extranet.who.int/ncdccs/Data/` (directory listing) | 403: list files through the grid (method 8) |
+| Old WHO CPCD links `extranet.who.int/countryplanningcycles/…/public_file_rep/…` | 200 but an HTML page: use `/cpcd/…/public_file_repository/` |
 
 ## Connectors
 
@@ -115,7 +173,8 @@ None is needed: `curl` and web search reach everything that is reachable. Cloud-
 
 1. `python3 scripts/crawl_sources.py --all --dry-run` (method 1).
 2. `python3 scripts/sharepoint_list.py`, review `data/sharepoint_candidates.jsonl`, add what fits, append the rest to `data/sharepoint_skipped.txt` with a reason (method 2).
-3. A short web search for new MSPS sites or programmes (method 3), and for the gaps listed in method 7.
-4. De-duplicate (sha256, then page count + text) before adding; same text at another address → `mirrors`; new edition → `superseded_by` on the old one.
+3. `python3 scripts/coverage.py` for the gaps, then a short web search with `allowed_domains` (no operators: method 3) for those gaps and for new MSPS sites or programmes.
+3b. Re-read the WHO NCD grid for `Morocco` (method 8) and compare with the 48 files of 2026-12-24; check the watch list.
+4. `python3 scripts/coverage.py <url>` for each lead, then de-duplicate (sha256, then page count + text) before adding; same text at another address → `mirrors`; new edition → `superseded_by` on the old one.
 5. `archive_files.py` (stores the **original**, untouched: owner's rule, see `to-do.md`), `detect_lang.py` (needs `tesseract`), fill `pages`, `mkdocs build --strict`. Don't compress, and don't write bookmarks into `archive/`.
 6. Add a dated line to this file, refresh CONTEXT.md §7.

@@ -2,3 +2,4 @@ site/
 __pycache__/
 data/new_links.jsonl
 build/
+data/sharepoint_candidates.jsonl

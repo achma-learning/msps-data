@@ -132,6 +132,14 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**24 new documents, 22 of them from WHO's databases, where the ministry files its own documents.** sante.gov.ma is now fully read (its 3,681 files gave only 2 new ones), so the search moved to the places where MSPS deposits documents that are not on its site:
+- the **national TB guide, 2nd edition 2025** (218 pages, for health professionals), uploaded on 22 December 2026
+- RBPM for the long-term illnesses **ALD 6** (type 2 diabetes), **ALD 9** (type 1 diabetes) and **ALD 39** (cervical cancer, breast cancer protocol)
+- the **HTA diagnostic algorithm**, the diabetes screening and insulin flowcharts, three HTA and cardiovascular-risk posters for professionals, a physical-activity guide for professionals (2021) and the *guide MNT* for primary-care staff (2016): 12 of the 24 joined **Guides2print** (now 95)
+- national plans (diabetes, cardiovascular diseases, eye diseases, oral health, tobacco, healthy lifestyle), the 2021 health-financing strategy, tobacco law 46-02 and two decrees
+
+They came from the [WHO NCD Document Repository](https://extranet.who.int/ncdccs/documents/Db) (search « Morocco »: 48 files, 22 new, 22 copies of known files kept as extra download buttons, 4 out of scope) and the [WHO Country Planning Cycle Database](https://extranet.who.int/cpcd/). The new tag **Base OMS NCD CCS** marks the 42 documents also kept in that WHO base. `search.md` now says which web-search operators really work (in the agent's search, only the domain filter does) and how to search these databases; `scripts/coverage.py` lists the GP topics that still have no document.
+
 **Uploads that respect archive.org's pace.** The first runs were green but archive.org refused about 300 uploads a day as too fast. The uploader now spaces its uploads, waits out each refusal and retries the same file, checks after a timeout instead of uploading twice, zips a PDF that archive.org rejects as malformed, and lists what failed in `data/ia_errors.tsv`. Each document page also links to its theme's compressed and interactive zips.
 
 **A second home for every original, on the Internet Archive.** A daily workflow gives each document its own archive.org item, plus a Wayback Machine capture of its official address as proof of publication. For 213 of the 224 older backups that were compressed or got bookmarks, the original is downloaded again and checked, and lives there instead of growing the repo by 1.85 GB. Each document page gets the buttons *Original sur l'Internet Archive* and *Capture Wayback Machine*.
