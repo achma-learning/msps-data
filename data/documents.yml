@@ -5158,6 +5158,9 @@ documents:
   archived: '2026-12-12'
   pages: 11
   lang: fr
+  mirrors:
+  - url: https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_Plan-de-sante-du-Maroc_2020.pdf
+    label: 'Copie OMS (CPCD) : fichier identique'
 - id: calendrier-vaccination-nutrition-2025
   title: Calendrier national de vaccination et de nutrition 2025
   year: 2025
@@ -16003,6 +16006,9 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 20
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B5_Synthese_PNPCC_2010-1019.pdf
+    label: 'Copie OMS (NCD CCS, archives) : fichier identique'
 - id: guide-de-prise-en-charge-de-la-tuberculose-pharmaco-resistan
   title: Guide de prise en charge de la tuberculose pharmaco-résistante au Maroc (édition 2020)
   year: 2020
@@ -22509,6 +22515,8 @@ documents:
   mirrors:
   - url: https://extranet.who.int/ncdccs/Data/MAR_B5_Plan%20Francais%202010-2019.pdf
     label: 'Copie OMS (NCD CCS) : fichier identique'
+  - url: https://www.iccp-portal.org/sites/default/files/plans/PNPCC_-_Axes_strategiques_et_mesures_2010-2019.pdf
+    label: 'Copie du portail ICCP : même texte (80 p.)'
 - id: populations-cibles-2013-fichier-excel
   title: Populations cibles 2013 (fichier Excel)
   year: 2013
@@ -27435,7 +27443,7 @@ documents:
   type: Stratégie / Plan
   source: Base OMS CPCD (politiques et plans nationaux)
   url: https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_Strat%C3%A9gie-Nationale-Financement-de-la-Sant%C3%A9_2021.pdf
-  source_page: https://extranet.who.int/cpcd/
+  source_page: https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/planning-cycles
   note: 'Ministère de la Santé, avril 2021 : financement de la santé dans le cadre de la généralisation de la protection sociale. Absente de sante.gov.ma : copie de la base OMS des politiques et plans nationaux
     (CPCD).'
   original_sha256: a7776f56f65c17b8d43c8fe3a64f6769e8095ddb4f16c417339e34fd2b5a016e
@@ -27445,6 +27453,9 @@ documents:
   archived: '2026-12-24'
   pages: 37
   lang: fr
+  mirrors:
+  - url: https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_Strategie-Nationale-Financement-de-la-Sante_2021.pdf
+    label: 'Copie OMS (CPCD) : fichier identique, adresse sans accents'
 - id: recommandations-de-bonnes-pratiques-medicales-ald-9-diabete
   title: 'Recommandations de bonnes pratiques médicales – ALD 9 : Diabète de type 1 (avril 2011)'
   year: 2011
@@ -27682,6 +27693,8 @@ documents:
   mirrors:
   - url: https://extranet.who.int/ncdccs/Data/MAR_B8_S23_Strat%c3%a9gie%20Nationale%20de%20D%c3%a9veloppement%20du%20Secteur%20Bucco-Dentaire%202015-2025.docx
     label: 'Copie OMS (NCD CCS) : version projet (.docx)'
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B8_Strat%c3%a9gie%20Nationale%20de%20D%c3%a9veloppement%20du%20Secteur%20Bucco%20fiinal%20valid%c3%a9%20le%2012Novembre2014.xps
+    label: 'Copie OMS (NCD CCS, archives) : version finale validée le 12 novembre 2014 (.xps, 32 p.)'
   pages: 30
   lang: fr
 - id: programme-de-prevention-et-de-gestion-des-maladies-cardiovas
@@ -27718,6 +27731,8 @@ documents:
   mirrors:
   - url: https://extranet.who.int/ncdccs/Data/MAR_B6_44.%20Plan%20national%20de%20pr%c3%a9vention%20et%20de%20contr%c3%b4le%20du%20diab%c3%a8te.doc
     label: 'Copie OMS (NCD CCS) : autre version de travail (.doc, texte identique à ~80 %)'
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B6_Plan%20national%20%20Diab%c3%a8te%20avril%202013%20finalis%c3%a9.doc
+    label: 'Copie OMS (NCD CCS, archives) : version « finalisée » (.doc), texte identique à ~90 %'
   lang: fr
 - id: un-mode-de-vie-sain-pour-une-meilleure-sante-plan-d-action-d
   title: '« Un mode de vie sain pour une meilleure santé » : plan d''action (DELM)'
@@ -27736,6 +27751,9 @@ documents:
   archived: '2026-12-24'
   pages: 40
   lang: fr
+  mirrors:
+  - url: https://extranet.who.int/ncdccs/Data/MAR_B11_MAR_B12_PAM%20MVS.pdf
+    label: 'Copie OMS (NCD CCS) : fichier identique, autre adresse'
 - id: dahir-n-1-03-53-du-20-moharrem-1424-24-mars-2003-portant-pro
   title: Dahir n° 1-03-53 du 20 moharrem 1424 (24 mars 2003) portant promulgation de la loi n° 46-02 relative au régime des tabacs bruts et des tabacs manufacturés (version arabe)
   year: 2003
@@ -27805,3 +27823,160 @@ documents:
   pages: 1
   lang: fr
   legal: true
+- id: national-strategic-plan-for-tuberculosis-prevention-and-cont
+  title: National Strategic Plan for Tuberculosis Prevention and Control in Morocco 2024-2030 (English version)
+  year: 2024
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Base OMS CPCD (politiques et plans nationaux)
+  url: https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_National-Strategic-Plan-TB_2024-2030.pdf
+  source_page: https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/planning-cycles
+  note: 'Version anglaise du Plan stratégique national pour la prévention et le contrôle de la tuberculose 2024-2030 : traduction automatique révisée ; en cas de divergence, l''original français prévaut
+    (il est aussi dans le wiki). Copie de la base OMS CPCD.'
+  lang: en
+  original_sha256: 7d10dc1530c70cf40e9f8677cc907eae9ce3001354fa1431b49e80c35f930d25
+  file: archive/infectieux/national-strategic-plan-for-tuberculosis-prevention-and-cont.pdf
+  size: 1359057
+  sha256: 7d10dc1530c70cf40e9f8677cc907eae9ce3001354fa1431b49e80c35f930d25
+  archived: '2026-12-24'
+  pages: 82
+- id: national-strategic-plan-for-aids-control-2023-extension-plan
+  title: 'National Strategic Plan for AIDS Control: 2023 Extension Plan (English version, June 2020)'
+  year: 2020
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Base OMS CPCD (politiques et plans nationaux)
+  url: https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Moroco_National-Strategic-Plan-HIV_2020-2023.pdf
+  source_page: https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/planning-cycles
+  note: Version anglaise du Plan stratégique national de lutte contre le SIDA, plan d'extension 2023 (version de juin 2020, préface du ministre de la Santé) ; l'original français est aussi dans le wiki.
+    Copie de la base OMS CPCD.
+  lang: en
+  original_sha256: c9ca6259ba47eb35e84d27956a7a9fc9867cd1fc726532f7077edd5d6d813690
+  file: archive/infectieux/national-strategic-plan-for-aids-control-2023-extension-plan.pdf
+  size: 1262234
+  sha256: c9ca6259ba47eb35e84d27956a7a9fc9867cd1fc726532f7077edd5d6d813690
+  archived: '2026-12-24'
+  pages: 67
+- id: recommandations-relatives-au-suivi-de-l-hypertension-arterie
+  title: 'Recommandations relatives au suivi de l''hypertension artérielle : logigramme (mars 2017)'
+  year: 2017
+  theme: mnt
+  type: Logigramme
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1_Logigramme%20suivi%20de%20l'HTA%20VF%20mars%202017%20avec%20logo.png
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  affiche: true
+  note: 'Logigramme national : suivi du patient hypertendu, mesures hygiéno-diététiques et traitement. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies non
+    transmissibles (NCD CCS, onglet Archives).'
+  guides2print: true
+  original_sha256: 5959aa488276a9c8f9f0bace96f72fa18571df8edfb83c0f226584ae4b69153f
+  file: archive/mnt/recommandations-relatives-au-suivi-de-l-hypertension-arterie.png
+  size: 139415
+  sha256: 5959aa488276a9c8f9f0bace96f72fa18571df8edfb83c0f226584ae4b69153f
+  archived: '2026-12-24'
+  lang: fr
+  pages: 1
+- id: logigramme-d-adaptation-du-traitement-de-l-hypertension-arte
+  title: Logigramme d'adaptation du traitement de l'hypertension artérielle (mars 2017)
+  year: 2017
+  theme: mnt
+  type: Logigramme
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_D1_Logigramme%20adaptation%20%20TTT%20HTA%20Ai%20mars%202017%20avec%20logo%20MS.png
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  affiche: true
+  note: 'Logigramme national : HTA confirmée, choix du traitement de première intention (diurétique thiazidique, inhibiteur calcique ou bloqueur du système rénine-angiotensine) puis adaptation. Absent de
+    sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS sur les maladies non transmissibles (NCD CCS, onglet Archives).'
+  guides2print: true
+  original_sha256: 9f1968fae5fd8aed3a1ceade0c626252b4be5afb93ceafeb3ee186c2f92cb5b5
+  file: archive/mnt/logigramme-d-adaptation-du-traitement-de-l-hypertension-arte.png
+  size: 139385
+  sha256: 9f1968fae5fd8aed3a1ceade0c626252b4be5afb93ceafeb3ee186c2f92cb5b5
+  archived: '2026-12-24'
+  pages: 1
+  lang: fr
+- id: plan-strategique-de-prevention-et-de-controle-des-maladies-c
+  title: Plan stratégique de prévention et de contrôle des maladies cardiovasculaires (horizon 2015)
+  year: null
+  theme: mnt
+  type: Stratégie / Plan
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_B4_Plan%20strat%c3%a9gique%20de%20pr%c3%a9vention%20et%20de%20contr%c3%b4le%20des%20%20Maladies%20cardiovasculaires.doc
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Plan stratégique national du Ministère de la Santé (document Word, préface, période 2010-2015 citée) ; déposé à l''OMS en 2015. Absent de sante.gov.ma : copie déposée par le Ministère dans la base
+    de l''OMS sur les maladies non transmissibles (NCD CCS, onglet Archives).'
+  original_sha256: afd227f5810bcb6aac4f7b9e1c4e4fea621ce2abcccd98a2ce8a354289bb9bff
+  file: archive/mnt/plan-strategique-de-prevention-et-de-controle-des-maladies-c.doc
+  size: 675328
+  sha256: afd227f5810bcb6aac4f7b9e1c4e4fea621ce2abcccd98a2ce8a354289bb9bff
+  archived: '2026-12-24'
+  lang: fr
+- id: appui-a-la-mise-en-place-de-la-strategie-nationale-de-reduct
+  title: 'Appui à la mise en place de la stratégie nationale de réduction des risques liés à l''usage de l''alcool : document d''orientation'
+  year: null
+  theme: addictologie-sante-mentale
+  type: Stratégie / Plan
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_B10_DOCUMENT%20D'ORIENTATION%20Strat%c3%a9gie%20-Alcool-Maroc.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'DELM, Programme national de lutte contre les addictions, avec l''appui de l''OMS (9 p.) ; déposé à l''OMS en 2017. Absent de sante.gov.ma : copie déposée par le Ministère dans la base de l''OMS
+    sur les maladies non transmissibles (NCD CCS, onglet Archives).'
+  original_sha256: 8a11a1686528b7f3a08c26db3f5fdf01c2bdae5b911687cc03f81081ee3b314f
+  file: archive/addictologie-sante-mentale/appui-a-la-mise-en-place-de-la-strategie-nationale-de-reduct.pdf
+  size: 242646
+  sha256: 8a11a1686528b7f3a08c26db3f5fdf01c2bdae5b911687cc03f81081ee3b314f
+  archived: '2026-12-24'
+  pages: 9
+  lang: fr
+- id: national-cancer-prevention-and-control-plan-2010-2019-englis
+  title: National Cancer Prevention and Control Plan 2010-2019 (English version)
+  year: 2011
+  theme: mnt
+  type: Stratégie / Plan
+  source: Base OMS NCD CCS (documents déposés par le Maroc)
+  url: https://extranet.who.int/ncdccs/Data/MAR_B5_Plan%20Anglais%202010-2019%20National%20Cancer%20Prevention%20and%20Control%20Plan.pdf
+  source_page: https://extranet.who.int/ncdccs/documents/Db
+  note: 'Version anglaise du Plan national de prévention et de contrôle du cancer 2010-2019 (l''original français est aussi dans le wiki). Absent de sante.gov.ma : copie déposée par le Ministère dans la
+    base de l''OMS sur les maladies non transmissibles (NCD CCS, onglet Archives).'
+  lang: en
+  original_sha256: e02b863a466ee10cae696ce97f1052814af8361b10cc615ace2d7c97387de96c
+  file: archive/mnt/national-cancer-prevention-and-control-plan-2010-2019-englis.pdf
+  size: 1492683
+  sha256: e02b863a466ee10cae696ce97f1052814af8361b10cc615ace2d7c97387de96c
+  archived: '2026-12-24'
+  mirrors:
+  - url: https://www.iccp-portal.org/sites/default/files/plans/Morocco%20National-Cancer-Axes-and-Measures_0.pdf
+    label: 'Copie du portail ICCP : fichier identique'
+  pages: 74
+- id: plan-strategique-national-de-prevention-et-de-controle-de-la
+  title: Plan stratégique national de prévention et de contrôle de la résistance aux antimicrobiens (2019-2022)
+  year: 2018
+  theme: infectieux
+  type: Stratégie / Plan
+  source: Bibliothèque OMS des plans d'action nationaux contre la résistance aux antimicrobiens
+  url: https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/amr-spc-npm/nap-library/plan-strate%C3%AC-gique-national-version-finnnal.pdf?sfvrsn=e298171e_1&download=true
+  source_page: https://www.who.int/publications/m/item/morocco-national-strategic-plan-for-prevention-and-control-of-antimicrobial-resistance-(fr)
+  note: 'Plan national « Une seule santé » (santé humaine, animale, environnement), décembre 2018, 38 p. Absent de sante.gov.ma : copie de la bibliothèque OMS des plans d''action nationaux.'
+  original_sha256: d9eccc4ddcbb8deddd65a0e05688d59dc428eafca483640cbf20f5eae5c700d3
+  file: archive/infectieux/plan-strategique-national-de-prevention-et-de-controle-de-la.pdf
+  size: 3325542
+  sha256: d9eccc4ddcbb8deddd65a0e05688d59dc428eafca483640cbf20f5eae5c700d3
+  archived: '2026-12-24'
+  lang: fr
+  pages: 38
+- id: 2020-2029-plan-national-de-prevention-et-de-controle-du-canc
+  title: المخطط الوطني للوقاية ومراقبة السرطان 2020-2029 (Plan national de prévention et de contrôle du cancer 2020-2029, version arabe)
+  year: 2021
+  theme: mnt
+  type: Stratégie / Plan
+  source: Portail ICCP (plans nationaux de lutte contre le cancer, OMS/UICC)
+  url: https://www.iccp-portal.org/sites/default/files/plans/Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VA.pdf
+  source_page: https://www.iccp-portal.org/resources/arabic-national-plan-prevention-and-treatment-cancer-2020-2029
+  note: Version arabe du plan national 2020-2029 (Ministère de la Santé et Fondation Lalla Salma) ; la version française est aussi dans le wiki.
+  original_sha256: a30165ca717b7514f00534c9c862854dc53090cbeb19b184b91ee8b2d64adcab
+  file: archive/mnt/2020-2029-plan-national-de-prevention-et-de-controle-du-canc.pdf
+  size: 803877
+  sha256: a30165ca717b7514f00534c9c862854dc53090cbeb19b184b91ee8b2d64adcab
+  archived: '2026-12-24'
+  lang: ar
+  pages: 65

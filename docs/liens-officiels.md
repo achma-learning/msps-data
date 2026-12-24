@@ -42,6 +42,17 @@ Ce sont les pages d'où viennent les documents du wiki (colonne *Rubrique d'orig
 
 | Carte Sanitaire — situation de l'offre de soins | [cartesanitaire.sante.gov.ma](https://cartesanitaire.sante.gov.ma/) | oui : chiffres clés (décembre 2025), copie fournie par le propriétaire ; les autres pages (fiches régions, provinces, indicateurs) restent à sauvegarder |
 
+## Bases de l'OMS et de ses partenaires : documents déposés par le Ministère
+
+Le Ministère envoie certains de ses documents à l'OMS (enquêtes sur les capacités nationales, revues des plans). Une partie d'entre eux **n'existe nulle part ailleurs**, pas même sur sante.gov.ma : recommandations ALD, logigrammes, affiches HTA, plans nationaux. Les documents du wiki qui y figurent portent le tag **Base OMS NCD CCS** et un bouton vers la copie de l'OMS.
+
+| Base | Lien | Mode d'emploi | Dans le wiki |
+|---|---|---|---|
+| :material-earth: OMS — *NCD Document Repository* (maladies non transmissibles) | [extranet.who.int/ncdccs/documents/Db](https://extranet.who.int/ncdccs/documents/Db) | taper `Morocco` (ou `Maroc` en français) dans la case de recherche, puis Entrée ; refaire la même recherche dans l'onglet **Archives** (anciennes enquêtes). 48 + 11 fichiers marocains le 24/12/2026 | oui : 27 documents ajoutés, 26 copies de documents déjà présents |
+| :material-earth: OMS — *Country Planning Cycle Database* : plans et stratégies du Maroc | [extranet.who.int/cpcd/…/countries/mor/planning-cycles](https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/planning-cycles) | la page liste les plans nationaux et leurs fichiers ; l'onglet *All plans* donne la liste complète | oui : stratégie de financement 2021, versions anglaises des plans stratégiques TB 2024-2030 et SIDA 2023 |
+| :material-earth: OMS — bibliothèque des plans d'action nationaux contre la résistance aux antimicrobiens | [who.int/…/library-of-national-action-plans](https://www.who.int/teams/surveillance-prevention-control-AMR/national-action-plan-monitoring-evaluation/library-of-national-action-plans) | chercher *Morocco* dans la liste | oui : plan stratégique national RAM (décembre 2018) |
+| :material-earth: Portail ICCP (OMS, UICC…) : plans nationaux de lutte contre le cancer | [iccp-portal.org](https://www.iccp-portal.org/resources/plan-national-de-prevention-et-de-controle-du-cancer-2020-2029) | page *Morocco* du portail | oui : version arabe du plan 2020-2029 ; copies des plans 2010-2019 |
+
 ## Données officielles utiles hors MSPS
 
 Les indicateurs de santé (taux, couvertures, densités) ont besoin de chiffres de population. La source officielle est le **Haut-Commissariat au Plan (HCP)**. Les documents HCP du wiki portent l'éditeur *HCP*.
