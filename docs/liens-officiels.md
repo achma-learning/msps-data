@@ -74,7 +74,7 @@ Les facultés de médecine du Maroc, avec pour chacune **deux liens** : son site
 | Casablanca | FMPC — Faculté de Médecine et de Pharmacie | Hassan II | [fmpc.ac.ma](https://www.fmpc.ac.ma/) | [catalogue](https://www.fmpc.ac.ma/formation-continue/) · [annonces](https://www.fmpc.ac.ma/category/formation-continue/) |
 | Fès | FMPDF — Faculté de Médecine, de Pharmacie et de Médecine Dentaire | Sidi Mohamed Ben Abdellah | [fmp-usmba.ac.ma](https://www.fmp-usmba.ac.ma/) | [DU](https://www.fmp-usmba.ac.ma/diplomes-universitaires/) · [CU](https://www.fmp-usmba.ac.ma/certificats-universitaires/) |
 | Marrakech | FMPM — Faculté de Médecine et de Pharmacie | Cadi Ayyad | [fmpm.uca.ma](https://fmpm.uca.ma/) | [développement professionnel continu](https://fmpm.uca.ma/?page_id=5268) |
-| Oujda | FMPO — Faculté de Médecine et de Pharmacie | Mohammed Premier | [fmpo.ump.ma](https://fmpo.ump.ma/) | [diplômes universitaires](https://fmpo.ump.ma/fr/diplome-universitaire) |
+| Oujda | FMPO — Faculté de Médecine et de Pharmacie | Mohammed Premier | [fmpo.ump.ma](https://fmpo.ump.ma/) | [diplômes universitaires](https://fmpo.ump.ma/fr/diplome-universitaire) · [formation continue](https://fmpo.ump.ma/fr/formation-continue) |
 | Agadir | FMPA — Faculté de Médecine et de Pharmacie | Ibn Zohr | [fmpa.uiz.ac.ma](https://fmpa.uiz.ac.ma/) | [formation continue](https://fmpa.uiz.ac.ma/formation-continue/) · [inscription](https://fmpa.uiz.ac.ma/gdu) |
 | Tanger | FMPT — Faculté de Médecine et de Pharmacie | Abdelmalek Essaâdi | [fmpt.ac.ma](https://fmpt.ac.ma/website/) | [diplômes universitaires](https://fmpt.ac.ma/website/liste-des-diplomes-universitaires/) |
 | Laâyoune | FMPL — Faculté de Médecine et de Pharmacie | Ibn Zohr | [fmpl.uiz.ac.ma](https://fmpl.uiz.ac.ma/) | pas de page trouvée |
@@ -94,7 +94,7 @@ Les cinq premières dépendent d'universités à but non lucratif (fondations, o
 |---|---|---|---|---|
 | Casablanca (annexes à Rabat, Dakhla, Agadir, Marrakech) | Faculté Mohammed VI de Médecine | UM6SS — Mohammed VI des Sciences et de la Santé | [fm6ss.ma](https://fm6ss.ma/fr/um6ss/faculte-mohammed-VI-de-medecine-casablanca) | [Centre Mohammed VI de formation continue](https://cfc.um6ss.ma/faculte-de-medecine/) |
 | Rabat | Faculté de Médecine Abulcasis | UIASS — Internationale Abulcasis des Sciences de la Santé | [uiass.ma](https://uiass.ma/) | [CFC — Centre de formation continue](https://c-f-c.ma/formation/medecine) |
-| Rabat | Faculté Internationale de Médecine de Rabat | UIR — Internationale de Rabat | [uir.ac.ma](https://www.uir.ac.ma/fr/pole/Faculte-Internationale-de-Medecine/presentation-de-la-fm) | pas de page trouvée |
+| Rabat | Faculté Internationale de Médecine de Rabat | UIR — Internationale de Rabat | [uir.ac.ma](https://www.uir.ac.ma/fr/pole/Faculte-Internationale-de-Medecine/presentation-de-la-fm) | pas de page propre à la faculté ; formation continue de l'université : [Executive Education](https://www.uir.ac.ma/fr/pole/executive-education) |
 | Benguérir | FMS — Faculté des Sciences Médicales | UM6P — Mohammed VI Polytechnique | [um6p.ma](https://um6p.ma/fr/faculty-medical-sciences) | pas de page trouvée |
 | Fès | FEM — Faculté Euromed de Médecine | UEMF — Euromed de Fès | [ueuromed.org](https://ueuromed.org/fr/etablissements/faculte-de-medecine) | pas de page trouvée |
 | Marrakech | FPMM — Faculté Privée de Médecine de Marrakech | UPM — Privée de Marrakech | [upm.ac.ma](https://upm.ac.ma/faculte-de-medecine/) | pas de page trouvée |

@@ -29812,3 +29812,199 @@ documents:
   sha256: a30c77ea2c340932f3ddc189c5c7dc10513597e1a611123e73e416a871e1eef7
   archived: '2026-12-24'
   pages: 3
+- id: inh-guide-metrologie-equipements-laboratoires-2025
+  title: Guide national de métrologie et de gestion des équipements des laboratoires de santé (édition 2025)
+  year: 2025
+  theme: organisation
+  type: Guide
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Guide_Metrologie.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: 'Institut national d''hygiène : typologie des équipements des laboratoires de santé, étalonnage et vérification des instruments de mesure, maintenance et gestion du parc.'
+  lang: fr
+  original_sha256: 0ebeb903d35986279bba6f4c8a0da954b2f28278295721f12a8572e651ab71fc
+  file: archive/organisation/inh-guide-metrologie-equipements-laboratoires-2025.pdf
+  size: 4237769
+  sha256: 0ebeb903d35986279bba6f4c8a0da954b2f28278295721f12a8572e651ab71fc
+  archived: '2026-12-24'
+  pages: 48
+- id: inh-plan-strategique-2017-2021
+  title: Plan stratégique de l'Institut national d'hygiène 2017-2021
+  year: 2017
+  theme: organisation
+  type: Stratégie / Plan
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Plan_Strate%CC%81gique2017-2021.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: Missions, axes stratégiques et projets de l'INH, laboratoire national de référence du Ministère, pour 2017-2021.
+  lang: fr
+  original_sha256: b3981661ca078f15f1ab1803ddcf5ace5b9c6838d77e6c37c7371a9baff63747
+  file: archive/organisation/inh-plan-strategique-2017-2021.pdf
+  size: 922815
+  sha256: b3981661ca078f15f1ab1803ddcf5ace5b9c6838d77e6c37c7371a9baff63747
+  archived: '2026-12-24'
+  pages: 36
+- id: inh-manuel-intervention-urgence-laboratoire-2019
+  title: Manuel d'intervention d'urgence au sein d'un laboratoire d'analyses biomédicales (édition 2019)
+  year: 2019
+  theme: organisation
+  type: Manuel
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Manuel_intervention_urgence.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: 'Biosécurité : conduite à tenir devant un accident au laboratoire (exposition au sang ou à un agent infectieux, déversement, incendie, produit chimique), trousse d''urgence et déclaration de l''incident.'
+  lang: fr
+  original_sha256: bef36fab4f540ff2414cbe85c23dc915ec8b47a890344713b5189b04b1410d64
+  file: archive/organisation/inh-manuel-intervention-urgence-laboratoire-2019.pdf
+  size: 2450859
+  sha256: bef36fab4f540ff2414cbe85c23dc915ec8b47a890344713b5189b04b1410d64
+  archived: '2026-12-24'
+  pages: 60
+- id: inh-manuel-de-prelevement
+  title: Manuel de prélèvement de l'Institut national d'hygiène
+  year: 2014
+  theme: organisation
+  type: Manuel
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Manuel_Prelevement_VF.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: 'Phase préanalytique : liste des analyses de l''INH avec, pour chacune, le prélèvement, le tube ou le contenant, les conditions de conservation et d''envoi, l''identification de l''échantillon et
+    la fiche de prescription. Utile avant d''adresser un prélèvement. Année d''après la date du fichier (2014).'
+  lang: fr
+  original_sha256: 2232963fa0147a2bffa43882ec7b7fdc454d32babf5da597a66d5510ef28b03d
+  file: archive/organisation/inh-manuel-de-prelevement.pdf
+  size: 467382
+  sha256: 2232963fa0147a2bffa43882ec7b7fdc454d32babf5da597a66d5510ef28b03d
+  archived: '2026-12-24'
+  pages: 49
+- id: inh-manuel-prelevement-pole-environnement-2015
+  title: Manuel de prélèvement du pôle environnement de l'INH (eaux, aliments, surfaces)
+  year: 2015
+  theme: toxicologie
+  type: Manuel
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Manuel_de_Pr%C3%A9l%C3%A8vement_p%C3%B4le_environnement_de_l_INH.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: 'Prélèvements pour le contrôle microbiologique, physico-chimique et toxicologique des eaux, des aliments et de l''environnement : matériel, technique, conservation et transport des échantillons.'
+  lang: fr
+  original_sha256: cf43a776317f50f4dacb7eaa2dfa7df4b98649ef2547bf7ce70d027e517c2c22
+  file: archive/toxicologie/inh-manuel-prelevement-pole-environnement-2015.pdf
+  size: 6645020
+  sha256: cf43a776317f50f4dacb7eaa2dfa7df4b98649ef2547bf7ce70d027e517c2c22
+  archived: '2026-12-24'
+  pages: 66
+- id: inh-guide-supervision-laboratoires-sante-publique
+  title: Guide de supervision des laboratoires de santé publique (LSP)
+  year: 2014
+  theme: organisation
+  type: Guide
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Guide_de_supervision_LSP_vff.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: 'Méthode de supervision des laboratoires de santé publique par l''INH : préparation, visite, observation des pratiques et de la qualité, recommandations. Validé en ateliers en mai 2014.'
+  lang: fr
+  original_sha256: 6597c53beef3536cc5c18a74dca2594ba02c05e71a8542a21b97f03e12c2d451
+  file: archive/organisation/inh-guide-supervision-laboratoires-sante-publique.pdf
+  size: 442139
+  sha256: 6597c53beef3536cc5c18a74dca2594ba02c05e71a8542a21b97f03e12c2d451
+  archived: '2026-12-24'
+  pages: 31
+- id: inh-glossaire-laboratoires-sante-publique
+  title: Glossaire des laboratoires de santé publique (2e version)
+  year: 2018
+  theme: organisation
+  type: Référentiel
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Livre_Glossaire_LSP_vff.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: Termes de biologie, de santé publique, de biosécurité et de management de la qualité au laboratoire, définis en français et traduits en arabe et en anglais, pour tous les laboratoires du Ministère.
+    Année d'après la date du fichier (2018).
+  lang: fr
+  original_sha256: 847f9e7cb23d52309017b5f97bf255b247c1a271a74e9f50752d8c9d94ec9d06
+  file: archive/organisation/inh-glossaire-laboratoires-sante-publique.pdf
+  size: 415622
+  sha256: 847f9e7cb23d52309017b5f97bf255b247c1a271a74e9f50752d8c9d94ec9d06
+  archived: '2026-12-24'
+  pages: 104
+- id: inh-guide-construction-laboratoires-hospitaliers-2018
+  title: Guide normatif pour la construction et la rénovation des laboratoires hospitaliers de biologie médicale (version 2018)
+  year: 2018
+  theme: organisation
+  type: Guide
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Guide_construction.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: 'Normes de conception des laboratoires hospitaliers selon leur niveau : surfaces, circuits, zones, ventilation, sécurité. Élaboré par l''INH avec la DHSA et la Direction des équipements et de la
+    maintenance.'
+  lang: fr
+  original_sha256: 6de1051c335d0e3532fa5e8412e04c9e1d48163e01947c9a8e44cebb7c503a4b
+  file: archive/organisation/inh-guide-construction-laboratoires-hospitaliers-2018.pdf
+  size: 1629739
+  sha256: 6de1051c335d0e3532fa5e8412e04c9e1d48163e01947c9a8e44cebb7c503a4b
+  archived: '2026-12-24'
+  pages: 82
+- id: inh-manuel-bacilloscopie-2017
+  title: Manuel de bacilloscopie (diagnostic microscopique de la tuberculose)
+  year: 2017
+  theme: infectieux
+  type: Manuel
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Manuel_bacilloscopie.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: 'Institut national d''hygiène, réseau des laboratoires de la tuberculose : échantillons (expectorations), préparation et coloration des frottis (Ziehl-Neelsen, auramine), lecture, expression des
+    résultats et contrôle de qualité.'
+  lang: fr
+  original_sha256: b16df36aea7c517dc5f8649f2a9bf0cf31dc87384a88dd153f8964d4e997683b
+  file: archive/infectieux/inh-manuel-bacilloscopie-2017.pdf
+  size: 1609436
+  sha256: b16df36aea7c517dc5f8649f2a9bf0cf31dc87384a88dd153f8964d4e997683b
+  archived: '2026-12-24'
+  pages: 38
+- id: inh-manuel-culture-mycobacteries-2017
+  title: Manuel de culture des mycobactéries
+  year: 2017
+  theme: infectieux
+  type: Manuel
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Manuel_Culture_des_mycobact%C3%A9ries.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: 'Institut national d''hygiène : culture de Mycobacterium tuberculosis sur milieux solides et liquides, identification et biosécurité.'
+  lang: fr
+  original_sha256: bab4500bb34078679f0af3163483b57b84dfc3120daa4dce80dabfb55dd8fc02
+  file: archive/infectieux/inh-manuel-culture-mycobacteries-2017.pdf
+  size: 1918490
+  sha256: bab4500bb34078679f0af3163483b57b84dfc3120daa4dce80dabfb55dd8fc02
+  archived: '2026-12-24'
+  pages: 42
+- id: inh-manuel-pharmacosensibilite-mycobacteries-2017
+  title: Manuel des tests de pharmacosensibilité des mycobactéries
+  year: 2017
+  theme: infectieux
+  type: Manuel
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Manuel_pharmacosensibilite.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: 'Institut national d''hygiène : tests de sensibilité aux antituberculeux, phénotypiques et moléculaires, pour dépister la tuberculose pharmacorésistante.'
+  lang: fr
+  original_sha256: 1394e0163864bb9f0fa50aea4c62e0b8c79f9e37c678a7bf26422c8aee0ec997
+  file: archive/infectieux/inh-manuel-pharmacosensibilite-mycobacteries-2017.pdf
+  size: 2741330
+  sha256: 1394e0163864bb9f0fa50aea4c62e0b8c79f9e37c678a7bf26422c8aee0ec997
+  archived: '2026-12-24'
+  pages: 58
+- id: inh-guide-analyses-physico-chimiques-eaux-2019
+  title: Guide des analyses physico-chimiques des eaux destinées à la consommation humaine (version 2019)
+  year: 2019
+  theme: toxicologie
+  type: Guide
+  source: INH — documents (inh.ma)
+  url: https://inh.ma/wp-content/themes/twentythirteen-child/Documents_PDF/Guide_Me%CC%81thodes_Analyses_Physico_chimiques_2019.pdf
+  source_page: https://inh.ma/?page_id=148
+  note: 'Méthodes d''analyse de l''INH pour l''eau de boisson : paramètres physico-chimiques, prélèvement, techniques et expression des résultats ; sert au contrôle de la qualité de l''eau (hygiène du milieu).'
+  lang: fr
+  original_sha256: ee137335c114761f7b7feddb98a9b26b79b78c48da918d1eab41edfebf91e154
+  file: archive/toxicologie/inh-guide-analyses-physico-chimiques-eaux-2019.pdf
+  size: 1918435
+  sha256: ee137335c114761f7b7feddb98a9b26b79b78c48da918d1eab41edfebf91e154
+  archived: '2026-12-24'
+  pages: 76

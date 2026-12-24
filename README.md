@@ -132,6 +132,12 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**Laboratory: the INH's manuals.** The Ministry's national hygiene institute (INH) publishes its manuals on inh.ma, which turns away scripts that do not look like a browser. 12 added, among them:
+- the **sampling manual**: for each test, which tube, how to keep and send the sample, the request form
+- the TB network's **microscopy (bacilloscopie)**, culture and drug-susceptibility manuals
+- the drinking-water analyses guide and the environment sampling manual (water, food, surfaces)
+- the lab metrology (2025), construction (2018) and supervision guides, the glossary, the lab emergency manual, the INH's strategic plan 2017-2021
+
 **Pregnancy, family planning, child health, youth: 30 Ministry documents found in WHO's databases.** Morocco deposits its own guides with WHO; reading those deposits gave:
 - **new editions** that replace what the catalogue had: the prenatal follow-up manual **2021** (eight-contact model, replaces 2011), the breast and cervical screening **provider guide 2020** (replaces 2011), the healthy-child algorithm 2012, the PCIE training modules 2015 and the *Classe des parents* 2019. Guides2print moves to the newest edition; the old one is marked *ancienne version*
 - the family-planning **decision tool** for providers (2011) and the **DIU trainer's guide** (2015), essential mother-newborn care (2018), nutrition recommendations for children under 5 (2019), three circulars (free prenatal tests, free delivery and caesarean, HIV screening in pregnancy), the violence-against-women-and-children guide, the 2012 revised **STI syndromic algorithms**, the Espaces Santé Jeunes manual, the full Plan Santé 2025, the WHO-AIMS mental-health report and two INH bulletins
