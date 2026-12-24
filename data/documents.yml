@@ -382,6 +382,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Documents/2023/2_Conf%C3%A9rence/Etablissements%20sans%20tabac%20a4%2052pages%20Mod.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  partners:
+  - fls
 - id: programme-national-de-sante-scolaire-et-universitaire-recuei
   title: PROGRAMME NATIONAL DE SANTE SCOLAIRE ET UNIVERSITAIRE RECUEIL DES DIRECTIVES
   year: 2023
@@ -1021,6 +1023,10 @@ documents:
   mirrors:
   - url: https://extranet.who.int/ncdccs/Data/MAR_B5_s21_Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VF.pdf
     label: 'Copie OMS (NCD CCS) : fichier identique'
+  - url: https://www.contrelecancer.ma/site_media/uploaded_files/Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VF_MAJ.pdf
+    label: 'Copie de la Fondation Lalla Salma : fichier identique'
+  partners:
+  - fls
 - id: plan-strategique-national-de-lutte-contre-le-sida-plan-dexte
   title: Plan Stratégique National de Lutte contre le SIDA (Plan d’extension 2023)
   year: 2021
@@ -1478,11 +1484,15 @@ documents:
   mirrors:
   - url: https://extranet.who.int/ncdccs/Data/MAR_D1bib_Guide%20tabac%20complet%20Smoking%20cessation%20help%20guide.pdf
     label: 'Copie OMS (NCD CCS) : fichier identique'
+  - url: https://www.contrelecancer.ma/site_media/uploaded_files/Guide_tabac_complet.pdf
+    label: 'Copie de la Fondation Lalla Salma : fichier identique'
+  partners:
+  - fls
 - id: programme-national-de-detection-precocedes-cancers-du-sein-e
-  title: Programme National de Détection Précocedes Cancers du Sein et du Col de l’utérus
-  year: 2018
+  title: Guide de détection précoce des cancers du sein et du col de l'utérus (édition 2011)
+  year: 2011
   theme: mnt
-  type: Stratégie / Plan
+  type: Guide
   source: Guides & Manuels
   url: https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/02/Guide_Pratique_v3.pdf
   source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
@@ -1496,8 +1506,15 @@ documents:
     label: Autre copie MSPS (bibliothèque SharePoint)
   - url: https://extranet.who.int/ncdccs/Data/MAR_D1aic_guide%20de%20la%20detection%20cancer%20du%20sein%20et%20du%20col%20ut%c3%a9rin.pdf
     label: 'Copie OMS (NCD CCS) : fichier identique'
+  - url: https://www.contrelecancer.ma/site_media/uploaded_files/Guide_de_detection_pre%C3%BCcoce_des_cancers_du_sein_et_du_col_de_lute%C3%BCrus.pdf
+    label: 'Copie de la Fondation Lalla Salma : fichier identique'
+  pages: 81
+  partners:
+  - fls
+  note: 'Guide national du Ministère de la Santé, élaboré avec l''appui de l''OMS et de la Fondation (alors Association) Lalla Salma : dépistage par examen clinique des seins et inspection visuelle du col
+    à l''acide acétique (IVA), conduite à tenir, annexes TNM et FIGO. Mis en ligne sur sante.gov.ma en 2018 sous le nom Guide_Pratique_v3.pdf.'
 - id: guide-de-detection-precoce-des-cancers-du-sein-et-du-col-de
-  title: GUIDE DE DÉTECTION PRÉCOCE DES CANCERS DU SEIN ET DU COL DE L’UTÉRUS
+  title: 'Programme national de détection précoce des cancers du sein et du col de l''utérus : stratégie de communication et référentiel de counseling'
   year: 2018
   theme: mnt
   type: Guide
@@ -1511,6 +1528,8 @@ documents:
   lang: fr
   guides2print: true
   pages: 48
+  partners:
+  - fls
 - id: rapport-snfs-vd-avril-2021
   title: rapport_SNFS VD avril 2021
   year: 2021
@@ -1845,6 +1864,12 @@ documents:
   sha256: a4ec1f843793c35a813b3ecca85941bdef7fcebde93d30c7d739fb0f2430453b
   archived: '2026-12-12'
   lang: fr
+  pages: 120
+  mirrors:
+  - url: https://cdn.who.int/media/docs/default-source/ncds/ncd-surveillance/data-reporting/morocco/steps/steps-report-2017-2018-morocco-final.pdf?sfvrsn=d064ef54_3
+    label: 'Version de l''OMS : même rapport avec les annexes (questionnaires FR/AR), 283 p.'
+  - url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/download/4062
+    label: Même version de l'OMS (283 p.), base des microdonnées MNT
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-2
   title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018 (RAPPORT PRÉLIMINAIRE)
   year: 2019
@@ -15998,7 +16023,6 @@ documents:
   source: Recherche web (agent IA)
   url: https://www.sante.gov.ma/Documents/Synthese_PNPCC_2010-1019.pdf
   source_page: null
-  publisher: MSPS (avec la Fondation Lalla Salma)
   original_sha256: 33ce8c8042bc6c044cd32390cb838d8973395918accdd3acda3ce40a162974d0
   file: archive/mnt/plan-national-de-prevention-et-de-controle-du-cancer-2010-20.pdf
   size: 491464
@@ -16009,6 +16033,12 @@ documents:
   mirrors:
   - url: https://extranet.who.int/ncdccs/Data/MAR_B5_Synthese_PNPCC_2010-1019.pdf
     label: 'Copie OMS (NCD CCS, archives) : fichier identique'
+  - url: https://www.contrelecancer.ma/site_media/uploaded_files/Synthese_du_Plan_National_de_Prevention_et_de_Controle_du_Cancer_2010-2019.pdf
+    label: 'Copie de la Fondation Lalla Salma : fichier identique'
+  - url: https://www.contrelecancer.ma/site_media/uploaded_files/Synthese_du_Plan_National_de_Prevention_et_de_Controle_du_Cancer_2010-201_eyENHXZ.pdf
+    label: 'Copie de la Fondation Lalla Salma (2e adresse) : fichier identique'
+  partners:
+  - fls
 - id: guide-de-prise-en-charge-de-la-tuberculose-pharmaco-resistan
   title: Guide de prise en charge de la tuberculose pharmaco-résistante au Maroc (édition 2020)
   year: 2020
@@ -16623,13 +16653,15 @@ documents:
   title: Registre des cancers de la région du Grand Casablanca 2005-2007 (édition 2012)
   year: 2012
   theme: mnt
-  type: Rapport
+  type: Statistiques
   source: Bibliothèque SharePoint sante.gov.ma (API)
   url: https://www.sante.gov.ma/Documents/bulletin/Registre%20Cancer%20Grand%20Casablanca%202005-2007.pdf
   source_page: https://www.sante.gov.ma/Documents
   mirrors:
   - url: https://www.sante.gov.ma/Documents/Registre_Cancer_Grand_Casablanca_2005-2007.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://www.contrelecancer.ma/site_media/uploaded_files/RCRC_-_28_mai_2012.pdf
+    label: 'Copie de la Fondation Lalla Salma : même texte (88 p.), autre fichier'
   original_sha256: d73c2706ef7857ddcd379e8ee6b8529933544ad750da549f2a5ec825c655d528
   file: archive/mnt/registre-des-cancers-de-la-region-du-grand-casablanca-2005-2.pdf
   size: 1089329
@@ -16637,6 +16669,9 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 88
+  publisher: CHU Ibn Rochd (Registre des cancers du Grand Casablanca)
+  partners:
+  - fls
 - id: bulletin-epidemiologique-edition-complete
   title: 'Bulletin épidémiologique : édition complète'
   year: 2012
@@ -22517,6 +22552,10 @@ documents:
     label: 'Copie OMS (NCD CCS) : fichier identique'
   - url: https://www.iccp-portal.org/sites/default/files/plans/PNPCC_-_Axes_strategiques_et_mesures_2010-2019.pdf
     label: 'Copie du portail ICCP : même texte (80 p.)'
+  - url: https://www.contrelecancer.ma/site_media/uploaded_files/pnpcc-2020-2029.pdf
+    label: 'Copie de la Fondation Lalla Salma : même texte (80 p.) ; le nom du fichier dit 2020-2029 à tort'
+  partners:
+  - fls
 - id: populations-cibles-2013-fichier-excel
   title: Populations cibles 2013 (fichier Excel)
   year: 2013
@@ -27948,6 +27987,8 @@ documents:
   - url: https://www.iccp-portal.org/sites/default/files/plans/Morocco%20National-Cancer-Axes-and-Measures_0.pdf
     label: 'Copie du portail ICCP : fichier identique'
   pages: 74
+  partners:
+  - fls
 - id: plan-strategique-national-de-prevention-et-de-controle-de-la
   title: Plan stratégique national de prévention et de contrôle de la résistance aux antimicrobiens (2019-2022)
   year: 2018
@@ -27980,3 +28021,445 @@ documents:
   archived: '2026-12-24'
   lang: ar
   pages: 65
+  mirrors:
+  - url: https://www.contrelecancer.ma/site_media/uploaded_files/Plan_National_de_Prevention_et_de_Controle_du_Cancer_2020-2029_VA.pdf
+    label: 'Copie de la Fondation Lalla Salma : même texte, autre fichier'
+  partners:
+  - fls
+- id: registre-des-cancers-du-grand-casablanca-2018-2021
+  title: 'Registre des cancers de la région du Grand Casablanca : rapport d''incidence 2018-2021'
+  year: 2024
+  theme: mnt
+  type: Statistiques
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/Registre_des_Cancers_de_la_Region_du_Grand_Casablanca_2018-2021_1_nJ8oeD2.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/registre-des-cancers-de-la-region-du-grand-casab-4/
+  note: 'Registre de population du cancer (CHU Ibn Rochd, avec l''appui de la Fondation Lalla Salma ; le Ministère de la Santé siège au comité de lecture) : nombre de cas, incidence par âge, sexe et localisation.
+    Édition de juillet 2024.'
+  partners:
+  - fls
+  lang: fr
+  publisher: CHU Ibn Rochd (Registre des cancers du Grand Casablanca)
+  original_sha256: ffd1443aa9358231a581aafd16618f341025ce19ddb400c1022b379700fa8180
+  file: archive/mnt/registre-des-cancers-du-grand-casablanca-2018-2021.pdf
+  size: 4765851
+  sha256: ffd1443aa9358231a581aafd16618f341025ce19ddb400c1022b379700fa8180
+  archived: '2026-12-24'
+  pages: 196
+- id: registre-des-cancers-du-grand-casablanca-2013-2017
+  title: 'Registre des cancers de la région du Grand Casablanca : rapport d''incidence 2013-2017'
+  year: 2022
+  theme: mnt
+  type: Statistiques
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/Registre_des_Cancers_de_la_Region_du_Grand_Casablanca_2013-2017.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/registre-des-cancers-de-la-region-du-grand-casab-5/
+  note: 'Registre de population du cancer (CHU Ibn Rochd, avec l''appui de la Fondation Lalla Salma ; le Ministère de la Santé siège au comité de lecture) : nombre de cas, incidence par âge, sexe et localisation.
+    4e rapport, publié en avril 2022.'
+  partners:
+  - fls
+  lang: fr
+  publisher: CHU Ibn Rochd (Registre des cancers du Grand Casablanca)
+  original_sha256: 4be41273483738c3d8db0fe2781995172c2d071f7fa20d4b226527d6e92d0ef3
+  file: archive/mnt/registre-des-cancers-du-grand-casablanca-2013-2017.pdf
+  size: 32211639
+  sha256: 4be41273483738c3d8db0fe2781995172c2d071f7fa20d4b226527d6e92d0ef3
+  archived: '2026-12-24'
+  pages: 184
+- id: registre-des-cancers-du-grand-casablanca-2008-2012
+  title: 'Registre des cancers de la région du Grand Casablanca : rapport d''incidence 2008-2012 (édition 2016)'
+  year: 2016
+  theme: mnt
+  type: Statistiques
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/RCRGC.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/registre-des-cancers-de-la-region-du-grand-casab-3/
+  note: 'Registre de population du cancer (CHU Ibn Rochd, avec l''appui de la Fondation Lalla Salma ; le Ministère de la Santé siège au comité de lecture) : nombre de cas, incidence par âge, sexe et localisation.'
+  partners:
+  - fls
+  lang: fr
+  publisher: CHU Ibn Rochd (Registre des cancers du Grand Casablanca)
+  original_sha256: 6dee6e26592c37bfb55c2889d8b09c5bcdc82b7e8e77e55f4cd2d1c3277eea74
+  file: archive/mnt/registre-des-cancers-du-grand-casablanca-2008-2012.pdf
+  size: 8633531
+  sha256: 6dee6e26592c37bfb55c2889d8b09c5bcdc82b7e8e77e55f4cd2d1c3277eea74
+  archived: '2026-12-24'
+  pages: 204
+- id: registre-des-cancers-du-grand-casablanca-2004
+  title: 'Registre des cancers de la région du Grand Casablanca : année 2004'
+  year: 2007
+  theme: mnt
+  type: Statistiques
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/Registre_des_Cancers_de_la_Re%C3%BCgion_du_grand_Casablanca_2004.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/registre-des-cancers-de-la-region-du-grand-casabla/
+  note: 'Premier rapport du premier registre de population du cancer au Maroc (données 2004). Registre de population du cancer (CHU Ibn Rochd, avec l''appui de la Fondation Lalla Salma ; le Ministère de
+    la Santé siège au comité de lecture) : nombre de cas, incidence par âge, sexe et localisation.'
+  partners:
+  - fls
+  lang: fr
+  publisher: CHU Ibn Rochd (Registre des cancers du Grand Casablanca)
+  original_sha256: cca341201055249d2636a597e7928bf974790743483cb2c414044c1bc5dd0db2
+  file: archive/mnt/registre-des-cancers-du-grand-casablanca-2004.pdf
+  size: 2095783
+  sha256: cca341201055249d2636a597e7928bf974790743483cb2c414044c1bc5dd0db2
+  archived: '2026-12-24'
+  pages: 75
+- id: guide-des-soins-palliatifs-pour-les-patients-atteints-de-can
+  title: Guide des soins palliatifs pour les patients atteints de cancer (Maroc, édition 2018)
+  year: 2018
+  theme: mnt
+  type: Guide
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/Guide_des_soins_palliatifs_Maroc_-_Edition_2018.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/guide-des-soins-palliatifs-maroc-edition-2018/
+  note: 'Guide national élaboré sous la direction conjointe de la DELM (Ministère de la Santé) et de la Fondation Lalla Salma, avec l''appui de l''OMS : douleur, symptômes, soins à domicile, fin de vie.'
+  partners:
+  - fls
+  lang: fr
+  original_sha256: a9d0b23820115212ce8ce0ea5b07b4f08c9da9a443a05aa41eb3845facf045e7
+  file: archive/mnt/guide-des-soins-palliatifs-pour-les-patients-atteints-de-can.pdf
+  size: 3362840
+  sha256: a9d0b23820115212ce8ce0ea5b07b4f08c9da9a443a05aa41eb3845facf045e7
+  archived: '2026-12-24'
+  pages: 100
+- id: sites-des-consultations-d-aide-au-sevrage-tabagique-par-regi
+  title: Sites des consultations d'aide au sevrage tabagique, par région (2010)
+  year: 2010
+  theme: mnt
+  type: Référentiel
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/Liste_des_centres_d_aide_au_sevrage_tabagique.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/liste-des-centres-daide-au-sevrage-tabagique/
+  note: 'Liste de la Direction de la Population (Ministère de la Santé) : consultations d''aide au sevrage tabagique par préfecture et province, avec leur planning. Liste de 2010 : vérifier auprès de la
+    délégation.'
+  lang: fr
+  original_sha256: 5447e25f372d37cd26d3c62a56a8268a6e0e3b7edb8a41aae7e13688236bd42d
+  file: archive/mnt/sites-des-consultations-d-aide-au-sevrage-tabagique-par-regi.pdf
+  size: 89509
+  sha256: 5447e25f372d37cd26d3c62a56a8268a6e0e3b7edb8a41aae7e13688236bd42d
+  archived: '2026-12-24'
+  pages: 18
+- id: programme-de-depistage-des-cancers-du-sein-et-du-col-de-l-ut
+  title: 'Programme de dépistage des cancers du sein et du col de l''utérus du Maroc : état de la mise en œuvre, organisation et résultats'
+  year: 2019
+  theme: mnt
+  type: Rapport
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/Programme_de_depistage_des_cancers_du_sein_et_du_col_de_luterus_du_Maroc.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/programme-de-depistage-des-cancers-du-sein-et-du-c/
+  note: Évaluation préparée en 2017 par le CIRC (Lyon) en collaboration avec le Ministère de la Santé et la Fondation Lalla Salma (données 2015-2016).
+  partners:
+  - fls
+  lang: fr
+  publisher: CIRC (avec le Ministère de la Santé)
+  original_sha256: a8aabb79b277a52a0844f4bbb1b31b0f93c15d5130d6eedc7c6a5e61219a2a7f
+  file: archive/mnt/programme-de-depistage-des-cancers-du-sein-et-du-col-de-l-ut.pdf
+  size: 6218687
+  sha256: a8aabb79b277a52a0844f4bbb1b31b0f93c15d5130d6eedc7c6a5e61219a2a7f
+  archived: '2026-12-24'
+  pages: 92
+- id: pnpcc-2010-2019-volume-1-facteurs-de-risque
+  title: 'Plan national de prévention et de contrôle du cancer — volume 1 : épidémiologie, études des facteurs de risque (comportementaux et professionnels)'
+  year: 2009
+  theme: mnt
+  type: Enquête / Étude
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/PNPCC_-_Vol_1_-_AXE_EPIDEMIOLOGIE_ETUDES_DES_FACTEURS_DE_RISQUES_RNtgR5w.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/pnpcc-vol-1-axe-epidemiologie-etudes-des-facteurs-/
+  note: Étude préparatoire du Plan national de prévention et de contrôle du cancer 2010-2019, menée par le Ministère de la Santé et la Fondation Lalla Salma (2009).
+  partners:
+  - fls
+  lang: fr
+  original_sha256: 3e8a9b1f53f7ac3585793519c54f30f9505754b8897a0ea11e215011e2ddcdd6
+  file: archive/mnt/pnpcc-2010-2019-volume-1-facteurs-de-risque.pdf
+  size: 8220048
+  sha256: 3e8a9b1f53f7ac3585793519c54f30f9505754b8897a0ea11e215011e2ddcdd6
+  archived: '2026-12-24'
+  pages: 212
+- id: pnpcc-2010-2019-volume-2-epidemiologie
+  title: 'Plan national de prévention et de contrôle du cancer — volume 2 : épidémiologie, situation et actions (incidence estimée, prévalence des facteurs de risque)'
+  year: 2009
+  theme: mnt
+  type: Enquête / Étude
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/PNPCC_-_Vol_2_-_AXE_EPIDEMIOLOGIE_SITUATION_ET_ACTIONS_oQGm6eQ.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/pnpcc-vol-2-axe-epidemiologie-situation-et-actio-2/
+  note: Étude préparatoire du Plan national de prévention et de contrôle du cancer 2010-2019, menée par le Ministère de la Santé et la Fondation Lalla Salma (2009).
+  partners:
+  - fls
+  lang: fr
+  original_sha256: 3ccf64f10c8f05d9db45b7c1f271d79eb20bb56aeecf55590558cf1b697b29bc
+  file: archive/mnt/pnpcc-2010-2019-volume-2-epidemiologie.pdf
+  size: 11075553
+  sha256: 3ccf64f10c8f05d9db45b7c1f271d79eb20bb56aeecf55590558cf1b697b29bc
+  archived: '2026-12-24'
+  pages: 165
+- id: pnpcc-2010-2019-volume-3-prise-en-charge
+  title: 'Plan national de prévention et de contrôle du cancer — volume 3 : prise en charge (stades au diagnostic, résultats des traitements, pratiques et satisfaction des patients)'
+  year: 2009
+  theme: mnt
+  type: Enquête / Étude
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/PNPCC_-_Vol_3_-_AXE_PRISE_EN_CHARGE_b9bakSV.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/pnpcc-vol-3-axe-prise-en-charge-2/
+  note: Étude préparatoire du Plan national de prévention et de contrôle du cancer 2010-2019, menée par le Ministère de la Santé et la Fondation Lalla Salma (2009).
+  partners:
+  - fls
+  lang: fr
+  original_sha256: 826a95eff789297f4d238d343979f0c02a3744a9f4b9e0a54c39dea142d553d6
+  file: archive/mnt/pnpcc-2010-2019-volume-3-prise-en-charge.pdf
+  size: 11775246
+  sha256: 826a95eff789297f4d238d343979f0c02a3744a9f4b9e0a54c39dea142d553d6
+  archived: '2026-12-24'
+  pages: 222
+- id: pnpcc-2010-2019-volume-4-offre-de-soins
+  title: 'Plan national de prévention et de contrôle du cancer — volume 4 : offre de soins et services (formations sanitaires, moyens techniques, ressources humaines, coûts)'
+  year: 2009
+  theme: mnt
+  type: Enquête / Étude
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/PNPCC_-_Vol_4_-_AXE_OFFRE_DE_SOINS_ET_SERVICES_QaL4TWG.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/pnpcc-vol-4-axe-offre-de-soins-et-services-2/
+  note: Étude préparatoire du Plan national de prévention et de contrôle du cancer 2010-2019, menée par le Ministère de la Santé et la Fondation Lalla Salma (2009).
+  partners:
+  - fls
+  lang: fr
+  original_sha256: 64782913fa1668c7aa84982ec7f7a35623cdc4cd3d4779dc9eb9b69e3bb49711
+  file: archive/mnt/pnpcc-2010-2019-volume-4-offre-de-soins.pdf
+  size: 16229771
+  sha256: 64782913fa1668c7aa84982ec7f7a35623cdc4cd3d4779dc9eb9b69e3bb49711
+  archived: '2026-12-24'
+  pages: 258
+- id: pnpcc-2010-2019-volume-5-perception-et-besoins
+  title: 'Plan national de prévention et de contrôle du cancer — volume 5 : démographie, perception du cancer et besoins des patients, des familles et des soignants'
+  year: 2009
+  theme: mnt
+  type: Enquête / Étude
+  source: Fondation Lalla Salma (contrelecancer.ma, documents)
+  url: https://www.contrelecancer.ma/site_media/uploaded_files/PNPCC_-_Vol_5_-_AXE_DEMOGRAPHIE_PERCEPTION_ET_BESOINS.pdf
+  source_page: https://www.contrelecancer.ma/fr/documents/pnpcc-vol-5-axe-demographie-perception-et-besoins/
+  note: Étude préparatoire du Plan national de prévention et de contrôle du cancer 2010-2019, menée par le Ministère de la Santé et la Fondation Lalla Salma (2009).
+  partners:
+  - fls
+  lang: fr
+  original_sha256: b9fa86d0ce5aaab804d431f0e4dab8c28ad9a9d3e0767d476872556cfa550c4d
+  file: archive/mnt/pnpcc-2010-2019-volume-5-perception-et-besoins.pdf
+  size: 15006065
+  sha256: b9fa86d0ce5aaab804d431f0e4dab8c28ad9a9d3e0767d476872556cfa550c4d
+  archived: '2026-12-24'
+  pages: 151
+- id: gyts-maroc-2001-rapport-de-l-enquete-epidemiologique-sur-le
+  title: 'GYTS Maroc 2001 : rapport de l''enquête épidémiologique sur le tabagisme chez les jeunes scolarisés'
+  year: 2001
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/311/download/2451
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/311/related-materials
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC. Rapport national, avec l'appui de l'OMS.
+  original_sha256: a5784b3db165276fd90ba0ffec9f48df3eec13f825b3c87f4259286e440c22da
+  file: archive/mnt/gyts-maroc-2001-rapport-de-l-enquete-epidemiologique-sur-le.pdf
+  size: 152875
+  sha256: a5784b3db165276fd90ba0ffec9f48df3eec13f825b3c87f4259286e440c22da
+  archived: '2026-12-24'
+  pages: 24
+  lang: fr
+- id: gyts-maroc-2001-fiche-de-resultats-13-15-ans
+  title: 'GYTS Maroc 2001 : fiche de résultats (13-15 ans)'
+  year: 2001
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/311/download/2450
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/311/related-materials
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC.
+  original_sha256: 046eb598a0f17de69ce783c0bf36eeebf9d64c9e3207b1897f127662fe0c875f
+  file: archive/mnt/gyts-maroc-2001-fiche-de-resultats-13-15-ans.pdf
+  size: 41691
+  sha256: 046eb598a0f17de69ce783c0bf36eeebf9d64c9e3207b1897f127662fe0c875f
+  archived: '2026-12-24'
+  pages: 1
+  lang: en
+- id: gyts-maroc-2006-fiche-de-resultats-13-15-ans
+  title: 'GYTS Maroc 2006 : fiche de résultats (13-15 ans)'
+  year: 2006
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/312/download/2455
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/312/related-materials
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC.
+  original_sha256: 40227b552451aedb49a2fab55fb176f7ab1ee3f224d21c50e3004e759339e995
+  file: archive/mnt/gyts-maroc-2006-fiche-de-resultats-13-15-ans.pdf
+  size: 40623
+  sha256: 40227b552451aedb49a2fab55fb176f7ab1ee3f224d21c50e3004e759339e995
+  archived: '2026-12-24'
+  pages: 1
+  lang: en
+- id: gyts-maroc-2010-rapport-national
+  title: 'GYTS Maroc 2010 : rapport national'
+  year: 2010
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://www.emro.who.int/images/stories/tfi/documents/gyts_cr_mor_2010.pdf
+  source_page: https://www.emro.who.int/tobacco-free-initiative/global-youth-tobacco-survey/
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC. Rapport rédigé par le point focal national du Ministère
+    (collèges, novembre 2010).
+  original_sha256: bd4fa43b10497b0ce526c4e3964fc0092cdca28b5f6c28671aaefd625a4f92fa
+  file: archive/mnt/gyts-maroc-2010-rapport-national.pdf
+  size: 583208
+  sha256: bd4fa43b10497b0ce526c4e3964fc0092cdca28b5f6c28671aaefd625a4f92fa
+  archived: '2026-12-24'
+  pages: 25
+  lang: fr
+- id: gyts-maroc-2010-fiche-de-resultats-13-15-ans
+  title: 'GYTS Maroc 2010 : fiche de résultats (13-15 ans)'
+  year: 2010
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/313/download/2459
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/313/related-materials
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC.
+  original_sha256: 0b9d189f953ca540eba21e0539e500ea5e531d48a3f8ab98b086fc42f4f69268
+  file: archive/mnt/gyts-maroc-2010-fiche-de-resultats-13-15-ans.pdf
+  size: 60536
+  sha256: 0b9d189f953ca540eba21e0539e500ea5e531d48a3f8ab98b086fc42f4f69268
+  archived: '2026-12-24'
+  pages: 1
+  lang: en
+- id: gyts-maroc-2016-fiche-de-resultats-13-15-ans
+  title: 'GYTS Maroc 2016 : fiche de résultats (13-15 ans)'
+  year: 2016
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/314/download/2463
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/314/related-materials
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC. 4e enquête du Maroc.
+  original_sha256: 037d628603b3ebed64ca15287a10f9a5a20d204d2f59f8603c8a476bfbfeff1b
+  file: archive/mnt/gyts-maroc-2016-fiche-de-resultats-13-15-ans.pdf
+  size: 304131
+  sha256: 037d628603b3ebed64ca15287a10f9a5a20d204d2f59f8603c8a476bfbfeff1b
+  archived: '2026-12-24'
+  pages: 2
+  lang: en
+- id: gshs-maroc-2006-fiche-de-resultats
+  title: 'GSHS Maroc 2006 : fiche de résultats'
+  year: 2006
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/49/download/499
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/49/related-materials
+  note: 'Enquête mondiale de santé en milieu scolaire (GSHS), élèves de 13 à 17 ans, menée par le Ministère de la Santé avec l''OMS : alimentation, hygiène, santé mentale, tabac, drogues, violence, activité
+    physique.'
+  original_sha256: 0a52eb2cf5a0740e4a84156a3eee342b84b38547883ff53509df3d735e60b0fd
+  file: archive/mere-enfant/gshs-maroc-2006-fiche-de-resultats.pdf
+  size: 370706
+  sha256: 0a52eb2cf5a0740e4a84156a3eee342b84b38547883ff53509df3d735e60b0fd
+  archived: '2026-12-24'
+  pages: 2
+  lang: en
+- id: gshs-maroc-2010-fiche-de-resultats
+  title: 'GSHS Maroc 2010 : fiche de résultats'
+  year: 2010
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/199/download/1575
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/199/related-materials
+  note: 'Enquête mondiale de santé en milieu scolaire (GSHS), élèves de 13 à 17 ans, menée par le Ministère de la Santé avec l''OMS : alimentation, hygiène, santé mentale, tabac, drogues, violence, activité
+    physique.'
+  original_sha256: a178725875829937bc2f6a1466e1464aed973143f9a312e367c38ce2d0d71200
+  file: archive/mere-enfant/gshs-maroc-2010-fiche-de-resultats.pdf
+  size: 91829
+  sha256: a178725875829937bc2f6a1466e1464aed973143f9a312e367c38ce2d0d71200
+  archived: '2026-12-24'
+  pages: 2
+  lang: en
+- id: gshs-maroc-2016-fiche-de-resultats-national
+  title: 'GSHS Maroc 2016 : fiche de résultats (national)'
+  year: 2016
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/649/download/4652
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/649/related-materials
+  note: 'Enquête mondiale de santé en milieu scolaire (GSHS), élèves de 13 à 17 ans, menée par le Ministère de la Santé avec l''OMS : alimentation, hygiène, santé mentale, tabac, drogues, violence, activité
+    physique. Des fiches urbain et rural existent aussi (même page source).'
+  original_sha256: 06e64e474439ebb10f6d3f79652a7b035e700093a3acd50ecf570d2fbe90799a
+  file: archive/mere-enfant/gshs-maroc-2016-fiche-de-resultats-national.pdf
+  size: 274300
+  sha256: 06e64e474439ebb10f6d3f79652a7b035e700093a3acd50ecf570d2fbe90799a
+  archived: '2026-12-24'
+  pages: 5
+  lang: en
+- id: gshs-maroc-fes-2023-note-de-synthese
+  title: 'GSHS Maroc (Fès) 2023 : note de synthèse'
+  year: 2023
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/982/download/7021
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/982/related-materials
+  note: 'Enquête mondiale de santé en milieu scolaire (GSHS), élèves de 13 à 17 ans, menée par le Ministère de la Santé avec l''OMS : alimentation, hygiène, santé mentale, tabac, drogues, violence, activité
+    physique. Enquête 2023 limitée à la région de Fès.'
+  original_sha256: c1c3ae5e22b07c3a483fc634172128b6f12c2c3fb5a08bf4ed1b667bd48f14de
+  file: archive/mere-enfant/gshs-maroc-fes-2023-note-de-synthese.pdf
+  size: 141284
+  sha256: c1c3ae5e22b07c3a483fc634172128b6f12c2c3fb5a08bf4ed1b667bd48f14de
+  archived: '2026-12-24'
+  pages: 2
+  lang: fr
+- id: g-shpps-maroc-fes-2023-note-de-synthese-sur-les-politiques-e
+  title: 'G-SHPPS Maroc (Fès) 2023 : note de synthèse sur les politiques et pratiques de santé scolaire'
+  year: 2023
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/987/download/7055
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/987/related-materials
+  note: 'Enquête mondiale sur les politiques et pratiques de santé scolaire (G-SHPPS) : 38 écoles de la région de Fès, avril-mai 2023, avec l''OMS.'
+  original_sha256: 5557a5f6267f86cb3bc35b243d139f2beb5cb552899a310696a1e44dfc5a180d
+  file: archive/mere-enfant/g-shpps-maroc-fes-2023-note-de-synthese-sur-les-politiques-e.pdf
+  size: 172225
+  sha256: 5557a5f6267f86cb3bc35b243d139f2beb5cb552899a310696a1e44dfc5a180d
+  archived: '2026-12-24'
+  pages: 3
+  lang: fr
+- id: steps-maroc-2017-2018-fiche-de-resultats
+  title: 'STEPS Maroc 2017-2018 : fiche de résultats'
+  year: 2018
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/download/4060
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/related-materials
+  note: 'Résumé de l''enquête nationale STEPS sur les facteurs de risque des maladies non transmissibles (Ministère de la Santé, OMS) : HTA, diabète, tabac, obésité, activité physique. Le rapport complet
+    est aussi dans le wiki.'
+  original_sha256: 3b7e5f675adb23261b4368c3555fe8eb2c615d1162676fca3adc3639683bbed4
+  file: archive/mnt/steps-maroc-2017-2018-fiche-de-resultats.pdf
+  size: 206928
+  sha256: 3b7e5f675adb23261b4368c3555fe8eb2c615d1162676fca3adc3639683bbed4
+  archived: '2026-12-24'
+  pages: 2
+  lang: en
+- id: steps-maroc-2017-2018-fiche-tabac
+  title: 'STEPS Maroc 2017-2018 : fiche tabac'
+  year: 2018
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/download/4061
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/related-materials
+  note: Résultats tabac de l'enquête nationale STEPS 2017-2018 (Ministère de la Santé, OMS).
+  original_sha256: 21e3da83027921457fa5b1dab3ac942e0b3735322409102bb0e6b1adefdbc372
+  file: archive/mnt/steps-maroc-2017-2018-fiche-tabac.pdf
+  size: 231209
+  sha256: 21e3da83027921457fa5b1dab3ac942e0b3735322409102bb0e6b1adefdbc372
+  archived: '2026-12-24'
+  pages: 2
+  lang: en

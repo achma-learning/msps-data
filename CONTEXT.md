@@ -48,6 +48,7 @@ _Last synced: 2026-12-24 @ 8c95d39 (+ search loop: 24 new documents from sante.g
 - `data/documents.yml` — **the single source of truth.** One entry per document.
   - Core fields: `id, title, year, theme, type, source, url, source_page`.
   - Backup fields: `file`, `size`, `sha256`, `original_sha256`, `archived`, `compressed`, `bookmarks_added`, `archive_error`.
+  - `partners: [<key>]`: partners who made the document with the Ministry. Keys are defined once in `PARTNERS` (`hooks/generate_pages.py`), which gives the tag, the website and the row text: a partner that is renamed is changed there only. Today: `fls` = **Fondation Lalla Salma** (now Association Lalla Salma de lutte contre le cancer). The build stops on an unknown key.
   - Version fields: `superseded_by: <id>` on an older edition; `duplicate_of: <id>` on a merged duplicate (see §5).
   - Optional fields: `lang` (fr/ar/fr+ar/en), `legal: true`, `publisher` (default MSPS; shown + tagged when set), `mirrors` (list of `{url,label}` → extra buttons; Wayback mirrors are also a download fallback), `snapshot: true` (the url is a web page; the backup is a PDF capture), `from_wayback` (the backup came from the Internet Archive), `affiche: true` (made to be printed — see §5), `guides2print: true` (GP's desk set — see §5), `note`, `pages`.
   - Edit by hand freely.
@@ -152,7 +153,7 @@ _Last synced: 2026-12-24 @ 8c95d39 (+ search loop: 24 new documents from sante.g
 - **ENPSF 2011 (`enquete-nationale-sur-la-population-et-la-sante-familiale-en-6`):** archive.org refuses the original ("Syntax error detected in pdf data") although pikepdf and PyMuPDF open its 362 pages; it now goes up zipped.
 
 ## 7. Current State
-- **1729 documents (1740 entries, 11 merged duplicates), all backed up in `archive/` (2.6 GB; every file is in the repo, the largest under 90 MB)**; 40 are marked as old versions; 141 are labelled **Affiche**; 97 are labelled **Guides2print** (~5,200 pages); 473 legal texts; 506 extra addresses in `mirrors`; 48 tagged **Base OMS NCD CCS**. Languages: 1342 fr, 276 ar, 104 fr+ar, 7 en.
+- **1754 documents (1765 entries, 11 merged duplicates), all backed up in `archive/` (2.7 GB; every file is in the repo, the largest under 90 MB)**; 40 are marked as old versions; 141 are labelled **Affiche**; 97 are labelled **Guides2print** (~5,200 pages); 473 legal texts; 516 extra addresses in `mirrors`; 48 tagged **Base OMS NCD CCS**; 21 tagged **Fondation Lalla Salma** (field `partners: [fls]`). Languages: 1358 fr, 276 ar, 104 fr+ar, 16 en.
   - By method (details in `search.md`): ≈ 880 from the crawl of `relevant-website.txt`, 690 from the SharePoint REST API (572 + 118), 104 from AI web search, 32 from WHO and partner databases (27 NCD CCS, 3 CPCD, 1 WHO AMR library, 1 ICCP portal), 26 owner uploads, 2 from the Internet Archive, 5 HCP/Carte Sanitaire.
   - 271 web pages saved as PDF: 249 Sehati articles and practical-info sheets, 20 CAPM alerts, 2 Carte Sanitaire pages.
   - 116 CAPM documents (53 issues of *Revue Toxicologie Maroc*, conduites à tenir, vigilance forms, alerts).

@@ -132,6 +132,16 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**Cancer: 12 documents from the Fondation Lalla Salma's library, and a new tag.** The foundation ([contrelecancer.ma](https://www.contrelecancer.ma/fr/)) makes the cancer plans, screening guides and registries with the Ministry. From its [document library](https://www.contrelecancer.ma/fr/documents/):
+- the **Grand Casablanca cancer registry** reports for 2004, 2008-2012, 2013-2017 and 2018-2021 (the 2005-2007 one was already here): incidence by age, sex and site
+- the national **palliative-care guide** for cancer patients (2018), the IARC evaluation of the **breast and cervical screening programme** (2019), the 2010 list of **tobacco-cessation clinics**, and the five 2009 study volumes behind the 2010-2019 cancer plan
+- the 2011 **breast and cervical cancer screening guide** was already in the wiki under a wrong title (*Programme national…*, 2018): renamed; the entry that held the title is the communication strategy and counselling guide
+- a new tag **Fondation Lalla Salma** marks the 21 documents made with the foundation
+
+**Surveys of young people and adults, from WHO's NCD microdata repository:** 13 reports and fact sheets of the Ministry's surveys: youth tobacco (**GYTS** 2001, 2006, 2010, 2016), school health (**GSHS** 2006, 2010, 2016 and Fès 2023, school health policies Fès 2023) and the **STEPS** 2017-2018 fact sheets (the full STEPS report was already here; WHO's copy with the questionnaires is now a second download).
+
+The *Liens officiels* page is reorganised by priority: the essentials first, then the ministry's other sites, the **CHU**, health insurance (ANAM, CNSS, CNOPS), partners, the WHO databases with archived copies, and **data on Morocco** (GLOBOCAN fact sheet, IHME/GBD profile, HCP population).
+
 **33 new documents, 32 of them from WHO's databases and its partners', where the ministry files its own documents.** sante.gov.ma is now fully read (its 3,681 files gave only 2 new ones), so the search moved to the places where MSPS deposits documents that are not on its site:
 - the **national TB guide, 2nd edition 2025** (218 pages, for health professionals), uploaded on 22 December 2026
 - RBPM for the long-term illnesses **ALD 6** (type 2 diabetes), **ALD 9** (type 1 diabetes) and **ALD 39** (cervical cancer, breast cancer protocol)
