@@ -132,6 +132,13 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**Formation continue: every faculty of medicine, its DU/DIU page, and a new tag.** The *Liens officiels* page has a new section 5:
+- the **21 faculties of medicine** of Morocco, 13 public (Rabat, Casablanca, Fès, Marrakech, Oujda, Agadir, Tanger, Laâyoune, Béni Mellal, Guelmim, Errachidia, Kénitra, Settat) and 8 private or non-profit (UM6SS, UIASS, UIR, UM6P, UEMF, UPM, UPSSA, UIC), each with **two links**: its site, and the page where it announces its DU, DIU and certificates
+- the **DU/DIU a GP needs**, in the order GPs name their training needs: emergencies, ultrasound (including Fès's obstetric ultrasound DU *for GPs*), diabetes, mental health and psychotropics, dermatology, pregnancy and contraception, prescribing, then ECG, pain, nutrition, sport, occupational health, geriatrics, vaccinology, family medicine
+- a new tag **formation-continue** on the Ministry's own training material (PCIME modules 1-7, the vaccination training manual, the contraceptive logistics module, the cholera and food-safety training guides, the diabetes patient-education courseware)
+
+**HCP: 17 census and survey files for denominators.** Population and households **for each of the 33,189 rural douars** (with the distance to the health centre: the catchment area of a rural CS), indicators by commune, the RGPH 2024 summary, the 2024-2060 projections, elderly people, disability, the mortality table and the 2025 family survey (fertility, contraception).
+
 **Cancer: 12 documents from the Fondation Lalla Salma's library, and a new tag.** The foundation ([contrelecancer.ma](https://www.contrelecancer.ma/fr/)) makes the cancer plans, screening guides and registries with the Ministry. From its [document library](https://www.contrelecancer.ma/fr/documents/):
 - the **Grand Casablanca cancer registry** reports for 2004, 2008-2012, 2013-2017 and 2018-2021 (the 2005-2007 one was already here): incidence by age, sex and site
 - the national **palliative-care guide** for cancer patients (2018), the IARC evaluation of the **breast and cervical screening programme** (2019), the 2010 list of **tobacco-cessation clinics**, and the five 2009 study volumes behind the 2010-2019 cancer plan

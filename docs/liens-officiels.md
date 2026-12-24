@@ -59,7 +59,105 @@ Hôpitaux de recours des centres de santé : services, rendez-vous, et parfois l
 Les CHU d'Oujda, d'Agadir et de Laâyoune n'ont pas encore de site confirmé dans cette liste.
 
 <a id="formation-continue"></a>
-<!-- FACULTES -->
+## 5. Facultés de médecine et DU / DIU
+
+Les facultés de médecine du Maroc, avec pour chacune **deux liens** : son site, et la page où elle publie ses diplômes de formation continue (DU, DIU, certificats). Relevé du 24/12/2026.
+
+!!! info "Sigles"
+    **DIU** = diplôme **interuniversitaire** (rien à voir avec le dispositif intra-utérin). **DU** = diplôme d'université ; **CU** = certificat d'université. Ces diplômes sont en général payants ; durée, public admis et prix sont dans l'affiche de chacun.
+
+### Facultés publiques
+
+| Ville | Faculté | Université | Site | DU / DIU / formation continue |
+|---|---|---|---|---|
+| Rabat | FMPR — Faculté de Médecine et de Pharmacie | Mohammed V | [fmp.um5.ac.ma](https://fmp.um5.ac.ma/) | [DU & CU](https://fmp.um5.ac.ma/node/DU-CU) |
+| Casablanca | FMPC — Faculté de Médecine et de Pharmacie | Hassan II | [fmpc.ac.ma](https://www.fmpc.ac.ma/) | [catalogue](https://www.fmpc.ac.ma/formation-continue/) · [annonces](https://www.fmpc.ac.ma/category/formation-continue/) |
+| Fès | FMPDF — Faculté de Médecine, de Pharmacie et de Médecine Dentaire | Sidi Mohamed Ben Abdellah | [fmp-usmba.ac.ma](https://www.fmp-usmba.ac.ma/) | [DU](https://www.fmp-usmba.ac.ma/diplomes-universitaires/) · [CU](https://www.fmp-usmba.ac.ma/certificats-universitaires/) |
+| Marrakech | FMPM — Faculté de Médecine et de Pharmacie | Cadi Ayyad | [fmpm.uca.ma](https://fmpm.uca.ma/) | [développement professionnel continu](https://fmpm.uca.ma/?page_id=5268) |
+| Oujda | FMPO — Faculté de Médecine et de Pharmacie | Mohammed Premier | [fmpo.ump.ma](https://fmpo.ump.ma/) | [diplômes universitaires](https://fmpo.ump.ma/fr/diplome-universitaire) |
+| Agadir | FMPA — Faculté de Médecine et de Pharmacie | Ibn Zohr | [fmpa.uiz.ac.ma](https://fmpa.uiz.ac.ma/) | [formation continue](https://fmpa.uiz.ac.ma/formation-continue/) · [inscription](https://fmpa.uiz.ac.ma/gdu) |
+| Tanger | FMPT — Faculté de Médecine et de Pharmacie | Abdelmalek Essaâdi | [fmpt.ac.ma](https://fmpt.ac.ma/website/) | [diplômes universitaires](https://fmpt.ac.ma/website/liste-des-diplomes-universitaires/) |
+| Laâyoune | FMPL — Faculté de Médecine et de Pharmacie | Ibn Zohr | [fmpl.uiz.ac.ma](https://fmpl.uiz.ac.ma/) | pas de page trouvée |
+| Béni Mellal | FMPBM — Faculté de Médecine et de Pharmacie | Sultan Moulay Slimane | [fmpbm.usms.ac.ma](https://fmpbm.usms.ac.ma/) | pas de page trouvée |
+| Guelmim | FMPG — Faculté de Médecine et de Pharmacie | Ibn Zohr | [fmpg.uiz.ac.ma](https://fmpg.uiz.ac.ma/) | pas de page trouvée |
+| Errachidia | FMPE — Faculté de Médecine et de Pharmacie | Moulay Ismaïl | [fmpe.umi.ac.ma](https://www.fmpe.umi.ac.ma/) | pas de page trouvée |
+| Kénitra | FMPMD — Faculté de Médecine, de Pharmacie et de Médecine Dentaire | Ibn Tofaïl | [fmpd.uit.ac.ma](https://fmpd.uit.ac.ma/) | pas de page trouvée |
+| Settat | Faculté de Médecine et de Pharmacie | Hassan Ier | [page sur uh1.ac.ma](https://www.uh1.ac.ma/faculte-de-medecine-et-de-pharmacie/) | pas de page trouvée |
+
+Les six dernières sont récentes (Laâyoune a ouvert en 2021, les autres ensuite) : aucune page de formation continue trouvée.
+
+### Facultés privées et à but non lucratif
+
+Les cinq premières dépendent d'universités à but non lucratif (fondations, ou partenariat avec l'État) ; les trois dernières, d'universités privées.
+
+| Ville | Faculté | Université | Site | DU / DIU / formation continue |
+|---|---|---|---|---|
+| Casablanca (annexes à Rabat, Dakhla, Agadir, Marrakech) | Faculté Mohammed VI de Médecine | UM6SS — Mohammed VI des Sciences et de la Santé | [fm6ss.ma](https://fm6ss.ma/fr/um6ss/faculte-mohammed-VI-de-medecine-casablanca) | [Centre Mohammed VI de formation continue](https://cfc.um6ss.ma/faculte-de-medecine/) |
+| Rabat | Faculté de Médecine Abulcasis | UIASS — Internationale Abulcasis des Sciences de la Santé | [uiass.ma](https://uiass.ma/) | [CFC — Centre de formation continue](https://c-f-c.ma/formation/medecine) |
+| Rabat | Faculté Internationale de Médecine de Rabat | UIR — Internationale de Rabat | [uir.ac.ma](https://www.uir.ac.ma/fr/pole/Faculte-Internationale-de-Medecine/presentation-de-la-fm) | pas de page trouvée |
+| Benguérir | FMS — Faculté des Sciences Médicales | UM6P — Mohammed VI Polytechnique | [um6p.ma](https://um6p.ma/fr/faculty-medical-sciences) | pas de page trouvée |
+| Fès | FEM — Faculté Euromed de Médecine | UEMF — Euromed de Fès | [ueuromed.org](https://ueuromed.org/fr/etablissements/faculte-de-medecine) | pas de page trouvée |
+| Marrakech | FPMM — Faculté Privée de Médecine de Marrakech | UPM — Privée de Marrakech | [upm.ac.ma](https://upm.ac.ma/faculte-de-medecine/) | pas de page trouvée |
+| Agadir | Faculté Privée de Médecine d'Agadir | UPSSA — Privée de la Santé et des Sciences d'Agadir | [upssa.ac.ma](https://upssa.ac.ma/) | pas de page trouvée |
+| Casablanca | Faculté Privée de Médecine et de Pharmacie | UIC — Internationale de Casablanca | [uic.ac.ma](https://uic.ac.ma/faculte-privee-de-medecine-et-de-pharmacie/) | pas de page trouvée |
+
+### DU / DIU utiles au généraliste
+
+Classés par besoin de formation. Entre parenthèses : la date de l'annonce ou de la session. « Catalogue » = diplôme listé par la faculté, sans annonce datée.
+
+**:material-ambulance: Urgences**
+
+- DU de médecine d'urgence — FMPC ([annonce 2025](https://www.fmpc.ac.ma/diplome-universitaire-de-medecine-durgence-2/)) · FMPO ([2025-2026](https://fmpo.ump.ma/fr/diplome-universitaire))
+- CU de médecine d'urgence et d'oxyologie — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/))
+- DU des urgences et détresses vitales — UM6SS ([Rabat, janvier 2027](https://cfc.um6ss.ma/du-des-soins-durgences-et-detresses-vitales/) · [Marrakech, avril 2027](https://cfc.um6ss.ma/du-des-urgences-et-detresses-vitales/))
+- DU d'urgences pédiatriques — FMPO ([2024-2025](https://fmpo.ump.ma/fr/diplome-universitaire))
+
+**:material-monitor: Échographie**
+
+- CU d'échographie générale — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/)) · DU d'échographie générale — UIASS ([CFC](https://c-f-c.ma/formation/medecine/echographie-generale)) · UM6SS ([Rabat, janvier 2027](https://cfc.um6ss.ma/du-echographie-generale-rabat/) · [Casablanca, mai 2027](https://cfc.um6ss.ma/du-echographie-generale-2027-casablanca/) · [Marrakech, juin 2027](https://cfc.um6ss.ma/du-echographie-generale-marrakech/))
+- DU d'échographie en gynécologie-obstétrique **des médecins généralistes** — FMPDF ([annonce juin 2026](https://www.fmp-usmba.ac.ma/echographie-en-gynecologie-obstetrique-des-medecins-generalistes/))
+
+**:material-heart-pulse: Diabète, HTA, maladies chroniques**
+
+- DU de diabétologie — FMPC ([annonce 2025](https://www.fmpc.ac.ma/diplome-universitaire-de-diabetologie/)) · FMPA ([affiche 2025](https://fmpa.uiz.ac.ma/wp-content/uploads/2025/01/Diabetologie.pdf)) · UM6SS ([Rabat, décembre 2026](https://cfc.um6ss.ma/du-diabetologie-2/))
+- DU de médecine cardio-néphro-métabolique — UM6SS ([Casablanca, 2026](https://cfc.um6ss.ma/du-medecine-cardio-nephro-metabolique/))
+
+**:material-brain: Psychiatrie, psychotropes**
+
+- DU santé mentale et prescription de psychotropes — UM6SS ([Casablanca, octobre 2027](https://cfc.um6ss.ma/du-sante-mentale/))
+- DU de psychothérapie de l'enfant et de l'adolescent — FMPM ([2027](https://wd.fmpm.uca.ma/fmpmNew/diu/2027/pedopsy2027.pdf))
+
+**:material-bandage: Dermatologie**
+
+- DU de dermatologie pédiatrique — FMPM ([2027](https://wd.fmpm.uca.ma/fmpmNew/diu/2027/dudermato2027.pdf)) · DU de dermoscopie pratique — UM6SS ([Casablanca, avril 2027](https://cfc.um6ss.ma/du-dermoscopie-pratique/))
+
+**:material-human-pregnant: Grossesse, gynécologie, contraception**
+
+- DU de planification familiale et technologie contraceptive — FMPR ([liste DU & CU](https://fmp.um5.ac.ma/node/DU-CU))
+- Certificat de prise en charge des grossesses à haut risque — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/))
+
+**:material-pill: Prescription**
+
+- DU de bonnes pratiques de la prescription médicamenteuse — FMPC ([annonce 2026](https://www.fmpc.ac.ma/diplome-universitaire-bonnes-pratiques-de-la-prescription-medicamenteuse-2/))
+
+**:material-needle: Anesthésie locale**
+
+- DU d'anesthésie locorégionale et échographie — UM6SS ([Rabat, janvier 2027](https://cfc.um6ss.ma/du-anesthesie-locoregionale-et-echographie/)) · DU d'anesthésie locorégionale échoguidée — UIASS ([CFC](https://c-f-c.ma/formation/medecine/anesthesie-loco-regionale-echoguidee)) ; aucun DU sur l'anesthésie locale ou la petite chirurgie du généraliste n'a été trouvé.
+
+**:material-plus-circle: Autres**
+
+- ECG : certificat d'interprétation de l'électrocardiogramme — FMPO ([2024-2025](https://fmpo.ump.ma/fr/diplome-universitaire))
+- Douleur : CU d'évaluation et traitement de la douleur — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/)) · DU douleur et soins palliatifs — UIASS ([CFC](https://c-f-c.ma/formation/medecine/prise-en-charge-de-la-douleur-et-soins-palliatifs))
+- Nutrition : DU de nutrition et diététique clinique et thérapeutique — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/))
+- Sport : DU de traumatologie et de médecine du sport — FMPC ([catalogue](https://www.fmpc.ac.ma/formation-continue/)) · DU de médecine du sport — UIASS ([CFC](https://c-f-c.ma/formation/medecine/medecine-du-sport))
+- Médecine du travail : DU de santé au travail — FMPC ([préinscriptions jusqu'au 15/11/2026](https://www.fmpc.ac.ma/diplome-duniversite-de-sante-au-travail/))
+- Gériatrie : DU de gériatrie — FMPA ([affiche 2025](https://fmpa.uiz.ac.ma/wp-content/uploads/2025/01/Diplome-de-geriatrie.pdf)) · DU démences — FMPDF ([2027](https://www.fmp-usmba.ac.ma/demences-du-diagnostic-precoce-a-la-prise-en-charge-actualisee/))
+- Vaccination : DIU de vaccinologie — FMPM, avec des enseignants de Marrakech, Casablanca, Rabat et Fès ([2024-2025](https://wd.fmpm.uca.ma/fmpm/diu/vacc2025.pdf))
+- Médecine de famille : FMPR ([liste DU & CU](https://fmp.um5.ac.ma/node/DU-CU)) · UIASS ([CFC](https://c-f-c.ma/formation/medecine/medecine-de-famille)) · UM6SS ([formation continue](https://fm6ss.ma/fr/um6ss/formation-continue))
+- Pédagogie : DU de pédagogie médicale — FMPM ([2026](https://wd.fmpm.uca.ma/fmpmNew/diu/diuped2026.pdf) · [2027](https://wd.fmpm.uca.ma/fmpmNew/diu/2027/pedMed2027.pdf)) · FMPC ([2026-2027](https://www.fmpc.ac.ma/diplome-universitaire-de-pedagogie-medicale-annee-universitaire-2026-2027/))
+
+!!! note "Supports de formation du Ministère, dans le wiki (tag formation-continue)"
+    [PCIME, modules 1 à 7](documents/pcime-module-1-introduction-juin-2008.md) · [Vaccination : manuel de formation (PNI, 2013)](documents/pni-manuel-aspects-pratiques-vaccination-2013.md) · [Produits contraceptifs : module de formation (2006)](documents/gestion-des-produits-contraceptifs-module-de-formation-direc.md) · [Choléra : guide de formation (2018)](documents/la-prevention-et-le-controle-du-cholera-presentation-du-guid.md) · [Éducation thérapeutique du diabétique : didacticiel (2024)](documents/didacticiel-d-education-therapeutique-du-patient-etp-diabeti.md) · [Sécurité des aliments : guide du formateur (2023)](documents/les-cinq-cles-pour-des-aliments-plus-surs-guide-du-formateur.md) · [Certificat de décès : manuel de l'application (2021)](documents/systeme-d-information-sur-les-causes-de-deces-application-in.md)
 
 ## 6. Assurance maladie
 
