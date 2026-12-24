@@ -116,8 +116,8 @@ Some MSPS documents exist **only** on a partner's server, because the ministry u
 
 | Database | Link | How to list Morocco | File address |
 |---|---|---|---|
-| **WHO NCD Document Repository** (NCD Country Capacity Survey) | https://extranet.who.int/ncdccs/documents/Db | type `Morocco` in the grid's search box (Enter), read every page | `https://extranet.who.int/ncdccs/Data/MAR_<section>_<file name>` (laws: `Morocco_Law_…`) |
-| **WHO Country Planning Cycle Database** (CPCD: national policies, strategies, plans) | https://extranet.who.int/cpcd/ | file repository, country Morocco | `https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_<title>_<year>.pdf` |
+| **WHO NCD Document Repository** (NCD Country Capacity Survey) | https://extranet.who.int/ncdccs/documents/Db | type `Morocco` in the grid's search box (Enter); then the same in the **Archives** tab (older survey rounds). In the French view (`db.aspx?lang=fr`) the country column says `Maroc`: search `Maroc` there | `https://extranet.who.int/ncdccs/Data/MAR_<section>_<file name>` (laws: `Morocco_Law_…`) |
+| **WHO Country Planning Cycle Database** (CPCD: national policies, strategies, plans) | Morocco's page: https://extranet.who.int/cpcd/national-health-policy-strategy-and-plan/countries/mor/planning-cycles (tab *All plans* for the full list) | read the page: its file links are plain HTML (`curl` works) | `https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_<title>_<year>.pdf` |
 
 - **The NCD grid is an ASP.NET page** (DevExpress): `curl` only gets the first page (Afghanistan, Albania). Drive it with Playwright, as in this sketch:
 
@@ -126,18 +126,31 @@ Some MSPS documents exist **only** on a partner's server, because the ministry u
   await page.fill('#ctl00_MainContent_ReportsGrid_DXSE_I', 'Morocco'); await page.press('#ctl00_MainContent_ReportsGrid_DXSE_I', 'Enter');
   // collect a[href*="/Data/"] with their row text, click the pager's next button, repeat
   ```
+- **Two tabs, one URL.** *Actuel* (current) and *Archives* are switched by JavaScript: the address does not change, so a script must click the tab, wait for the callback, then search. Archives held 11 more Moroccan files (2015 and 2017 rounds) that the current tab does not show. Selecting Morocco on the map, or in the *Pays* list, filters the same way. (Found thanks to the owner, who looked at the page.)
 - **Section codes in NCD file names:** `A3` laws · `B3` NCD strategy · `B4` cardiovascular · `B5` cancer · `B6` diabetes · `B8` oral health · `B9` eye health · `B12` addictions · `B14` nutrition · `B17` physical activity · `B18` tobacco · `D1` guidelines (`D1aia` cardiovascular, `D1aib` diabetes, `D1aic` cancer, `D1bia`/`D1bib` addiction). `s21`/`S23` = the survey round.
 - **Run of 2026-12-24:** 48 Moroccan files →
   - 22 were other addresses of catalogue files → `mirrors`: 10 byte-identical, 6 the same text in another layout, 2 neighbouring versions (88 vs 80 p., ~70 % same text), 4 other copies of the same law or plan;
   - 4 left out: a 1977 customs-tax dahir (finance), a food-labelling decree (agriculture/ONSSA), a 2017-2021 salt/sugar/fat action plan marked **DRAFT**, WHO's own *NCD targets* sheet;
   - **22 added** (ALD 6 and the *guide MNT* were found by web search the same morning): RBPM **ALD 6** (type 2 diabetes, 2013), **ALD 9** (type 1 diabetes, 2011), **ALD 39** (cervical cancer 2014, breast cancer protocol 2015); the HTA diagnostic algorithm (2017); diabetes screening and insulin flowcharts; three HTA/cardiovascular-risk posters for professionals; the physical-activity guide for professionals (2021); the *guide MNT* for ESSP staff (2016); plans for diabetes (2013), cardiovascular diseases (2018), eye diseases (Santé 2025), oral health (2015-2025), tobacco, healthy lifestyle; tobacco law 46-02 (AR) and decrees 2-17-642 (FR + AR) and 2-21-235.
-  - CPCD gave the **Stratégie nationale de financement de la santé (April 2021)**, 37 p., 53 MB.
+  - **Archives tab (11 files, read the same day):** 5 added (HTA follow-up and treatment-adjustment flowcharts, March 2017; cardiovascular strategic plan, horizon 2015; DELM/WHO orientation paper on alcohol; English version of the cancer plan 2010-2019); 3 copies → mirrors (PNPCC summary, the "finalised" diabetes plan, the oral-health strategy validated on 12 Nov. 2014 as `.xps`); 3 left out (two WHO target sheets, the same draft salt plan).
+  - CPCD (Morocco's page, 5 files): the **Stratégie nationale de financement de la santé (April 2021)**, 37 p., 53 MB; the **English versions** of the TB 2024-2030 and HIV 2023 strategic plans (the French originals are in the catalogue; the TB one says it is a machine translation, revised); Plan santé 2025 = a file we hold; the *Nouveau modèle de développement* (royal commission, not MSPS) left out.
   - All of them carry the tag **Base OMS NCD CCS** (derived from the url or a mirror, `hooks/generate_pages.py`, `_oms_ncdccs`), and the export field `oms_ncdccs`.
 - **De-duplication used** (scratch script, same rule as method 2): sha256 against `sha256`/`original_sha256`, then 4-word shingles, `|A∩B| / min(|A|,|B|)`, on the first 4 pages + the last page of every catalogue file (1,191 texts). ≥ 0.9 with the same page count = same document; 0.6–0.9 = another layout or version (look at both); low = read the first page. Scans and images: OCR (`tesseract -l fra/ara`) before deciding.
 - **Lessons:**
   - **HTTP 200 is not a file.** WHO moved `countryplanningcycles/…/public_file_rep/` to `cpcd/…/public_file_repository/`; the old address answers 200 with an HTML page. Always check `file -b` (or the content type) before believing a download.
   - **A neighbour's URL reveals the new pattern.** The new CPCD path came from a search result about the Comoros, not about Morocco.
   - **The RBPM/ALD series has more to find.** MSPS and ANAM wrote RBPMs for the long-term illnesses (ALD, arrêté 2518-05). We now hold ALD 6, 9, 14, 39 (×2), nephrotic syndrome and glomerulonephritis. The other ALDs are on neither sante.gov.ma nor anam.ma: search WHO, the ANAM archive and Wayback for them.
+- **Other WHO and partner databases checked (2026-12-24):**
+
+  | Database | Morocco | Result |
+  |---|---|---|
+  | WHO library of national AMR action plans (`who.int/teams/surveillance-prevention-control-AMR/…/library-of-national-action-plans`) | 1 plan | **added**: national strategic plan against AMR (Dec. 2018). The file link holds an HTML entity (`&#236;` = `ì`): decode it, then URL-encode it (`%C3%AC`) |
+  | ICCP portal (`iccp-portal.org`, national cancer plans) | 4 files | **added**: Arabic version of the cancer plan 2020-2029; 2 copies → mirrors |
+  | WHO MiNDbank (mental health policies and laws) | plan 2012-2016 listed by search engines | `extranet.who.int/mindbank/item/5067` → 404: the base seems offline; look for the plan elsewhere (*Lutte contre les troubles mentaux… et contre les toxicomanies, plan 2012-2016*) |
+  | WHO GINA (nutrition policies) | Morocco page, SSB tax | no file link on the page; check the policy records by hand |
+  | CPCD Health Legislation Repository | not yet filtered for Morocco | lead: health laws, compare with the 473 legal texts |
+  | NITAG Resource Centre (vaccination advisory groups) | nothing Moroccan | — |
+
 - **Other partner hosts worth a search** (`allowed_domains`): `unicef.org` (`/morocco/media/<n>/file/…`: ENPSF 2018 copy, surveys), `morocco.unfpa.org` (mostly UNFPA's own reports and TDRs), `applications.emro.who.int` (WHO profiles, not ministry files), `andp.unescwa.org`, `extranet.who.int/uhcpartnership` (UHC Partnership: CSV export of WHO support to Morocco, which names ministry work in progress).
 
 ## Watch list: guides announced but not yet published
