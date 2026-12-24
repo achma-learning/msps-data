@@ -1864,6 +1864,12 @@ documents:
   sha256: a4ec1f843793c35a813b3ecca85941bdef7fcebde93d30c7d739fb0f2430453b
   archived: '2026-12-12'
   lang: fr
+  pages: 120
+  mirrors:
+  - url: https://cdn.who.int/media/docs/default-source/ncds/ncd-surveillance/data-reporting/morocco/steps/steps-report-2017-2018-morocco-final.pdf?sfvrsn=d064ef54_3
+    label: 'Version de l''OMS : même rapport avec les annexes (questionnaires FR/AR), 283 p.'
+  - url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/download/4062
+    label: Même version de l'OMS (283 p.), base des microdonnées MNT
 - id: enquete-nationale-sur-la-population-et-la-sante-familiale-en-2
   title: Enquête Nationale sur la Population et la Santé Familiale (ENPSF) - 2018 (RAPPORT PRÉLIMINAIRE)
   year: 2019
@@ -28243,3 +28249,217 @@ documents:
   sha256: b9fa86d0ce5aaab804d431f0e4dab8c28ad9a9d3e0767d476872556cfa550c4d
   archived: '2026-12-24'
   pages: 151
+- id: gyts-maroc-2001-rapport-de-l-enquete-epidemiologique-sur-le
+  title: 'GYTS Maroc 2001 : rapport de l''enquête épidémiologique sur le tabagisme chez les jeunes scolarisés'
+  year: 2001
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/311/download/2451
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/311/related-materials
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC. Rapport national, avec l'appui de l'OMS.
+  original_sha256: a5784b3db165276fd90ba0ffec9f48df3eec13f825b3c87f4259286e440c22da
+  file: archive/mnt/gyts-maroc-2001-rapport-de-l-enquete-epidemiologique-sur-le.pdf
+  size: 152875
+  sha256: a5784b3db165276fd90ba0ffec9f48df3eec13f825b3c87f4259286e440c22da
+  archived: '2026-12-24'
+  pages: 24
+  lang: fr
+- id: gyts-maroc-2001-fiche-de-resultats-13-15-ans
+  title: 'GYTS Maroc 2001 : fiche de résultats (13-15 ans)'
+  year: 2001
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/311/download/2450
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/311/related-materials
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC.
+  original_sha256: 046eb598a0f17de69ce783c0bf36eeebf9d64c9e3207b1897f127662fe0c875f
+  file: archive/mnt/gyts-maroc-2001-fiche-de-resultats-13-15-ans.pdf
+  size: 41691
+  sha256: 046eb598a0f17de69ce783c0bf36eeebf9d64c9e3207b1897f127662fe0c875f
+  archived: '2026-12-24'
+  pages: 1
+  lang: en
+- id: gyts-maroc-2006-fiche-de-resultats-13-15-ans
+  title: 'GYTS Maroc 2006 : fiche de résultats (13-15 ans)'
+  year: 2006
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/312/download/2455
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/312/related-materials
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC.
+  original_sha256: 40227b552451aedb49a2fab55fb176f7ab1ee3f224d21c50e3004e759339e995
+  file: archive/mnt/gyts-maroc-2006-fiche-de-resultats-13-15-ans.pdf
+  size: 40623
+  sha256: 40227b552451aedb49a2fab55fb176f7ab1ee3f224d21c50e3004e759339e995
+  archived: '2026-12-24'
+  pages: 1
+  lang: en
+- id: gyts-maroc-2010-rapport-national
+  title: 'GYTS Maroc 2010 : rapport national'
+  year: 2010
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://www.emro.who.int/images/stories/tfi/documents/gyts_cr_mor_2010.pdf
+  source_page: https://www.emro.who.int/tobacco-free-initiative/global-youth-tobacco-survey/
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC. Rapport rédigé par le point focal national du Ministère
+    (collèges, novembre 2010).
+  original_sha256: bd4fa43b10497b0ce526c4e3964fc0092cdca28b5f6c28671aaefd625a4f92fa
+  file: archive/mnt/gyts-maroc-2010-rapport-national.pdf
+  size: 583208
+  sha256: bd4fa43b10497b0ce526c4e3964fc0092cdca28b5f6c28671aaefd625a4f92fa
+  archived: '2026-12-24'
+  pages: 25
+  lang: fr
+- id: gyts-maroc-2010-fiche-de-resultats-13-15-ans
+  title: 'GYTS Maroc 2010 : fiche de résultats (13-15 ans)'
+  year: 2010
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/313/download/2459
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/313/related-materials
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC.
+  original_sha256: 0b9d189f953ca540eba21e0539e500ea5e531d48a3f8ab98b086fc42f4f69268
+  file: archive/mnt/gyts-maroc-2010-fiche-de-resultats-13-15-ans.pdf
+  size: 60536
+  sha256: 0b9d189f953ca540eba21e0539e500ea5e531d48a3f8ab98b086fc42f4f69268
+  archived: '2026-12-24'
+  pages: 1
+  lang: en
+- id: gyts-maroc-2016-fiche-de-resultats-13-15-ans
+  title: 'GYTS Maroc 2016 : fiche de résultats (13-15 ans)'
+  year: 2016
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/314/download/2463
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/314/related-materials
+  note: Enquête mondiale sur le tabagisme chez les jeunes (GYTS), élèves de 13 à 15 ans, menée par le Ministère de la Santé avec l'OMS et les CDC. 4e enquête du Maroc.
+  original_sha256: 037d628603b3ebed64ca15287a10f9a5a20d204d2f59f8603c8a476bfbfeff1b
+  file: archive/mnt/gyts-maroc-2016-fiche-de-resultats-13-15-ans.pdf
+  size: 304131
+  sha256: 037d628603b3ebed64ca15287a10f9a5a20d204d2f59f8603c8a476bfbfeff1b
+  archived: '2026-12-24'
+  pages: 2
+  lang: en
+- id: gshs-maroc-2006-fiche-de-resultats
+  title: 'GSHS Maroc 2006 : fiche de résultats'
+  year: 2006
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/49/download/499
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/49/related-materials
+  note: 'Enquête mondiale de santé en milieu scolaire (GSHS), élèves de 13 à 17 ans, menée par le Ministère de la Santé avec l''OMS : alimentation, hygiène, santé mentale, tabac, drogues, violence, activité
+    physique.'
+  original_sha256: 0a52eb2cf5a0740e4a84156a3eee342b84b38547883ff53509df3d735e60b0fd
+  file: archive/mere-enfant/gshs-maroc-2006-fiche-de-resultats.pdf
+  size: 370706
+  sha256: 0a52eb2cf5a0740e4a84156a3eee342b84b38547883ff53509df3d735e60b0fd
+  archived: '2026-12-24'
+  pages: 2
+  lang: en
+- id: gshs-maroc-2010-fiche-de-resultats
+  title: 'GSHS Maroc 2010 : fiche de résultats'
+  year: 2010
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/199/download/1575
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/199/related-materials
+  note: 'Enquête mondiale de santé en milieu scolaire (GSHS), élèves de 13 à 17 ans, menée par le Ministère de la Santé avec l''OMS : alimentation, hygiène, santé mentale, tabac, drogues, violence, activité
+    physique.'
+  original_sha256: a178725875829937bc2f6a1466e1464aed973143f9a312e367c38ce2d0d71200
+  file: archive/mere-enfant/gshs-maroc-2010-fiche-de-resultats.pdf
+  size: 91829
+  sha256: a178725875829937bc2f6a1466e1464aed973143f9a312e367c38ce2d0d71200
+  archived: '2026-12-24'
+  pages: 2
+  lang: en
+- id: gshs-maroc-2016-fiche-de-resultats-national
+  title: 'GSHS Maroc 2016 : fiche de résultats (national)'
+  year: 2016
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/649/download/4652
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/649/related-materials
+  note: 'Enquête mondiale de santé en milieu scolaire (GSHS), élèves de 13 à 17 ans, menée par le Ministère de la Santé avec l''OMS : alimentation, hygiène, santé mentale, tabac, drogues, violence, activité
+    physique. Des fiches urbain et rural existent aussi (même page source).'
+  original_sha256: 06e64e474439ebb10f6d3f79652a7b035e700093a3acd50ecf570d2fbe90799a
+  file: archive/mere-enfant/gshs-maroc-2016-fiche-de-resultats-national.pdf
+  size: 274300
+  sha256: 06e64e474439ebb10f6d3f79652a7b035e700093a3acd50ecf570d2fbe90799a
+  archived: '2026-12-24'
+  pages: 5
+  lang: en
+- id: gshs-maroc-fes-2023-note-de-synthese
+  title: 'GSHS Maroc (Fès) 2023 : note de synthèse'
+  year: 2023
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/982/download/7021
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/982/related-materials
+  note: 'Enquête mondiale de santé en milieu scolaire (GSHS), élèves de 13 à 17 ans, menée par le Ministère de la Santé avec l''OMS : alimentation, hygiène, santé mentale, tabac, drogues, violence, activité
+    physique. Enquête 2023 limitée à la région de Fès.'
+  original_sha256: c1c3ae5e22b07c3a483fc634172128b6f12c2c3fb5a08bf4ed1b667bd48f14de
+  file: archive/mere-enfant/gshs-maroc-fes-2023-note-de-synthese.pdf
+  size: 141284
+  sha256: c1c3ae5e22b07c3a483fc634172128b6f12c2c3fb5a08bf4ed1b667bd48f14de
+  archived: '2026-12-24'
+  pages: 2
+  lang: fr
+- id: g-shpps-maroc-fes-2023-note-de-synthese-sur-les-politiques-e
+  title: 'G-SHPPS Maroc (Fès) 2023 : note de synthèse sur les politiques et pratiques de santé scolaire'
+  year: 2023
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/987/download/7055
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/987/related-materials
+  note: 'Enquête mondiale sur les politiques et pratiques de santé scolaire (G-SHPPS) : 38 écoles de la région de Fès, avril-mai 2023, avec l''OMS.'
+  original_sha256: 5557a5f6267f86cb3bc35b243d139f2beb5cb552899a310696a1e44dfc5a180d
+  file: archive/mere-enfant/g-shpps-maroc-fes-2023-note-de-synthese-sur-les-politiques-e.pdf
+  size: 172225
+  sha256: 5557a5f6267f86cb3bc35b243d139f2beb5cb552899a310696a1e44dfc5a180d
+  archived: '2026-12-24'
+  pages: 3
+  lang: fr
+- id: steps-maroc-2017-2018-fiche-de-resultats
+  title: 'STEPS Maroc 2017-2018 : fiche de résultats'
+  year: 2018
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/download/4060
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/related-materials
+  note: 'Résumé de l''enquête nationale STEPS sur les facteurs de risque des maladies non transmissibles (Ministère de la Santé, OMS) : HTA, diabète, tabac, obésité, activité physique. Le rapport complet
+    est aussi dans le wiki.'
+  original_sha256: 3b7e5f675adb23261b4368c3555fe8eb2c615d1162676fca3adc3639683bbed4
+  file: archive/mnt/steps-maroc-2017-2018-fiche-de-resultats.pdf
+  size: 206928
+  sha256: 3b7e5f675adb23261b4368c3555fe8eb2c615d1162676fca3adc3639683bbed4
+  archived: '2026-12-24'
+  pages: 2
+  lang: en
+- id: steps-maroc-2017-2018-fiche-tabac
+  title: 'STEPS Maroc 2017-2018 : fiche tabac'
+  year: 2018
+  theme: mnt
+  type: Enquête / Étude
+  source: Base OMS des microdonnées MNT (enquêtes STEPS, GSHS, GYTS du Maroc)
+  url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/download/4061
+  source_page: https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/related-materials
+  note: Résultats tabac de l'enquête nationale STEPS 2017-2018 (Ministère de la Santé, OMS).
+  original_sha256: 21e3da83027921457fa5b1dab3ac942e0b3735322409102bb0e6b1adefdbc372
+  file: archive/mnt/steps-maroc-2017-2018-fiche-tabac.pdf
+  size: 231209
+  sha256: 21e3da83027921457fa5b1dab3ac942e0b3735322409102bb0e6b1adefdbc372
+  archived: '2026-12-24'
+  pages: 2
+  lang: en

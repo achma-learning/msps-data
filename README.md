@@ -138,6 +138,8 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 - the 2011 **breast and cervical cancer screening guide** was already in the wiki under a wrong title (*Programme national…*, 2018): renamed; the entry that held the title is the communication strategy and counselling guide
 - a new tag **Fondation Lalla Salma** marks the 21 documents made with the foundation
 
+**Surveys of young people and adults, from WHO's NCD microdata repository:** 13 reports and fact sheets of the Ministry's surveys: youth tobacco (**GYTS** 2001, 2006, 2010, 2016), school health (**GSHS** 2006, 2010, 2016 and Fès 2023, school health policies Fès 2023) and the **STEPS** 2017-2018 fact sheets (the full STEPS report was already here; WHO's copy with the questionnaires is now a second download).
+
 The *Liens officiels* page is reorganised by priority: the essentials first, then the ministry's other sites, the **CHU**, health insurance (ANAM, CNSS, CNOPS), partners, the WHO databases with archived copies, and **data on Morocco** (GLOBOCAN fact sheet, IHME/GBD profile, HCP population).
 
 **33 new documents, 32 of them from WHO's databases and its partners', where the ministry files its own documents.** sante.gov.ma is now fully read (its 3,681 files gave only 2 new ones), so the search moved to the places where MSPS deposits documents that are not on its site:

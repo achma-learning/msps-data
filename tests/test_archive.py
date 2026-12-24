@@ -236,3 +236,17 @@ class MainLoop(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ArchiveExt(unittest.TestCase):
+    """archive_files.ext_for: the backup's extension must match its content."""
+    def test_ext_for(self):
+        import archive_files as af
+        self.assertEqual(af.ext_for("https://x.org/a/guide.pdf", "application/pdf"), "pdf")
+        # WHO microdata links have no extension and come as application/octet-stream: sniff the bytes
+        self.assertEqual(af.ext_for("https://x.org/catalog/544/download/4062", "application/octet-stream", b"%PDF-1.6"), "pdf")
+        self.assertEqual(af.ext_for("https://x.org/catalog/544/download/4062", "application/octet-stream", b"\x89PNG\r\n"), "png")
+        self.assertEqual(af.ext_for("https://x.org/catalog/544/download/4062", "application/octet-stream", b"????"), "bin")
+        # a query string is not part of the extension
+        self.assertEqual(af.ext_for("https://cdn.x.org/docs/report-final.pdf?sfvrsn=d0_3&download=true", "binary/octet-stream"), "pdf")
+        self.assertEqual(af.ext_for("https://x.org/f/Loi.DOC", ""), "doc")

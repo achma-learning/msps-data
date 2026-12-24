@@ -55,11 +55,17 @@ def compress_pdf(src, dst):
         return False
     return r.returncode == 0 and dst.exists() and dst.stat().st_size <= 0.75 * src.stat().st_size
 
-def ext_for(url, ctype):
+MAGIC = ((b"%PDF-", "pdf"), (b"\x89PNG", "png"), (b"\xff\xd8\xff", "jpg"))
+
+def ext_for(url, ctype, head=b""):
+    """Extension from the server's type, else the URL (query string dropped), else the file's first bytes:
+    a link such as …/download/4062 served as application/octet-stream is still a PDF."""
     if ctype in EXT_BY_TYPE:
         return EXT_BY_TYPE[ctype]
-    tail = unquote(url.rsplit("/", 1)[-1]).rsplit(".", 1)
-    return tail[1].lower()[:4] if len(tail) == 2 else "bin"
+    tail = unquote(url.split("?", 1)[0].rstrip("/").rsplit("/", 1)[-1]).rsplit(".", 1)
+    if len(tail) == 2 and tail[1].isalnum() and len(tail[1]) <= 4:
+        return tail[1].lower()
+    return next((e for sig, e in MAGIC if head.startswith(sig)), "bin")
 
 def archive_one(d, compress):
     """Download one entry into archive/<theme>/<id>.<ext>. Returns the fields to merge into the entry."""
@@ -81,7 +87,7 @@ def archive_one(d, compress):
         if via is None:
             raise RuntimeError(" / ".join(errors))
         original_sha = sha256(raw)  # before compression: lets import_local.py spot identical personal copies
-        ext = ext_for(d["url"], ctype)
+        ext = ext_for(d["url"], ctype, raw.read_bytes()[:8])
         out, extra = raw, {}
         if ext == "pdf" and compress and raw.stat().st_size > COMPRESS_ABOVE:
             small = Path(td) / "small.pdf"
