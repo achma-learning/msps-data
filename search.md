@@ -166,6 +166,9 @@ Some MSPS documents exist **only** on a partner's server, because the ministry u
 - **Seen but not added (no ministry name or logo in the file):** pregnancy decision trees, a pre-eclampsia guide, post-abortion recommendations, all deposited by Morocco with WHO. Look for an official copy.
 - **Other partner hosts worth a search** (`allowed_domains`): `unicef.org` (`/morocco/media/<n>/file/…`: ENPSF 2018 copy, surveys), `morocco.unfpa.org` (mostly UNFPA's own reports and TDRs), `applications.emro.who.int` (WHO profiles, not ministry files), `andp.unescwa.org`, `extranet.who.int/uhcpartnership` (UHC Partnership: CSV export of WHO support to Morocco, which names ministry work in progress).
 
+### AMMPS databases: HTML pages exported as data (2026-12-24)
+The AMMPS site offers no file for its databases, but each one is plain server-rendered HTML, 20 rows a page (`?page=N`), and the « Voir détail » boxes (prices, AMM status, presentation, RCP link) are already in the page, so **one request per page** gets everything; robots.txt allows it. `scripts/ammps_export.py` does it politely (1.5 s between pages, retries) and writes JSON (with a `meta` block: source, date, pages, empty pages) plus a CSV for Excel. First run: *Liste marocaine des médicaments* 498 pages → 9,954 presentations; *Médicaments retirés* 73 pages → 869 (same number as the « Retiré du Marché » rows of the main list, a free cross-check); *Vaccins libérés* 9 pages → 179 lot certificates, all from 2023. The generics directory (RMMG) is one JS page: it stays with the owner's userscript (`scripts/userscripts/`). Re-run every few months: prices and status change.
+
 ## Watch list: guides announced but not yet published
 
 Terms of reference (TDR) for consultants, posted by the ministry on tanmia.ma and by partners, announce guides **before** they exist. The TDRs themselves are out of scope (tenders); the guides they announce are leads. Check method 1–2 runs for these titles:

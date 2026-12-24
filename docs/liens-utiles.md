@@ -60,26 +60,36 @@ Ce sont les pages d'où viennent les documents du wiki (champ *Rubrique d'origin
 | **[Carte Sanitaire](https://cartesanitaire.sante.gov.ma/)** | tableau de bord : offre de soins, chiffres clés, fiches par région et province (le site ne répond souvent que depuis le Maroc) | chiffres clés 2025, tableaux détaillés 2025 (personnel par établissement et spécialité, lits, équipements, secteur privé), fiches nationales 2017-2021, définitions officielles des établissements, et les listes Excel des ESSP et des hôpitaux (§ 9) |
 | **[INH](https://inh.ma/)** — Institut national d'hygiène (laboratoire national de référence) | [documents](https://inh.ma/?page_id=148) : manuel de prélèvement, bacilloscopie et culture de la tuberculose, analyses de l'eau · [bulletins](https://inh.ma/?page_id=103) | oui (12 manuels, 9 bulletins) |
 | **[Santé des jeunes](https://santejeunes.ma/)** — santé scolaire et universitaire, Espaces Santé Jeunes | guide des évictions scolaires, guide des activités de santé scolaire, hygiène du milieu scolaire et des camps, santé bucco-dentaire | en partie : 5 documents (circulaires Espaces Santé Jeunes 2012 et santé universitaire 2005, brochure poux…) ; le site refuse les téléchargements automatiques |
-| **[AMMPS](https://www.ammps.gov.ma/)** — Agence marocaine du médicament et des produits de santé | [répertoire des médicaments génériques](https://www.ammps.gov.ma/repertoire-medicaments-generiques) (princeps et génériques par DCI) · [liste marocaine des médicaments](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments) · [médicaments retirés](https://www.ammps.gov.ma/basesdedonnes/medicaments-retires) · [alertes et rappels](https://www.ammps.gov.ma/alertes-et-rappels) · [vigilances](https://www.ammps.gov.ma/pages/vigilances_sanitaires) · [toutes ses bases de données](https://www.ammps.gov.ma/rubrique/pagedata) | le répertoire des génériques (édition projet de janvier 2026, 2 450 médicaments) |
+| **[AMMPS](https://www.ammps.gov.ma/)** — Agence marocaine du médicament et des produits de santé | [répertoire des médicaments génériques](https://www.ammps.gov.ma/repertoire-medicaments-generiques) (princeps et génériques par DCI) · [liste marocaine des médicaments](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments) · [médicaments retirés](https://www.ammps.gov.ma/basesdedonnes/medicaments-retires) · [alertes et rappels](https://www.ammps.gov.ma/alertes-et-rappels) · [vigilances](https://www.ammps.gov.ma/pages/vigilances_sanitaires) · [toutes ses bases de données](https://www.ammps.gov.ma/rubrique/pagedata) | oui, comme données : [répertoire des génériques](documents/ammps-repertoire-medicaments-generiques-2026-01.md) (édition projet de janvier 2026, 2 450 médicaments), [liste marocaine des médicaments](documents/ammps-liste-marocaine-des-medicaments-2026-12.md) (9 954 présentations avec prix et statut), [médicaments retirés](documents/ammps-medicaments-retires-2026-12.md) (869), [vaccins libérés](documents/ammps-vaccins-liberes-2026-12.md) (179 lots, 2023) |
 | **[Institut Pasteur du Maroc](https://www.pasteur.ma/)** — établissement public sous tutelle du Ministère (Casablanca) | vaccinations internationales et conseils aux voyageurs (centre agréé par l'OMS, fièvre jaune), centre de référence de la rage, analyses biologiques ; le site ne répond souvent que depuis le Maroc | non |
 
 !!! note "Sites non officiels utiles (à recouper avec l'AMMPS)"
     [medicament.ma](https://medicament.ma/) et [asafar.net](https://asafar.net/) : recherche d'un médicament par nom ou par composition, prix, équivalents, classe ATC. Pratiques en consultation, mais **ce ne sont pas des sites de l'État** : pour une décision (substitution, retrait, alerte), vérifier sur le site de l'AMMPS.
 
-## 4. CHU : centres hospitaliers universitaires
+## 4. CHU et groupements sanitaires territoriaux (GST)
 
 Hôpitaux de recours des centres de santé : services, rendez-vous, et parfois leurs propres protocoles. Le registre des cancers du Grand Casablanca est tenu au CHU Ibn Rochd.
 
 | CHU (lien vers son site) | Ville |
 |---|---|
 | [CHU Ibn Rochd](https://www.chuibnrochd.ma/) | Casablanca |
-| [CHU Ibn Sina](https://www.chisrabat.ma/) (dont l'Institut national d'oncologie) | Rabat |
+| [CHU Ibn Sina](https://www.gst-rsk.ma/) (dont l'Institut national d'oncologie), rattaché au GST Rabat-Salé-Kénitra ; l'ancien site chisrabat.ma n'existe plus | Rabat |
 | [CHU Mohammed VI](https://www.chumarrakech.ma/) | Marrakech |
 | [CHU Hassan II](https://www.chu-fes.ma/) | Fès |
 | [CHU Mohammed VI](https://chutanger.ma/) | Tanger |
 | [CHU Mohammed VI](http://www.chuoujda.ma/) | Oujda |
 
 Les CHU d'Agadir et de Laâyoune n'ont pas encore de site confirmé. Plusieurs sites de CHU ne répondent que depuis le Maroc.
+
+**Groupements sanitaires territoriaux.** La [loi 08-22](documents/1-23-50-08-22-loi-n-08-22.md) (2023) crée dans chaque région un groupement sanitaire territorial (GST), établissement public qui réunit le CHU, les hôpitaux et les établissements de soins de santé primaires (ESSP, dont les centres de santé) de la région. Le GST devient donc la structure régionale du médecin de centre de santé : concours, examens d'aptitude professionnelle, offre de soins, filières de soins. Sites confirmés le 24/12/2026 :
+
+| GST (lien vers son site) | Région |
+|---|---|
+| [GST Rabat-Salé-Kénitra](https://www.gst-rsk.ma/) | Rabat-Salé-Kénitra (ex-CHU Ibn Sina) |
+| [GST Tanger-Tétouan-Al Hoceïma](https://gst-tta.ma/) | Tanger-Tétouan-Al Hoceïma (nombre d'ESSP par province) |
+| [GST Fès-Meknès](https://gst-fm.ma/) | Fès-Meknès |
+
+Les autres régions n'ont pas encore de site de GST trouvé.
 
 <a id="formation-continue"></a>
 ## 5. Facultés de médecine et DU / DIU
@@ -186,7 +196,7 @@ Classés par besoin de formation. Entre parenthèses : la date de l'annonce ou d
 
 | Organisme (lien vers son site) | Rôle |
 |---|---|
-| **[ANAM](https://anam.ma/)** — Agence nationale de l'assurance maladie | régulation de l'AMO, ALD, tarifs ; la loi 07-22 (2023) confie l'encadrement technique de l'AMO à la Haute Autorité de la santé, dont le site n'est pas encore confirmé ; anam.ma ne répondait pas le 24/12/2026 |
+| **[ANAM](https://web.archive.org/web/20251118/https://anam.ma/anam/)** — Agence nationale de l'assurance maladie | régulation de l'AMO, ALD, tarifs. La [loi 07-22](documents/dahir-n-1-23-84-du-16-joumada-i-1445-30-novembre-2023-portan.md) (2023) confie l'encadrement technique de l'AMO à la Haute Autorité de la santé, dont le site n'est pas encore confirmé. Le site anam.ma a fermé en 2026 (toutes ses pages en erreur 404) : le lien mène à sa copie archivée de novembre 2025 |
 | **[CNSS](https://www.cnss.ma/)** — Caisse nationale de sécurité sociale | AMO du secteur privé, des indépendants et AMO Tadamon (ex-RAMED) |
 | **[CNOPS](https://www.cnops.org.ma/)** — Caisse nationale des organismes de prévoyance sociale | AMO du secteur public |
 
