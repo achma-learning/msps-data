@@ -4,6 +4,8 @@ _Last synced: 2026-12-23 @ 86e2c01 (+ adaptive archive.org pacing, second daily 
 ## 🎯 Final Goal
 A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goal: **save all MSPS guides and guidelines** (French mainly, also Arabic, rarely English; MSPS-only; legal texts included; posters, images and web pages too): every MSPS guide and PDF in one place, with the option to categorise them, a search page and an option to download. **We must keep a backup in the GitHub repo, so we have the data even if MSPS deletes a file.** Each page links to our GitHub copy and keeps a button for the MSPS online version. Files organised into folders/sub-folders with a clean root, links fixed (no `auth-`), PDFs given bookmarks when they lack them.
 
+**Ultimate plan (owner, 2026-12-24): not for now.** The data gathered here is meant to feed a tool later: a **health chatbot for the general practitioner in a centre de santé** (later for all practitioners, but the GP comes first), or a **RAG / AI assistant built on Morocco's official, up-to-date health guidelines** that answers with the passage, the document and its date. **For now we only gather data**: complete, official, the latest version marked (`superseded_by`), originals kept, text layer and bookmarks (`enhance_pdf.py`), extracts with their page (`data/extraits.yml`). Every choice made now should keep that future tool possible. Tracked as T038 and issue #15.
+
 **Done when:**
 - [ ] Every document from the sites in `relevant-website.txt` (sante.gov.ma Publications + Réglementation, CAPM, Sehati) is in `data/documents.yml` with a working (non-`auth-`) link
 - [x] Each document is browsable by theme, type and release year (tags 2024, 2025…), and findable by search
@@ -39,7 +41,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 
 ### Later
 - [ ] **T020** — Let new documents live on the Internet Archive only (no file in `archive/`; buttons point to the item) · start when: the repo nears 4.5 GB (2.3 GB on 2026-12-19) · decided 2026-12-19: plain git until then, never Git LFS · `(chat, GitHub limits)`
-- [ ] **T038** — RAG search over the database (ask a question → passage + document), Fandom-style wiki for the GP stays the core · start when: the owner says so (not now) · `(chat, #15)`
+- [ ] **T038** — The ultimate plan (see Final Goal): a GP health chatbot for the centre de santé, or a RAG assistant over Morocco's official, up-to-date guidelines (ask a question → passage + document + date + newer version if any); the Fandom-style wiki for the GP stays the core. Needs first: the whole catalogue gathered, latest versions marked, text layer for scans · start when: the owner says so (now we only gather data) · `(chat, #15)`
 - [ ] **T017** — Migrate from Material for MkDocs to Zensical · start when: before 2027-05-05 EOL · `(build warning)`
 
 ## ✔️ Done (latest 10)
