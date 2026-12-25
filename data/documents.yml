@@ -30465,7 +30465,7 @@ documents:
   theme: infectieux
   type: Référentiel
   source: SOMIPEV — production scientifique
-  url: null
+  url: https://somipev.ma/somibos/download/68/recommandations/7599/antibiotherapie-des-infections-osteo-articulaires-de-lenfant-recommandations-somipev-2.pdf
   source_page: https://somipev.ma/recommandations/
   lang: fr
   publisher: SOMIPEV
@@ -30484,7 +30484,7 @@ documents:
   theme: infectieux
   type: Référentiel
   source: SOMIPEV — production scientifique
-  url: null
+  url: https://somipev.ma/somibos/download/68/recommandations/7597/bronchiolite-aigue-du-nourrisson-recommandations-de-la-somipev-2023-2.pdf
   source_page: https://somipev.ma/recommandations/
   lang: fr
   publisher: SOMIPEV
@@ -30502,7 +30502,7 @@ documents:
   theme: infectieux
   type: Référentiel
   source: SOMIPEV — production scientifique
-  url: null
+  url: https://somipev.ma/somibos/download/68/recommandations/7598/diarrhees-aigues-de-lenfant-recommandations-somipev-2017-2.pdf
   source_page: https://somipev.ma/recommandations/
   lang: fr
   publisher: SOMIPEV
@@ -30521,7 +30521,7 @@ documents:
   theme: infectieux
   type: Référentiel
   source: SOMIPEV — production scientifique
-  url: null
+  url: https://somipev.ma/somibos/download/68/recommandations/7596/diarrhees-aigues-infectieuses-de-lenfant-recommandations-de-la-somipev-2022-2.pdf
   source_page: https://somipev.ma/recommandations/
   lang: fr
   publisher: SOMIPEV
@@ -30539,7 +30539,7 @@ documents:
   theme: infectieux
   type: Référentiel
   source: SOMIPEV — production scientifique
-  url: null
+  url: https://somipev.ma/somibos/download/68/recommandations/7603/infections-urinaires-de-lenfant-au-maroc-recommandations-pratiques-de-prise-en-charge-somipev-2025-2.pdf
   source_page: https://somipev.ma/recommandations/
   lang: fr
   publisher: SOMIPEV
@@ -30557,7 +30557,7 @@ documents:
   theme: infectieux
   type: Référentiel
   source: SOMIPEV — production scientifique
-  url: null
+  url: https://somipev.ma/somibos/download/68/recommandations/7595/recommandations-pratiques-pour-la-prise-en-charge-des-infections-urinaires-de-lenfant-au-maroc-somipev-2014-2.pdf
   source_page: https://somipev.ma/recommandations/
   lang: fr
   publisher: SOMIPEV
@@ -30576,7 +30576,7 @@ documents:
   theme: infectieux
   type: Référentiel
   source: SOMIPEV — production scientifique
-  url: null
+  url: https://somipev.ma/somibos/download/68/recommandations/7602/recommandations-pratiques-pour-la-prise-en-charge-des-meningites-bacteriennes-aigues-de-lenfant-au-maroc-actualisation-2021-2.pdf
   source_page: https://somipev.ma/recommandations/
   lang: fr
   publisher: SOMIPEV
@@ -30594,7 +30594,7 @@ documents:
   theme: infectieux
   type: Référentiel
   source: SOMIPEV — production scientifique
-  url: null
+  url: https://somipev.ma/somibos/download/68/recommandations/7600/recommandations-pratiques-pour-la-prise-en-charge-des-meningites-bacteriennes-aigues-de-lenfant-au-maroc-2.pdf
   source_page: https://somipev.ma/recommandations/
   lang: fr
   publisher: SOMIPEV
@@ -30613,7 +30613,7 @@ documents:
   theme: infectieux
   type: Référentiel
   source: SOMIPEV — production scientifique
-  url: null
+  url: https://somipev.ma/somibos/download/68/recommandations/7601/recommandations-pratiques-pour-la-prise-en-charge-des-pneumonies-communautaires-acquises-de-lenfant-au-maroc-2.pdf
   source_page: https://somipev.ma/recommandations/
   lang: fr
   publisher: SOMIPEV
@@ -30632,7 +30632,7 @@ documents:
   theme: infectieux
   type: Référentiel
   source: SOMIPEV — production scientifique
-  url: null
+  url: https://somipev.ma/somibos/download/68/recommandations/7594/shigella-donnees-epidemiologiques-et-recommandations-nationales-2.pdf
   source_page: https://somipev.ma/recommandations/
   lang: fr
   publisher: SOMIPEV
@@ -30997,7 +30997,7 @@ documents:
   publisher: SOMIPEV
   partners:
   - somipev
-  note: Texte court (48 Ko), page Ouvrages du site, ajouté le 4 août 2025.
+  note: Page Ouvrages du site, fichier ajouté le 4 août 2025.
   archive_error: à télécharger à la main sur somipev.ma (le site bloque les robots)
 - id: somipev-antibiotherapie-infection-urinaire-enfant
   title: L'antibiothérapie de l'infection urinaire chez l'enfant (SOMIPEV)
@@ -31011,7 +31011,8 @@ documents:
   publisher: SOMIPEV
   partners:
   - somipev
-  note: Texte court (48 Ko), page Ouvrages du site, ajouté le 4 août 2025. Voir aussi les recommandations de 2025 sur les infections urinaires de l'enfant.
+  note: 'Page Ouvrages du site, fichier ajouté le 4 août 2025. Peut-être le même texte que les recommandations de 2014 ou de 2025 sur les infections urinaires de l''enfant : à comparer quand le fichier
+    sera là (sinon `duplicate_of`).'
   archive_error: à télécharger à la main sur somipev.ma (le site bloque les robots)
 - id: dahir-1-58-295-maladies-mentales-1959
   title: Dahir n° 1-58-295 relatif à la prévention et au traitement des maladies mentales et à la protection des malades mentaux (BO n° 2429 du 15 mai 1959)
