@@ -67,13 +67,18 @@ alertes-du-capm-toxicologie-maroc-n-24-1er-trimestre-2015	https://www.sante.gov.
 algorithme-de-gestion-des-contacts-covid-19	https://www.sante.gov.ma/Documents/2020/coronavirus/PS/Algorithme%20de%20gestion%20des%20contacts.pdf	success	20240523030302	existing	0	2026-12-19
 algorithme-diagnostique-de-l-hypertension-arterielle-fevrier	https://extranet.who.int/ncdccs/Data/MAR_D1_algorithme%20diagnostic%20HTA%20%20Finale%20fevrier%202017%20avec%20logo.png	error:blocked-user			0	2026-12-24
 algorithmes-et-procedures-operationnelles-standards-de-prise	https://www.sante.gov.ma/Documents/2022/03/Algorithmes%20et%20POS%20de%20prise%20en%20charge%20de%20la%20TB%20VF%2013%20jan%202020.pdf	success	20220702223548	existing	0	2026-12-19
+ammps-liste-marocaine-des-medicaments-2026-12	https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments	error:blocked-user			0	2026-12-25
+ammps-medicaments-retires-2026-12	https://www.ammps.gov.ma/basesdedonnes/medicaments-retires	error:blocked-user			0	2026-12-25
 ammps-repertoire-medicaments-generiques-2026-01	https://www.ammps.gov.ma/repertoire-medicaments-generiques	error:blocked-user			0	2026-12-24
+ammps-vaccins-liberes-2026-12	https://www.ammps.gov.ma/basesdedonnes/vaccins-liberes	success	20261005000933	existing	0	2026-12-25
 an-overview-of-plants-causing-teratogenicity-fenugreek	https://www.capm-sante.ma/uploads/documents/Pub-Terato-2.pdf	success	20250315204620	existing	0	2026-12-19
 appui-a-la-mise-en-place-de-la-strategie-nationale-de-reduct	https://extranet.who.int/ncdccs/Data/MAR_B10_DOCUMENT%20D'ORIENTATION%20Strat%c3%a9gie%20-Alcool-Maroc.pdf	error:blocked-user			0	2026-12-24
 arabe	https://www.sante.gov.ma/PublishingImages/2023/09/Conseils-Voyageur/%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87.pdf	error:HTTP 503			1	2026-12-19
 arabe-2	https://www.sante.gov.ma/PublishingImages/2023/09/Conseils-Voyageur/Voyage-MAROC-ar.pdf	error:error:blocked-user			1	2026-12-19
+arrete-1850-96-tableau-b-substances-veneneuses	https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_4422_Ar.pdf%22%5D%7D&searched=1	error:blocked-user			0	2026-12-25
 arrete-2380-19	https://www.sante.gov.ma/Reglementation/DELEGATIONDESIGNATURE/arr%C3%AAt%C3%A9%202380-19.docx	error:HTTP 503			1	2026-12-19
 arrete-2849-18-du-3-septembre-2018-pour-delegation-de-signat	https://www.sante.gov.ma/Reglementation/DELEGATIONDESIGNATURE/2849.18.pdf	success	20220814162902	existing	0	2026-12-19
+arrete-650-26-indemnite-garde-astreinte	https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_7498_Ar.pdf%22%5D%7D&searched=1	error:blocked-user			0	2026-12-25
 arrete-conjoint-1486-09-concentration-iode-sel	https://www.onssa.gov.ma/wp-content/uploads/Reglementation/Réglementation%20Sectorielle/Produits%20Alimentaires/Sel%20Alimentaire/ARR.1486-09.FR.pdf	error:blocked-user			0	2026-12-24
 arrete-conjoint-2029-96-iodation-sel	https://www.onssa.gov.ma/wp-content/uploads/Reglementation/Réglementation%20Sectorielle/Produits%20Alimentaires/Sel%20Alimentaire/ARR.2029-96.FR.pdf	error:blocked-user			0	2026-12-24
 arrete-conjoint-281-16-etiquetage-nutritionnel	https://www.onssa.gov.ma/wp-content/uploads/2022/06/Reglementation/A.Reglementation-Transversale/4.%20Conformite-des-Produits/4.1.%20Etiquetage/ARR.281-16.FR.pdf	error:blocked-user			0	2026-12-24
@@ -253,6 +258,7 @@ arrete-n-929-06-du-15-mai-2006-completant-l-arrete-n-2517-05	https://www.sante.g
 arrete-n-990-06-du-18-mai-2006-portant-approbation-de-la-con	https://www.sante.gov.ma/Reglementation/ASSURANCEMALADIE/990-06.pdf	success	20220814162616	existing	0	2026-12-19
 arrete-numero-269-16-du-25-mars-2016-agreant-l-hopital-cheik	https://www.sante.gov.ma/Reglementation/REGLEMENTATIONDESPRATIQUESMEDICALES/269-16.pdf	success	20170712122228	existing	0	2026-12-19
 arrete-residentiel-relatif-au-code-de-deontologie-des-medeci	https://www.sante.gov.ma/Reglementation/ProfSante/Documents/CODMEDEC.pdf	success	20160528015528	existing	0	2026-12-19
+arretes-1250-a-1253-25-constat-deces-inhumation	https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_7482_Ar.pdf%22%5D%7D&searched=1	error:blocked-user			0	2026-12-25
 arretes-du-ministre-de-la-sante-n-198-19-199-19-du-14-janvie	https://www.sante.gov.ma/Reglementation/DELEGATIONDESIGNATURE/arr%C3%A9t%C3%A9s%20n%20198.19;%20199.19.pdf	error:error:blocked-user			1	2026-12-19
 arretes-du-ministre-de-la-sante-n-3288-17-3316-17-pour-deleg	https://www.sante.gov.ma/Reglementation/DELEGATIONDESIGNATURE/%D9%82%D8%B1%D8%A7%D8%B1%D9%8A%D9%86%20%D8%B1%D9%82%D9%85%203288.17%20%D9%88%203316.17%20%D8%A8%D8%AA%D9%81%D9%88%D9%8A%D8%B6%20%D8%A7%D9%84%D8%A7%D9%85%D8%B6%D8%A7%D8%A1%20%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D9%82%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B5%D9%81%D9%82%D8%A7%D8%AA.pdf	success	20220814162911	existing	0	2026-12-19
 arretes-du-ministre-de-la-sante-n-504-18-505-15-524-18-pour	https://www.sante.gov.ma/Reglementation/DELEGATIONDESIGNATURE/%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A8%D8%AA%D9%81%D9%88%D9%8A%D8%B6%20%D8%A7%D9%84%D8%A7%D9%85%D8%B6%D8%A7%D8%A1%20%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D9%82%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B5%D9%81%D9%82%D8%A7%D8%AA%20%20%D8%B5%D8%A7%D8%AF%D8%B1%D8%A9%20%D9%81%D9%8A%2023%20%D9%8A%D9%86%D8%A7%D9%8A%D8%B1%202018.pdf	success	20220814162856	existing	0	2026-12-19
@@ -583,6 +589,7 @@ covid-19-situation-epidemiologique-au-03-avril-2020	https://www.sante.gov.ma/Pub
 cyproheptadine-un-large-mesusage-qui-perdure-09-2020	https://www.capm-sante.ma/alerte/details/12	success	20250906185736	existing	0	2026-12-19
 d-e-l-m-bulletin-epidemiologique-bilan-2006	https://www.sante.gov.ma/Publications/Bulletins/Documents/final%202006.pdf	success	20150922093150	existing	0	2026-12-19
 dahir-1-16-82-du-22-juin-2016-portant-promulgation-de-la-loi	https://www.sante.gov.ma/Reglementation/PRATIQUEDESMETIERSDESANTEDANSLESECTEURPRIVE/Loi%2043-13%20Exercice%20des%20Professions%20Infermi%C3%A8re.pdf	success	20261007212258	existing	0	2026-12-19
+dahir-1-58-295-maladies-mentales-1959	https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_2429_Ar.pdf%22%5D%7D&searched=1	error:blocked-user			0	2026-12-25
 dahir-du-12-rebia-ii-1341-2-decembre-1922-portant-reglement	https://www.sante.gov.ma/Reglementation/REGLEMENTATIONAPPLICABLEAUPRODUITSDESANTE/dahir%2002%2012%201922%20la%20d%C3%A9tention%20et%20l'usage%20des%20substances%20v%C3%A9n%C3%A9neuses.pdf	success	20220814162706	existing	0	2026-12-19
 dahir-du-25-aout-1914-portant-reglementation-des-etablisseme	https://www.sante.gov.ma/Reglementation/ProtectionSante/Documents/Dahir%20du%2025%20ao%C3%BBt%201914.pdf	success	20220302012248	existing	0	2026-12-19
 dahir-du-27-joumada-ii-1374-relatif-a-l-ordre-des-sages-femm	https://www.sante.gov.ma/Reglementation/ProfSante/Documents/ORDRE-SAGE.pdf	error:error:blocked-user			1	2026-12-19
@@ -636,6 +643,8 @@ decision-du-ministre-de-la-sante-relative-aux-recherches-bio-2	https://www.sante
 decision-n-05416-du-3-avril-2018-portant-designation-des-mem	https://www.sante.gov.ma/Reglementation/REGLEMENTATIONDESPRATIQUESMEDICALES/D%C3%A9cision%20n%2005416%20portant%20d%C3%A9signation%20des%20memebres%20du%20conseil%20consultatif%20de%20transportation%20d'organes.pdf	success	20220814162516	existing	0	2026-12-19
 decret-2-19-328-du-29-aout-2019-portant-application-du-decre	https://www.sante.gov.ma/Reglementation/ASSURANCEMALADIE/d%C3%A9cret%202-19-328%20portant%20application%20du%20d%C3%A9cret-loi%2018781%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20de%20la%20Caisse%20marocaine%20de%20l%E2%80%99assurance%20maladie.pdf	success	20220814162556	existing	0	2026-12-19
 decret-2-21-146-pratique-des-soins-infirmiers-et-le-decret-2	https://www.sante.gov.ma/Reglementation/Guidesetmanuel/BO_6983_Ar-1.pdf	error:error:blocked-user			1	2026-12-19
+decret-2-24-226-statut-type-professionnels-sante-gst	https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_7423_Ar.pdf%22%5D%7D&searched=1	error:blocked-user			0	2026-12-25
+decret-2-25-615-attributions-organisation-msps-2026	https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_7487_Ar.pdf%22%5D%7D&searched=1	error:blocked-user			0	2026-12-25
 decret-loi-n-2-18-781-du-10-octobre-2018-portant-sur-la-crea	https://www.sante.gov.ma/Reglementation/ASSURANCEMALADIE/d%C3%A9cret-loi%20n%C2%B0%202.18.781.pdf	success	20220814162534	existing	0	2026-12-19
 decret-loi-n-2-20-503-du-7-aout-2020-completant-le-decret-lo	https://www.sante.gov.ma/Reglementation/Actualits/D%C3%A9cret%20loi%20n%C2%B0%202-20-503%20Etat%20d'urgence%20sanitaire.pdf	success	20220814162153	existing	0	2026-12-19
 decret-n-1895-21-du-ministre-de-la-sante-en-date-du-4-dhul-h	https://www.sante.gov.ma/Reglementation/FORMATIONSETUDESETSPECIALITES/BO_7018_Ar.pdf	error:error:blocked-user			1	2026-12-19
@@ -1276,6 +1285,7 @@ logigramme-filieres-de-soins-sca	https://www.sante.gov.ma/Documents/2023/03/Logi
 logigramme-sca-st-negatif	https://www.sante.gov.ma/Documents/2023/03/Logigramme%20SCA%20ST%20n%C3%A9gatif.png	error:HTTP 503			1	2026-12-19
 logigramme-sca-st-positif	https://www.sante.gov.ma/Documents/2023/03/Logigramme%20SCA%20ST%20positif.png	error:HTTP 503			1	2026-12-19
 loi-08-22-gst-loi-10-22-agence-medicaments-loi-11-22-agence	https://www.sante.gov.ma/Reglementation/Actualits/BO_7213_Ar-9.pdf	success	20260808064718	existing	0	2026-12-19
+loi-09-08-protection-donnees-personnelles-2009	https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_5711_Ar.pdf%22%5D%7D&searched=1	error:blocked-user			0	2026-12-25
 loi-n-03-94-relative-au-don-au-prelevement-et-a-l-utilisatio	https://www.sante.gov.ma/Reglementation/Sang_Hum/Documents/sang%20%28ar%29/LOI/03-94.pdf	success	20230202102803	existing	0	2026-12-19
 loi-n-131-13-relative-a-l-exercice-de-la-medecine-bo-n-6344	https://www.sante.gov.ma/Publications/Documents/publications/loi%20131-13%20Fr.pdf	success	20261207123616	existing	0	2026-12-19
 loi-n-131-13-relative-a-l-exercice-de-la-medecine-promulguee	https://www.sante.gov.ma/Reglementation/PRATIQUEDESMETIERSDESANTEDANSLESECTEURPRIVE/Loi_131.13_Fr.pdf	error:error:blocked-user			1	2026-12-19
@@ -1721,11 +1731,24 @@ situation-epidemiologique-de-la-rougeole-au-maroc-semaine-9	https://www.sante.go
 situation-epidemiologique-de-la-tuberculose-au-maroc-annee-2	https://www.sante.gov.ma/Documents/2016/03/Situation_%C3%A9pidimio_de_la_TB_au_Maroc__2015%20Fr%20V%2020%20%20mars.pdf	success	20260614041702	existing	0	2026-12-19
 situation-epidemiologique-et-progres-de-la-riposte-au-sida-2	https://www.sante.gov.ma/Documents/2019/VIH/Situation%20%C3%A9pid%C3%A9miologique%20et%20progr%C3%A8s%20de%20la%20riposte%20au%20Sida.pdf	success	20220411175553	existing	0	2026-12-19
 soins-essentiels-meres-nouveau-nes-2018	https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-soins-essentiels-pour-la-mere-et-le-nn-mnx38-fu-h48msgd8y2ahtjx.pdf?sfvrsn=d3a3a108_2	error:blocked-user			0	2026-12-24
+somipev-antibiotherapie-angines	https://somipev.ma/somibos/download/71/ouvrages/7576/antibiotherapie-des-angines-2.pdf	error:blocked-user			0	2026-12-25
+somipev-antibiotherapie-infection-urinaire-enfant	https://somipev.ma/somibos/download/71/ouvrages/7575/lantibiotherapie-de-linfection-urinaire-chez-lenfant-2.pdf	error:blocked-user			0	2026-12-25
+somipev-calendrier-vaccinal-2023	https://somipev.ma/somibos/download/69/guidelines/7591/calendrier-vaccinal-2023-reflexions-et-proposition-dune-harmonisation-2.pdf	error:blocked-user			0	2026-12-25
+somipev-calendrier-vaccinal-2025	https://somipev.ma/somibos/download/69/guidelines/7593/calendrier-vaccinal-2025-2.pdf	error:blocked-user			0	2026-12-25
+somipev-calendrier-vaccinal-2027	https://somipev.ma/somibos/download/69/guidelines/8016/calendrier-vaccinal-2027.pdf	error:blocked-user			0	2026-12-25
+somipev-guide-anti-infectieux-pediatrie-2008	https://somipev.ma/somibos/download/69/guidelines/7589/guide-marocain-des-anti-infectieux-en-pediatrie-2008.pdf	error:blocked-user			0	2026-12-25
+somipev-guide-antibiotherapie-pediatrique-2023	https://somipev.ma/somibos/download/69/guidelines/7587/guide-de-lantibiotherapie-pediatrique-edition-2023-2.pdf	error:blocked-user			0	2026-12-25
+somipev-guide-antibiotherapie-pediatrique-2027	https://somipev.ma/somibos/download/69/guidelines/8015/guide-dantibiotherapie-pediatrique-edition-2027.pdf	error:blocked-user			0	2026-12-25
+somipev-guide-bacteries-pathogenes-2017	https://somipev.ma/somibos/download/69/guidelines/7590/guide-pratique-des-bacteries-pathogenes-edition-2017-2.pdf	error:blocked-user			0	2026-12-25
+somipev-guide-marocain-de-vaccinologie-2010	https://somipev.ma/somibos/download/69/guidelines/7588/guide-marocain-de-vaccinologie-2.pdf	error:blocked-user			0	2026-12-25
+somipev-guide-pratique-vaccinologie-2027	https://somipev.ma/somibos/download/69/guidelines/8014/guide-pratique-de-vaccinologie-2027.pdf	error:blocked-user			0	2026-12-25
+somipev-tuberculose-enfant-adolescent-2025	https://somipev.ma/somibos/download/69/guidelines/7592/tuberculose-chez-lenfant-et-ladolescent-2025-guide-de-diagnostic-et-de-prise-en-charge-pour-les-professionnels-de-la-sante-2.pdf	error:blocked-user			0	2026-12-25
 sommeil-cest-la-sante	https://sehati.gov.ma/article/sommeil_cest_la_sante	error:error:blocked-user			1	2026-12-19
 sphygmomanometres-et-risque-dexposition-au-mercure-10-2016	https://www.capm-sante.ma/alerte/details/9	success	20250617095523	existing	0	2026-12-19
 statut-du-personnel-temporaire-des-administrations-publiques	https://www.sante.gov.ma/Reglementation/Cov_Med/Documents/STATUTS/Statut%20du%20personnel%20temporaire.pdf	success	20220303015431	existing	0	2026-12-19
 steps-maroc-2017-2018-fiche-de-resultats	https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/download/4060	error:blocked-user			0	2026-12-24
 steps-maroc-2017-2018-fiche-tabac	https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/download/4061	error:blocked-user			0	2026-12-24
+strategie-cooperation-maroc-oms-2023-2027	https://iris.who.int/server/api/core/bitstreams/d1d851bb-fda0-4f72-a6ef-f453fd67f695/content	success	20260920024048	existing	0	2026-12-25
 strategie-nationale-de-depistage-et-de-confirmation-du-vih-2	https://www.sante.gov.ma/Documents/2023/11/strat%C3%A9gie%20d%C3%A9pistage%202021-2026.pdf	success	20260613152433	existing	0	2026-12-19
 strategie-nationale-de-developpement-du-secteur-de-la-sante	https://extranet.who.int/ncdccs/Data/MAR_B8_s21_Strat%c3%a9gie%20sant%c3%a9%20bucco%20dentaire.pdf	error:blocked-user			0	2026-12-24
 strategie-nationale-de-financement-de-la-sante-avril-2021	https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_Strat%C3%A9gie-Nationale-Financement-de-la-Sant%C3%A9_2021.pdf	error:blocked-user			0	2026-12-24
