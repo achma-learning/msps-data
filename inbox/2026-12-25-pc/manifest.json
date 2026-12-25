@@ -1,0 +1,227 @@
+[
+ {
+  "file": "files/revue-toxicologie-maroc-n36-2018-original-65.pdf",
+  "title": "Revue Toxicologie Maroc n° 36 (2018) : les intoxications au méthanol — ORIGINAL",
+  "todo": "revue-toxicologie-maroc-n36-2018-les-intoxications-au-methan (sha256 = original_sha256 du catalogue)",
+  "url": "https://www.capm-sante.ma/uploads/documents/65.pdf",
+  "wayback": "https://web.archive.org/web/20221111042039id_/https://www.capm-sante.ma/uploads/documents/65.pdf",
+  "size": 3190443,
+  "sha256": "829a2d4d169c6a8f5708ccfe21b705c6650479d53218f0d065e8599ee4f9635d"
+ },
+ {
+  "file": "files/2018-02_06-2.pdf",
+  "title": "Stratégie nationale de santé scolaire et universitaire (diaporama)",
+  "todo": "aucun ; comparer avec la stratégie SSU 2011 du wiki",
+  "url": "https://santejeunes.ma/wp-content/uploads/2018/02/06-2.pdf",
+  "wayback": "https://web.archive.org/web/20180329015811id_/http://santejeunes.ma:80/wp-content/uploads/2018/02/06-2.pdf",
+  "size": 6864386,
+  "sha256": "94dfb1c1512eb06a9d748b13192b8ac53eb09ac9ff370e27462606aa8f278b22"
+ },
+ {
+  "file": "files/2018-02_08.pdf",
+  "title": "Plan stratégique national de promotion de la santé mentale des enfants, des adolescents et des jeunes",
+  "todo": "Plan stratégique santé mentale (la liste dit 2020 ; vérifier l'année)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2018/02/08.pdf",
+  "wayback": "https://web.archive.org/web/20180712162616id_/http://santejeunes.ma:80/wp-content/uploads/2018/02/08.pdf",
+  "size": 655567,
+  "sha256": "7b22c84546e2e9b9e2ad207e36768480a4b07cd78dbcbd588951d662972af8d0"
+ },
+ {
+  "file": "files/2019-04_01-3.pdf",
+  "title": "Programme national de santé scolaire et universitaire : guide des activités 2011",
+  "todo": "Guide des activités du PNSSU (2011)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/01-3.pdf",
+  "wayback": "https://web.archive.org/web/20250504074928id_/https://santejeunes.ma/wp-content/uploads/2019/04/01-3.pdf",
+  "size": 988896,
+  "sha256": "aac3859cada2f3b6f49bfb6ed4af8b2b529a01f7d770a31ad531a40be6db2dd9"
+ },
+ {
+  "file": "files/2019-04_01.pdf",
+  "title": "Rapport de l'enquête mondiale sur la santé des élèves en milieu scolaire (GSHS)",
+  "todo": "Rapport GSHS complet (2010 ou 2016 : vérifier l'édition)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/01.pdf",
+  "wayback": "https://web.archive.org/web/20240905092051id_/http://santejeunes.ma/wp-content/uploads/2019/04/01.pdf",
+  "size": 4692063,
+  "sha256": "008444a974c4300bb7b977f091333745b2bdb8826e5c5f3da3ae75a8910e72b8"
+ },
+ {
+  "file": "files/2019-04_02-4.pdf",
+  "title": "دليل مقتضب حول خدمات الصحة المدرسية والجامعية (avril 2012)",
+  "todo": "aucun (nouveau)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/02-4.pdf",
+  "wayback": "https://web.archive.org/web/20240812122730id_/https://santejeunes.ma/wp-content/uploads/2019/04/02-4.pdf",
+  "size": 28692282,
+  "sha256": "f475b20632570219e932881f5d63c411a0a0081c86ea4784d5ec2e8d3286ba8f"
+ },
+ {
+  "file": "files/2019-04_03-4.pdf",
+  "title": "Opération nationale de dépistage et de prise en charge des problèmes de santé de la population scolaire : manuel des intervenants",
+  "todo": "Opération nationale de dépistage",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/03-4.pdf",
+  "wayback": "https://web.archive.org/web/20240801154737id_/http://santejeunes.ma/wp-content/uploads/2019/04/03-4.pdf",
+  "size": 1568910,
+  "sha256": "910267bfc841bd6f77e74a8cb5e74d2ba2368d3ba863ba4469fcbd5c9f3c54ba"
+ },
+ {
+  "file": "files/2019-04_03-5.pdf",
+  "title": "Techniques de conseil en santé des jeunes : module du formateur (2011)",
+  "todo": "Technique(s) de conseil en santé des jeunes ; fichier 03-5.pdf",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/03-5.pdf",
+  "wayback": "https://web.archive.org/web/20240801135621id_/http://santejeunes.ma/wp-content/uploads/2019/04/03-5.pdf",
+  "size": 1549963,
+  "sha256": "67685183d3a9995ebded013949153b31eaeb5deb4c37621a5bf127b464e086f0"
+ },
+ {
+  "file": "files/2019-04_04_.pdf",
+  "title": "Santé et développement des jeunes : guide d'éducation parentale",
+  "todo": "Santé et développement des jeunes (à confirmer)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/04_.pdf",
+  "wayback": "https://web.archive.org/web/20240812113626id_/https://santejeunes.ma/wp-content/uploads/2019/04/04_.pdf",
+  "size": 10471638,
+  "sha256": "eca112a5f04fb88658a6b1f8ef0fb9dec8d40fd6c5d17c83fb53100f0b466882"
+ },
+ {
+  "file": "files/2019-04_05-3.pdf",
+  "title": "Manuel d'organisation et de fonctionnement des Espaces Santé Jeunes, édition II, mars 2012",
+  "todo": "Manuel ESJ édition II (2012)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/05-3.pdf",
+  "wayback": "https://web.archive.org/web/20220608222841id_/http://santejeunes.ma/wp-content/uploads/2019/04/05-3.pdf",
+  "size": 734364,
+  "sha256": "1758b53b514a9850f80a72cf4e191a674b2735202cd40e9b8ca9fc187f344655"
+ },
+ {
+  "file": "files/2019-04_05-4.pdf",
+  "title": "Circulaire n° 434 du 22 mars 2011 : désignation d'un point focal régional",
+  "todo": "Circulaire n° 434 (2011)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/05-4.pdf",
+  "wayback": "https://web.archive.org/web/20240808012709id_/http://santejeunes.ma/wp-content/uploads/2019/04/05-4.pdf",
+  "size": 1649347,
+  "sha256": "76ac67de051bc457c3db541a368ac5579e8b06d4b560508969cd8007a4f6fb39"
+ },
+ {
+  "file": "files/2019-04_05_.pdf",
+  "title": "Référentiel d'éducation à la santé des jeunes (mai 2012)",
+  "todo": "Référentiel d'éducation à la santé des jeunes (13 MB)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/05_.pdf",
+  "wayback": "https://web.archive.org/web/20240801135536id_/http://santejeunes.ma/wp-content/uploads/2019/04/05_.pdf",
+  "size": 14086735,
+  "sha256": "b7b245516e2edf8cbad4ae798521f7dd57fc295c478a298ddd31ba706ec6c51a"
+ },
+ {
+  "file": "files/2019-04_06-3.pdf",
+  "title": "Manuel d'organisation et de fonctionnement des centres de référence de santé scolaire et universitaire (2015)",
+  "todo": "Manuel d'organisation des CRSSU",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/06-3.pdf",
+  "wayback": "https://web.archive.org/web/20240920225448id_/https://santejeunes.ma/wp-content/uploads/2019/04/06-3.pdf",
+  "size": 9242821,
+  "sha256": "d7a4cf4be57fa74efbe416bbd7deaeb435e5fa1978d512f38566455a3dc2754f"
+ },
+ {
+  "file": "files/2019-04_06-4.pdf",
+  "title": "تعزيز صحة الشباب : دليل المربين للتربية والتثقيف الصحي (octobre 2014)",
+  "todo": "تعزيز صحة الشباب : دليل المربين",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/06-4.pdf",
+  "wayback": "https://web.archive.org/web/20240812192214id_/https://santejeunes.ma/wp-content/uploads/2019/04/06-4.pdf",
+  "size": 16350798,
+  "sha256": "8888490652ca31db6d5721e4f8d261b91d099bbb826a54d8f565073fe80b673a"
+ },
+ {
+  "file": "files/2019-04_06-5.pdf",
+  "title": "Circulaire n° 13440 du 28 mai 2009 : redynamisation des activités de l'équipe mobile",
+  "todo": "Circulaire n° 13440 (la liste dit 2019 ; le tampon dit 2009)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/06-5.pdf",
+  "wayback": "https://web.archive.org/web/20240705095429id_/http://santejeunes.ma/wp-content/uploads/2019/04/06-5.pdf",
+  "size": 2293902,
+  "sha256": "19a9c054dd2f3c8499203f5cd8274a16c68c72a6c0e1140af25476dba7a172ff"
+ },
+ {
+  "file": "files/2019-04_07_.pdf",
+  "title": "« Établissements sans tabac » (diaporama)",
+  "todo": "fichier 07_.pdf",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/07_.pdf",
+  "wayback": "https://web.archive.org/web/20250507073210id_/http://santejeunes.ma/wp-content/uploads/2019/04/07_.pdf",
+  "size": 5862778,
+  "sha256": "1432b863134d740d9b39a34f3a3e28fae671f977060375e650d1c31be4cdddb2"
+ },
+ {
+  "file": "files/2019-04_08-1.pdf",
+  "title": "Circulaire n° 1555 (1997) : مصحات مدرسية داخل المؤسسات التعليمية",
+  "todo": "Circulaire n° 1555 (1997) ; fichier 08-1.pdf",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/08-1.pdf",
+  "wayback": "https://web.archive.org/web/20240812164529id_/https://santejeunes.ma/wp-content/uploads/2019/04/08-1.pdf",
+  "size": 490903,
+  "sha256": "b680f523e6f0d2339f302f23d8e207b62516ddebd9a013706b35f4d13daff8fa"
+ },
+ {
+  "file": "files/2019-04_circulaire-SNSS-2018-2019.pdf",
+  "title": "Circulaire conjointe : Semaine nationale de la santé scolaire 2018-2019 (11 avril 2019)",
+  "todo": "Circulaire SNSS 2018-2019",
+  "url": "https://santejeunes.ma/wp-content/uploads/2019/04/circulaire-SNSS-2018-2019.pdf",
+  "wayback": "https://web.archive.org/web/20240812100629id_/https://santejeunes.ma/wp-content/uploads/2019/04/circulaire-SNSS-2018-2019.pdf",
+  "size": 924438,
+  "sha256": "6360fd6ea5264b650502f19e1b09aa6f76e2a03cd388d32e29f176d5adc75d5b"
+ },
+ {
+  "file": "files/2020-02_2.pdf",
+  "title": "Stratégie nationale de promotion de la santé des jeunes au Maroc (2011)",
+  "todo": "Stratégie nationale santé des jeunes (2011)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2020/02/2.pdf",
+  "wayback": "https://web.archive.org/web/20240419210956id_/http://santejeunes.ma/wp-content/uploads/2020/02/2.pdf",
+  "size": 16697976,
+  "sha256": "a3da6d34a70ec611fc101bbaae20be2c8464acf2ecf9f904eb1a784160a8bae3"
+ },
+ {
+  "file": "files/2020-03_4.pdf",
+  "title": "معارف ومواقف وممارسات الآباء في مجال تربية أبنائهم المراهقين والشباب على الصحة (mars 2012)",
+  "todo": "Enquête CAP des parents",
+  "url": "https://santejeunes.ma/wp-content/uploads/2020/03/4.pdf",
+  "wayback": "https://web.archive.org/web/20240526033405id_/https://santejeunes.ma/wp-content/uploads/2020/03/4.pdf",
+  "size": 3082755,
+  "sha256": "566f52bf397f6d70b6474549c361c1940c95848d46a85ca375cba980ff1aff0b"
+ },
+ {
+  "file": "files/2020-03_6.pdf",
+  "title": "Rapport de l'enquête épidémiologique sur le tabagisme chez les jeunes scolarisés (GYTS 2006, octobre 2006)",
+  "todo": "Enquête GYTS 2006 (rapport complet)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2020/03/6.pdf",
+  "wayback": "https://web.archive.org/web/20240812145241id_/https://santejeunes.ma/wp-content/uploads/2020/03/6.pdf",
+  "size": 265993,
+  "sha256": "74e72d816a5baa35d1a5c2459e506f0833d645a82676c44e5c6f2a3330318148"
+ },
+ {
+  "file": "files/2021-05_importance-sevrage-tabagique-covid19-webinaire.pdf",
+  "title": "Importance du sevrage tabagique à l'ère de la Covid-19 (webinaire ; titre tiré du nom de fichier)",
+  "todo": "aucun (nouveau)",
+  "url": "https://santejeunes.ma/wp-content/uploads/2021/05/Importance-du-sevrage-tabagique-%C3%A0-l%C3%A8re-de-la-Covid19-webinaire.pdf",
+  "wayback": "https://web.archive.org/web/20250324042724id_/https://santejeunes.ma/wp-content/uploads/2021/05/Importance-du-sevrage-tabagique-%C3%A0-l%C3%A8re-de-la-Covid19-webinaire.pdf",
+  "size": 15208790,
+  "sha256": "f7335dee403bba2d3796aa43c6d8cc0862c53c00525f09b1faa4dd14d2b8bf10"
+ },
+ {
+  "file": "files/2021-11_Circulaire-VMS-DRS0001.pdf",
+  "title": "Circulaire n° 71/19 (tampon) du 1er novembre 2021 : opération nationale de dépistage et de prise en charge",
+  "todo": "complète « Opération nationale de dépistage »",
+  "url": "https://santejeunes.ma/wp-content/uploads/2021/11/Circulaire-VMS-DRS0001.pdf",
+  "wayback": "https://web.archive.org/web/20240705214046id_/http://santejeunes.ma/wp-content/uploads/2021/11/Circulaire-VMS-DRS0001.pdf",
+  "size": 2120551,
+  "sha256": "3152682e068a09fb48870ed4f24b2b443f62ba7982574f8bc02700d74c1cdd79"
+ },
+ {
+  "file": "files/2022-05_brochure.pdf",
+  "title": "Brochure en arabe sur les maladies dentaires",
+  "todo": "Supports de la semaine 2021-2022 : brochure",
+  "url": "https://santejeunes.ma/wp-content/uploads/2022/05/brochure.pdf",
+  "wayback": "https://web.archive.org/web/20240619235638id_/http://santejeunes.ma/wp-content/uploads/2022/05/brochure.pdf",
+  "size": 267200,
+  "sha256": "13a2af59de095f14f871c94db7987c34263eaa31e6ba6eceef66cd9349bf645a"
+ },
+ {
+  "file": "files/2024-02_Guide-ESJ-version-finale.pdf",
+  "title": "Manuel d'organisation et de fonctionnement des Espaces Santé Jeunes, version finale (mise en ligne 02/2024)",
+  "todo": "aucun ; comparer avec manuel-espaces-sante-jeunes-2020",
+  "url": "https://santejeunes.ma/wp-content/uploads/2024/02/Guide-ESJ-version-finale.pdf",
+  "wayback": "https://web.archive.org/web/20240813044624id_/https://santejeunes.ma/wp-content/uploads/2024/02/Guide-ESJ-version-finale.pdf",
+  "size": 23651290,
+  "sha256": "b95453893137673383b0f57a25e601b990938cf651b9adc50ab1443b818e2707"
+ }
+]
