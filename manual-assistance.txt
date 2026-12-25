@@ -85,11 +85,11 @@ TODO | wayback-wanted.tsv | 297 files the wiki lacks, chosen from the PR #39 lis
 
 PAUSED 2026-12-25 (owner) | legal-ai-essential-laws | when the State's Legal AI opens (https://legal.ai.mmsp.gov.ma, « bientôt disponible » on 24 Dec. 2026), ask it for the laws every GP must know, with the prompt in issue #33 (French or Arabic), and paste its answer in the chat; Claude checks each text against an official copy (Bulletin officiel, Adala, sante.gov.ma) before adding it, and skips those already in the wiki | https://github.com/achma-learning/msps-data/issues/33
 
-TODO | idarati-ai-procedures | ask Idarati AI (https://chatbot.idarati.ma, open) for the health procedures and their official forms, with the prompt in issue #35, and paste its answer in the chat; type no personal data (name, CIN) in the chatbot | https://github.com/achma-learning/msps-data/issues/35
+TODO | idarati-ai-procedures | ask Idarati AI (https://chatbot.idarati.ma, open) for the health procedures and their official forms, with the prompt in issue #35, and paste its answer in the chat; type no personal data (name, CIN) in the chatbot — 2026-12-25: a first answer (5 Ministry procedures) is sorted in issue #35; more short questions, one at a time, are welcome | https://github.com/achma-learning/msps-data/issues/35
 
 ## The owner's own folders
 
-TODO | onedrive-edu inventory | official MSPS documents in « OneDrive edu » not yet in the catalogue (sha256 check against data/documents.yml), copied out with inventory.tsv, zipped — requested from the owner's PC session 2026-12-24 | E:\OneDrive - uca.ac.ma\OneDrive edu
+DONE 2026-12-24 | onedrive-edu inventory | official MSPS documents in « OneDrive edu » not yet in the catalogue (sha256 check against data/documents.yml), copied out with inventory.tsv, zipped — requested from the owner's PC session 2026-12-24; received the same day (49,984 files listed, 56 candidates in 7 zips: 13 new documents, 4 originals found nowhere else; search.md method 9) | E:\OneDrive - uca.ac.ma\OneDrive edu
 
 ## santejeunes.ma (Ministry youth-health site, Division de la santé scolaire et universitaire): open each address in your own Chrome, click the download button, drag the files into the cloud conversation
 # Scripts get a bot check (« One moment, please… », HTTP 200 with a reload script) then 401: the sandbox and the PC session's automated Chrome alike (2026-12-24).
