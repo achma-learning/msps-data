@@ -23,7 +23,7 @@ Duplicates: an entry with `duplicate_of: <id>` has no file and is left out of ev
 page only redirects to the kept entry, so links that were already shared keep working.
 """
 from collections import defaultdict
-import csv, io, json
+import csv, io, json, urllib.parse
 from pathlib import Path
 import yaml
 from mkdocs.structure.files import File
@@ -74,6 +74,9 @@ PARTNERS = {
     "fls": ("Fondation Lalla Salma", "https://www.contrelecancer.ma/fr/",
             "document élaboré ou publié avec la Fondation Lalla Salma – Prévention et traitement des cancers "
             "(aujourd'hui Association Lalla Salma de lutte contre le cancer)"),
+    "somipev": ("SOMIPEV", "https://somipev.ma/category/production-scientifique/",
+                "recommandation ou guide de la Société marocaine d'infectiologie pédiatrique et de vaccinologie "
+                "(société savante, pas un texte du Ministère ; ajoutée au catalogue à la demande du propriétaire)"),
 }
 
 def on_config(config):
@@ -154,14 +157,24 @@ def _bundle_url(d, kind):
 def _md(s):  # escape table-breaking chars
     return (s or "").replace("|", "∣").replace("\n", " ")
 
+# Who serves the `url`, for its button: most are the ministry's sites, the rest must not be called "MSPS".
+SITE_NAMES = [("sante.gov.ma", "MSPS"), ("sehati.gov.ma", "MSPS"), ("santejeunes.ma", "MSPS"), ("capm-sante.ma", "CAPM"),
+              ("bo.ai.mmsp.gov.ma", "BO Search"), ("who.int", "OMS"), ("hcp.ma", "HCP"), ("inh.ma", "INH"),
+              ("ammps.gov.ma", "AMMPS"), ("onssa.gov.ma", "ONSSA"), ("data.gov.ma", "data.gov.ma"),
+              ("contrelecancer.ma", "Fondation Lalla Salma"), ("somipev.ma", "SOMIPEV"), ("archive.org", "Internet Archive")]
+
+def _site(url):
+    host = (urllib.parse.urlsplit(url).hostname or "").lower()
+    return next((name for dom, name in SITE_NAMES if host == dom or host.endswith("." + dom)), "officielle")
+
 def _download(d, rel):
-    """Table cell: GitHub backup (always first) + official MSPS link."""
+    """Table cell: GitHub backup (always first) + online link, named after its site."""
     out = []
     if d.get("file"):
         ext = d["file"].rsplit(".", 1)[-1].upper()
         out.append(f"[:material-github: {ext}]({_gh(d)} \"Copie GitHub\")")
     if d.get("url"):
-        out.append(f"[:material-web: MSPS]({d['url']} \"Version en ligne MSPS\")")
+        out.append(f"[:material-web: {_site(d['url'])}]({d['url']} \"Version en ligne {_site(d['url'])}\")")
     return " · ".join(out) or "—"
 
 def _year(d):
@@ -230,6 +243,7 @@ def _doc_page(d):
     v = VERSIONS.get(d["id"])
     if v:
         tags.append("Dernière version" if v["latest"] == d["id"] else "Ancienne version")
+    tags = list(dict.fromkeys(tags))  # a publisher that is also a partner (SOMIPEV) is tagged once
     fm = yaml.safe_dump({"title": d["title"], "tags": tags, "hide": ["toc"]}, allow_unicode=True, width=1000)
     lines = [f"---\n{fm}---\n", f"# {d['title']}\n"]
     if v and v["latest"] != d["id"]:
@@ -271,7 +285,7 @@ def _doc_page(d):
         label = "Original sur l'Internet Archive" if _ia_original(d) else "Copie sur l'Internet Archive"
         lines.append(f"[:material-archive-outline: {label}]({_ia_url(d)}){{ .md-button }}")
     if d.get("url"):
-        lines.append(f"[:material-web: Version en ligne MSPS]({d['url']}){{ .md-button }}")
+        lines.append(f"[:material-web: Version en ligne {_site(d['url'])}]({d['url']}){{ .md-button }}")
     if d.get("source_page") and d["source_page"].startswith("http"):
         lines.append(f"[:material-open-in-new: Page source]({d['source_page']}){{ .md-button }}")
     for m in d.get("mirrors") or []:

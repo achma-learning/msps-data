@@ -5299,7 +5299,12 @@ documents:
   archived: '2026-12-12'
   pages: 340
   lang: fr
-  guides2print: true
+  partners:
+  - somipev
+  publisher: SOMIPEV
+  note: '2e édition du Guide marocain de vaccinologie de la SOMIPEV (fichier de 2012, 340 pages). La 1re édition : somipev-guide-marocain-de-vaccinologie-2010. Remplacée par le Guide pratique de vaccinologie,
+    édition 2027.'
+  superseded_by: somipev-guide-pratique-vaccinologie-2027
 - id: pni-manuel-aspects-pratiques-vaccination-2013
   title: Programme National d'Immunisation — Aspects pratiques de la vaccination (manuel de formation)
   year: 2013
@@ -30454,3 +30459,691 @@ documents:
   sha256: 92b2ebd89b6d6532ad8693ea83d46c9edf128f090e2165f627aac477e1fb46cc
   archived: '2026-12-24'
   pages: 7
+- id: somipev-infections-osteo-articulaires-enfant
+  title: 'Antibiothérapie des infections ostéo-articulaires de l''enfant : recommandations de la SOMIPEV'
+  year: null
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/recommandations/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Recommandations de la société savante (document scanné, 36 pages). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils
+    automatiques).
+  original_sha256: e97019c3e8757aa4278ea033bbccfed9c70921cd8b2a773a384d1884228d06a0
+  file: archive/infectieux/somipev-infections-osteo-articulaires-enfant.pdf
+  size: 3776309
+  sha256: e97019c3e8757aa4278ea033bbccfed9c70921cd8b2a773a384d1884228d06a0
+  archived: '2026-12-25'
+- id: somipev-bronchiolite-aigue-nourrisson-2023
+  title: 'Bronchiolites aiguës du nourrisson : recommandations de la SOMIPEV (décembre 2023)'
+  year: 2023
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/recommandations/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Recommandations de la société savante (46 pages). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  original_sha256: 48dea690a8dc046842c3e00d0248c7f018c990b37fec446123623742cab659c6
+  file: archive/infectieux/somipev-bronchiolite-aigue-nourrisson-2023.pdf
+  size: 1158257
+  sha256: 48dea690a8dc046842c3e00d0248c7f018c990b37fec446123623742cab659c6
+  archived: '2026-12-25'
+- id: somipev-diarrhees-aigues-enfant-2017
+  title: 'Diarrhées aiguës de l''enfant : recommandations de la SOMIPEV (2017)'
+  year: 2017
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/recommandations/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Remplacé par les recommandations de décembre 2022. Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: somipev-diarrhees-aigues-infectieuses-enfant-2022
+  original_sha256: 0546461aba50d4e12422a0380c5881f62d5ff57dfafc3c02c9cac9a48af4e06e
+  file: archive/infectieux/somipev-diarrhees-aigues-enfant-2017.pdf
+  size: 336100
+  sha256: 0546461aba50d4e12422a0380c5881f62d5ff57dfafc3c02c9cac9a48af4e06e
+  archived: '2026-12-25'
+- id: somipev-diarrhees-aigues-infectieuses-enfant-2022
+  title: 'Diarrhées aiguës infectieuses de l''enfant : recommandations de la SOMIPEV (décembre 2022)'
+  year: 2022
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/recommandations/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Recommandations de la société savante (36 pages). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  original_sha256: 8fe5f1ae49145523f1d673024c5ef7926cc8c9b3d6fb5df5b69fca3cf1b6b7c8
+  file: archive/infectieux/somipev-diarrhees-aigues-infectieuses-enfant-2022.pdf
+  size: 3534940
+  sha256: 8fe5f1ae49145523f1d673024c5ef7926cc8c9b3d6fb5df5b69fca3cf1b6b7c8
+  archived: '2026-12-25'
+- id: somipev-infections-urinaires-enfant-2025
+  title: 'Infections urinaires de l''enfant au Maroc : recommandations pratiques de prise en charge (SOMIPEV, 2025)'
+  year: 2025
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/recommandations/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Recommandations de la société savante (62 pages). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  original_sha256: 1c7e3192fad593341ce63d5a8db85caaffa12e11013314ecff9ab7f9ac0a6c50
+  file: archive/infectieux/somipev-infections-urinaires-enfant-2025.pdf
+  size: 3333274
+  sha256: 1c7e3192fad593341ce63d5a8db85caaffa12e11013314ecff9ab7f9ac0a6c50
+  archived: '2026-12-25'
+- id: somipev-infections-urinaires-enfant-2014
+  title: Recommandations pratiques pour la prise en charge des infections urinaires de l'enfant au Maroc (SOMIPEV, 2014)
+  year: 2014
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/recommandations/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Remplacé par les recommandations de 2025. Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: somipev-infections-urinaires-enfant-2025
+  original_sha256: fc8edce119fbe57e58ee1a60ad8d16bde2eed4b00278f48201ffd5fa308b024e
+  file: archive/infectieux/somipev-infections-urinaires-enfant-2014.pdf
+  size: 522476
+  sha256: fc8edce119fbe57e58ee1a60ad8d16bde2eed4b00278f48201ffd5fa308b024e
+  archived: '2026-12-25'
+- id: somipev-meningites-bacteriennes-enfant-2021
+  title: 'Méningites bactériennes aiguës de l''enfant au Maroc : recommandations pratiques de prise en charge, actualisation 2021 (SOMIPEV)'
+  year: 2021
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/recommandations/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Recommandations de la société savante (36 pages). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  original_sha256: 8a91e008b97a375a1ef0f99a471931b15f45ac515681d2201fb8dc0810a8be3b
+  file: archive/infectieux/somipev-meningites-bacteriennes-enfant-2021.pdf
+  size: 13455410
+  sha256: 8a91e008b97a375a1ef0f99a471931b15f45ac515681d2201fb8dc0810a8be3b
+  archived: '2026-12-25'
+- id: somipev-meningites-bacteriennes-enfant
+  title: 'Méningites bactériennes aiguës de l''enfant au Maroc : recommandations pratiques de prise en charge (SOMIPEV, première version)'
+  year: null
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/recommandations/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Version antérieure, remplacée par l'actualisation 2021. Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: somipev-meningites-bacteriennes-enfant-2021
+  original_sha256: 70fd49deebc0fcbc562735be21d7721ed4c673675e8028288ef1c099298f2b99
+  file: archive/infectieux/somipev-meningites-bacteriennes-enfant.pdf
+  size: 309099
+  sha256: 70fd49deebc0fcbc562735be21d7721ed4c673675e8028288ef1c099298f2b99
+  archived: '2026-12-25'
+- id: somipev-pneumonies-communautaires-enfant
+  title: 'Pneumonies communautaires acquises de l''enfant au Maroc : recommandations pratiques de prise en charge (SOMIPEV)'
+  year: null
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/recommandations/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Recommandations de la société savante (document scanné, 29 pages). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils
+    automatiques).
+  original_sha256: 391494b666b10d8857abeec84d6137a0d97f7916e8d3a481feb07f2248bd5e3c
+  file: archive/infectieux/somipev-pneumonies-communautaires-enfant.pdf
+  size: 5219164
+  sha256: 391494b666b10d8857abeec84d6137a0d97f7916e8d3a481feb07f2248bd5e3c
+  archived: '2026-12-25'
+- id: somipev-shigella-recommandations
+  title: 'Shigella : données épidémiologiques et recommandations nationales (SOMIPEV)'
+  year: null
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/recommandations/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Fiche de 2 pages sur la shigellose (dysenterie bacillaire) et son traitement. Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots
+    aux outils automatiques).
+  original_sha256: 76d259b52dc842cc1bca1b424c30026ef711a7e5289499830f9a2a46b155dd74
+  file: archive/infectieux/somipev-shigella-recommandations.pdf
+  size: 137625
+  sha256: 76d259b52dc842cc1bca1b424c30026ef711a7e5289499830f9a2a46b155dd74
+  archived: '2026-12-25'
+- id: somipev-calendrier-jamais-vaccines-2019
+  title: Calendrier de vaccination des jamais vaccinés au Maroc (SOMIPEV, 2019)
+  year: 2019
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: 'Rattrapage d''un enfant ou d''un adulte jamais vacciné : quels vaccins, dans quel ordre (8 pages). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre
+    une page anti-robots aux outils automatiques).'
+  original_sha256: 6e8cc689a2d94a84299cc68f4033732247a71e9c62271b5369d30a3918e595c1
+  file: archive/infectieux/somipev-calendrier-jamais-vaccines-2019.pdf
+  size: 16214749
+  sha256: 6e8cc689a2d94a84299cc68f4033732247a71e9c62271b5369d30a3918e595c1
+  archived: '2026-12-25'
+- id: somipev-calendrier-vaccinal-2016
+  title: Calendrier vaccinal (SOMIPEV, 2016)
+  year: 2016
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Calendrier proposé par la SOMIPEV pour le secteur libéral (le calendrier du PNI plus les vaccins disponibles au Maroc). Le calendrier officiel est le calendrier national de vaccination du Ministère
+    (calendrier-national-de-vaccination-2025). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: somipev-calendrier-vaccinal-2017
+  original_sha256: 00b4d564380af0b016e830c72a062ea72217410bc871f18b461f1a90713797cb
+  file: archive/infectieux/somipev-calendrier-vaccinal-2016.pdf
+  size: 3219378
+  sha256: 00b4d564380af0b016e830c72a062ea72217410bc871f18b461f1a90713797cb
+  archived: '2026-12-25'
+- id: somipev-calendrier-vaccinal-2017
+  title: 'Calendrier vaccinal : réflexions et proposition d''une harmonisation (SOMIPEV, 2017)'
+  year: 2017
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Calendrier proposé par la SOMIPEV pour le secteur libéral (le calendrier du PNI plus les vaccins disponibles au Maroc). Le calendrier officiel est le calendrier national de vaccination du Ministère
+    (calendrier-national-de-vaccination-2025). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: somipev-calendrier-vaccinal-2023
+  original_sha256: 66cd32c5350ee4c69e4ed910253189e4584658322e8392042494e3ce3a505f92
+  file: archive/infectieux/somipev-calendrier-vaccinal-2017.pdf
+  size: 523253
+  sha256: 66cd32c5350ee4c69e4ed910253189e4584658322e8392042494e3ce3a505f92
+  archived: '2026-12-25'
+- id: somipev-calendrier-vaccinal-2023
+  title: 'Calendrier vaccinal 2023 : réflexions et proposition d''une harmonisation (SOMIPEV)'
+  year: 2023
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/69/guidelines/7591/calendrier-vaccinal-2023-reflexions-et-proposition-dune-harmonisation-2.pdf
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Calendrier proposé par la SOMIPEV pour le secteur libéral (le calendrier du PNI plus les vaccins disponibles au Maroc). Le calendrier officiel est le calendrier national de vaccination du Ministère
+    (calendrier-national-de-vaccination-2025). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: somipev-calendrier-vaccinal-2025
+  original_sha256: f602c670e006e97fca66ed3facaf239774a817513f6fa5df3e6969734ae6311a
+  file: archive/infectieux/somipev-calendrier-vaccinal-2023.pdf
+  size: 477392
+  sha256: f602c670e006e97fca66ed3facaf239774a817513f6fa5df3e6969734ae6311a
+  archived: '2026-12-25'
+- id: somipev-calendrier-vaccinal-2025
+  title: Calendrier vaccinal (SOMIPEV, 2025)
+  year: 2025
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/69/guidelines/7593/calendrier-vaccinal-2025-2.pdf
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Calendrier proposé par la SOMIPEV pour le secteur libéral (le calendrier du PNI plus les vaccins disponibles au Maroc). Le calendrier officiel est le calendrier national de vaccination du Ministère
+    (calendrier-national-de-vaccination-2025). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: somipev-calendrier-vaccinal-2027
+  original_sha256: 39512d6a3132aa5a46ec5064c0d4d099ac4f809ff842d725f667aa94b5f222e6
+  file: archive/infectieux/somipev-calendrier-vaccinal-2025.pdf
+  size: 862143
+  sha256: 39512d6a3132aa5a46ec5064c0d4d099ac4f809ff842d725f667aa94b5f222e6
+  archived: '2026-12-25'
+- id: somipev-fiches-maladies-infectieuses-milieu-scolaire-2023
+  title: Fiches descriptives des maladies infectieuses en milieu scolaire (SOMIPEV, édition 2023)
+  year: 2023
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: 'Une fiche par maladie : contagiosité, éviction scolaire, mesures autour d''un cas (26 pages). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre
+    une page anti-robots aux outils automatiques).'
+  original_sha256: 7d46a35e6127e8ec3b2ca7c34cfe8572ad4778a58273b91a26774288e531f4f4
+  file: archive/infectieux/somipev-fiches-maladies-infectieuses-milieu-scolaire-2023.pdf
+  size: 756321
+  sha256: 7d46a35e6127e8ec3b2ca7c34cfe8572ad4778a58273b91a26774288e531f4f4
+  archived: '2026-12-25'
+- id: somipev-guide-antibiotherapie-pediatrique-2017
+  title: Guide d'antibiothérapie pédiatrique (SOMIPEV, édition 2017)
+  year: 2017
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Remplacé par les éditions 2019, 2023 et 2027. Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: somipev-guide-antibiotherapie-pediatrique-2019
+  original_sha256: 03c9d04e61c235183b89a86579a858efc748d697db191216761124c100379160
+  file: archive/infectieux/somipev-guide-antibiotherapie-pediatrique-2017.pdf
+  size: 5547471
+  sha256: 03c9d04e61c235183b89a86579a858efc748d697db191216761124c100379160
+  archived: '2026-12-25'
+- id: somipev-guide-antibiotherapie-pediatrique-2019
+  title: Guide d'antibiothérapie pédiatrique (SOMIPEV, édition 2019)
+  year: 2019
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Remplacé par les éditions 2023 et 2027. Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: somipev-guide-antibiotherapie-pediatrique-2023
+  original_sha256: 1e3c0e773afc570b795ea171419395a093d985c5b70178cb29d46f3ae1689828
+  file: archive/infectieux/somipev-guide-antibiotherapie-pediatrique-2019.pdf
+  size: 1127444
+  sha256: 1e3c0e773afc570b795ea171419395a093d985c5b70178cb29d46f3ae1689828
+  archived: '2026-12-25'
+- id: somipev-guide-antibiotherapie-pediatrique-2023
+  title: Guide d'antibiothérapie pédiatrique (SOMIPEV, édition 2023)
+  year: 2023
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/69/guidelines/7587/guide-de-lantibiotherapie-pediatrique-edition-2023-2.pdf
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Antibiotique de première intention, dose et durée par infection de l'enfant (166 pages). Une édition 2027 est en ligne. Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre
+    2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: somipev-guide-antibiotherapie-pediatrique-2027
+  original_sha256: 1ca5ec1c76c1d0ecb9bede375d8a785cae87f1799711b9cb70d2a4036522daca
+  file: archive/infectieux/somipev-guide-antibiotherapie-pediatrique-2023.pdf
+  size: 1022932
+  sha256: 1ca5ec1c76c1d0ecb9bede375d8a785cae87f1799711b9cb70d2a4036522daca
+  archived: '2026-12-25'
+- id: somipev-guide-marocain-de-vaccinologie-2010
+  title: Guide marocain de vaccinologie (SOMIPEV, 1re édition)
+  year: 2010
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/69/guidelines/7588/guide-marocain-de-vaccinologie-2.pdf
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Première édition (fichier de 2010, 171 pages, document scanné), remplacée par la 2e édition (guide-marocain-de-vaccinologie). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24
+    décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  superseded_by: guide-marocain-de-vaccinologie
+  original_sha256: 7a3ccaf6c4a9a4af8682dbc1ee59bc55207e36c55ad49455d00e2fe8dbc5d89b
+  file: archive/infectieux/somipev-guide-marocain-de-vaccinologie-2010.pdf
+  size: 3059317
+  sha256: 7a3ccaf6c4a9a4af8682dbc1ee59bc55207e36c55ad49455d00e2fe8dbc5d89b
+  archived: '2026-12-25'
+- id: somipev-guide-anti-infectieux-pediatrie-2008
+  title: Guide marocain des anti-infectieux en pédiatrie (2008)
+  year: 2008
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/69/guidelines/7589/guide-marocain-des-anti-infectieux-en-pediatrie-2008.pdf
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Document scanné (115 pages). Pour un choix actuel, voir le guide d'antibiothérapie pédiatrique de la SOMIPEV (édition 2023). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24
+    décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  original_sha256: 4a0dd2bdea1e428a819d4175bc0385117b37bea201bb8af8cd3b512b106163db
+  file: archive/infectieux/somipev-guide-anti-infectieux-pediatrie-2008.pdf
+  size: 1792838
+  sha256: 4a0dd2bdea1e428a819d4175bc0385117b37bea201bb8af8cd3b512b106163db
+  archived: '2026-12-25'
+- id: somipev-guide-bacteries-pathogenes-2017
+  title: Guide pratique des bactéries pathogènes (SOMIPEV, édition 2017)
+  year: 2017
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/69/guidelines/7590/guide-pratique-des-bacteries-pathogenes-edition-2017-2.pdf
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: 100 pages. Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  original_sha256: 7f256c6b7f28193b91d49694cdc9f5d9d6fad4dc766c40244c8f7f3ce54a3f5f
+  file: archive/infectieux/somipev-guide-bacteries-pathogenes-2017.pdf
+  size: 912388
+  sha256: 7f256c6b7f28193b91d49694cdc9f5d9d6fad4dc766c40244c8f7f3ce54a3f5f
+  archived: '2026-12-25'
+- id: somipev-hepatite-a-maroc-2017
+  title: 'L''hépatite A au Maroc : aspects épidémiologiques, facteurs de risque et prévention (SOMIPEV, 2017)'
+  year: 2017
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Document scanné (57 pages). Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  original_sha256: 00d5b59202475d68bc64982a24d1cf913fa3b06f071ccc4df60bd2427c0f01e8
+  file: archive/infectieux/somipev-hepatite-a-maroc-2017.pdf
+  size: 6432152
+  sha256: 00d5b59202475d68bc64982a24d1cf913fa3b06f071ccc4df60bd2427c0f01e8
+  archived: '2026-12-25'
+- id: somipev-rattrapage-vaccinal
+  title: Rattrapage vaccinal (SOMIPEV)
+  year: null
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: null
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Que faire devant un enfant en retard de vaccination (document scanné, 24 pages). Voir aussi le calendrier des jamais vaccinés (2019). Copie téléchargée sur somipev.ma et envoyée par le propriétaire
+    le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  original_sha256: 311e2b15a0b5576cdc010dbc54033c0a3c1ff42df753c8d81dbf8556f43a4da1
+  file: archive/infectieux/somipev-rattrapage-vaccinal.pdf
+  size: 6516563
+  sha256: 311e2b15a0b5576cdc010dbc54033c0a3c1ff42df753c8d81dbf8556f43a4da1
+  archived: '2026-12-25'
+- id: somipev-tuberculose-enfant-adolescent-2025
+  title: 'Tuberculose chez l''enfant et l''adolescent : guide de diagnostic et de prise en charge pour les professionnels de la santé (SOMIPEV, 2025)'
+  year: 2025
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/69/guidelines/7592/tuberculose-chez-lenfant-et-ladolescent-2025-guide-de-diagnostic-et-de-prise-en-charge-pour-les-professionnels-de-la-sante-2.pdf
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: 76 pages. Copie téléchargée sur somipev.ma et envoyée par le propriétaire le 24 décembre 2026 (le site montre une page anti-robots aux outils automatiques).
+  original_sha256: 17c5c56b8c8c65258390f5dc4a538fd98a783fb68a42701a3faeabd5c55ec7a3
+  file: archive/infectieux/somipev-tuberculose-enfant-adolescent-2025.pdf
+  size: 1089472
+  sha256: 17c5c56b8c8c65258390f5dc4a538fd98a783fb68a42701a3faeabd5c55ec7a3
+  archived: '2026-12-25'
+- id: somipev-calendrier-vaccinal-2027
+  title: Calendrier vaccinal (SOMIPEV, 2027)
+  year: 2027
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/69/guidelines/8016/calendrier-vaccinal-2027.pdf
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Calendrier proposé par la SOMIPEV pour le secteur libéral (le calendrier du PNI plus les vaccins disponibles au Maroc). Le calendrier officiel est le calendrier national de vaccination du Ministère
+    (calendrier-national-de-vaccination-2025). Envoyé par le propriétaire le 24 décembre 2026 (en ligne sur somipev.ma, page Guidelines).
+  original_sha256: fe388ddda528b8d4d471fdc08aae50bb16bea80a3867947b7057ffd28c0bc177
+  file: archive/infectieux/somipev-calendrier-vaccinal-2027.pdf
+  size: 625896
+  sha256: fe388ddda528b8d4d471fdc08aae50bb16bea80a3867947b7057ffd28c0bc177
+  archived: '2026-12-25'
+- id: somipev-guide-pratique-vaccinologie-2027
+  title: Guide pratique de vaccinologie (SOMIPEV, 2027)
+  year: 2027
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/69/guidelines/8014/guide-pratique-de-vaccinologie-2027.pdf
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: '308 pages. Pour le généraliste (page imprimée) : aspects pratiques p. 41 ; vaccins combinés p. 63 ; rattrapage vaccinal p. 67 ; douleur p. 73 ; situations qui ne sont pas des contre-indications
+    p. 93 ; chaîne du froid p. 95 ; manifestations post-vaccinales p. 99 ; rage p. 229 ; situations particulières p. 251-303 (grossesse, maladies chroniques, allergie, immunodépression, VIH, prématurés,
+    voyageurs, soignants, adolescents, sujets âgés, milieu de travail, post-exposition) ; calendriers au Maroc p. 307-308 (calendrier national du PNI, puis calendrier SOMIPEV du secteur libéral) ; vaccins
+    commercialisés au Maroc p. 309.'
+  archive_error: fichier d'origine à télécharger à la main sur somipev.ma (le site bloque les robots) ; le propriétaire l'a envoyé en 3 parties, qui ne sont pas le fichier de l'éditeur
+  guides2print: true
+  pages: 308
+- id: somipev-guide-antibiotherapie-pediatrique-2027
+  title: Guide d'antibiothérapie pédiatrique (SOMIPEV, édition 2027)
+  year: 2027
+  theme: infectieux
+  type: Guide
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/69/guidelines/8015/guide-dantibiotherapie-pediatrique-edition-2027.pdf
+  source_page: https://somipev.ma/guidelines/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Nouvelle édition, en ligne sur somipev.ma en décembre 2026 (page Guidelines). Remplace l'édition 2023.
+  archive_error: à télécharger à la main sur somipev.ma (le site bloque les robots)
+- id: somipev-antibiotherapie-angines
+  title: Antibiothérapie des angines (SOMIPEV)
+  year: null
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/71/ouvrages/7576/antibiotherapie-des-angines-2.pdf
+  source_page: https://somipev.ma/ouvrages/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Texte court (48 Ko), page Ouvrages du site, ajouté le 4 août 2025.
+  archive_error: à télécharger à la main sur somipev.ma (le site bloque les robots)
+- id: somipev-antibiotherapie-infection-urinaire-enfant
+  title: L'antibiothérapie de l'infection urinaire chez l'enfant (SOMIPEV)
+  year: null
+  theme: infectieux
+  type: Référentiel
+  source: SOMIPEV — production scientifique
+  url: https://somipev.ma/somibos/download/71/ouvrages/7575/lantibiotherapie-de-linfection-urinaire-chez-lenfant-2.pdf
+  source_page: https://somipev.ma/ouvrages/
+  lang: fr
+  publisher: SOMIPEV
+  partners:
+  - somipev
+  note: Texte court (48 Ko), page Ouvrages du site, ajouté le 4 août 2025. Voir aussi les recommandations de 2025 sur les infections urinaires de l'enfant.
+  archive_error: à télécharger à la main sur somipev.ma (le site bloque les robots)
+- id: dahir-1-58-295-maladies-mentales-1959
+  title: Dahir n° 1-58-295 relatif à la prévention et au traitement des maladies mentales et à la protection des malades mentaux (BO n° 2429 du 15 mai 1959)
+  year: 1959
+  theme: reglementation
+  type: Loi / Dahir
+  source: Bulletin officiel — BO Search (édition arabe)
+  url: https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_2429_Ar.pdf%22%5D%7D&searched=1
+  source_page: https://bo.ai.mmsp.gov.ma/
+  legal: true
+  lang: ar
+  publisher: Bulletin officiel (SGG)
+  note: ظهير شريف رقم 1.58.295 بشأن الوقاية من الأمراض العقلية ومعالجتها وحماية المرضى المصابين بها. Texte de base sur la santé mentale (hospitalisation, commissions, protection des malades). Numéro complet
+    du Bulletin officiel n° 2429 (édition arabe) ; le texte est à la page 3 du PDF. Copie de l'État téléchargée le 25 décembre 2026 depuis Bulletin Officiel Search (bo.ai.mmsp.gov.ma, bouton PDF) ; trouvé
+    avec ses opérateurs (search.md §6).
+  original_sha256: 71f86386d289b219ff7597423f5d4c19a53427bfd8342d2a460be512719121a1
+  file: archive/reglementation/dahir-1-58-295-maladies-mentales-1959.pdf
+  size: 4210786
+  sha256: 71f86386d289b219ff7597423f5d4c19a53427bfd8342d2a460be512719121a1
+  archived: '2026-12-25'
+- id: arrete-1850-96-tableau-b-substances-veneneuses
+  title: Arrêté du ministre de la santé publique n° 1850-96 du 3 septembre 1996 remplaçant le tableau B des substances vénéneuses annexé à l'arrêté n° 171-66 du 11 mars 1966 (BO n° 4422 du 17 octobre 1996)
+  year: 1996
+  theme: reglementation
+  type: Arrêté
+  source: Bulletin officiel — BO Search (édition arabe)
+  url: https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_4422_Ar.pdf%22%5D%7D&searched=1
+  source_page: https://bo.ai.mmsp.gov.ma/
+  legal: true
+  lang: ar
+  publisher: Bulletin officiel (SGG)
+  note: قرار لوزير الصحة العمومية رقم 1850.96 بنسخ وتعويض الجدول (ب) الملحق بقرار وزير الصحة العمومية رقم 171.66 (المواد السامة المعدة لأغراض الطب البشري أو البيطري). Le tableau B est celui des stupéfiants.
+    Numéro complet du Bulletin officiel n° 4422 (édition arabe) ; le texte est à la page 1 (sommaire) du PDF. Copie de l'État téléchargée le 25 décembre 2026 depuis Bulletin Officiel Search (bo.ai.mmsp.gov.ma,
+    bouton PDF) ; trouvé avec ses opérateurs (search.md §6).
+  original_sha256: 53b3c8434c7588e0e083baec758d2202841619e81dfb631b071f002e1edba032
+  file: archive/reglementation/arrete-1850-96-tableau-b-substances-veneneuses.pdf
+  size: 2163435
+  sha256: 53b3c8434c7588e0e083baec758d2202841619e81dfb631b071f002e1edba032
+  archived: '2026-12-25'
+- id: arretes-1250-a-1253-25-constat-deces-inhumation
+  title: 'Arrêtés conjoints n° 1250-25 à 1253-25 du 13 mai 2025 : normes d''hygiène des inhumations, modèle du certificat de constatation du décès, indemnité des médecins délégués, guichet unique (BO n°
+    7482 du 12 février 2026)'
+  year: 2025
+  theme: reglementation
+  type: Arrêté
+  source: Bulletin officiel — BO Search (édition arabe)
+  url: https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_7482_Ar.pdf%22%5D%7D&searched=1
+  source_page: https://bo.ai.mmsp.gov.ma/
+  legal: true
+  lang: ar
+  publisher: Bulletin officiel (SGG)
+  note: 'Textes d''application du décret sur la constatation du décès (2-22-218) : 1250-25 normes de santé et de sécurité pour l''inhumation, le transport et l''exhumation ; 1251-25 modèle du certificat
+    de constatation du décès (aussi au catalogue : arrete-fixant-le-modele-du-certificat-de-constatation-du-dec) ; 1252-25 montant de l''indemnité des constats de décès faits par les médecins délégués ;
+    1253-25 composition et fonctionnement du guichet unique. Numéro complet du Bulletin officiel n° 7482 (édition arabe) ; le texte est à la page 1 (sommaire) et 6 à 9 du PDF. Copie de l''État téléchargée
+    le 25 décembre 2026 depuis Bulletin Officiel Search (bo.ai.mmsp.gov.ma, bouton PDF) ; trouvé avec ses opérateurs (search.md §6).'
+  original_sha256: 99ea7a98f5336dea9a665ca423efd2c74c95b628b1f0ad565ae1dfe70fb19fc4
+  file: archive/reglementation/arretes-1250-a-1253-25-constat-deces-inhumation.pdf
+  size: 3262789
+  sha256: 99ea7a98f5336dea9a665ca423efd2c74c95b628b1f0ad565ae1dfe70fb19fc4
+  archived: '2026-12-25'
+- id: decret-2-25-615-attributions-organisation-msps-2026
+  title: Décret n° 2-25-615 du 25 février 2026 fixant les attributions et l'organisation du ministère de la Santé et de la Protection sociale (BO n° 7487 du 2 mars 2026)
+  year: 2026
+  theme: reglementation
+  type: Décret
+  source: Bulletin officiel — BO Search (édition arabe)
+  url: https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_7487_Ar.pdf%22%5D%7D&searched=1
+  source_page: https://bo.ai.mmsp.gov.ma/
+  legal: true
+  lang: ar
+  publisher: Bulletin officiel (SGG)
+  note: مرسوم رقم 2.25.615 بتحديد اختصاصات وتنظيم وزارة الصحة والحماية الاجتماعية. Numéro complet du Bulletin officiel n° 7487 (édition arabe) ; le texte est à la page 36 du PDF. Copie de l'État téléchargée
+    le 25 décembre 2026 depuis Bulletin Officiel Search (bo.ai.mmsp.gov.ma, bouton PDF) ; trouvé avec ses opérateurs (search.md §6).
+  original_sha256: b879612bf1d9efafc21190f1b68c80f140ff3c7ec579f8507c37f79e1fcc3f02
+  file: archive/reglementation/decret-2-25-615-attributions-organisation-msps-2026.pdf
+  size: 723511
+  sha256: b879612bf1d9efafc21190f1b68c80f140ff3c7ec579f8507c37f79e1fcc3f02
+  archived: '2026-12-25'
+- id: decret-2-24-226-statut-type-professionnels-sante-gst
+  title: Décret n° 2-24-226 du 15 juillet 2025 fixant le statut-type des professionnels de santé des groupements sanitaires territoriaux (BO n° 7423 du 21 juillet 2025)
+  year: 2025
+  theme: reglementation
+  type: Décret
+  source: Bulletin officiel — BO Search (édition arabe)
+  url: https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_7423_Ar.pdf%22%5D%7D&searched=1
+  source_page: https://bo.ai.mmsp.gov.ma/
+  legal: true
+  lang: ar
+  publisher: Bulletin officiel (SGG)
+  note: مرسوم رقم 2.24.226 بتحديد النظام الأساسي النموذجي لمهنيي الصحة بالمجموعات الصحية الترابية. Statut des médecins et autres professionnels de santé des GST (loi 09-22 sur la fonction sanitaire, loi
+    08-22 sur les GST). Numéro complet du Bulletin officiel n° 7423 (édition arabe) ; le texte est à la page 56 du PDF. Copie de l'État téléchargée le 25 décembre 2026 depuis Bulletin Officiel Search (bo.ai.mmsp.gov.ma,
+    bouton PDF) ; trouvé avec ses opérateurs (search.md §6).
+  original_sha256: bea4cf1592692fa4d30264864ed9f54845ee84cbe0fb41253fccd2733894ecaf
+  file: archive/reglementation/decret-2-24-226-statut-type-professionnels-sante-gst.pdf
+  size: 2553352
+  sha256: bea4cf1592692fa4d30264864ed9f54845ee84cbe0fb41253fccd2733894ecaf
+  archived: '2026-12-25'
+- id: arrete-650-26-indemnite-garde-astreinte
+  title: Arrêté du ministre de la Santé et de la Protection sociale n° 650-26 du 25 mars 2026 modifiant l'arrêté n° 1940-08 sur l'indemnité de garde et l'indemnité d'astreinte (BO n° 7498 du 9 avril 2026)
+  year: 2026
+  theme: reglementation
+  type: Arrêté
+  source: Bulletin officiel — BO Search (édition arabe)
+  url: https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_7498_Ar.pdf%22%5D%7D&searched=1
+  source_page: https://bo.ai.mmsp.gov.ma/
+  legal: true
+  lang: ar
+  publisher: Bulletin officiel (SGG)
+  note: قرار رقم 650.26 بتغيير وتتميم قرار وزيرة الصحة رقم 1940.08 بتطبيق المرسوم رقم 2.06.623 بشأن التعويض عن الحراسة والتعويض عن الخدمة الإلزامية. Numéro complet du Bulletin officiel n° 7498 (édition
+    arabe) ; le texte est à la page 3 du PDF. Copie de l'État téléchargée le 25 décembre 2026 depuis Bulletin Officiel Search (bo.ai.mmsp.gov.ma, bouton PDF) ; trouvé avec ses opérateurs (search.md §6).
+  original_sha256: c041eda97998c5661fab4be9371d6827116b7d867ffdd3d77a35fc3fc7348aa0
+  file: archive/reglementation/arrete-650-26-indemnite-garde-astreinte.pdf
+  size: 1208457
+  sha256: c041eda97998c5661fab4be9371d6827116b7d867ffdd3d77a35fc3fc7348aa0
+  archived: '2026-12-25'
+- id: loi-09-08-protection-donnees-personnelles-2009
+  title: Loi n° 09-08 relative à la protection des personnes physiques à l'égard du traitement des données à caractère personnel, promulguée par le dahir n° 1-09-15 du 18 février 2009 (BO n° 5711 du 23
+    février 2009)
+  year: 2009
+  theme: reglementation
+  type: Loi / Dahir
+  source: Bulletin officiel — BO Search (édition arabe)
+  url: https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_5711_Ar.pdf%22%5D%7D&searched=1
+  source_page: https://bo.ai.mmsp.gov.ma/
+  legal: true
+  lang: ar
+  publisher: Bulletin officiel (SGG)
+  note: 'ظهير شريف رقم 1.09.15 بتنفيذ القانون رقم 09.08 المتعلق بحماية الأشخاص الذاتيين تجاه معالجة المعطيات ذات الطابع الشخصي. Données de santé des patients (dossiers, registres, fichiers) : déclaration
+    ou autorisation de la CNDP. Numéro complet du Bulletin officiel n° 5711 (édition arabe) ; la loi est aux pages 20 à 32 du PDF. Copie de l''État téléchargée le 25 décembre 2026 depuis Bulletin Officiel
+    Search (bo.ai.mmsp.gov.ma, bouton PDF) ; trouvé avec ses opérateurs (search.md §6).'
+  original_sha256: 9a59294eab4c8137ae5384793fce5a7fb199ccdf8f4251eca8bd26c08bf784d1
+  file: archive/reglementation/loi-09-08-protection-donnees-personnelles-2009.pdf
+  size: 523639
+  sha256: 9a59294eab4c8137ae5384793fce5a7fb199ccdf8f4251eca8bd26c08bf784d1
+  archived: '2026-12-25'

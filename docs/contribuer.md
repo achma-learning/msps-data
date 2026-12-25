@@ -4,7 +4,7 @@ Tout le wiki est généré depuis **un seul fichier** : [`data/documents.yml`](h
 
 !!! abstract "Règle : chaque document a une copie de sauvegarde dans le dépôt"
     Le site du Ministère déplace et supprime des fichiers. Chaque document est donc **archivé dans le dépôt GitHub** (`archive/<thème>/<id>.pdf`), et sa page propose deux boutons :
-    **Télécharger la copie GitHub** (notre sauvegarde) et **Version en ligne MSPS** (le lien officiel).
+    **Télécharger la copie GitHub** (notre sauvegarde) et **Version en ligne MSPS** (le lien officiel ; le bouton porte le nom du site : OMS, HCP, SOMIPEV, BO Search…).
 
 ## Un document du site officiel
 
