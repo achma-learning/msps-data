@@ -12,14 +12,14 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 - [ ] Every document from the sites in `relevant-website.txt` (sante.gov.ma Publications + Réglementation, CAPM, Sehati) is in `data/documents.yml` with a working (non-`auth-`) link
 - [x] Each document is browsable by theme, type and release year (tags 2024, 2025…), and findable by search
 - [x] Every document has a backup in `archive/<theme>/` and a page with "Copie GitHub" + "Version en ligne MSPS" buttons (1002/1002; the 2010 national health accounts were recovered from the Wayback Machine)
-- [ ] The site is live on GitHub Pages and rebuilds on push
-- [ ] Repo root holds only config + docs files (no loose PDFs)
+- [x] The site is live on GitHub Pages and rebuilds on push (every merge deploys)
+- [x] Repo root holds only config + docs files (no loose PDFs; checked 2026-12-25)
 
 ## ✅ To Do
 
 ### Now
 - [ ] **T057** — Carte Sanitaire: done from here on 24 Dec. — 12 Ministry spreadsheets from data.gov.ma (ESSP, hospitals, private sector, 2011-2025) and 7 old fiches from Common Crawl (`scripts/commoncrawl.py`). Left for the owner's PC session (`manual-assistance.txt`): the 2025 national, regional and provincial fiches, the 11 dashboard pages, the `ws/*.ashx` JSON · `(chat, PC session)`
-- [ ] **T058** — Owner's « OneDrive edu » folder: official documents not yet in the catalogue (sha256 check), requested from the owner's PC session on 2026-12-24 → `import_local.py` · `(chat, PC session)`
+- [x] **T058** — (done 24 Dec.: 49,984 files listed, 56 candidates, 13 new documents and 4 originals; `search.md` method 9) Owner's « OneDrive edu » folder: official documents not yet in the catalogue (sha256 check), requested from the owner's PC session on 2026-12-24 → `import_local.py` · `(chat, PC session)`
 - [ ] **T041** — Every original on the Internet Archive: 270 items on 23 Dec. 2026, ≈ 1,430 to go; two runs a day at the pace archive.org's anti-spam check allows (found by the uploader itself) ≈ one to two weeks, nothing to press. Check the summary lines (gap, blocks) and tune the defaults. Originals of the 224 modified backups first: 223 found again, 1 still missing on 25 Dec. (the owner's 2019 TB presentation: Scribd lists two 2018 presentations with nearly the same title, check the year; CAPM journal n° 36 came back from the Wayback Machine through the PC session, PR #39; `manual-assistance.txt`) · `(chat, Actions logs)`
 - [ ] **T049** — Owner: write to info@archive.org (draft in `manual-assistance.txt`) so the account is trusted (faster uploads) and Save Page Now unblocked (519 addresses wait for a capture); move the account to a lasting nameless e-mail · `(Actions logs)`
 - [ ] **T030** — Wayback Machine harvest: the owner's PC session ran it on 25 Dec. 2026 (PR #39: sante.gov.ma 16,593 PDF + 3,690 JPEG rows, capm-sante.ma, sehati.gov.ma, santejeunes.ma → 10,584 candidates); reviewed here into **`wayback-wanted.tsv`** (297 files: A 46, B 94, C 157; 16 sehati files still online fetched directly). Next: the PC session downloads the list into an inbox branch with a manifest, then check + catalogue. Script fixed (verdict on the path, not the host; one CDX page of 100,000 rows) · `(PC session, chat)`

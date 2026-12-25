@@ -27,7 +27,7 @@ _Last synced: 2026-12-25 (+ PR #39 from the owner's PC: 23 santejeunes documents
 - **Run dev:** `mkdocs serve` → open http://127.0.0.1:8000/msps-data/
 - **Build / deploy:** `mkdocs build --strict` → `site/` (gitignored). **MkDocs end of life:** Material for MkDocs ends on 5 May 2027 and MkDocs 2.0 will not run it; keep `mkdocs==1.6.1` / `mkdocs-material==9.8.2` pinned (never 2.x) and switch tool by 5 April 2027: issue #31 (milestone with that due date), TRAJECTORY T017.
   - Push to `main` → `.github/workflows/pages.yml` deploys to GitHub Pages.
-  - Pages source must be "GitHub Actions" in repo settings (_not yet confirmed done_).
+  - Pages source is "GitHub Actions" in the repo settings (confirmed: every merge deploys, latest PR #40 on 2026-12-25).
 - **How we found the documents, and how to search again: [`search.md`](search.md)** (methods ranked by yield, dead ends, checklist). Read it before any new search, and add a dated line to it after.
 - **Check the source sites for new documents** (every 6 months, or whenever the owner asks):
   - `python3 scripts/crawl_sources.py` re-crawls only sites whose `last_checked` in `relevant-website.txt` is more than 6 months old.
