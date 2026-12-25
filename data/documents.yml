@@ -9923,6 +9923,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Documents/2023/11/CALENDRIER%20VACCINATION%202023.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://sehati.gov.ma/uploads/CALENDRIER_VACCINATION_2023_1.pdf
+    label: Autre adresse sur sehati.gov.ma (même fichier)
 - id: guide-de-pelerinage-2023
   title: Guide de pèlerinage
   year: 2023
@@ -9989,6 +9991,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/ActivitesImages/Depliant%20de%20la%20Journ%C3%A9e%20Mondiale%20contre%20l%E2%80%99H%C3%A9patite%20Virale.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://sehati.gov.ma/uploads/DEPLIANT_AR_1.pdf
+    label: Autre adresse sur sehati.gov.ma (même fichier)
 - id: affiche-campagne-hepatite-c
   title: Affiche Campagne nationale de sensibilisation et de dépistage de l'hépatite c
   year: null
@@ -10077,6 +10081,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Documents/2022/02/de%CC%81pliant%20rhumatisme%20cardiaque.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://sehati.gov.ma/uploads/deYpliant_rhumatisme_cardiaque_1.pdf
+    label: Autre adresse sur sehati.gov.ma (même fichier)
 - id: affiche-raa-2022
   title: Affiche RAA 2022
   year: 2022
@@ -10665,13 +10671,13 @@ documents:
   url: https://www.capm-sante.ma/uploads/documents/65.pdf
   source_page: https://www.capm-sante.ma/revue/3
   publisher: CAPM (MSPS)
-  compressed: true
   original_sha256: 829a2d4d169c6a8f5708ccfe21b705c6650479d53218f0d065e8599ee4f9635d
   file: archive/toxicologie/revue-toxicologie-maroc-n36-2018-les-intoxications-au-methan.pdf
-  size: 1184432
-  sha256: 91caac40831b9771e6e309ca51bdd3bf5ea83aef9b3ca7ecee40839f7ead4f0d
+  size: 3190443
+  sha256: 829a2d4d169c6a8f5708ccfe21b705c6650479d53218f0d065e8599ee4f9635d
   archived: '2026-12-13'
   lang: fr
+  pages: 16
 - id: revue-toxicologie-maroc-n35-2018-rapport-general-et-specifiq
   title: 'Revue Toxicologie Maroc N°35-2018 : Rapport Général et Spécifique Année 2017'
   year: 2018
@@ -18497,6 +18503,9 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 60
+  mirrors:
+  - url: https://sehati.gov.ma/uploads/YYYYY_YYYYY_YYYYY_YY_YYYYY_YYY_YYYYYYY_YYYYYYY__1.pdf
+    label: Autre adresse sur sehati.gov.ma (même fichier)
 - id: affiche-campagne-nationale-de-depistage-du-sida-2018-arabe
   title: 'Affiche : campagne nationale de dépistage du sida 2018 (arabe)'
   year: 2018
@@ -18530,6 +18539,9 @@ documents:
   archived: '2026-12-19'
   lang: fr+ar
   pages: 2
+  mirrors:
+  - url: https://sehati.gov.ma/uploads/affiche_sida_fr_2.pdf
+    label: Autre adresse sur sehati.gov.ma (même fichier)
 - id: depliant-l-addiction-aux-ecrans-arabe
   title: 'Dépliant : l''addiction aux écrans (arabe)'
   year: 2019
@@ -19452,6 +19464,9 @@ documents:
   compressed: true
   lang: ar
   pages: 1
+  mirrors:
+  - url: https://sehati.gov.ma/uploads/All_cible_VA.pdf
+    label: Autre adresse sur sehati.gov.ma (même fichier)
 - id: brochure-le-systeme-de-sante-francais-2021
   title: 'Brochure : le système de santé (français, 2021)'
   year: 2021
@@ -21770,6 +21785,9 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 1
+  mirrors:
+  - url: https://sehati.gov.ma/uploads/Depliant_cancer_du_col_de_luterus_fr.pdf
+    label: Autre adresse sur sehati.gov.ma (même fichier)
 - id: depliant-depistage-du-cancer-du-col-de-l-uterus-arabe
   title: 'Dépliant : dépistage du cancer du col de l''utérus (arabe)'
   year: 2018
@@ -22619,6 +22637,9 @@ documents:
   archived: '2026-12-19'
   lang: fr
   pages: 123
+  mirrors:
+  - url: https://sehati.gov.ma/uploads/Lutte_contre_lHydatidoseEchinococcose_1.pdf
+    label: Autre adresse sur sehati.gov.ma (même fichier)
 - id: lutte-antipaludique-manuel-du-praticien
   title: 'Lutte antipaludique : manuel du praticien'
   year: 2010
@@ -29367,7 +29388,8 @@ documents:
   source: Base OMS MNCAH (documents déposés par le Maroc)
   url: https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-manuel-organisation-fonctionnement-espaces-sante-jeunes-2020-ccx21.pdf?sfvrsn=fc2c699e_2
   source_page: https://platform.who.int/data/maternal-newborn-child-adolescent-ageing/national-policies?selectedTabName=National%20policy%20document%20repository
-  note: Organisation, missions, prestations et gestion des Espaces Santé Jeunes, structures d'accueil des adolescents et des jeunes rattachées au réseau de soins de santé primaires.
+  note: 'Organisation, missions, prestations et gestion des Espaces Santé Jeunes, structures d''accueil des adolescents et des jeunes rattachées au réseau de soins de santé primaires. Copie déposée à l''OMS
+    : sa page 25 répète les unités 1 à 4 du tableau n° 1 ; la version finale de santejeunes.ma corrige cette page.'
   lang: fr
   pages: 35
   original_sha256: 18b25e65a25f983315800165a3da4d0b02b46fb26dc8138326ffe1d9f62e492a
@@ -29375,6 +29397,7 @@ documents:
   size: 23907892
   sha256: 18b25e65a25f983315800165a3da4d0b02b46fb26dc8138326ffe1d9f62e492a
   archived: '2026-12-24'
+  superseded_by: manuel-espaces-sante-jeunes-2020-version-finale
 - id: strategie-nationale-sante-scolaire-universitaire-2011
   title: Stratégie nationale de la santé scolaire et universitaire (mars 2011)
   year: 2011
@@ -31184,3 +31207,775 @@ documents:
   size: 523639
   sha256: 9a59294eab4c8137ae5384793fce5a7fb199ccdf8f4251eca8bd26c08bf784d1
   archived: '2026-12-25'
+- id: strategie-nationale-sante-scolaire-universitaire-diaporama-2012
+  title: Stratégie nationale de santé scolaire et universitaire (diaporama de présentation)
+  year: 2012
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2018/02/06-2.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20180329015811id_/http://santejeunes.ma:80/wp-content/uploads/2018/02/06-2.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 29 mars 2018)
+  note: 'Diaporama du Ministère de la Santé (34 diapositives) : la population scolaire et universitaire (plus d''un cinquième des Marocains, 7 millions d''élèves et d''étudiants), ses besoins de santé et
+    les orientations de la stratégie. Le texte complet de la stratégie (mars 2011) est strategie-nationale-sante-scolaire-universitaire-2011. Année d''après la date du fichier (février 2012). Fichier récupéré
+    dans la Wayback Machine (capture du 29 mars 2018) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 94dfb1c1512eb06a9d748b13192b8ac53eb09ac9ff370e27462606aa8f278b22
+  file: archive/mere-enfant/strategie-nationale-sante-scolaire-universitaire-diaporama-2012.pdf
+  size: 6864386
+  sha256: 94dfb1c1512eb06a9d748b13192b8ac53eb09ac9ff370e27462606aa8f278b22
+  archived: '2026-12-25'
+  pages: 34
+- id: plan-strategique-sante-mentale-enfants-adolescents-jeunes-2017
+  title: Plan stratégique national de promotion de la santé mentale des enfants, des adolescents et des jeunes
+  year: 2017
+  theme: addictologie-sante-mentale
+  type: Stratégie / Plan
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2018/02/08.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20180712162616id_/http://santejeunes.ma:80/wp-content/uploads/2018/02/08.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 12 juillet 2018)
+  note: 'Direction de la Population : analyse de la situation, cadre méthodologique, axes stratégiques du plan. santejeunes.ma le date de 2020 ; le fichier date de novembre 2017 et cite un projet de plan
+    intersectoriel 2018-2021 : année retenue, 2017. Fichier récupéré dans la Wayback Machine (capture du 12 juillet 2018) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse
+    les téléchargements automatisés.'
+  original_sha256: 7b22c84546e2e9b9e2ad207e36768480a4b07cd78dbcbd588951d662972af8d0
+  file: archive/addictologie-sante-mentale/plan-strategique-sante-mentale-enfants-adolescents-jeunes-2017.pdf
+  size: 655567
+  sha256: 7b22c84546e2e9b9e2ad207e36768480a4b07cd78dbcbd588951d662972af8d0
+  archived: '2026-12-25'
+  pages: 62
+- id: pnssu-guide-des-activites-2011
+  title: 'Programme national de santé scolaire et universitaire : guide des activités (2011)'
+  year: 2011
+  theme: mere-enfant
+  type: Guide
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/01-3.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20250504074928id_/https://santejeunes.ma/wp-content/uploads/2019/04/01-3.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 4 mai 2025)
+  note: 'Division de la santé scolaire et universitaire : organisation des structures de santé scolaire et universitaire (niveaux central, régional, provincial et local) et activités du programme. L''édition
+    de 2023 (recueil des directives) la remplace. Fichier récupéré dans la Wayback Machine (capture du 4 mai 2025) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements
+    automatisés.'
+  superseded_by: programme-national-de-sante-scolaire-et-universitaire-recuei
+  original_sha256: aac3859cada2f3b6f49bfb6ed4af8b2b529a01f7d770a31ad531a40be6db2dd9
+  file: archive/mere-enfant/pnssu-guide-des-activites-2011.pdf
+  size: 988896
+  sha256: aac3859cada2f3b6f49bfb6ed4af8b2b529a01f7d770a31ad531a40be6db2dd9
+  archived: '2026-12-25'
+  pages: 62
+- id: gshs-maroc-2016-rapport
+  title: 'GSHS Maroc 2016 : rapport de l''enquête mondiale sur la santé des élèves en milieu scolaire (novembre 2016)'
+  year: 2016
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/01.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240905092051id_/http://santejeunes.ma/wp-content/uploads/2019/04/01.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 5 septembre 2024)
+  note: 'Rapport complet de la Direction de la Population ; la fiche de résultats est gshs-maroc-2016-fiche-de-resultats-national. Édition lue sur la couverture (« Maroc 2016 », novembre 2016). Fichier
+    récupéré dans la Wayback Machine (capture du 5 septembre 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 008444a974c4300bb7b977f091333745b2bdb8826e5c5f3da3ae75a8910e72b8
+  file: archive/mere-enfant/gshs-maroc-2016-rapport.pdf
+  size: 4692063
+  sha256: 008444a974c4300bb7b977f091333745b2bdb8826e5c5f3da3ae75a8910e72b8
+  archived: '2026-12-25'
+  pages: 116
+- id: guide-succinct-services-sante-scolaire-universitaire-2012-ar
+  title: دليل مقتضب حول خدمات الصحة المدرسية والجامعية (guide succinct des services de santé scolaire et universitaire, avril 2012)
+  year: 2012
+  theme: mere-enfant
+  type: Guide
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/02-4.pdf
+  source_page: https://santejeunes.ma/
+  lang: ar
+  mirrors:
+  - url: https://web.archive.org/web/20240812122730id_/https://santejeunes.ma/wp-content/uploads/2019/04/02-4.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 12 août 2024)
+  note: 'Direction de la Population, Division de la santé scolaire et universitaire. Services de santé scolaire : visite médicale systématique des élèves (population cible, contenu, conditions, suite à
+    donner), contrôle sanitaire des établissements et de leurs abords, éducation physique et sport, examen des enfants en colonie de vacances, certificats médicaux, écoute et orientation, lutte contre les
+    maladies oculaires infectieuses ; puis services de santé universitaire. Fichier récupéré dans la Wayback Machine (capture du 12 août 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma
+    refuse les téléchargements automatisés.'
+  original_sha256: f475b20632570219e932881f5d63c411a0a0081c86ea4784d5ec2e8d3286ba8f
+  file: archive/mere-enfant/guide-succinct-services-sante-scolaire-universitaire-2012-ar.pdf
+  size: 28692282
+  sha256: f475b20632570219e932881f5d63c411a0a0081c86ea4784d5ec2e8d3286ba8f
+  archived: '2026-12-25'
+  pages: 25
+- id: operation-nationale-depistage-sante-scolaire-manuel-intervenants
+  title: 'Opération nationale de dépistage et de prise en charge des problèmes de santé de la population scolaire : manuel des intervenants'
+  year: 2017
+  theme: mere-enfant
+  type: Manuel
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/03-4.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240801154737id_/http://santejeunes.ma/wp-content/uploads/2019/04/03-4.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 1er août 2024)
+  note: '« Une bonne santé pour une réussite scolaire » : objectifs de l''opération, population cible, phases (planification et mobilisation, dépistage et sensibilisation, prise en charge et suivi des cas
+    dépistés), ressources humaines et matérielles, médicaments et dispositifs, référence et suivi des cas, organisation. Pour le médecin du centre de santé qui fait la visite médicale systématique des élèves.
+    Année d''après la date du fichier (novembre 2017) ; la circulaire 71/19 du 1er novembre 2021 relance l''opération. Fichier récupéré dans la Wayback Machine (capture du 1er août 2024) depuis le PC du
+    propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  guides2print: true
+  original_sha256: 910267bfc841bd6f77e74a8cb5e74d2ba2368d3ba863ba4469fcbd5c9f3c54ba
+  file: archive/mere-enfant/operation-nationale-depistage-sante-scolaire-manuel-intervenants.pdf
+  size: 1568910
+  sha256: 910267bfc841bd6f77e74a8cb5e74d2ba2368d3ba863ba4469fcbd5c9f3c54ba
+  archived: '2026-12-25'
+  pages: 28
+- id: techniques-conseil-sante-jeunes-module-formateur-2011
+  title: 'Techniques de conseil en santé des jeunes : module du formateur (février 2011)'
+  year: 2011
+  theme: mere-enfant
+  type: Manuel
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/03-5.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240801135621id_/http://santejeunes.ma/wp-content/uploads/2019/04/03-5.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 1er août 2024)
+  note: 'Guide du formateur : objectifs, préparation et déroulement de la formation des professionnels de santé au conseil aux adolescents et aux jeunes. Fichier récupéré dans la Wayback Machine (capture
+    du 1er août 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 67685183d3a9995ebded013949153b31eaeb5deb4c37621a5bf127b464e086f0
+  file: archive/mere-enfant/techniques-conseil-sante-jeunes-module-formateur-2011.pdf
+  size: 1549963
+  sha256: 67685183d3a9995ebded013949153b31eaeb5deb4c37621a5bf127b464e086f0
+  archived: '2026-12-25'
+  pages: 57
+- id: sante-developpement-jeunes-guide-education-parentale-2013
+  title: 'Santé et développement des jeunes : guide d''éducation parentale (mai 2013)'
+  year: 2013
+  theme: mere-enfant
+  type: Guide
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/04_.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240812113626id_/https://santejeunes.ma/wp-content/uploads/2019/04/04_.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 12 août 2024)
+  note: 'Pour les parents d''adolescents : développement physique et psychologique, santé sexuelle et reproductive (IST, abus sexuels), santé mentale, tabac et autres conduites addictives (drogue, alcool,
+    internet et jeux vidéo), nutrition et troubles du comportement alimentaire, activité physique. Fichier récupéré dans la Wayback Machine (capture du 12 août 2024) depuis le PC du propriétaire, copie
+    brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: eca112a5f04fb88658a6b1f8ef0fb9dec8d40fd6c5d17c83fb53100f0b466882
+  file: archive/mere-enfant/sante-developpement-jeunes-guide-education-parentale-2013.pdf
+  size: 10471638
+  sha256: eca112a5f04fb88658a6b1f8ef0fb9dec8d40fd6c5d17c83fb53100f0b466882
+  archived: '2026-12-25'
+  pages: 62
+- id: manuel-espaces-sante-jeunes-2012
+  title: Manuel d'organisation et de fonctionnement des Espaces Santé Jeunes, édition II (mars 2012)
+  year: 2012
+  theme: organisation
+  type: Manuel
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/05-3.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20220608222841id_/http://santejeunes.ma/wp-content/uploads/2019/04/05-3.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 8 juin 2022)
+  note: 'Deuxième édition du manuel (Division de la santé scolaire et universitaire), remplacée par l''édition de 2020. Fichier récupéré dans la Wayback Machine (capture du 8 juin 2022) depuis le PC du
+    propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  superseded_by: manuel-espaces-sante-jeunes-2020-version-finale
+  original_sha256: 1758b53b514a9850f80a72cf4e191a674b2735202cd40e9b8ca9fc187f344655
+  file: archive/organisation/manuel-espaces-sante-jeunes-2012.pdf
+  size: 734364
+  sha256: 1758b53b514a9850f80a72cf4e191a674b2735202cd40e9b8ca9fc187f344655
+  archived: '2026-12-25'
+  pages: 43
+- id: circulaire-434-2011-point-focal-sante-scolaire
+  title: 'Circulaire n° 434 du 22 mars 2011 : désignation d''un point focal régional du Programme national de santé scolaire et universitaire'
+  year: 2011
+  theme: organisation
+  type: Circulaire
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/05-4.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240808012709id_/http://santejeunes.ma/wp-content/uploads/2019/04/05-4.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 8 août 2024)
+  note: 'Circulaire de la ministre de la Santé aux directeurs régionaux (Plan d''action 2008-2012, actions 204 à 206) : désigner un point focal régional pour le programme et la promotion de la santé des
+    jeunes, chargé de la coordination avec l''Éducation nationale et la Jeunesse et Sports, après la campagne nationale de visite médicale systématique du 25 octobre au 26 novembre 2010. Fichier récupéré
+    dans la Wayback Machine (capture du 8 août 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 76ac67de051bc457c3db541a368ac5579e8b06d4b560508969cd8007a4f6fb39
+  file: archive/organisation/circulaire-434-2011-point-focal-sante-scolaire.pdf
+  size: 1649347
+  sha256: 76ac67de051bc457c3db541a368ac5579e8b06d4b560508969cd8007a4f6fb39
+  archived: '2026-12-25'
+  pages: 1
+- id: referentiel-education-sante-jeunes-2012
+  title: Référentiel d'éducation à la santé des jeunes, à l'usage des professionnels de santé et des éducateurs (mai 2012)
+  year: 2012
+  theme: mere-enfant
+  type: Référentiel
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/05_.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240801135536id_/http://santejeunes.ma/wp-content/uploads/2019/04/05_.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 1er août 2024)
+  note: 'Thèmes d''éducation à la santé des adolescents : développement à l''adolescence et sexualité, santé mentale (premiers signes de souffrance psychique, sommeil, stress, surmenage), alimentation,
+    activité physique, tabac. Fichier récupéré dans la Wayback Machine (capture du 1er août 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: b7b245516e2edf8cbad4ae798521f7dd57fc295c478a298ddd31ba706ec6c51a
+  file: archive/mere-enfant/referentiel-education-sante-jeunes-2012.pdf
+  size: 14086735
+  sha256: b7b245516e2edf8cbad4ae798521f7dd57fc295c478a298ddd31ba706ec6c51a
+  archived: '2026-12-25'
+  pages: 74
+- id: manuel-crssu-2015
+  title: Manuel d'organisation et de fonctionnement des centres de référence de santé scolaire et universitaire (CRSSU, 2015)
+  year: 2015
+  theme: organisation
+  type: Manuel
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/06-3.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240920225448id_/https://santejeunes.ma/wp-content/uploads/2019/04/06-3.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 20 septembre 2024)
+  note: 'Direction de la Population : cadre de référence, mission et prestations du CRSSU et sa place dans l''offre de soins, implantation et aménagement, accès et prise en charge des élèves et des étudiants
+    (référence), organisation et fonctionnement interne. Fichier récupéré dans la Wayback Machine (capture du 20 septembre 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma
+    refuse les téléchargements automatisés.'
+  original_sha256: d7a4cf4be57fa74efbe416bbd7deaeb435e5fa1978d512f38566455a3dc2754f
+  file: archive/organisation/manuel-crssu-2015.pdf
+  size: 9242821
+  sha256: d7a4cf4be57fa74efbe416bbd7deaeb435e5fa1978d512f38566455a3dc2754f
+  archived: '2026-12-25'
+  pages: 24
+- id: promotion-sante-jeunes-guide-educateurs-2014-ar
+  title: 'تعزيز صحة الشباب : دليل المربين للتربية والتثقيف الصحي (promotion de la santé des jeunes : guide des éducateurs, octobre 2014)'
+  year: 2014
+  theme: mere-enfant
+  type: Guide
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/06-4.pdf
+  source_page: https://santejeunes.ma/
+  lang: ar
+  mirrors:
+  - url: https://web.archive.org/web/20240812192214id_/https://santejeunes.ma/wp-content/uploads/2019/04/06-4.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 12 août 2024)
+  note: 'Guide d''éducation sanitaire pour les éducateurs : hygiène personnelle (mains, visage, yeux, nez et oreilles, bouche et dents, cheveux, pieds, vêtements, puberté), accidents et blessures chez l''enfant
+    et le jeune et leur prévention (route, maison, école), puis autres thèmes de santé. Fichier récupéré dans la Wayback Machine (capture du 12 août 2024) depuis le PC du propriétaire, copie brute de la
+    capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 8888490652ca31db6d5721e4f8d261b91d099bbb826a54d8f565073fe80b673a
+  file: archive/mere-enfant/promotion-sante-jeunes-guide-educateurs-2014-ar.pdf
+  size: 16350798
+  sha256: 8888490652ca31db6d5721e4f8d261b91d099bbb826a54d8f565073fe80b673a
+  archived: '2026-12-25'
+  pages: 56
+- id: circulaire-13440-2009-equipe-mobile
+  title: 'Circulaire n° 13440 du 28 mai 2009 : redynamisation des activités de l''équipe mobile'
+  year: 2009
+  theme: organisation
+  type: Circulaire
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/06-5.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240705095429id_/http://santejeunes.ma/wp-content/uploads/2019/04/06-5.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 5 juillet 2024)
+  note: 'Circulaire de la ministre de la Santé aux directeurs régionaux et délégués (Plan de santé rurale 2008-2012, stratégie mobile) : planifier les sorties avec les collectivités locales, offrir un paquet
+    adapté, respecter la périodicité des passages, organiser la référence, rapport trimestriel. En annexe, la fiche technique de l''équipe mobile : localités à plus de 6 km, paquet minimum (consultations
+    avec remise de médicaments, grossesse et post-natal, planification familiale, vaccination, maladies de l''enfant, santé scolaire, micronutriments). santejeunes.ma la date de 2019 ; le tampon porte le
+    28 mai 2009. Fichier récupéré dans la Wayback Machine (capture du 5 juillet 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 19a9c054dd2f3c8499203f5cd8274a16c68c72a6c0e1140af25476dba7a172ff
+  file: archive/organisation/circulaire-13440-2009-equipe-mobile.pdf
+  size: 2293902
+  sha256: 19a9c054dd2f3c8499203f5cd8274a16c68c72a6c0e1140af25476dba7a172ff
+  archived: '2026-12-25'
+  pages: 2
+- id: etablissements-sans-tabac-diaporama-2012
+  title: « Établissements sans tabac » (diaporama du Ministère de la Santé)
+  year: 2012
+  theme: addictologie-sante-mentale
+  type: Document
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/07_.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20250507073210id_/http://santejeunes.ma/wp-content/uploads/2019/04/07_.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 7 mai 2025)
+  note: 'Diaporama de 75 diapositives : épidémiologie du tabagisme dans le monde et au Maroc (adultes, professionnels de santé, élèves de 13 à 15 ans), maladies liées au tabac, tabac en milieu de travail,
+    pour des établissements sans tabac. Année d''après la date du fichier (mars 2012). Fichier récupéré dans la Wayback Machine (capture du 7 mai 2025) depuis le PC du propriétaire, copie brute de la capture
+    : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 1432b863134d740d9b39a34f3a3e28fae671f977060375e650d1c31be4cdddb2
+  file: archive/addictologie-sante-mentale/etablissements-sans-tabac-diaporama-2012.pdf
+  size: 5862778
+  sha256: 1432b863134d740d9b39a34f3a3e28fae671f977060375e650d1c31be4cdddb2
+  archived: '2026-12-25'
+  pages: 75
+- id: circulaire-1555-1997-infirmeries-scolaires
+  title: 'Circulaire n° 1555 du 20 octobre 1997 : مصحات مدرسية داخل المؤسسات التعليمية (infirmeries scolaires dans les établissements d''enseignement)'
+  year: 1997
+  theme: organisation
+  type: Circulaire
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/08-1.pdf
+  source_page: https://santejeunes.ma/
+  lang: ar
+  mirrors:
+  - url: https://web.archive.org/web/20240812164529id_/https://santejeunes.ma/wp-content/uploads/2019/04/08-1.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 12 août 2024)
+  note: 'Secrétariat d''État chargé de la Santé, aux délégués : accord avec l''Éducation nationale pour préparer et équiper des infirmeries scolaires dans les établissements ; recenser les infirmeries et
+    le matériel, organiser leur utilisation. santejeunes.ma la présente comme « infirmières scolaires ». Fichier récupéré dans la Wayback Machine (capture du 12 août 2024) depuis le PC du propriétaire,
+    copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: b680f523e6f0d2339f302f23d8e207b62516ddebd9a013706b35f4d13daff8fa
+  file: archive/organisation/circulaire-1555-1997-infirmeries-scolaires.pdf
+  size: 490903
+  sha256: b680f523e6f0d2339f302f23d8e207b62516ddebd9a013706b35f4d13daff8fa
+  archived: '2026-12-25'
+  pages: 1
+- id: circulaire-conjointe-semaine-sante-scolaire-2018-2019
+  title: 'Circulaire conjointe Santé – Éducation nationale du 11 avril 2019 : semaine nationale de la santé scolaire 2018-2019 (écrans et jeux vidéo)'
+  year: 2019
+  theme: organisation
+  type: Circulaire
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2019/04/circulaire-SNSS-2018-2019.pdf
+  source_page: https://santejeunes.ma/
+  lang: ar
+  mirrors:
+  - url: https://web.archive.org/web/20240812100629id_/https://santejeunes.ma/wp-content/uploads/2019/04/circulaire-SNSS-2018-2019.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 12 août 2024)
+  note: 'Circulaire n° 25 (Santé) et 038x19 (Éducation nationale) aux directeurs régionaux de la santé, directeurs d''académie et délégués : semaine consacrée à l''usage des écrans et aux troubles liés
+    aux jeux vidéo. Supports de la même semaine : fiche-thematique-addiction-ecrans-jeux-video-2019-ar et roll-up-semaine-nationale-de-la-sante-scolaire-sur-les-troub. Fichier récupéré dans la Wayback Machine
+    (capture du 12 août 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 6360fd6ea5264b650502f19e1b09aa6f76e2a03cd388d32e29f176d5adc75d5b
+  file: archive/organisation/circulaire-conjointe-semaine-sante-scolaire-2018-2019.pdf
+  size: 924438
+  sha256: 6360fd6ea5264b650502f19e1b09aa6f76e2a03cd388d32e29f176d5adc75d5b
+  archived: '2026-12-25'
+  pages: 2
+- id: strategie-nationale-promotion-sante-jeunes-2011
+  title: Stratégie nationale de promotion de la santé des jeunes au Maroc (2011)
+  year: 2011
+  theme: mere-enfant
+  type: Stratégie / Plan
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2020/02/2.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240419210956id_/http://santejeunes.ma/wp-content/uploads/2020/02/2.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 19 avril 2024)
+  note: 'Texte complet de la stratégie (60 p.) ; strategie-nationale-de-promotion-de-la-sante-des-jeunes en est la fiche de 2014. Fichier récupéré dans la Wayback Machine (capture du 19 avril 2024) depuis
+    le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: a3da6d34a70ec611fc101bbaae20be2c8464acf2ecf9f904eb1a784160a8bae3
+  file: archive/mere-enfant/strategie-nationale-promotion-sante-jeunes-2011.pdf
+  size: 16697976
+  sha256: a3da6d34a70ec611fc101bbaae20be2c8464acf2ecf9f904eb1a784160a8bae3
+  archived: '2026-12-25'
+  pages: 60
+- id: enquete-cap-parents-education-sante-adolescents-2012-ar
+  title: معارف ومواقف وممارسات الآباء في مجال تربية أبنائهم المراهقين والشباب على الصحة (enquête CAP des parents sur l'éducation à la santé des adolescents et des jeunes, mars 2012)
+  year: 2012
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2020/03/4.pdf
+  source_page: https://santejeunes.ma/
+  lang: ar
+  mirrors:
+  - url: https://web.archive.org/web/20240526033405id_/https://santejeunes.ma/wp-content/uploads/2020/03/4.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 26 mai 2024)
+  note: 'Direction de la Population, avec l''appui de l''UNFPA : connaissances, attitudes et pratiques des parents (nutrition, activité physique, hygiène, santé sexuelle et reproductive, santé mentale…)
+    et représentations de leurs enfants. Fichier récupéré dans la Wayback Machine (capture du 26 mai 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements
+    automatisés.'
+  original_sha256: 566f52bf397f6d70b6474549c361c1940c95848d46a85ca375cba980ff1aff0b
+  file: archive/mere-enfant/enquete-cap-parents-education-sante-adolescents-2012-ar.pdf
+  size: 3082755
+  sha256: 566f52bf397f6d70b6474549c361c1940c95848d46a85ca375cba980ff1aff0b
+  archived: '2026-12-25'
+  pages: 137
+- id: gyts-maroc-2006-rapport
+  title: 'GYTS Maroc 2006 : rapport de l''enquête épidémiologique sur le tabagisme chez les jeunes scolarisés (octobre 2006)'
+  year: 2006
+  theme: mnt
+  type: Enquête / Étude
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2020/03/6.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240812145241id_/https://santejeunes.ma/wp-content/uploads/2020/03/6.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 12 août 2024)
+  note: 'Rapport complet (DELM, division des maladies non transmissibles) ; la fiche de résultats est gyts-maroc-2006-fiche-de-resultats-13-15-ans. Fichier récupéré dans la Wayback Machine (capture du 12
+    août 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 74e72d816a5baa35d1a5c2459e506f0833d645a82676c44e5c6f2a3330318148
+  file: archive/mnt/gyts-maroc-2006-rapport.pdf
+  size: 265993
+  sha256: 74e72d816a5baa35d1a5c2459e506f0833d645a82676c44e5c6f2a3330318148
+  archived: '2026-12-25'
+  pages: 19
+- id: circulaire-71-19-2021-operation-depistage-sante-scolaire
+  title: 'Circulaire n° 71/19 du 1er novembre 2021 : opération nationale de dépistage et de prise en charge des problèmes de santé de la population scolaire'
+  year: 2021
+  theme: organisation
+  type: Circulaire
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2021/11/Circulaire-VMS-DRS0001.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240705214046id_/http://santejeunes.ma/wp-content/uploads/2021/11/Circulaire-VMS-DRS0001.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 5 juillet 2024)
+  note: 'Circulaire du ministre de la Santé et de la Protection sociale aux directeurs régionaux : visite médicale systématique (VMS) des élèves du 1er novembre 2021 au 31 janvier 2022, avec l''Éducation
+    nationale et l''Intérieur ; examen médical global, dépistage des troubles sensoriels (audition, vision), neuropsychiatriques et de croissance, vérification du statut vaccinal, prise en charge des cas
+    dépistés, sensibilisation ; occasion d''accélérer la vaccination Covid-19 des 12-17 ans. Numéro lu sur le tampon. Le manuel des intervenants est operation-nationale-depistage-sante-scolaire-manuel-intervenants.
+    Fichier récupéré dans la Wayback Machine (capture du 5 juillet 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: 3152682e068a09fb48870ed4f24b2b443f62ba7982574f8bc02700d74c1cdd79
+  file: archive/organisation/circulaire-71-19-2021-operation-depistage-sante-scolaire.pdf
+  size: 2120551
+  sha256: 3152682e068a09fb48870ed4f24b2b443f62ba7982574f8bc02700d74c1cdd79
+  archived: '2026-12-25'
+  pages: 3
+- id: brochure-sante-bucco-dentaire-enfant-adolescent-2022-ar
+  title: 'صحة الفم والأسنان عند الطفل والمراهق (brochure : santé bucco-dentaire de l''enfant et de l''adolescent)'
+  year: 2022
+  theme: mere-enfant
+  type: Affiche / Dépliant
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2022/05/brochure.pdf
+  source_page: https://santejeunes.ma/
+  lang: ar
+  mirrors:
+  - url: https://web.archive.org/web/20240619235638id_/http://santejeunes.ma/wp-content/uploads/2022/05/brochure.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 19 juin 2024)
+  note: 'Brochure du Ministère de la Santé, support de la semaine nationale de santé scolaire 2021-2022 (voir son catalogue des supports) : carie dentaire, maladie des gencives et ses signes, prévention.
+    Année d''après la date du fichier (avril 2022). Fichier récupéré dans la Wayback Machine (capture du 19 juin 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les
+    téléchargements automatisés.'
+  affiche: true
+  original_sha256: 13a2af59de095f14f871c94db7987c34263eaa31e6ba6eceef66cd9349bf645a
+  file: archive/mere-enfant/brochure-sante-bucco-dentaire-enfant-adolescent-2022-ar.pdf
+  size: 267200
+  sha256: 13a2af59de095f14f871c94db7987c34263eaa31e6ba6eceef66cd9349bf645a
+  archived: '2026-12-25'
+  pages: 2
+- id: manuel-espaces-sante-jeunes-2020-version-finale
+  title: Manuel d'organisation et de fonctionnement des Espaces Santé Jeunes (2020, version finale)
+  year: 2020
+  theme: organisation
+  type: Manuel
+  source: santejeunes.ma (copie Wayback Machine)
+  url: https://santejeunes.ma/wp-content/uploads/2024/02/Guide-ESJ-version-finale.pdf
+  source_page: https://santejeunes.ma/
+  lang: fr
+  mirrors:
+  - url: https://web.archive.org/web/20240813044624id_/https://santejeunes.ma/wp-content/uploads/2024/02/Guide-ESJ-version-finale.pdf
+    label: Copie Internet Archive (Wayback Machine, capture du 13 août 2024)
+  note: 'Même édition que la copie déposée à l''OMS (manuel-espaces-sante-jeunes-2020), avec une page corrigée : dans la copie de l''OMS, la page 25 répète les unités 1 à 4 du tableau n° 1 (matrice des
+    unités et des prestations) au lieu des unités 5 à 8 (médecine spécialisée, psychologie, médecine dentaire, information et éducation à la santé). Mise en ligne sur santejeunes.ma en février 2024. Fichier
+    récupéré dans la Wayback Machine (capture du 13 août 2024) depuis le PC du propriétaire, copie brute de la capture : santejeunes.ma refuse les téléchargements automatisés.'
+  original_sha256: b95453893137673383b0f57a25e601b990938cf651b9adc50ab1443b818e2707
+  file: archive/organisation/manuel-espaces-sante-jeunes-2020-version-finale.pdf
+  size: 23651290
+  sha256: b95453893137673383b0f57a25e601b990938cf651b9adc50ab1443b818e2707
+  archived: '2026-12-25'
+  pages: 34
+- id: guide-national-prise-en-charge-hepatite-virale-c-2022
+  title: Guide national de prise en charge de l'hépatite virale C, à l'usage des professionnels de santé
+  year: 2022
+  theme: infectieux
+  type: Guide
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/Guide_de_prise_en_charge_HVC_1.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: fr
+  note: 'Ministère de la Santé et de la Protection sociale, avec l''OMS et la SMMAD : rappels (virologie, histoire naturelle, facteurs de risque et transmission, prévalence), prévention, dépistage (méthodes,
+    population cible), diagnostic, traitement et suivi. Année d''après la date du fichier (juillet 2022, campagne nationale de dépistage de l''hépatite C). Adresse trouvée dans la liste des captures de
+    la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  guides2print: true
+  original_sha256: 409baee9741e23b278e4648e40d898d70c7dd425bf70645270aa57785a8a8fa1
+  file: archive/infectieux/guide-national-prise-en-charge-hepatite-virale-c-2022.pdf
+  size: 6631285
+  sha256: 409baee9741e23b278e4648e40d898d70c7dd425bf70645270aa57785a8a8fa1
+  archived: '2026-12-25'
+  pages: 118
+- id: affiche-campagne-hepatite-c-ar-2022
+  title: Affiche de la campagne nationale de sensibilisation et de dépistage précoce de l'hépatite C (arabe)
+  year: 2022
+  theme: infectieux
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/Affiche_AR.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: Version arabe de l'affiche « Pour un Maroc sans hépatite C » (la version française est affiche-campagne-hepatite-c). Adresse trouvée dans la liste des captures de la Wayback Machine (décembre 2026)
+    ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.
+  affiche: true
+  original_sha256: bfc08e86485a774dda48d3ba4efa7649b8ced3e736c8482743edb913be2ca562
+  file: archive/infectieux/affiche-campagne-hepatite-c-ar-2022.pdf
+  size: 2919866
+  sha256: bfc08e86485a774dda48d3ba4efa7649b8ced3e736c8482743edb913be2ca562
+  archived: '2026-12-25'
+  pages: 1
+- id: roll-up-hepatite-c-ar-2022
+  title: Roll-up de la campagne nationale de dépistage de l'hépatite C (arabe)
+  year: 2022
+  theme: infectieux
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/ROLL_UP_AR.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: Version arabe du roll-up (la version française est roll-up-hepatite-c-2022). Adresse trouvée dans la liste des captures de la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma
+    et a été téléchargé directement.
+  affiche: true
+  original_sha256: ce2f58df0c0655e01aa80f683a5924bdfcc876cd739abd7e40c08361313dd316
+  file: archive/infectieux/roll-up-hepatite-c-ar-2022.pdf
+  size: 2934340
+  sha256: ce2f58df0c0655e01aa80f683a5924bdfcc876cd739abd7e40c08361313dd316
+  archived: '2026-12-25'
+  pages: 1
+- id: flyer-mauvais-usage-antibiotiques-2019
+  title: Le mauvais usage des antibiotiques nous met tous en danger (dépliant)
+  year: 2019
+  theme: infectieux
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/Flyer_3.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: fr
+  note: 'DELM et OMS : réduire le risque d''infection (lavage des mains, hygiène des repas, vaccination à jour, eau potable…) et utiliser les antibiotiques avec précaution (jamais sans prescription, respecter
+    dose et durée, ne pas réutiliser un reste). Année d''après la date du fichier (novembre 2019, semaine mondiale pour un bon usage des antibiotiques). Adresse trouvée dans la liste des captures de la
+    Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  affiche: true
+  original_sha256: 91cc215497449331c4c26508103d42d9f1f6cc5daced2fc9bfed2b3487f912b5
+  file: archive/infectieux/flyer-mauvais-usage-antibiotiques-2019.pdf
+  size: 1668546
+  sha256: 91cc215497449331c4c26508103d42d9f1f6cc5daced2fc9bfed2b3487f912b5
+  archived: '2026-12-25'
+  pages: 2
+- id: affiche-mauvais-usage-antibiotiques-2019
+  title: سوء استخدام المضادات الحيوية يعرضنا جميعا للخطر — Le mauvais usage des antibiotiques nous met tous en danger (affiche 60 × 42 cm)
+  year: 2019
+  theme: infectieux
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/affiche_anti_Final_60x42_cm_2.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: fr+ar
+  note: 'Affiche bilingue de la DELM et de l''OMS : la résistance aux antibiotiques, demander conseil à un professionnel de santé avant d''en prendre. Année d''après la date du fichier (novembre 2019).
+    Adresse trouvée dans la liste des captures de la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  affiche: true
+  original_sha256: 4caacaebd00ef51a2baa16483a876233172dee7eb3447a9412fa9a4589f3865b
+  file: archive/infectieux/affiche-mauvais-usage-antibiotiques-2019.pdf
+  size: 2365542
+  sha256: 4caacaebd00ef51a2baa16483a876233172dee7eb3447a9412fa9a4589f3865b
+  archived: '2026-12-25'
+  pages: 1
+- id: affiche-alimentation-complementaire-nourrisson-ar
+  title: 'الاستراتيجية الوطنية للتغذية : مراحل التغذية التكميلية (stratégie nationale de nutrition : étapes de l''alimentation complémentaire, affiche)'
+  year: 2017
+  theme: nutrition
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/Allaitement_Maternel_affiches____Nutrition.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: 'Direction de la Population : tableau mois par mois de l''allaitement maternel et de l''introduction des aliments chez le nourrisson. Année d''après la date du fichier (janvier 2017). Adresse trouvée
+    dans la liste des captures de la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  affiche: true
+  original_sha256: f7a11fd61865ac7b01fac53cccd14fbe459cd46f1b4ceb5a3cffe2e8dd45879e
+  file: archive/nutrition/affiche-alimentation-complementaire-nourrisson-ar.pdf
+  size: 4139484
+  sha256: f7a11fd61865ac7b01fac53cccd14fbe459cd46f1b4ceb5a3cffe2e8dd45879e
+  archived: '2026-12-25'
+  pages: 2
+- id: depliant-allaitement-maternel-2020-ar
+  title: Dépliant sur l'allaitement maternel (arabe)
+  year: 2020
+  theme: mere-enfant
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/allait.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: Dépliant du Ministère de la Santé sur l'allaitement maternel. Année d'après la date du fichier (mars 2020). Adresse trouvée dans la liste des captures de la Wayback Machine (décembre 2026) ; le
+    fichier est encore servi par sehati.gov.ma et a été téléchargé directement.
+  affiche: true
+  original_sha256: d518022ad4b5abb461a65e15ea31f58054490d1db99e6d7f20474885acc7c985
+  file: archive/mere-enfant/depliant-allaitement-maternel-2020-ar.pdf
+  size: 5429841
+  sha256: d518022ad4b5abb461a65e15ea31f58054490d1db99e6d7f20474885acc7c985
+  archived: '2026-12-25'
+  pages: 1
+- id: depliant-covid-19-maladies-chroniques-2020-ar
+  title: فيروس كورونا المستجد والأمراض المزمنة (Covid-19 et maladies chroniques, dépliant)
+  year: 2020
+  theme: infectieux
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/mc.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: Dépliant du Ministère de la Santé pour les personnes atteintes de maladies chroniques pendant l'épidémie de Covid-19. Année d'après la date du fichier (avril 2020). Adresse trouvée dans la liste
+    des captures de la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.
+  affiche: true
+  original_sha256: 8c67f7b18091812d75d6d128f4a8d3a2652e59d389774a5c2b305c7c1dba3a61
+  file: archive/infectieux/depliant-covid-19-maladies-chroniques-2020-ar.pdf
+  size: 8170606
+  sha256: 8c67f7b18091812d75d6d128f4a8d3a2652e59d389774a5c2b305c7c1dba3a61
+  archived: '2026-12-25'
+  pages: 1
+- id: depliant-pni-importance-vaccination-2017-ar
+  title: 'أهمية التلقيح : البرنامج الوطني للتلقيح (importance de la vaccination, dépliant de la semaine nationale de vaccination 2017)'
+  year: 2017
+  theme: infectieux
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/Depl_Vaccin_PNI_smnv2017.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: 'Direction de la Population : le calendrier national de vaccination, les vaccins recommandés avant cinq ans, pourquoi respecter le calendrier. Adresse trouvée dans la liste des captures de la Wayback
+    Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  affiche: true
+  original_sha256: 016f8cbda8071bf934028a9465889b4d7142f49abc5cf408bd630aa369d54808
+  file: archive/infectieux/depliant-pni-importance-vaccination-2017-ar.pdf
+  size: 2679481
+  sha256: 016f8cbda8071bf934028a9465889b4d7142f49abc5cf408bd630aa369d54808
+  archived: '2026-12-25'
+  pages: 2
+- id: flyer-diabete-ar-2016
+  title: تحكم فالسكري ديالك قبل ما يتحكم فحياتك (dépliant sur le diabète, arabe)
+  year: 2016
+  theme: mnt
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/Flyer_diabete_Ar_15x21_vec_1.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: 'Dépliant du Ministère de la Santé : le diabète de type 2, personnes les plus exposées, signes d''alerte. Année d''après la date du fichier (mars 2016). Adresse trouvée dans la liste des captures
+    de la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  affiche: true
+  original_sha256: 619e1a3721a230fd85b40b6809834e7958c3bfb2a5d44c1d799604e900fd7928
+  file: archive/mnt/flyer-diabete-ar-2016.pdf
+  size: 1628312
+  sha256: 619e1a3721a230fd85b40b6809834e7958c3bfb2a5d44c1d799604e900fd7928
+  archived: '2026-12-25'
+  pages: 2
+- id: depliant-pied-diabetique-ar-2016
+  title: 'القدم السكري (le pied diabétique : causes, signes, prévention, dépliant)'
+  year: 2016
+  theme: mnt
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/dep_pied_diabet_Ar_vec_1.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: 'Dépliant du Ministère de la Santé, de l''ANAM et de la CNOPS : causes et signes du pied diabétique, mesures de prévention et soins des pieds. Année d''après la date du fichier (mars 2016). Adresse
+    trouvée dans la liste des captures de la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  affiche: true
+  original_sha256: 04157faf68929621763e6369e9645022218b77664a8d4a9a23570c50ce540bf8
+  file: archive/mnt/depliant-pied-diabetique-ar-2016.pdf
+  size: 2848345
+  sha256: 04157faf68929621763e6369e9645022218b77664a8d4a9a23570c50ce540bf8
+  archived: '2026-12-25'
+  pages: 2
+- id: depliant-alimentation-diabete-type-2-ar
+  title: النظام الغذائي لدى المصابين بداء السكري من نوع 2 (l'alimentation du diabétique de type 2, dépliant)
+  year: 2015
+  theme: mnt
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/DEP_ALIMENTAIRE_exe_5.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: 'Dépliant du Ministère de la Santé, de l''ANAM et de la CNOPS : horaires et composition des repas. Année d''après la date du fichier (novembre 2015). Adresse trouvée dans la liste des captures de
+    la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  affiche: true
+  original_sha256: c7fd20f665376eea1572d9602a0d5457ba2c326b1bf78423d05d8b6a64df88b0
+  file: archive/mnt/depliant-alimentation-diabete-type-2-ar.pdf
+  size: 1361095
+  sha256: c7fd20f665376eea1572d9602a0d5457ba2c326b1bf78423d05d8b6a64df88b0
+  archived: '2026-12-25'
+  pages: 2
+- id: depliant-prevention-grossesse-non-desiree-2022-ar
+  title: الوقاية من الحمل الغير مرغوب فيه (prévention de la grossesse non désirée, dépliant)
+  year: 2022
+  theme: mere-enfant
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/depliant_sante_arabic_fz.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: 'Dépliant du Ministère de la Santé : risque de grossesse quand une contraception moderne est mal utilisée (oubli de pilule…), où obtenir une contraception. Année d''après la date du fichier (février
+    2022). Adresse trouvée dans la liste des captures de la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  affiche: true
+  original_sha256: 575b1cd00b0b721ff22c8aeca7233dcada1f797228a222de3ad92a86b979a877
+  file: archive/mere-enfant/depliant-prevention-grossesse-non-desiree-2022-ar.pdf
+  size: 2147453
+  sha256: 575b1cd00b0b721ff22c8aeca7233dcada1f797228a222de3ad92a86b979a877
+  archived: '2026-12-25'
+  pages: 2
+- id: rhumatisme-articulaire-aigu-angine-streptococcique-fiche-2016
+  title: 'Le rhumatisme articulaire aigu : angine streptococcique et prévention (fiche)'
+  year: 2016
+  theme: mnt
+  type: Affiche / Dépliant
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/RAA_capsules_en_francais.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: fr
+  note: 'Fiche de deux pages : infections respiratoires de l''enfant, signes cliniques de l''angine streptococcique, traitement de l''angine pour prévenir le RAA. Voir aussi depliant-raa-2022. Année d''après
+    la date du fichier (mai 2016). Adresse trouvée dans la liste des captures de la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  original_sha256: a820a9ee6ac327b13712b7017a176899768547095a4f53e1cce5514fd8e7c99d
+  file: archive/mnt/rhumatisme-articulaire-aigu-angine-streptococcique-fiche-2016.pdf
+  size: 348861
+  sha256: a820a9ee6ac327b13712b7017a176899768547095a4f53e1cce5514fd8e7c99d
+  archived: '2026-12-25'
+  pages: 2
+- id: faq-variole-du-singe-2022-ar
+  title: الأسئلة الشائعة حول مرض جذري القردة (questions fréquentes sur la variole du singe, mpox)
+  year: 2022
+  theme: infectieux
+  type: FAQ
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/YYYY_YYYYYY.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: ar
+  note: 'Ministère de la Santé : définition, transmission, symptômes et durée d''incubation, gravité, prévention de la variole du singe. Année d''après la date du fichier (juin 2022). Adresse trouvée dans
+    la liste des captures de la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  original_sha256: 3e63fe4561bfc38be5b64ef8640bc5032e35b9d98f01d5235a83a81d1282a170
+  file: archive/infectieux/faq-variole-du-singe-2022-ar.pdf
+  size: 346738
+  sha256: 3e63fe4561bfc38be5b64ef8640bc5032e35b9d98f01d5235a83a81d1282a170
+  archived: '2026-12-25'
+  pages: 3
+- id: droits-humains-lutte-vih-sida-maroc-bonnes-pratiques
+  title: 'Droits humains et lutte contre le VIH/sida au Maroc : recueil des bonnes pratiques'
+  year: 2021
+  theme: infectieux
+  type: Document
+  source: Sehati
+  url: https://sehati.gov.ma/uploads/Bonnes_Pratiques_Droits_Humains_et_lutte_contre_le_VIH_sida_au_Maroc_1.pdf
+  source_page: https://sehati.gov.ma/support/index
+  lang: fr
+  note: 'Recueil du Ministère de la Santé (« zéro discrimination ») : bonnes pratiques de la riposte au VIH fondée sur les droits humains. Année d''après la date du fichier (février 2021). Adresse trouvée
+    dans la liste des captures de la Wayback Machine (décembre 2026) ; le fichier est encore servi par sehati.gov.ma et a été téléchargé directement.'
+  original_sha256: ad24a7fdf5e27f79fcc929f0a9f6734f3615882ab3aaf49a0cf95a0f53d229c2
+  file: archive/infectieux/droits-humains-lutte-vih-sida-maroc-bonnes-pratiques.pdf
+  size: 4522361
+  sha256: ad24a7fdf5e27f79fcc929f0a9f6734f3615882ab3aaf49a0cf95a0f53d229c2
+  archived: '2026-12-25'
+  pages: 64

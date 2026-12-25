@@ -11,6 +11,14 @@ The owner often sends many requests and files in a row, sometimes while you are 
 - At the end, say which tasks are done, which were skipped (and why), and which are left.
 - Independent tasks may run in parallel agents.
 
+## « topgrade » (owner's word, 2026-12-25)
+
+When the owner says « topgrade », and at the end of every batch, update together every file that tells the project's past, present and future and its way of working: `CONTEXT.md`, `README.md` (*What's new*), `TRAJECTORY.md`, this file, `search.md`, `manual-assistance.txt`, `to-do.md`, `relevant-website.txt`, `docs/contribuer.md`, and any page of that kind added later. Counts must match `data/documents.yml`.
+
+## Paused by the owner (2026-12-25)
+
+Legal AI (issue #33, T066), Adala Search, the MkDocs move (issue #31, T017): do not work on them until the owner says so.
+
 ## Rules that are easy to break
 
 - Keep originals byte for byte in `archive/`: never compress them or write bookmarks into them.

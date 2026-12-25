@@ -94,7 +94,9 @@ python3 scripts/wayback_harvest.py --import data/wayback_candidates.jsonl --verd
 python3 scripts/archive_files.py --retry-failed                      # lien officiel mort → copie Wayback
 ```
 
-Nécessite l'accès à web.archive.org (bloqué depuis l'environnement cloud de Claude).
+Nécessite l'accès à web.archive.org (bloqué depuis l'environnement cloud de Claude). La liste complète d'un site demande `limit=100000` dans la requête CDX (avec 5000, la liste de sante.gov.ma est coupée sans avertissement).
+
+Depuis le 25 décembre 2026, c'est la session Claude de l'ordinateur du propriétaire qui télécharge les copies Wayback (adresse brute `https://web.archive.org/web/<date>id_/<adresse d'origine>`) et les remet dans une pull request : un dossier `inbox/<date>-pc/` avec les fichiers, un `manifest.json` (taille et sha256 de chaque fichier) et un `README.md`. Chaque fichier est vérifié (sha256, titre et année lus dans le document) avant d'entrer dans le catalogue ; la branche `inbox/` n'est jamais fusionnée. Les fichiers encore à récupérer sont listés dans [`wayback-wanted.tsv`](https://github.com/achma-learning/msps-data/blob/main/wayback-wanted.tsv) (priorité A pour le médecin généraliste, puis B et C).
 
 Seuls les documents du MSPS (et de ses structures : CAPM, Sehati, DRH…) sont gardés, y compris les affiches, images et pages web. Les textes juridiques reçoivent le tag **Texte juridique**.
 
