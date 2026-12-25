@@ -29,7 +29,8 @@ OUT = ROOT / "data" / "wayback_candidates.jsonl"
 CDX = "https://web.archive.org/cdx/search/cdx"
 # domain → matchType (domain = every sub-domain too)
 TARGETS = [("sante.gov.ma", "domain"), ("capm-sante.ma", "domain"), ("sehati.gov.ma", "domain"),
-           ("srh.sante.gov.ma", "domain")]
+           ("santejeunes.ma", "domain")]   # "domain" covers every sub-domain (srh., drh., cartesanitaire.…)
+PAGE = 100_000   # rows per CDX page; sante.gov.ma alone has ~16,600 PDF rows. resumeKey fetches any rest.
 MIME = r"application/pdf|application/msword|application/vnd\..*|image/jpeg|image/png"
 EXT = re.compile(r"\.(pdf|docx?|xlsx?|pptx?|jpe?g|png)$", re.I)
 MIN_IMAGE = 60_000          # bytes (CDX record length): smaller images are logos/icons/thumbnails
@@ -67,7 +68,7 @@ def cdx(domain, match):
     rows, key = [], None
     while True:
         q = {"url": domain, "matchType": match, "output": "json", "fl": "original,mimetype,timestamp,length",
-             "filter": ["statuscode:200", "mimetype:" + MIME], "collapse": "urlkey", "limit": "5000",
+             "filter": ["statuscode:200", "mimetype:" + MIME], "collapse": "urlkey", "limit": str(PAGE),
              "showResumeKey": "true"}
         if key:
             q["resumeKey"] = key
@@ -104,6 +105,17 @@ def year_of(url):
     return int(m.group(1)) if m else None
 
 
+def verdict_of(url):
+    """First guess from the address PATH only. Testing the whole URL made every *.sante.gov.ma file "keep",
+    because KEEP contains "sante" and matched the host name (bug found on 2026-12-25)."""
+    f = fold(urllib.parse.unquote(urllib.parse.urlsplit(url).path))
+    if JUNK.search(f):
+        return "junk", JUNK.search(f).group(0)
+    if KEEP.search(f):
+        return "keep", KEEP.search(f).group(0)
+    return "maybe", ""
+
+
 def known_urls():
     docs = yaml.safe_load(CAT.read_text(encoding="utf-8"))["documents"]
     k = set()
@@ -130,13 +142,7 @@ def harvest():
             if r["mimetype"].startswith("image/") and length < MIN_IMAGE:
                 continue
             seen.add(low)
-            f = fold(urllib.parse.unquote(u))
-            if JUNK.search(f):
-                verdict, why = "junk", JUNK.search(f).group(0)
-            elif KEEP.search(f):
-                verdict, why = "keep", KEEP.search(f).group(0)
-            else:
-                verdict, why = "maybe", ""
+            verdict, why = verdict_of(u)
             out.append({"title": title_of(u), "url": u, "wayback": f"https://web.archive.org/web/{r['timestamp']}id_/{orig}",
                         "timestamp": r["timestamp"], "mimetype": r["mimetype"], "length": length, "year": year_of(u),
                         "domain": urllib.parse.urlsplit(u).netloc, "verdict": verdict, "why": why})

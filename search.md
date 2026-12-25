@@ -1,6 +1,6 @@
 # search.md — how we found the documents
 
-_Last updated: 2026-12-24. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
+_Last updated: 2026-12-25. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
 
 The catalogue (`data/documents.yml`) was built with the methods below, ranked by yield. The **`source`** field of each entry says which method found it, so these counts can be recomputed at any time:
 
@@ -14,7 +14,7 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 | 2 | Read the whole sante.gov.ma file store through its SharePoint REST API | `scripts/sharepoint_list.py` | **690** new (572 + 118) + 375 other addresses of known files (2026-12-19) | `Bibliothèque SharePoint sante.gov.ma (API)` |
 | 3 | Web search by an AI agent (search operators) | agent WebSearch | 104 | `Recherche web (agent IA)` |
 | 4 | The owner's own files | `scripts/import_local.py` | 26 | `Fichier personnel` |
-| 5 | Internet Archive (Wayback Machine, archive.org) | `scripts/wayback_harvest.py`, by hand | 2 | `Internet Archive (archive.org)`, `from_wayback:` field |
+| 5 | Internet Archive (Wayback Machine, archive.org) | `scripts/wayback_harvest.py` and the owner's PC session (inbox branch, PR #39) | 2 + **23** (2026-12-25) + 16 still online, found through the Wayback list | `Internet Archive (archive.org)`, `santejeunes.ma (copie Wayback Machine)`, `from_wayback:` field |
 | 6 | Other official sites, by hand (HCP, Carte Sanitaire) | browser + Playwright | 5 | `HCP — Population & démographie`, `Carte Sanitaire` |
 | 7 | Field sources and gap audit: what a GP actually uses | reading + `scripts/coverage.py` | gave the leads for arrêté 2519-05, the pharmacovigilance form and the hub page | (none: the documents found keep the `source` of the method that fetched them) |
 | 8 | **Partner databases where the ministry deposits its own files** (WHO NCD CCS, WHO CPCD) | Playwright (grid search) + checksum/text de-duplication | **23** new + 22 other addresses of known files (2026-12-24) | `Base OMS NCD CCS (documents déposés par le Maroc)`, `Base OMS CPCD (politiques et plans nationaux)` |
@@ -94,6 +94,19 @@ Header: Accept: application/json;odata=nometadata
 - **Wayback Machine:** `python3 scripts/wayback_harvest.py` lists every file the Wayback Machine saved on the MSPS domains that the catalogue lacks → `data/wayback_candidates.jsonl`. **web.archive.org is blocked from Claude's cloud sandbox** (connection reset): run it on the owner's computer or in a GitHub Action. `archive_files.py` falls back to a Wayback `mirrors` copy when the official link is dead (this saved *Comptes nationaux de la santé 2010*).
 - **archive.org search** (`archive.org/advancedsearch.php`, reachable from the sandbox): found the 2001 PAL guide.
 - Files the owner must fetch by hand go into `manual-assistance.txt`.
+
+### 5b. Wayback through the owner's PC: the inbox-branch workflow (PR #39, 2026-12-25) — best yield for dead sites
+
+The owner's PC session (method 9) reaches web.archive.org. It did the whole Wayback job in one pass and handed it over as a **pull request on an inbox branch** (`inbox/<date>-pc/`, never merged into main): the files, a `manifest.json` (file, size, sha256, original address, capture date, title it read) and a `README.md` (what each file is, what was left out and why, what is still missing). That beats zips dragged into the chat: the transfer is checked by sha256, and the README is a written trail.
+
+1. **Complete lists.** The CDX query must say `limit=100000`: with `limit=5000` the sante.gov.ma PDF list (16,593 rows) stops at 5,000 without a warning. `wayback_harvest.py` now asks for one page of 100,000 rows and follows `resumeKey` if there is more. Lists of 25 Dec.: sante.gov.ma PDF 16,593 and JPEG 3,690, capm-sante.ma 79, sehati.gov.ma 81, santejeunes.ma 32.
+2. **Raw files.** Download `https://web.archive.org/web/<timestamp>id_/<original address>`: the `id_` form gives the file as captured, with no Wayback toolbar or rewriting, so its sha256 is the original's (n° 36 of *Revue Toxicologie Maroc* came back that way, byte for byte the file CAPM serves again).
+3. **Check here, file by file.** sha256 and size against the manifest, `%PDF-` header; then the title and the **year from the document itself** (cover, stamp, signature date, file creation date), not from the site's list or the README: circular 13440 is from 2009 (stamp), not 2019; the youth mental-health plan dates from Nov. 2017, not 2020; the GSHS report on santejeunes is the 2016 survey.
+4. **Near-identical editions: compare page by page.** The ESJ manual « version finale » (2024 upload) and the WHO copy of 2020 have the same text except page 25 (the WHO copy repeats units 1–4 of table 1 instead of units 5–8): keep both, the final one supersedes the other, the note says why. Same title, different decades (PNSSU guide 2011 vs recueil 2023, text similarity 0.04): two documents, `superseded_by` on the old one.
+5. **Leave out:** invitations to past events (a 2021 webinar flyer with the speakers' photos and names), copies of known files, out-of-scope texts (WHO tobacco convention), the BO already held.
+6. **Triage of a big candidate list** (10,584 rows from `wayback_candidates.jsonl` → 297 in `wayback-wanted.tsv`): drop images, nominal staff lists and junk folders first (HR: `RH/MA`, `Rectrutement`, `eap`, `Docs_Mutation`, `Docs_Avancement`, `annonces`; competitions, results, tenders, elections, pilgrimage, ISPITS, software manuals), then anything whose file name, size or title (Jaccard ≥ 0.8) matches the catalogue; legal texts by folder and topic (AMO, practice of medicine, nomenclature, narcotics: yes; tariffs, delegations, procurement, staff statutes: no); then rank A (GP first), B (useful), C (history and data). **Try the official address before asking for the Wayback copy:** 24 of the 32 sehati.gov.ma candidates were still served (16 new documents, 8 other addresses of known files).
+7. **The `verdict` lesson:** a keyword test must look at the path, not the whole address. `KEEP` contained « sante », so every `*.sante.gov.ma` file was « keep » (fixed 2026-12-25, `verdict_of()`, test in `tests/test_wayback_harvest.py`).
+8. **Two folders the lists revealed:** the **SMI-PF information system** (`smipf.sante.gov.ma/smipf/faces/pdf/`: user manual, procedures `proc_pni`, `proc_cpn_cpon`, `proc_pf`, `proc_pcie`…, health-centre registers `reg_cs_*`, monthly reports `rm_*`), exactly the blank SIS registers the GP needs; and the **Carte Sanitaire PDF fiches** of 2010-2012 (`cartesanitaire.sante.gov.ma/offresoins/Fichiers/provincial/offre_rurale/<code>.pdf`, also `offre_urbaine`). Both sites give no answer today: only the Wayback copies are left.
 
 ## 6. Other official sites, by hand
 
@@ -208,6 +221,7 @@ Terms of reference (TDR) for consultants, posted by the ministry on tanmia.ma an
 | Target | Result (2026-12-19) |
 |---|---|
 | `drh.sante.gov.ma` (DRH circulars) | no answer from the sandbox |
+| `smipf.sante.gov.ma`, `srvweb.sante.gov.ma`, `stoplaviolence.sante.gov.ma`, `cartesanitaire.sante.gov.ma` (2026-12-25) | no answer from the sandbox; old `www.sante.gov.ma/Documents/…` paths answer 404. Their files survive only in the Wayback Machine: `wayback-wanted.tsv` (method 5b) |
 | `web.archive.org` | connection reset from the sandbox (works from a normal computer) |
 | `cartesanitaire.sante.gov.ma` | no answer from the sandbox, nor from GitHub's runners (Azure, 2026-12-24 probe): it seems to answer only Moroccan connections, so it is fetched from the owner's own computer |
 | Subdomains found in certificate logs (crt.sh): `av.`, `dmpeservices.`, `surveil.sdgripal.sante.gov.ma` | no answer |
@@ -230,6 +244,7 @@ Terms of reference (TDR) for consultants, posted by the ministry on tanmia.ma an
 - **Local folders:** the same session can inventory a folder of the owner's (here `OneDrive edu`): it keeps official documents only, drops every file whose sha256 is already a `sha256`/`original_sha256` of the public `data/documents.yml` (raw GitHub URL of the working branch), and copies the rest out with an inventory TSV (name, path, size, pages, sha256, title, why official). Then add them with `scripts/import_local.py` (method 4).
 - **Result of the first OneDrive pass (2026-12-24):** 49,984 files listed, 56 candidates sent in 7 zips. Triage here, in this order: sha256 against the catalogue (0 identical), then text shingles (`dedupe/sim.py`; **set `OMP_THREAD_LIMIT=1` before any tesseract run**, or parallel OCR jobs slow to minutes per page), then the sha256 of each close match against `data/ia_items.tsv`. Outcome: 17 files were byte for byte the originals already on archive.org (duplicates); **4 were originals found nowhere else** (archive/ held a modified copy, archive.org only the GitHub copy): they replaced the modified copies; 13 new documents added (Ramadan diabetes circular 2026, RAA guide 2026, Ministry review n° 2, the first version of the neuro-cardiovascular emergency pathways, the Arabic GRH guide, laws 33-21, 08-12 AR, 65-00 AR, decrees 2-15-447 AR, 2-21-640/641 FR, 2-26-342, order 827-12); the rest skipped: duplicates in another layout (same law from the Ministry's legal database or another body's compilation), extracts, an unofficial retyped text, compilations, and 6 texts of other ministries (Higher Education orders, food-safety law 28-07). A file name can reveal a mislabelled mirror: the OneDrive copy of the emergency pathways was the March 2023 file listed as a « mirror » of the 2023-2024 edition, though it is the earlier version.
 - `list_computer_folders` returned no folder (2026-12-24): a folder attach was not offered to the cloud session, so messages are the channel.
+- **Hand-over by pull request (2026-12-25):** for many files, the PC session pushes them to an `inbox/<date>-pc/` folder on its own branch with `manifest.json` (sha256) and a README, and opens a PR; the cloud session checks every file, catalogues it on its working branch, and the inbox branch is never merged (method 5b).
 
 ## Connectors
 
@@ -244,4 +259,5 @@ None is needed: `curl` and web search reach everything that is reachable. Cloud-
 4. `python3 scripts/coverage.py <url>` for each lead, then de-duplicate (sha256, then page count + text) before adding; same text at another address → `mirrors`; new edition → `superseded_by` on the old one.
 5. `archive_files.py` (stores the **original**, untouched: owner's rule, see `to-do.md`), `detect_lang.py` (needs `tesseract`), fill `pages`, `mkdocs build --strict`. Don't compress, and don't write bookmarks into `archive/`.
 6. Sites that answer only from Morocco, and the owner's local folders: a request to the owner's PC session (method 9).
+6b. Dead sites: the PC session downloads the `wayback` addresses of `wayback-wanted.tsv` (raw `id_` form) into an inbox branch; check and catalogue them (method 5b).
 7. Add a dated line to this file, refresh CONTEXT.md §7.
