@@ -14,6 +14,7 @@ Generated:
   documents.json      the whole catalogue for machines / AI agents (one clean record per document)
   catalogue/<theme>.json  the same records, one file per theme (smaller reads for AI agents)
   documents.csv       the same, as a spreadsheet
+  adresses.json       every known address -> id, plus the files left out (for docs/assets/msps-helper.user.js)
   llms.txt            short entry guide for AI tools (llmstxt.org format)
 
 Versions: an older edition has `superseded_by: <id of the newer edition>` (chains allowed).
@@ -23,13 +24,15 @@ Duplicates: an entry with `duplicate_of: <id>` has no file and is left out of ev
 page only redirects to the kept entry, so links that were already shared keep working.
 """
 from collections import defaultdict
-import csv, io, json, urllib.parse
+import csv, io, json, subprocess, sys, urllib.parse
 from pathlib import Path
 import yaml
 from mkdocs.structure.files import File
 import logging
 
 log = logging.getLogger('mkdocs.hooks.generate_pages')
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+from urlkey import catalogue_keys, skipped_keys  # noqa: E402
 
 # theme slug -> (label, material icon). Keep slugs in sync with scripts/make_catalogue.py THEMES.
 THEMES = {
@@ -90,6 +93,17 @@ def _gh(d, kind="raw"):
 def _load(config):
     path = Path(config["config_file_path"]).parent / "data" / "documents.yml"
     return yaml.safe_load(path.read_text(encoding="utf-8"))["documents"]
+
+def _backups(root):
+    """Paths of the backups: the files on disk, plus those git tracks but did not check out
+    (the site is built without the 3.6 GB of archive/, see .github/workflows/pages.yml)."""
+    out = {p.relative_to(root).as_posix() for p in (root / "archive").rglob("*") if p.is_file()}
+    try:
+        out |= {l[2:] for l in subprocess.run(["git", "-C", str(root), "ls-files", "-t", "-z", "archive"], capture_output=True,
+                                              text=True, check=True).stdout.split("\0") if l.startswith("S ")}
+    except (OSError, subprocess.CalledProcessError):
+        pass  # not a git clone (zip download): only the files on disk count
+    return out
 
 def _tsv(config, name):
     """Rows of a state file written by the Internet Archive workflow, by id ({} if not there yet)."""
@@ -358,11 +372,12 @@ def on_files(files, config):
     docs = [d for d in alldocs if not d.get("duplicate_of")]
     VERSIONS.clear(); VERSIONS.update(_resolve_versions(docs))
     by_theme, by_year = defaultdict(list), defaultdict(list)
+    backups = _backups(Path(config["config_file_path"]).parent)
     for d in docs:
         assert d["theme"] in THEMES, f"unknown theme {d['theme']!r} in {d['id']} — add it to hooks/generate_pages.py"
         bad = [k for k in d.get("partners") or [] if k not in PARTNERS]
         assert not bad, f"unknown partner {bad} in {d['id']} — add it to PARTNERS in hooks/generate_pages.py"
-        if d.get("file") and not (Path(config["config_file_path"]).parent / d["file"]).exists():
+        if d.get("file") and d["file"] not in backups:
             log.warning(f"{d['id']}: file {d['file']} is missing from the repo")
         by_theme[d["theme"]].append(d)
         by_year[_year(d)].append(d)
@@ -468,6 +483,9 @@ def _exports(files, config, docs):
         part = [r for r in recs if r["theme"] == slug]
         files.append(File.generated(config, f"catalogue/{slug}.json",
                                     content=dump({**meta, "theme": slug, "count": len(part), "documents": part})))
+    known = catalogue_keys(_load(config))  # for docs/assets/msps-helper.user.js: is this link already in the wiki?
+    files.append(File.generated(config, "adresses.json", content=dump(
+        {"site": site, "count": len(recs), "known": known, "skipped": sorted(skipped_keys() - known.keys())})))
     buf = io.StringIO()
     w = csv.DictWriter(buf, fieldnames=EXPORT_FIELDS, lineterminator="\n")
     w.writeheader(); w.writerows(recs)

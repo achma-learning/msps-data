@@ -1,6 +1,6 @@
 # search.md — how we found the documents
 
-_Last updated: 2026-12-25. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
+_Last updated: 2026-12-26. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
 
 The catalogue (`data/documents.yml`) was built with the methods below, ranked by yield. The **`source`** field of each entry says which method found it, so these counts can be recomputed at any time:
 
@@ -10,7 +10,7 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 
 | # | Method | Tool | Documents found | `source` value(s) |
 |---|---|---|---|---|
-| 1 | Crawl the pages listed in `relevant-website.txt` | `scripts/crawl_sources.py` | ≈ 880 | `Réglementation`, `Sehati — articles`, `Guides & Manuels`, `Etudes & Enquêtes`, `CAPM — …`, `Surveillance Epidémiologique`, `Centres antirabiques`, … |
+| 1 | Crawl the pages listed in `relevant-website.txt` | `scripts/crawl_sources.py` | ≈ 883 | `Réglementation`, `Sehati — articles`, `Guides & Manuels`, `Etudes & Enquêtes`, `CAPM — …`, `Surveillance Epidémiologique`, `Centres antirabiques`, … |
 | 2 | Read the whole sante.gov.ma file store through its SharePoint REST API | `scripts/sharepoint_list.py` | **690** new (572 + 118) + 375 other addresses of known files (2026-12-19) | `Bibliothèque SharePoint sante.gov.ma (API)` |
 | 3 | Web search by an AI agent (search operators) | agent WebSearch | 104 | `Recherche web (agent IA)` |
 | 4 | The owner's own files | `scripts/import_local.py` | 26 | `Fichier personnel` |
@@ -28,7 +28,11 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 - **Yield:** the bulk of the catalogue: 255 legal texts, 249 Sehati articles (saved as PDF by `snapshot_pages.py`), the CAPM journal (53 issues), guides, surveys, bulletins.
 - **Limit:** it only sees files that a page links. On sante.gov.ma most files are linked from nowhere (see method 2).
 - **Last run:** 2026-12-19 (`--all --dry-run`): 7 new links → 2 legal texts added, 4 Sehati links were dead HTML pages, 1 broken href on the Fès-Meknès map.
-- **Run of 2026-12-24** (`--all --dry-run`): 2 new links → the **Guide national de la lutte antituberculeuse, 2e édition 2025** (218 p., uploaded 22 Dec. 2026, Guides2print); the Fès-Meknès href is still broken (`https://documents/les%20centres/…`, a typo on the MSPS page; we hold the right file, `centres-antirabiques-fes-meknes`). Ignore it.
+- **Run of 2026-12-24** (`--all --dry-run`): 2 new links → the **Guide national de la lutte antituberculeuse, 2e édition 2025** (218 p., uploaded 22 Dec. 2026, Guides2print); the Fès-Meknès href is still broken (`https://documents/les%20centres/…`, a typo on the MSPS page; we hold the right file, `centres-antirabiques-fes-meknes`). Ignored by the script since 2026-12-26.
+- **Run of 2026-12-26:** 3 new files, all put online on 25 December, one day after a full read: PrEP guide, hepatitis B guide (Guides & Manuels), ENPSF-MICS 2025-2026 summary (Études & Enquêtes). All 17 sources answered GitHub's servers, sehati.gov.ma and capm-sante.ma included. CAPM's vaccine page also links 3 WHO manuals (recognised by their titles, not opened): out of scope, listed in `data/sharepoint_skipped.txt`. **Lesson: « fully read » is true for one day only**, so the check is now weekly (`new-documents.yml` → one issue).
+- **Robot checks:** sehati.gov.ma and capm-sante.ma sometimes answer « One moment, please… » with status 200. The script used to read that page and find nothing; it now names the pages to look at again. Don't try to get past the check: run it later, or open the page in a browser with MSPS helper.
+- **Behind the page:** the library of *Guides & Manuels* holds 73 documents; the page links 32 of them (2026-12-26). Method 2 sees the rest.
+- **In the browser: MSPS helper** (`docs/assets/msps-helper.user.js`, guide on *Chercher sur le web*) compares any ministry page, or a Google result page, with the catalogue on the spot.
 
 ## 2. The SharePoint REST API of sante.gov.ma (`sharepoint_list.py`) — best yield per hour
 
@@ -252,7 +256,7 @@ None is needed: `curl` and web search reach everything that is reachable. Cloud-
 
 ## Checklist for the next search
 
-1. `python3 scripts/crawl_sources.py --all --dry-run` (method 1).
+1. Read the weekly issue « Nouveaux documents du Ministère à ajouter au wiki », or run `python3 scripts/crawl_sources.py --all --dry-run` (method 1).
 2. `python3 scripts/sharepoint_list.py`, review `data/sharepoint_candidates.jsonl`, add what fits, append the rest to `data/sharepoint_skipped.txt` with a reason (method 2).
 3. `python3 scripts/coverage.py` for the gaps, then a short web search with `allowed_domains` (no operators: method 3) for those gaps and for new MSPS sites or programmes.
 3b. Re-read the WHO NCD grid for `Morocco` (method 8) and compare with the 48 files of 2026-12-24; check the watch list.
