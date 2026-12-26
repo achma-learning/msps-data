@@ -74,13 +74,15 @@ python3 scripts/import_local.py manifest.yml --root /chemin/du/dossier
 
 Jamais de PDF à la racine du dépôt : tout va dans `archive/<thème>/`.
 
-## Revérifier les sites sources (tous les 6 mois)
+## Revérifier les sites sources (chaque semaine, automatique)
+
+Chaque lundi, une vérification automatique lit ces sites et tient à jour une *issue* GitHub, « Nouveaux documents du Ministère à ajouter au wiki », avec les liens absents du wiki. Elle n'ajoute rien toute seule : un humain (ou Claude) vérifie chaque document. Pour la lancer tout de suite : [Actions → New documents](https://github.com/achma-learning/msps-data/actions/workflows/new-documents.yml) → *Run workflow*. En naviguant, [MSPS helper](recherche-avancee.md#des-outils-pour-le-navigateur) fait la même comparaison sous vos yeux.
 
 La liste des sites à surveiller est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt) (sante.gov.ma, Réglementation, CAPM, Sehati…). Chaque ligne garde la date du dernier passage (`last_checked`).
 
 ```bash
 python3 scripts/crawl_sources.py          # sites non vérifiés depuis plus de 6 mois
-python3 scripts/crawl_sources.py --all    # tout revérifier maintenant
+python3 scripts/crawl_sources.py --all    # tout revérifier maintenant (ajouter --dry-run pour seulement lister)
 python3 scripts/archive_files.py && python3 scripts/snapshot_pages.py && python3 scripts/detect_lang.py
 ```
 

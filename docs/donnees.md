@@ -7,6 +7,7 @@ Tout le catalogue existe aussi en **un seul fichier**, mis à jour à chaque pub
 | [`documents.json`](documents.json) | Programmes, scripts, assistants IA. Un enregistrement par document. |
 | `catalogue/<thème>.json` | Les mêmes enregistrements, un fichier par thème (ex. [`catalogue/pharmacie.json`](catalogue/pharmacie.json)) : plus léger, idéal pour un assistant IA. |
 | [`documents.csv`](documents.csv) | Excel, LibreOffice, Google Sheets (UTF-8, séparateur virgule). |
+| [`adresses.json`](adresses.json) | Savoir si un lien est déjà connu : adresse simplifiée → identifiant du document, plus les fichiers écartés. Utilisé par [MSPS helper](recherche-avancee.md#des-outils-pour-le-navigateur). |
 | [`llms.txt`](llms.txt) | Guide d'entrée court pour les outils d'IA (format [llmstxt.org](https://llmstxt.org/)). |
 
 ## Champs

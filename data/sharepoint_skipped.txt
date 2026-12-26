@@ -1,5 +1,5 @@
-# sante.gov.ma SharePoint files reviewed on 2026-12-19 and left out on purpose (url | reason).
-# scripts/sharepoint_list.py skips these. Remove a line to have the file proposed again. See search.md §2.
+# Files of sante.gov.ma (SharePoint, reviewed on 2026-12-19) and other ministry sites left out on purpose (url | reason).
+# scripts/sharepoint_list.py and crawl_sources.py skip these; MSPS helper shows them as « écarté ». Remove a line to have the file proposed again. See search.md §2.
 https://www.sante.gov.ma/ActivitesImages/22%20FORMULAIRE%20DES%20R%C3%89SULTATS%20DES%20EXAMENS%20BACT%C3%89RIOLOGIQUES%20POUR%20LA%20TUBERCULOSE%20%28Format%20A4%20carnet%20souche%202%20exemplaires%29%20V%2015%20sept%202022.pdf | filtre automatique (nom/chemin) : appel d’offres, TDR, CV, discours, communiqué, recrutement, événement ou administration hors soins
 https://www.sante.gov.ma/ActivitesImages/Appel_Candidature_%20PECEnft_EnftMigrant_Covid19.pdf | filtre automatique (nom/chemin) : appel d’offres, TDR, CV, discours, communiqué, recrutement, événement ou administration hors soins
 https://www.sante.gov.ma/ActivitesImages/DOSSIER%20DE%20PRESSE%20AM%202022.pdf | tri manuel (nom/chemin) : hors champ du wiki (même motifs)
@@ -1957,3 +1957,6 @@ https://www.sante.gov.ma/Reglementation/actualites/Documents/N2.pdf | tri manuel
 https://www.sante.gov.ma/Reglementation/actualites/Documents/patrimoine.PDF | tri manuel : document administratif interne (contacts, listes de personnel, note de gestion), hors champ du wiki
 https://www.sante.gov.ma/Medicaments/Pharmacovigilance/Documents/avis%20Fonds%20mondial%20Tuberculose.pdf | tri manuel : appel à projets (Fonds mondial), hors champ du wiki
 https://www.sante.gov.ma/Reglementation/actualites/Documents/Syst%C3%A8me%2BG1.pdf | tri manuel : circulaire du ministère de l'économie et des finances (gestion budgétaire), hors champ du wiki
+https://www.capm-sante.ma/uploads/documents/E-cours_Vaccine-safety-E-course-manual.pdf | hors champ : cours de l'OMS « Vaccine Safety Basics », reconnu au titre ; lien mort sur le site du CAPM (404 le 2026-12-26)
+https://www.capm-sante.ma/uploads/documents/Ebook_EN%20%20Global_Manual_on_Surveillance_of_AEFI_09102015.pdf | hors champ : manuel de l'OMS « Global manual on surveillance of AEFI », reconnu au titre
+https://www.capm-sante.ma/uploads/documents/Ebook_AEFI%20Causality%20Assessment%20Paper%20%20Vaccine.pdf | hors champ : « Assessment of causality of individual AEFI », outil de l'OMS, reconnu au titre

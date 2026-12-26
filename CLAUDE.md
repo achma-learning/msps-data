@@ -26,4 +26,4 @@ Legal AI (issue #33, T066), Adala Search, the MkDocs move (issue #31, T017): do 
 - Scope is MSPS only (see `CONTEXT.md` §1). No duplicates: a second address goes in `mirrors`.
 - The PC session's inbox PRs (`inbox/…`, e.g. #39, #43) are never merged: check each file against `manifest.json`, read it (OCR for scans), then move the useful ones into `archive/` in your own PR. A backup fetched from the Wayback Machine gets `from_wayback: <capture address>`.
 - Never write personal data (the owner's email, names from document metadata or from the owner's folders) into files, commits or requests.
-- Before committing: `NO_MKDOCS_2_WARNING=1 python3 -m mkdocs build --strict` and `python3 -m unittest discover -s tests`.
+- Before committing: `NO_MKDOCS_2_WARNING=1 python3 -m mkdocs build --strict` and `python3 -m unittest discover -s tests`. `checks.yml` runs both again on every pull request.

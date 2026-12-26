@@ -32021,7 +32021,7 @@ documents:
   theme: statistiques
   type: Statistiques
   source: Carte Sanitaire
-  url: https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=5
+  url: https://cartesanitaire.sante.gov.ma/dashboard/pages2/agregat_2025.html
   source_page: https://cartesanitaire.sante.gov.ma/dashboard/pages2/agregat_2025.html
   lang: fr
   note: 'Réponses du service web ws_fiches.ashx pour les 95 fiches signalétiques de 2025 (1 nationale, 12 régionales, 82 provinciales), telles que le site les a servies le 26 décembre 2026 à la page « Fiches
@@ -38807,3 +38807,54 @@ documents:
   sha256: e5de2202ba71f61d0f16eed0ae2112cf70ac3ab78430535c32f44d24a850b7e7
   archived: '2026-12-26'
   pages: 6
+- id: guide-national-prep-vih-2026
+  title: 'Prophylaxie pré-exposition au VIH (PrEP) : guide national à l''usage des professionnels de santé'
+  year: 2026
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2026/12/Guide%20PrEP%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  note: 'Mis en ligne le 25 décembre 2026. Indications, éligibilité, prescription, initiation et suivi de la PrEP, y compris par les médecins des ESSP qui l''offrent ; annexes : sites offrant la PrEP, fiches
+    de référence et contre-référence.'
+  guides2print: true
+  original_sha256: 9fe85e1dea9a5018de714600ae2800b3d85217582d938b5aa980fe5a7824aa50
+  file: archive/infectieux/guide-national-prep-vih-2026.pdf
+  size: 3322028
+  sha256: 9fe85e1dea9a5018de714600ae2800b3d85217582d938b5aa980fe5a7824aa50
+  archived: '2026-12-26'
+  pages: 56
+  lang: fr
+- id: guide-national-de-prise-en-charge-de-lhepatite-virale-b
+  title: Guide national de prise en charge de l'hépatite virale B
+  year: 2026
+  theme: infectieux
+  type: Guide
+  source: Guides & Manuels
+  url: https://www.sante.gov.ma/Documents/2026/12/Guide%20l'he%CC%81patite%20B%20VF.pdf
+  source_page: https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx
+  note: 'Mis en ligne le 25 décembre 2026. À l''usage des professionnels de santé ; décrit le rôle de l''ESSP : dépistage, puis référence au centre de prise en charge.'
+  guides2print: true
+  original_sha256: 92847973fff7a2e03f24ad7c932e7f5a21d6a023ae62d667a168320a37ea0c45
+  file: archive/infectieux/guide-national-de-prise-en-charge-de-lhepatite-virale-b.pdf
+  size: 13233546
+  sha256: 92847973fff7a2e03f24ad7c932e7f5a21d6a023ae62d667a168320a37ea0c45
+  archived: '2026-12-26'
+  pages: 132
+  lang: fr
+- id: enpsf-2025-2026-synthese-des-principaux-resultats
+  title: 'Enquête nationale sur la population et la santé familiale (ENPSF-MICS 2025-2026) : synthèse des principaux résultats'
+  year: 2026
+  theme: statistiques
+  type: Enquête / Étude
+  source: Etudes & Enquêtes
+  url: https://www.sante.gov.ma/Documents/2026/12/Principaux%20r%C3%A9sultats%20ENPSF%202025-2026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx
+  note: Mis en ligne le 25 décembre 2026. Septième ENPSF, 16 000 ménages, enquête d'octobre 2025 à février 2026.
+  original_sha256: 04152b1f56fda93d309097c1709d237a4ff47fbd17811040062448ac748c6904
+  file: archive/statistiques/enpsf-2025-2026-synthese-des-principaux-resultats.pdf
+  size: 3926063
+  sha256: 04152b1f56fda93d309097c1709d237a4ff47fbd17811040062448ac748c6904
+  archived: '2026-12-26'
+  pages: 64
+  lang: fr

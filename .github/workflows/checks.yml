@@ -1,0 +1,28 @@
+name: Checks
+# Tests and strict build on every pull request, before it can break the published wiki.
+on:
+  pull_request:
+permissions:
+  contents: read
+concurrency: { group: "checks-${{ github.ref }}", cancel-in-progress: true }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/archive/
+      - name: Get the few guides that have extracts (tests/test_extraits.py opens them)
+        run: |
+          set -f
+          git sparse-checkout add $(grep -oE 'doc: *[a-z0-9-]+' data/extraits.yml | sort -u | sed -E 's|doc: *(.*)|/archive/*/\1.pdf|')
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install --quiet -r requirements.txt pymupdf requests
+      - run: python3 -m unittest discover -s tests
+      - run: NO_MKDOCS_2_WARNING=1 mkdocs build --strict

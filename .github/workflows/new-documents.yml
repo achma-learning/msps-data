@@ -1,0 +1,51 @@
+name: "New documents on the ministry's sites"
+# Every Monday: read the pages listed in relevant-website.txt and keep one issue up to date with the
+# documents the wiki lacks. It changes no file: a person (or Claude) checks each one, then adds it.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5 * * 1"
+  pull_request:  # when the check itself changes: run it, but leave the issues alone
+    paths: [.github/workflows/new-documents.yml, scripts/crawl_sources.py, scripts/urlkey.py]
+permissions:
+  contents: read
+  issues: write
+concurrency: { group: "new-documents-${{ github.ref }}", cancel-in-progress: false }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /data/
+            /scripts/
+            /relevant-website.txt
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet pyyaml
+      - name: Read the sites
+        run: |
+          python3 scripts/crawl_sources.py --all --dry-run --report new.md
+          cat new.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Update the issue
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: "${{ github.token }}"
+          GH_REPO: "${{ github.repository }}"
+          TITLE: "Nouveaux documents du Ministère à ajouter au wiki"
+        run: |
+          open=$(gh issue list --state open --limit 200 --json number,title --jq '[.[] | select(.title == env.TITLE) | .number][0] // empty')
+          if ! grep -q '^- \[ \]' new.md; then
+            echo "Nothing new."
+            if [ -n "$open" ] && ! grep -q '^Sans réponse' new.md; then
+              gh issue close "$open" --comment "Tous les documents trouvés sont maintenant dans le wiki."
+            fi
+          elif [ -n "$open" ]; then
+            gh issue edit "$open" --body-file new.md
+          else
+            gh issue create --title "$TITLE" --body-file new.md
+          fi
