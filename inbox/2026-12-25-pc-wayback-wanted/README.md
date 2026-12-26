@@ -53,6 +53,6 @@ Row 248, `Plan d'action 2005-2007`: the Wayback Machine announces 233,169,024 by
 
 `lutte-antituberculeuse-progres-defis-perspectives-2019`: the first page of the wiki's copy is dated Rabat, 27 March 2019, with 2018 data. Scribd 789220365 shows the same speaker, conference and date (only its file name says 2018), so it may be the missing original. The owner says it is uploaded (2026-12-26): compare it with the wiki's copy. Scribd 807403743 is another, older presentation (another speaker, 2017 data).
 
-## Wayback captures to make by hand (3 lines of manual-assistance.txt)
+## Wayback captures (3 lines of manual-assistance.txt)
 
-Not done: on 2026-12-26 none of the 3 pages has a capture, and all 3 are online. The repo's archive.org keys cannot do it: the run of 25 December still answers `blocked-user`, and uploaded 0 originals. The owner has to write to archive.org (draft in manual-assistance.txt).
+Done on 2026-12-26 from the owner's browser; the addresses are in PR #44. The repo's archive.org keys are still refused (`blocked-user`, run of 25 December, 0 originals uploaded).
