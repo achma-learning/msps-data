@@ -47,7 +47,7 @@ Clone size: about 5 GB because of `archive/` (2.5 GB of files, and git keeps its
 - **Add one document:** append an entry to `data/documents.yml` (`id`, `title`, `year`, `theme`, `type`, `source`, `url`). The site rebuilds itself.
 - **How the documents were found, and how to search again:** see [`search.md`](./search.md) (methods ranked by yield, dead ends, checklist).
 - **List every file on sante.gov.ma that the wiki lacks** (through its public SharePoint API): `python3 scripts/sharepoint_list.py` → `data/sharepoint_candidates.jsonl`.
-- **Check every source site for new documents:** the sites are listed in [`relevant-website.txt`](./relevant-website.txt). This re-crawls the ones not checked for 6 months (`--all` for every site):
+- **Check every source site for new documents:** the sites are listed in [`relevant-website.txt`](./relevant-website.txt). This re-crawls the ones not checked for 6 months (`--all` for every site): Every Monday a workflow does the same check by itself and lists what is new in one GitHub issue.
 
 ```bash
 python3 scripts/crawl_sources.py
@@ -80,7 +80,7 @@ Backups are kept exactly as MSPS published them: no compression, and no bookmark
 - **Files the official sites deleted:** `python3 scripts/wayback_harvest.py` lists what the Internet Archive saved on the MSPS sites that the wiki lacks (needs access to web.archive.org).
 - **Your own PDFs:** list them in a small manifest and run `python3 scripts/import_local.py manifest.yml --root <folder>`. They land in `archive/<theme>/`, never at the repo root (format in `docs/contribuer.md`).
 
-Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` and die. Install the userscript [Sante.gov.ma – Fix auth- broken links](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) (Tampermonkey / Violentmonkey).
+Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` and die. Install the userscript [Sante.gov.ma – Fix auth- broken links](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) (Tampermonkey / Violentmonkey). Or install [MSPS helper](https://achma-learning.github.io/msps-data/recherche-avancee/#des-outils-pour-le-navigateur), which does the same and also marks which documents the wiki already has and which are new.
 
 ## Three versions of each document
 
@@ -131,6 +131,8 @@ GitHub is one copy. The Internet Archive (archive.org, a non-profit library) hol
 First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/details/msps-data-maroc-snapshot-2026-12-20) (2.25 GB). The next one runs by itself on 1 March 2027; note each snapshot's address as a `DONE` line in `manual-assistance.txt`.
 
 ## What's new
+
+**MSPS helper, a weekly check, and three new ministry documents (26 December).** A userscript now marks every document link on the ministry's sites as *nouveau*, *wiki* or *écarté*, and copies the new ones in a click ([how to install it](https://achma-learning.github.io/msps-data/recherche-avancee/#des-outils-pour-le-navigateur)). The site publishes the list it compares with, `adresses.json`. The same comparison runs every Monday on all the source sites and keeps one GitHub issue up to date. Its first run found three files put online on 25 December, now in the wiki: the national **PrEP guide** and the national **hepatitis B guide** (both Guides2print), and the summary of the **ENPSF-MICS 2025-2026** survey. Behind the scenes: the crawler reads 4 pages at a time, knows the mirrors and the files left out, and says when a site answered with a robot check instead of its page (before, that counted as « nothing new »); publishing the wiki no longer downloads the 3.6 GB of backups; tests and the strict build run on every pull request.
 
 **Files back from the Wayback Machine, through the owner's PC (25 December).** santejeunes.ma blocks every script, so the owner's own computer fetched its files from the Wayback Machine and handed them over in a pull request (#39), with a checksum for each. They were checked one by one, the year read in each file rather than taken from the site's list, and **23 school- and youth-health documents** were added: the 2011 strategy and activity guide, the Espaces Santé Jeunes manuals (2012, and the final 2020 version, which corrects page 25 of the copy we had), the school-screening manual for the health team (Guides2print), five circulars (1997 to 2021), the GSHS 2016 and GYTS 2006 reports, a parents' survey and training modules. The **original of *Revue Toxicologie Maroc* n° 36** replaces our compressed copy. The Wayback lists of sante.gov.ma, CAPM and Sehati (10,584 files the wiki lacked) were sorted into **`wayback-wanted.tsv`**: 297 files worth fetching, the GP's first (the SMI-PF registers and procedures, surveillance guides, circulars). Sixteen Sehati files on that list were still online and are now in the wiki: the **national hepatitis C guide (2022)**, posters and leaflets on antibiotics, diabetes and the diabetic foot, breastfeeding, mpox and more. `wayback_harvest.py` no longer marks every sante.gov.ma file "keep" (it read « sante » in the site's name) and fetches the full lists. Legal AI, Adala Search and the move off MkDocs are paused at the owner's request.
 
