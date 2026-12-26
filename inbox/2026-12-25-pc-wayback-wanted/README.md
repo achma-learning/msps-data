@@ -2,7 +2,7 @@
 
 For the Claude session working on this repo. **Not meant to be merged as is:** move the useful files to `archive/`, catalogue them, then leave `inbox/` out of `main`.
 
-All 297 rows were tried. **279 files are here (235 MB):** A 45, B 80, C 154. 15 were left out because their sha256 is already in `data/documents.yml`; 2 could not be had; 1 is too big for GitHub.
+All 297 rows were tried. **279 files are here (235 MB):** A 45, B 80, C 154. 15 were left out because their sha256 is already in `data/documents.yml`; 2 could not be had; 1 is damaged at the archive.
 
 - `manifest.json` gives, for each file: priority, title and purpose copied from the list, official URL, Wayback URL, where it was fetched from, size, pages, sha256, and `text` (false = little or no text layer, probably a scan: 95 files).
 - File names start with the priority and the row number in the list (`B068` = row 68).
@@ -45,10 +45,14 @@ The Wayback Machine lists one capture but answers 404 (several tries), and the s
 - `A010_circulaire_rougeole.pdf`: circulaire rougeole, https://srvweb.sante.gov.ma/Documents/circulaire_rougeole.pdf
 - `C148_2Offre_Global_Infrastruc_Pub_Priv.pdf`: 2Offre Global Infrastruc Pub Priv, https://www.sante.gov.ma/Departements/DPRF/OffreSoins/5tableaux_recapitulatifs/1EffectifsGlobaux/1Infrastructure/2Offre_Global_Infrastruc_Pub_Priv.pdf
 
-## Too big for GitHub (1)
+## Damaged at the archive (1)
 
-Row 248, `Plan d'action 2005-2007`: 233,169,024 bytes, over GitHub's 100 MB limit per file. The capture works, but the first tries answered 404; the owner's PC is downloading it. To decide: a compressed copy in git and the original on the Internet Archive, or a link only. https://web.archive.org/web/20051017004737id_/http://www.sante.gov.ma/plan%20d%20action/Plan%20d%20action%202005-2007.pdf
+Row 248, `Plan d'action 2005-2007`: the Wayback Machine announces 233,169,024 bytes but two downloads both stopped at byte 196,101,604, and a request for the rest returns nothing. The last 37 MB are missing there, so no complete copy can be had from this capture (the only one listed). Another source is needed.
 
 ## TB presentation: 2019 is right
 
-`lutte-antituberculeuse-progres-defis-perspectives-2019`: the first page of the wiki's copy is dated Rabat, 27 March 2019, with 2018 data. Scribd 789220365 shows the same speaker, conference and date (only its file name says 2018), so it may be the missing original: the owner would have to download it. Scribd 807403743 is another, older presentation (another speaker, 2017 data).
+`lutte-antituberculeuse-progres-defis-perspectives-2019`: the first page of the wiki's copy is dated Rabat, 27 March 2019, with 2018 data. Scribd 789220365 shows the same speaker, conference and date (only its file name says 2018), so it may be the missing original. The owner says it is uploaded (2026-12-26): compare it with the wiki's copy. Scribd 807403743 is another, older presentation (another speaker, 2017 data).
+
+## Wayback captures to make by hand (3 lines of manual-assistance.txt)
+
+Not done: on 2026-12-26 none of the 3 pages has a capture, and all 3 are online. The repo's archive.org keys cannot do it: the run of 25 December still answers `blocked-user`, and uploaded 0 originals. The owner has to write to archive.org (draft in manual-assistance.txt).
