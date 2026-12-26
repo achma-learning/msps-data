@@ -6,6 +6,24 @@
 
 ![The "Tous les documents" page filtered on "guide 2024"](./docs/assets/preview.png)
 
+## MSPS helper (userscript)
+
+### ➡️ [Install MSPS helper](https://achma-learning.github.io/msps-data/assets/msps-helper.user.js)
+
+It needs the [Tampermonkey](https://www.tampermonkey.net/) extension first. In Chrome, also open the extension's details and turn on **Allow user scripts**. Updates then arrive by themselves.
+
+On the ministry's sites and in Google results, it puts a label next to each document link:
+
+| Label | Meaning |
+|---|---|
+| **nouveau** | not in the wiki yet |
+| **wiki** | already in the wiki; click to open its page |
+| **écarté** | seen before and left out on purpose |
+
+A small panel counts the new documents and copies their links in one click. The script also repairs the ministry's broken `auth-` links. It only contacts this wiki, for the list of known addresses, and sends nothing about the pages you visit.
+
+To try it, open the ministry's [Guides & Manuels](https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx) page. Guide in French: [Chercher sur le web](https://achma-learning.github.io/msps-data/recherche-avancee/#des-outils-pour-le-navigateur) · Code: [`msps-helper.user.js`](./docs/assets/msps-helper.user.js)
+
 ## What it is
 
 A MkDocs Material wiki listing 1696 MSPS documents: national guides, treatment protocols, strategies, programme fact sheets, surveys (ENPSF, Santé en chiffres), epidemiological bulletins (back to 1990), 469 legal texts (laws, décrets, arrêtés, circulaires, many also in their Arabic version), the poison centre's (CAPM) conduites à tenir and all 53 issues of *Revue Toxicologie Maroc*, CAPM safety alerts, vigilance forms and lab fiches, Sehati posters and leaflets, the regional lists of rabies centres, and 249 Sehati health articles. Web pages are saved as PDF snapshots, so even content that was never a file has a backup. Mostly French, 273 in Arabic, 104 bilingual. No duplicates: when a document has several editions, all are kept, the newest is labelled *Dernière version* and older ones point to it. Documents made to be printed (posters, leaflets, one-page sheets) carry the **Affiche** label and are gathered on one page. The guides a GP in a *centre de santé* keeps at hand carry the **Guides2print** label and have their own page too. Each one has its own page with year, type, theme and language tags, and two buttons: **our backup copy on GitHub** and **the official MSPS link**.
@@ -47,7 +65,7 @@ Clone size: about 5 GB because of `archive/` (2.5 GB of files, and git keeps its
 - **Add one document:** append an entry to `data/documents.yml` (`id`, `title`, `year`, `theme`, `type`, `source`, `url`). The site rebuilds itself.
 - **How the documents were found, and how to search again:** see [`search.md`](./search.md) (methods ranked by yield, dead ends, checklist).
 - **List every file on sante.gov.ma that the wiki lacks** (through its public SharePoint API): `python3 scripts/sharepoint_list.py` → `data/sharepoint_candidates.jsonl`.
-- **Check every source site for new documents:** the sites are listed in [`relevant-website.txt`](./relevant-website.txt). This re-crawls the ones not checked for 6 months (`--all` for every site): Every Monday a workflow does the same check by itself and lists what is new in one GitHub issue.
+- **Check every source site for new documents:** the sites are listed in [`relevant-website.txt`](./relevant-website.txt). Every Monday a workflow checks them all by itself and lists what is new in one GitHub issue. To do it by hand, this re-crawls the ones not checked for 6 months (`--all` for every site):
 
 ```bash
 python3 scripts/crawl_sources.py
@@ -80,7 +98,7 @@ Backups are kept exactly as MSPS published them: no compression, and no bookmark
 - **Files the official sites deleted:** `python3 scripts/wayback_harvest.py` lists what the Internet Archive saved on the MSPS sites that the wiki lacks (needs access to web.archive.org).
 - **Your own PDFs:** list them in a small manifest and run `python3 scripts/import_local.py manifest.yml --root <folder>`. They land in `archive/<theme>/`, never at the repo root (format in `docs/contribuer.md`).
 
-Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` and die. Install the userscript [Sante.gov.ma – Fix auth- broken links](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) (Tampermonkey / Violentmonkey). Or install [MSPS helper](https://achma-learning.github.io/msps-data/recherche-avancee/#des-outils-pour-le-navigateur), which does the same and also marks which documents the wiki already has and which are new.
+Browsing sante.gov.ma yourself? Its links often go to `auth-www.sante.gov.ma` and die. [MSPS helper](#msps-helper-userscript) repairs them. If you only want the repair, [Sante.gov.ma – Fix auth- broken links](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) is enough.
 
 ## Three versions of each document
 
