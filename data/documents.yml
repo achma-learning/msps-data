@@ -5120,6 +5120,7 @@ documents:
   lang: fr
   original_sha256: 9e51f7d761027949a339cae84e7a797d399b249b5dbe71b0ba3b91dba492300f
   note: Même fichier (sha256) que celui du site de la DRH.
+  mirrors: null
 - id: guide-sante-bucco-dentaire
   title: Guide de santé bucco-dentaire (Stratégie de développement du secteur bucco-dentaire 2015-2025)
   year: 2014
@@ -22249,6 +22250,9 @@ documents:
   archived: '2026-12-19'
   lang: ar
   pages: 23
+  mirrors:
+  - url: https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Exercice%20de%20la%20Fonction%20de%20m%C3%A9decine.pdf
+    label: Copie de la Direction des ressources humaines (extrait du BO n° 6342, même texte)
 - id: bulletin-de-l-institut-national-d-hygiene-inh-n-7
   title: Bulletin de l'Institut national d'hygiène (INH) n° 7
   year: 2018
@@ -30338,6 +30342,7 @@ documents:
   sha256: 67dedd53836d228828c1edc1f23c671509ed04f736ef9fc8da02108cb7a1bfb6
   archived: '2026-12-24'
   pages: 27
+  mirrors: null
 - id: filieres-de-soins-urgences-neuro-cardiovasculaires-2023-03
   title: Filières de soins et protocoles thérapeutiques des urgences neuro-cardiovasculaires (première version, mars 2023)
   year: 2023
@@ -38878,6 +38883,9 @@ documents:
   sha256: 4f6518f07156f43dc1624aa7f7b349959b0f15b653cd8049ae58611397f75da6
   archived: '2026-12-26'
   pages: 6
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2026/circulaire%20n%C2%B048-DRH-2026.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
 - id: drh-circulaire-01-2026-decorations-royales-2026
   title: Circulaire n° 01 du 12 janvier 2026 — candidatures aux décorations royales 2026
   year: 2026
@@ -38895,6 +38903,9 @@ documents:
   sha256: 39b8d400a1181558f8b5ea5bde047c1220ec534d72db25060c0bd79ea0608a1d
   archived: '2026-12-26'
   pages: 3
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2026/Circulaire%20n%C2%B001-DRH-2025%20relative%20aux%20d%C3%A9corations%20royales%20au%20titre%20de%20l'ann%C3%A9e%202026.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
 - id: drh-circulaire-29-2025-decorations-royales-2025
   title: Circulaire n° 29 du 24 février 2025 — candidatures aux décorations royales 2025
   year: 2025
@@ -38913,6 +38924,9 @@ documents:
   archived: '2026-12-26'
   pages: 3
   superseded_by: drh-circulaire-01-2026-decorations-royales-2026
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2025/Circulaires/decoration%20royales-2025.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
 - id: drh-circulaire-123-2024-mission-sanitaire-hajj-2025
   title: Circulaire n° 123 de 2024 — préparation de la mission sanitaire du Hajj 1446 H / 2025
   year: 2024
@@ -38931,6 +38945,9 @@ documents:
   archived: '2026-12-26'
   pages: 6
   superseded_by: drh-circulaire-48-2026-mission-sanitaire-hajj-2027
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2024/central/pelerinage%202025.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
 - id: drh-circulaire-02-2024-decorations-royales-2024
   title: Circulaire n° 02 du 4 janvier 2024 — candidatures aux décorations royales 2024
   year: 2024
@@ -38949,6 +38966,7 @@ documents:
   archived: '2026-12-26'
   pages: 3
   superseded_by: drh-circulaire-29-2025-decorations-royales-2025
+  mirrors: null
 - id: drh-circulaire-134-2023-mission-sanitaire-hajj-2024
   title: Circulaire n° 134 de 2023 — préparation de la mission sanitaire du Hajj 1445 H / 2024
   year: 2023
@@ -38967,6 +38985,9 @@ documents:
   archived: '2026-12-26'
   pages: 6
   superseded_by: drh-circulaire-123-2024-mission-sanitaire-hajj-2025
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2023/central/mission%20sanitaire%202024.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
 - id: drh-circulaire-19-2023-mission-sanitaire-hajj-2023
   title: Circulaire n° 19 de 2023 — préparation de la mission sanitaire du Hajj 1444 H / 2023
   year: 2023
@@ -39003,6 +39024,9 @@ documents:
   archived: '2026-12-26'
   pages: 3
   superseded_by: drh-circulaire-02-2024-decorations-royales-2024
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2023/d%C3%A9corations/circulaire%20N%C2%B02-22-DRH-2023.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
 - id: drh-circulaire-29-2022-mission-sanitaire-hajj-2022
   title: Circulaire n° 29 du 25 avril 2022 — préparation de la mission sanitaire du Hajj 1443 H / 2022
   year: 2022
@@ -39021,6 +39045,9 @@ documents:
   archived: '2026-12-26'
   pages: 8
   superseded_by: drh-circulaire-19-2023-mission-sanitaire-hajj-2023
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2022/mission%20sanitaire%20pelerinage%202022.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
 - id: drh-circulaire-01-2022-decorations-royales-2022
   title: Circulaire n° 01 du 6 janvier 2022 — candidatures aux décorations royales 2022
   year: 2022
@@ -39055,6 +39082,11 @@ documents:
   sha256: 26589b2976e121b675090d04edf83f5e29a33c7724d6d6f9c4e47c4cb5fde3ee
   archived: '2026-12-26'
   pages: 25
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/circulaire%20n%C2%B025-22%20du%2027%20avril%202021-Election%20CAP%20des%20repr%C3%A9sentants%20des%20fonctionnaires%20du%20MS.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+  - url: https://drh.sante.gov.ma/Documents/2021/cap/textes%20juridiques/circulaire%20n%C2%B025-22%20du%2027%20avril%202021-Election%20CAP%20des%20repr%C3%A9sentants%20des%20fonctionnaires%20du%20MS.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
 - id: drh-circulaire-26-2021-elections-cap-enseignants-chercheurs
   title: Circulaire n° 26 du 27 avril 2021 — élection des représentants des enseignants-chercheurs en médecine, pharmacie et médecine dentaire aux commissions administratives paritaires
   year: 2021
@@ -39071,6 +39103,11 @@ documents:
   sha256: e9ce3f98493a49abedb9461411fcba517d72a7e8fe129dea123c271e3918523d
   archived: '2026-12-26'
   pages: 5
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/circulaireCap-election%20de%20srepr%C3%A9sentants%20des%20enseignants%20chercheurs%20en%20m%C3%A9decine,%20en%20pharmacie,%20et%20m%C3%A9decine%20dentaire.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+  - url: https://drh.sante.gov.ma/Documents/2021/cap/textes%20juridiques/Circulaire%20n%C2%B0%2026-22%20du%2027%20Avril%202021-Election%20CAP%20des%20repr%C3%A9sentants%20des%20enseignants%20chercheurs%20en%20m%C3%A9decine,%20en%20pharmacie,%20et%20m%C3%A9decine%20dentaire.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
 - id: drh-circulaire-07-2020-mission-sanitaire-hajj-2020
   title: Circulaire n° 07 du 18 février 2020 — préparation de la mission sanitaire du Hajj 1441 H / 2020
   year: 2020
@@ -39740,6 +39777,7 @@ documents:
   sha256: 5f92f7f6c10429eb0cd8d96179da280833cfaa0618f883872efaf13d7e6500d5
   archived: '2026-12-26'
   pages: 25
+  mirrors: null
 - id: politique-gestion-ressources-humaines-sante-2015
   title: Politique du secteur de la santé en matière de gestion des ressources humaines (bilan de la DRH 2014)
   year: 2015
@@ -39757,6 +39795,7 @@ documents:
   sha256: 9e7aa6203554b420b5e6b67207f43c10636813c5657c21fc1505e589b990bd7b
   archived: '2026-12-26'
   pages: 11
+  mirrors: null
 - id: strategie-developpement-ressources-humaines-ms-2015
   title: Stratégie de développement des ressources humaines du Ministère de la santé
   year: 2015
@@ -39774,3 +39813,172 @@ documents:
   sha256: 2e90e4826bf4aed4e9bf9e12e241da84eebef72c41eb14ae654c50f6a0c07e57
   archived: '2026-12-26'
   pages: 7
+  mirrors: null
+- id: guide-election-representants-cap-2021
+  title: Guide de l'élection des représentants des fonctionnaires aux commissions administratives paritaires (2021)
+  year: 2021
+  theme: ressources-humaines
+  type: Guide
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2021/CAP/textes%20juridiques/Guide%20CAP%202021.pdf
+  source_page: https://drh.sante.gov.ma/Pages/CAP.aspx
+  lang: ar
+  note: 'Guide de la DRH pour le scrutin du 16 juin 2021 : composition des CAP par cadre et par grade, circonscriptions (préfectures et provinces), listes électorales, candidatures, vote, dépouillement,
+    recours ; modèles vierges.'
+  original_sha256: 95670243fc5bb73dd6737aedd6553048b0e9c40de56b1c714128179bd57c70db
+  file: archive/ressources-humaines/guide-election-representants-cap-2021.pdf
+  size: 9691530
+  sha256: 95670243fc5bb73dd6737aedd6553048b0e9c40de56b1c714128179bd57c70db
+  archived: '2026-12-26'
+  pages: 54
+- id: drh-circulaire-45-2021-elections-cap-centrales
+  title: Circulaire n° 45 du 26 juillet 2021 — élection des représentants des fonctionnaires aux commissions administratives paritaires centrales
+  year: 2021
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/Circulaire%20n%C2%B045%20du%2026%20juillet%202021%20cap%20central%202021%20fin.pdf
+  source_page: https://drh.sante.gov.ma/Pages/CAP.aspx
+  lang: ar
+  note: 'Scrutin pour les CAP centrales (article 32 bis du décret n° 2-59-0200) : listes de candidats jusqu''au 6 septembre 2021, vote par correspondance ; modèles vierges.'
+  original_sha256: 8e20691ec624ab524b0ba97d96b47556d4beecd94c142b8b7b65548435c860db
+  file: archive/ressources-humaines/drh-circulaire-45-2021-elections-cap-centrales.pdf
+  size: 1420094
+  sha256: 8e20691ec624ab524b0ba97d96b47556d4beecd94c142b8b7b65548435c860db
+  archived: '2026-12-26'
+  pages: 6
+- id: drh-lettre-2021-elections-cap-institut-pasteur
+  title: Lettre de 2021 au directeur de l'Institut Pasteur du Maroc — élection des représentants des fonctionnaires aux commissions administratives paritaires
+  year: 2021
+  theme: ressources-humaines
+  type: Document
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/lettre%20elections%20CAP-Institut%20Pasteur.pdf
+  source_page: https://drh.sante.gov.ma/Pages/annonces.aspx
+  lang: ar
+  note: Transmet le cadre du scrutin de 2021 (décret n° 2-59-0200, arrêté n° 1010-21 et circulaire n° 2021/01 du ministère de l'Économie et des Finances) ; voir la circulaire n° 25 du 27 avril 2021.
+  original_sha256: 4076881f631adf4974ddfffaf713c15b5435d24d75b6990709491537fe2afead
+  file: archive/ressources-humaines/drh-lettre-2021-elections-cap-institut-pasteur.pdf
+  size: 476156
+  sha256: 4076881f631adf4974ddfffaf713c15b5435d24d75b6990709491537fe2afead
+  archived: '2026-12-26'
+  pages: 1
+- id: drh-lettre-2021-elections-cap-chu
+  title: Lettre du 27 avril 2021 aux directeurs des CHU — élection des représentants des fonctionnaires aux commissions administratives paritaires
+  year: 2021
+  theme: ressources-humaines
+  type: Document
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/elections%20CAP-%20CHU.pdf
+  source_page: https://drh.sante.gov.ma/Pages/annonces.aspx
+  lang: ar
+  note: Adressée aux directeurs des CHU de Rabat, Casablanca, Marrakech, Fès et Oujda ; voir la circulaire n° 25 du 27 avril 2021.
+  original_sha256: a9bda9870b73b1114c1b0cc93421d515e83cbbb8a1d777b72d051006074a694d
+  file: archive/ressources-humaines/drh-lettre-2021-elections-cap-chu.pdf
+  size: 516885
+  sha256: a9bda9870b73b1114c1b0cc93421d515e83cbbb8a1d777b72d051006074a694d
+  archived: '2026-12-26'
+  pages: 1
+- id: drh-communique-2023-06-regularisation-situation-personnel
+  title: Communiqué de juin 2023 — régularisation de la situation administrative et financière du personnel du Ministère (point au 21 juin 2023)
+  year: 2023
+  theme: ressources-humaines
+  type: Document
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2023/central/%D8%A8%D9%84%D8%A7%D8%BA%20%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D8%B3%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B6%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%88%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%20%D9%84%D9%85%D9%88%D8%B8%D9%81%D8%A7%D8%AA%20%D9%88%20%D9%85%D9%88%D8%B8%D9%81%D9%8A%20%D9%88%D8%B2%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%20%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9.pdf
+  source_page: https://drh.sante.gov.ma/Pages/annonces.aspx
+  lang: ar
+  note: 'Chiffres par catégorie : nouveaux recrutés (postes 2022), intégrations, promotions de grade, mutations ; suite du communiqué du 17 mai 2023.'
+  original_sha256: dfb44dd1b7a8a3f757828d485a4f8e6796259dcea20464cf2b5b1e48e8e6a813
+  file: archive/ressources-humaines/drh-communique-2023-06-regularisation-situation-personnel.pdf
+  size: 1100770
+  sha256: dfb44dd1b7a8a3f757828d485a4f8e6796259dcea20464cf2b5b1e48e8e6a813
+  archived: '2026-12-26'
+  pages: 3
+- id: drh-communique-2023-05-17-regularisation-financiere
+  title: Communiqué du 17 mai 2023 — avancement de la régularisation financière des situations administratives du personnel
+  year: 2023
+  theme: ressources-humaines
+  type: Document
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2023/central/%D8%A8%D9%84%D8%A7%D8%BA%20%D8%AA%D9%88%D8%B6%D9%8A%D8%AD%D9%8A%20%D8%AD%D9%88%D9%84%20%D8%B3%D9%8A%D8%B1%20%D8%B9%D9%85%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%20%D9%84%D9%85%D8%AE%D8%AA%D9%84%D9%81%20%D8%A7%D9%84%D9%88%D8%B6%D8%B9%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A.pdf
+  source_page: https://drh.sante.gov.ma/Pages/annonces.aspx
+  lang: ar
+  note: Régularisation financière des situations administratives (avancements, promotions des infirmiers et techniciens de santé, cadres administratifs et techniques).
+  original_sha256: 9de42284311508910b56a60a64740722d2659833fac355c147a95d6832ed7aad
+  file: archive/ressources-humaines/drh-communique-2023-05-17-regularisation-financiere.pdf
+  size: 876617
+  sha256: 9de42284311508910b56a60a64740722d2659833fac355c147a95d6832ed7aad
+  archived: '2026-12-26'
+  pages: 2
+- id: communique-2021-strategie-sante-securite-travail-personnel-sante
+  title: Communiqué de 2021 — stratégie nationale de santé et sécurité au travail du personnel du secteur de la santé
+  year: 2021
+  theme: ressources-humaines
+  type: Document
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2021/Annonces/un%20communiqu%C3%A9%20de%20presse.pdf
+  source_page: https://drh.sante.gov.ma/Pages/annonces.aspx
+  lang: ar
+  note: Annonce la stratégie nationale de santé et sécurité au travail des professionnels de santé (médecine du travail, prévention des risques professionnels).
+  original_sha256: fb0e89e1383e4933333615a5c4f5b30c631ab03be5575648eb2f3e9cc3c4f46d
+  file: archive/ressources-humaines/communique-2021-strategie-sante-securite-travail-personnel-sante.pdf
+  size: 497691
+  sha256: fb0e89e1383e4933333615a5c4f5b30c631ab03be5575648eb2f3e9cc3c4f46d
+  archived: '2026-12-26'
+  pages: 1
+- id: decret-2-14-816-indemnites-garde-astreinte-ar
+  title: مرسوم رقم 2.14.816 صادر في 20 يناير 2015 بتغيير وتتميم المرسوم رقم 2.06.623 (décret n° 2-14-816 du 20 janvier 2015 modifiant le décret n° 2-06-623 sur les indemnités de garde, d'astreinte et de
+    permanence, arabe)
+  year: 2015
+  theme: reglementation
+  type: Décret
+  source: DRH — Bibliothèque
+  url: https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Syst%C3%A8me%20de%20Garde%20et%20d'astreinte.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Bibliotheque.aspx
+  lang: ar
+  legal: true
+  note: 'Indemnités de garde, d''astreinte et de permanence dans les établissements de santé du Ministère et les CHU. Modifié depuis par les décrets n° 2-17-445 (2018) et n° 2-22-233 (2022). Extrait de
+    3 pages du Bulletin officiel n° 6342 (édition arabe) du 12 mars 2015, tel que publié par la DRH : les pages contiennent aussi le début ou la fin de textes voisins.'
+  original_sha256: f971cc72f0dc61dcd6878db25ffa45805a93aff180d6daf4829b85bfa9acbfef
+  file: archive/reglementation/decret-2-14-816-indemnites-garde-astreinte-ar.pdf
+  size: 178737
+  sha256: f971cc72f0dc61dcd6878db25ffa45805a93aff180d6daf4829b85bfa9acbfef
+  archived: '2026-12-26'
+  pages: 3
+- id: decret-2-14-33-complement-remuneration-enseignants-ar
+  title: مرسوم رقم 2.14.33 صادر في 30 ديسمبر 2014 بتغيير وتتميم المرسوم رقم 2.90.471 (décret n° 2-14-33 du 30 décembre 2014 modifiant le décret n° 2-90-471 sur le complément de rémunération des enseignants-chercheurs
+    en médecine, pharmacie et médecine dentaire, arabe)
+  year: 2014
+  theme: reglementation
+  type: Décret
+  source: DRH — Bibliothèque
+  url: https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Statut%20des%20enseignants%20de%20la%20facult%C3%A9%20de%20Medecine.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Bibliotheque.aspx
+  lang: ar
+  legal: true
+  note: 'Extrait de 3 pages du Bulletin officiel n° 6342 (édition arabe) du 12 mars 2015, tel que publié par la DRH : les pages contiennent aussi le début ou la fin de textes voisins.'
+  original_sha256: 50a6b2801ef4459bd5d266c6336ab3c9ebe642db5b8a6ddb7ae5838582762993
+  file: archive/reglementation/decret-2-14-33-complement-remuneration-enseignants-ar.pdf
+  size: 134652
+  sha256: 50a6b2801ef4459bd5d266c6336ab3c9ebe642db5b8a6ddb7ae5838582762993
+  archived: '2026-12-26'
+  pages: 2
+- id: decret-2-12-507-medecins-prives-conventionnes-ar
+  title: مرسوم رقم 2.12.507 صادر في 20 يناير 2015 (décret n° 2-12-507 du 20 janvier 2015 relatif aux médecins et médecins dentistes du secteur privé conventionnés avec le Ministère de la santé, arabe)
+  year: 2015
+  theme: reglementation
+  type: Décret
+  source: DRH — Bibliothèque
+  url: https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Conventionnement%20M%C3%A9decin%20Priv%C3%A9.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Bibliotheque.aspx
+  lang: ar
+  legal: true
+  note: 'Version arabe du décret n° 2-12-507 (la version française est au catalogue). Extrait de 3 pages du Bulletin officiel n° 6342 (édition arabe) du 12 mars 2015, tel que publié par la DRH : les pages
+    contiennent aussi le début ou la fin de textes voisins.'
+  original_sha256: 5a05894741c0aeffe20bf6d27a12e29f82f487d9020c42b8fbe24b061ef2c1da
+  file: archive/reglementation/decret-2-12-507-medecins-prives-conventionnes-ar.pdf
+  size: 219326
+  sha256: 5a05894741c0aeffe20bf6d27a12e29f82f487d9020c42b8fbe24b061ef2c1da
+  archived: '2026-12-26'
+  pages: 3

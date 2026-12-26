@@ -71,8 +71,8 @@ BUNDLES = "/releases/latest"
 FORMATION_CONTINUE = "formation-continue"
 OMS_NCDCCS = ("https://extranet.who.int/ncdccs/", "https://extranet.who.int/ncdccs/documents/Db", "Base OMS NCD CCS")
 # The Ministry's human-resources directorate (drh.sante.gov.ma), derived from the address (official url or a mirror),
-# so no field to keep up. Its circulars (folder /Circulaires/) get the owner's tag name (2026-12-26); its other
-# publications (/PublicationDRH/, /DOCUMENTS_DRH/) get the same info row, pointing to their own list.
+# so no field to keep up. Its circulars (type Circulaire, most in the folder /Circulaires/) get the owner's tag name
+# (2026-12-26); its other files (guides, publications, legal texts) get the same info row, pointing to the Publications list.
 DRH = ("https://drh.sante.gov.ma/", "https://drh.sante.gov.ma/Pages/Circulaires.aspx", "drh-circulaires",
        "https://drh.sante.gov.ma/Circulaires/", "https://drh.sante.gov.ma/Pages/Publications-DRH.aspx")
 # Partners named in a document (field `partners: [key]`): key -> (tag, website, what the row says). A key, not the
@@ -170,11 +170,13 @@ def _oms_ncdccs(d):
     return any((u or "").startswith(OMS_NCDCCS[0]) for u in [d.get("url")] + [m["url"] for m in d.get("mirrors") or []])
 
 def _drh(d):
-    """None, "circulaire" (a file of the DRH's /Circulaires/ folder) or "publication" (any other DRH file), from its url or a mirror."""
-    urls = [d.get("url") or ""] + [m["url"] for m in d.get("mirrors") or []]
-    if any(u.startswith(DRH[3]) for u in urls):
+    """None, "circulaire" (a circular found on the DRH site, as its url or a mirror) or "publication" (another file whose
+    official url is on the DRH site; a law the DRH only copies, as a mirror, is not one)."""
+    url = d.get("url") or ""
+    urls = [url] + [m["url"] for m in d.get("mirrors") or []]
+    if d.get("type") == "Circulaire" and any(u.startswith(DRH[0]) for u in urls):
         return "circulaire"
-    return "publication" if any(u.startswith(DRH[0]) for u in urls) else None
+    return "publication" if url.startswith(DRH[0]) else None
 
 def _partners(d):
     return [PARTNERS[k] for k in d.get("partners") or []]
@@ -307,8 +309,9 @@ def _doc_page(d):
         lines.append(f"| **Ressources humaines** | :material-account-tie-outline: circulaire de la Direction des ressources humaines du Ministère — "
                      f"[liste officielle des circulaires]({DRH[1]}) |")
     elif _drh(d):
-        lines.append(f"| **Ressources humaines** | :material-account-tie-outline: publication de la Direction des ressources humaines du Ministère — "
-                     f"[liste officielle des publications]({DRH[4]}) |")
+        page = d.get("source_page") if (d.get("source_page") or "").startswith(DRH[0]) else DRH[4]
+        lines.append(f"| **Ressources humaines** | :material-account-tie-outline: document publié par la Direction des ressources humaines du Ministère — "
+                     f"[page officielle]({page}) |")
     for name, site, what in _partners(d):
         lines.append(f"| **Partenaire** | :material-handshake-outline: [{name}]({site}) — {what} |")
     if d.get("pages"):
