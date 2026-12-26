@@ -11,7 +11,7 @@ _Owner's wish list for work that is **not for now**. Linked from [CONTEXT.md](CO
 >
 > Versions 2 and 3 are rebuilt from version 1 and **never go into git**: recompressing a committed file makes the repo *bigger* (git keeps the old copy in its history). They are published as GitHub Release assets by `.github/workflows/bundles.yml` (Actions → "Build the backup and interactive bundles" → Run workflow): `compact-<theme>.zip` and `interactive-<theme>.zip`, one pair per theme, each < 2 GB.
 
-**Where we are (2026-12-23, 1,696 documents, 1,660 PDFs):**
+**Where we are (2026-12-26: 2,270 documents, 2,206 PDFs; 215 backups are a modified copy: 134 compressed, 109 with bookmarks written in, and the original of each is found again; first numbers below from 2026-12-23):**
 - Tooling done and **first release built**: [`bundles-2026-12-20-1`](https://github.com/achma-learning/msps-data/releases/tag/bundles-2026-12-20-1), 48 zips and reports for the 12 themes, no failure. Compressed copy: 2.64 → 2.27 GB (86 %; lossless 1,150 files, 200 dpi 446, original kept 100). Interactive copy: 899 of 1,660 PDFs got bookmarks (19,240 in all: large-font headings 426, legal headings 265, own outline 147, printed table of contents 34, table of contents without page numbers 27), 363 scans OCR'd. Of the 761 without: 268 web snapshots, 206 of 1–3 pages, 176 of unknown page count, 48 of 4–10 pages, **63 over 10 pages** (the ones worth a look, T015). Biggest zips: *infectieux* 846 MB (interactive) and 780 MB (compressed).
 - **Compression saves little, by nature of the files.** On a 26-file sample: lossless rewrite (pixel-identical, same text) = 96 % of the bytes; best of lossless and 200 dpi (kept only if ≥ 15 % smaller and readable) = 87 %. The bytes are in scans whose images are already compressed. Ghostscript `/prepress` changed the text or the pixels of 6 files in 26, so it is not used.
 - **Bookmarks:** on 80 random PDFs of ≥ 4 pages (without OCR), 45 got an outline: large-font headings 20, own outline 11, legal headings 9, table of contents 5. 97 % of the bookmarks land on the right page. Most of the 35 without are scans; with OCR, the scanned dahir 65-00 got 173 bookmarks (Titres, Chapitres, Articles).
@@ -30,7 +30,7 @@ _Owner's wish list for work that is **not for now**. Linked from [CONTEXT.md](CO
 Covered by item 1 (`enhance_pdf.py`: own outline → printed table of contents → table of contents without page numbers → legal headings → large-font headings, after OCR of scans). Still to improve: tables of contents set as images, and leaflets where the large-font lines are slogans rather than headings (TRAJECTORY T015).
 
 ## 3. Large files on the Internet Archive
-Done more broadly (2026-12-19): every document, large or not, gets its own Internet Archive item (item 1). Still to do when git nears 4.5 GB: let a catalogue entry live on the Internet Archive only (no `file` in `archive/`), with the hook's buttons pointing there.
+Done more broadly (2026-12-19): every document, large or not, gets its own Internet Archive item (item 1). Still to do when git nears 4.5 GB (GitHub counted 3.2 GB on 2026-12-26, ≈ 3.4 GB after the PR #43 batch): let a catalogue entry live on the Internet Archive only (no `file` in `archive/`), with the hook's buttons pointing there.
 
 ## 4. RAG search over the database
 Not now. Issue #15, TRAJECTORY T038. Builds on item 1's interactive copy (text layer + bookmarks as chunk boundaries).
