@@ -1,6 +1,8 @@
 # Relevant websites for msps-data — sources to (re)check for new MSPS documents.
 #
-# Refresh rule: re-crawl when `last_checked` is older than 6 months, or whenever the owner asks.
+# Every Monday .github/workflows/new-documents.yml reads all the `crawl=yes` lines and lists what is new in one GitHub issue
+# (it changes no file, so `last_checked` only moves when someone runs the script below and adds the documents).
+# Refresh rule by hand: re-crawl when `last_checked` is older than 6 months, or whenever the owner asks.
 #   python3 scripts/crawl_sources.py            # crawls every `crawl=yes` line that is due (> 6 months)
 #   python3 scripts/crawl_sources.py --all      # crawl everything now (owner's request)
 # It writes new links to data/new_links.jsonl, merges them, and updates `last_checked` below.
@@ -13,19 +15,19 @@
 # Several options: separate them with commas (extra=titles=capm,publisher=CAPM (MSPS)).
 
 # --- sante.gov.ma : Publications ---
-https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx | Guides & Manuels | crawl=yes | follow=- | source=Guides & Manuels | extra=- | last_checked=2026-12-13
-https://www.sante.gov.ma/Pages/Dossiers.aspx | Documents Stratégiques | crawl=yes | follow=- | source=Documents Stratégiques | extra=- | last_checked=2026-12-13
-https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx | Études & Enquêtes | crawl=yes | follow=- | source=Etudes & Enquêtes | extra=- | last_checked=2026-12-13
-https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx | Bulletin épidémiologique (the real bulletin list) | crawl=yes | follow=- | source=Surveillance Epidémiologique | extra=- | last_checked=2026-12-13
-https://www.sante.gov.ma/Publications/Pages/Rapports.aspx | Rapports | crawl=yes | follow=- | source=Rapports | extra=- | last_checked=2026-12-13
+https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx | Guides & Manuels | crawl=yes | follow=- | source=Guides & Manuels | extra=- | last_checked=2026-12-26
+https://www.sante.gov.ma/Pages/Dossiers.aspx | Documents Stratégiques | crawl=yes | follow=- | source=Documents Stratégiques | extra=- | last_checked=2026-12-26
+https://www.sante.gov.ma/Publications/Etudes_enquete/Pages/default.aspx | Études & Enquêtes | crawl=yes | follow=- | source=Etudes & Enquêtes | extra=- | last_checked=2026-12-26
+https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx | Bulletin épidémiologique (the real bulletin list) | crawl=yes | follow=- | source=Surveillance Epidémiologique | extra=- | last_checked=2026-12-26
+https://www.sante.gov.ma/Publications/Pages/Rapports.aspx | Rapports | crawl=yes | follow=- | source=Rapports | extra=- | last_checked=2026-12-26
 https://www.sante.gov.ma/Publications/Bulletins/Pages/default.aspx | Surveillance Epidémiologique (menu page, no PDF links — real list is Bullten_Épidémiologique) | crawl=no | follow=- | source=Surveillance Epidémiologique | extra=- | last_checked=2026-12-12
 https://www.sante.gov.ma/Publications/Pages/Guideetprocedure.aspx | Guides et Procédures (no PDF links found) | crawl=no | follow=- | source=Guides et Procédures | extra=- | last_checked=2026-12-12
 
 # --- sante.gov.ma : programmes, médicaments, réglementation ---
-https://www.sante.gov.ma/Programmes/Pages/default.aspx | Programmes de santé (fiches programmes) | crawl=yes | follow=- | source=Programmes de santé | extra=- | last_checked=2026-12-13
-https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx | Centres antirabiques — listes régionales des centres de vaccination antirabique (12 régions) | crawl=yes | follow=- | source=Centres antirabiques | extra=- | last_checked=2026-12-16
-https://www.sante.gov.ma/Reglementation/Pages/Accueil.aspx | Réglementation (lois, décrets, arrêtés, circulaires) | crawl=yes | follow=/Reglementation/Pages/[^"#?]+\.aspx | source=Réglementation | extra=legal | last_checked=2026-12-13
-https://www.sante.gov.ma/revuepresse/dossiersante/Pages/default.aspx | Dossiers santé (revue de presse) | crawl=yes | follow=- | source=Dossiers santé | extra=- | last_checked=2026-12-13
+https://www.sante.gov.ma/Programmes/Pages/default.aspx | Programmes de santé (fiches programmes) | crawl=yes | follow=- | source=Programmes de santé | extra=- | last_checked=2026-12-26
+https://www.sante.gov.ma/Pages/Centres-Antirabique.aspx | Centres antirabiques — listes régionales des centres de vaccination antirabique (12 régions) | crawl=yes | follow=- | source=Centres antirabiques | extra=- | last_checked=2026-12-26
+https://www.sante.gov.ma/Reglementation/Pages/Accueil.aspx | Réglementation (lois, décrets, arrêtés, circulaires) | crawl=yes | follow=/Reglementation/Pages/[^"#?]+\.aspx | source=Réglementation | extra=legal | last_checked=2026-12-26
+https://www.sante.gov.ma/revuepresse/dossiersante/Pages/default.aspx | Dossiers santé (revue de presse) | crawl=yes | follow=- | source=Dossiers santé | extra=- | last_checked=2026-12-26
 
 # --- other MSPS sites ---
 https://www.capm-sante.ma/conduites | CAPM — Conduites à tenir (Centre Anti Poison et de Pharmacovigilance du Maroc) | crawl=yes | follow=- | source=CAPM — Conduites à tenir | extra=titles=capm | last_checked=2026-12-13
@@ -57,7 +59,7 @@ https://www.ammps.gov.ma/rubrique/pagedata | AMMPS — bases de données (réper
 # --- discovery helpers (not crawled) ---
 https://linktr.ee/msps_gov_ma | Linktree officiel MSPS (réseaux sociaux) | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-12
 https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links | Userscript: fix auth- broken links on sante.gov.ma | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-12
-https://www.sante.gov.ma/Medicaments/Pages/default.aspx | Médicaments — guides, formulaire de fixation/homologation des prix | crawl=yes | follow=/Medicaments/Pages/[^"]+\.aspx | source=Médicaments | extra=- | last_checked=2026-12-16
+https://www.sante.gov.ma/Medicaments/Pages/default.aspx | Médicaments — guides, formulaire de fixation/homologation des prix | crawl=yes | follow=/Medicaments/Pages/[^"]+\.aspx | source=Médicaments | extra=- | last_checked=2026-12-26
 https://cartesanitaire.sante.gov.ma/ | Carte Sanitaire — situation de l'offre de soins (interactive app) | crawl=no | follow=- | source=Carte Sanitaire | extra=note=no answer from the cloud sandbox nor from GitHub's runners (2026-12-24) - answers only from Morocco: fetched through the owner's PC session (search.md method 9); interactive app, data from ws/*.ashx | last_checked=2026-12-16
 https://www.hcp.ma/Population-demographie_r513.html | HCP — Population & démographie (official population data, non-MSPS) | crawl=no | follow=- | source=HCP — Population & démographie | extra=publisher=HCP,note=files are /file/<n>/ links without extension: add by hand (see CONTEXT §5); 20 files in the catalogue (2026-12-24) | last_checked=2026-12-24
 https://www.hcp.ma/downloads/RGPH-2024_t22752.html | HCP — RGPH 2024 downloads (all 79 census files: population légale, douars, indicators by commune, thematic studies) | crawl=no | follow=- | source=HCP — Population & démographie | extra=publisher=HCP,note=/file/<n>/ links without extension (archive_files.py sniffs PDF/RTF/xlsx); health-relevant files added 2026-12-24 - the 459 MB atlas is link-only | last_checked=2026-12-24
