@@ -3,6 +3,7 @@ GUIDE — finding a file on the Wayback Machine / Internet Archive: (1) for a kn
 # msps-data — files that need a human to fetch them
 # Claude's cloud session cannot reach web.archive.org (connections are reset), so these are
 # left for the repo owner. Format: STATUS | catalogue id or task | what to fetch | address(es)
+# Your own tasks (archive.org account, santejeunes.ma, Plan d'action 2005-2007, A010/C148) are also checklisted in GitHub issue #50.
 # STATUS: TODO = waiting for you · DONE <date> = received and backed up (kept for history).
 # PAUSED <date> (owner) = the owner put the task on hold; do not work on it until they say so.
 
@@ -67,7 +68,7 @@ DONE 2026-12-24 (carte-sanitaire-donnees-detaillees-2025) | carte-sanitaire abou
 DONE 2026-12-26 (drh-circulaire-*, 51 entries) | DRH circulaires | every file of the official list, checked and read (OCR) | https://drh.sante.gov.ma/Pages/Circulaires.aspx
 DONE 2026-12-26 (reglement-interieur-ispits-2015, politique-gestion-ressources-humaines-sante-2015, strategie-developpement-ressources-humaines-ms-2015; guide-des-actes-drh-2012 original) | DRH publications | 6 files, 3 already held | https://drh.sante.gov.ma/Pages/Publications-DRH.aspx
 DONE 2026-12-26 (10 entries, 12 mirrors) | DRH site sweep | the pages the owner listed; inventory of 2,799 addresses in the PR's inventory.tsv | https://drh.sante.gov.ma/
-TODO | DRH exam pages (TRAJECTORY T075) | your decision first: should the wiki keep the exam circulars and blank forms of the EAP, concours, mutations and emplois-supérieurs pages (86 circulars, 8 forms)? Result and name lists are never taken | https://drh.sante.gov.ma/Pages/EAP_D.aspx · https://drh.sante.gov.ma/Pages/Concours_.aspx
+DONE 2026-12-26 (not added: owner's decision) | DRH exam pages (TRAJECTORY T075) | exam circulars and blank forms of the EAP, concours, mutations and emplois-supérieurs pages: not relevant to the GP, so not fetched; result and name lists are never taken | https://drh.sante.gov.ma/Pages/EAP_D.aspx · https://drh.sante.gov.ma/Pages/Concours_.aspx
 TODO | DRH, folders that ask for a sign-in | /Circulaires/2015, /Circulaires/2018, /Circulaires/2023 answer 401 (the files we hold came from the list's direct links): nothing to do unless the DRH opens them | https://drh.sante.gov.ma/Circulaires/
 
 ## Wayback captures to make by hand (Claude's sandbox cannot reach web.archive.org, and Save Page Now refuses the archive account for now)
