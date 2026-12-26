@@ -276,9 +276,11 @@ La source officielle est le **Haut-Commissariat au Plan (HCP)**. Les documents H
 
 Repris de [linktr.ee/msps_gov_ma](https://linktr.ee/msps_gov_ma) (relevé le 12/12/2026) : :fontawesome-brands-whatsapp: [WhatsApp](https://whatsapp.com/channel/0029Va94XzXEwEjzdhb1Hm1I) · :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/msps.gov.ma) · :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/msps_gov_ma/) · :fontawesome-brands-linkedin: [LinkedIn](https://www.linkedin.com/company/msps_gov_ma/) · :fontawesome-brands-x-twitter: [X](https://twitter.com/msps_gov_ma) · :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/c/Minist%C3%A8redelaSant%C3%A9etdelaProtectionSociale?sub_confirmation=1)
 
-La liste complète des sites surveillés (revérifiés tous les 6 mois) est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt).
+La liste complète des sites surveillés (revérifiés chaque semaine) est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt).
 
 ## 11. Outil : corriger les liens `auth-`
 
 Le site renvoie souvent vers `https://auth-www.sante.gov.ma/…` (lien mort). Remplacez `auth-www` par `www`, ou installez le userscript :
 [**Sante.gov.ma – Fix auth- broken links**](https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links) — retire `auth-` de tous les `href`, `src` et `action`, y compris des liens ajoutés dynamiquement.
+
+[**MSPS helper**](recherche-avancee.md#des-outils-pour-le-navigateur) — fait de même, et montre quels documents sont déjà dans ce wiki.

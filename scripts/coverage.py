@@ -11,10 +11,12 @@ published nothing there on it, or it lives on another host (WHO extranet, UNICEF
 name. Searching by need (what a GP in a centre de santé uses) finds those; searching by site does not.
 Matching is accent-blind and on word stems, in titles and ids: "hta" also finds "…-hta".
 """
-import argparse, sys, unicodedata, urllib.parse
+import argparse, sys, unicodedata
 from pathlib import Path
 
 import yaml
+
+from urlkey import catalogue_keys, key
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -80,10 +82,6 @@ def fold(s):
     return unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
 
 
-def norm_url(u):
-    return urllib.parse.unquote(u or "").lower().replace("http://", "https://").rstrip("/")
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("leads", nargs="*", help="URLs or title words to look up")
@@ -93,14 +91,10 @@ def main():
             if not d.get("duplicate_of")]
     hay = {d["id"]: fold(d.get("title")) + " " + d["id"].replace("-", " ") for d in docs}
     if a.leads:
-        urls = {}
-        for d in docs:
-            for u in [d.get("url")] + [m["url"] for m in d.get("mirrors") or []]:
-                if u:
-                    urls[norm_url(u)] = d["id"]
+        urls = catalogue_keys(docs)
         for q in a.leads:
             if q.startswith("http"):
-                print(f"{'known ' + urls[norm_url(q)] if norm_url(q) in urls else 'NEW'} | {q}")
+                print(f"{'known ' + urls[key(q)] if key(q) in urls else 'NEW'} | {q}")
             else:
                 hits = [d for d in docs if all(w in hay[d["id"]] for w in fold(q).split())]
                 print(f"{len(hits):3d} [{q}] " + "; ".join(f"{d['id'][:48]} ({d.get('year')})" for d in hits[:5]))

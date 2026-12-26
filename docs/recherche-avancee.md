@@ -41,6 +41,38 @@ Astuces :
 - Un résultat en `auth-www.sante.gov.ma` → remplacez par `www.sante.gov.ma`.
 - Trouvé un document absent du wiki ? Voir [Contribuer](contribuer.md).
 
+## Des outils pour le navigateur
+
+### MSPS helper : ce lien est-il déjà dans le wiki ?
+
+Sur les sites du Ministère, et dans les résultats de Google, ce script ajoute une étiquette à côté de chaque document :
+
+| Étiquette | Sens |
+|---|---|
+| **nouveau** | absent du wiki : à signaler |
+| **wiki** | déjà catalogué ; un clic ouvre sa page |
+| **écarté** | déjà vu et laissé de côté (appel d'offres, revue de presse, copie…) |
+
+Un petit panneau compte les nouveaux documents et **copie leurs liens** en un clic, prêts à coller dans une [demande d'ajout](contribuer.md). Le script répare aussi les liens `auth-`. Il ne contacte que ce wiki, pour lire la [liste des adresses connues](adresses.json) ; il n'envoie rien sur les pages que vous visitez.
+
+1. Installer l'extension [Tampermonkey](https://www.tampermonkey.net/) (Chrome, Edge, Firefox). Dans Chrome, ouvrir ensuite les détails de l'extension et activer **Autoriser les scripts utilisateur**.
+2. Ouvrir [**msps-helper.user.js**](assets/msps-helper.user.js), puis cliquer sur *Installer*.
+3. Visiter la page [Guides & Manuels](https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx) du Ministère : les étiquettes apparaissent.
+
+### D'autres outils utiles
+
+| Outil | Pour quoi faire |
+|---|---|
+| *Get links* ([bookmarklets](https://achma-learning.github.io/bookmarklet/)) | lister tous les liens d'une page, sur n'importe quel site |
+| [Google Privacy & YouTube Suite](https://greasyfork.org/fr/scripts/568928) et [SearchAIO](https://greasyfork.org/fr/scripts/568031) | le premier remet l'adresse réelle dans les liens que Google masque, ce qui aide MSPS helper à les reconnaître ; le second cherche le texte sélectionné dans plusieurs moteurs, médicaux compris |
+| [Pagetual](https://greasyfork.org/fr/scripts/438684) | charger les pages suivantes à la suite ; à activer seulement sur les sites où vous en avez besoin |
+
+### Trois réflexes qui font trouver plus
+
+1. **Regarder derrière la page.** La page *Guides & Manuels* ne montre qu'une partie de sa bibliothèque : le 26/12/2026, 32 de ses 73 documents. Les autres se trouvent avec `site:` dans Google, ou par l'API du site.
+2. **Comparer, pas seulement collecter.** Une liste de 94 fichiers ne dit rien ; savoir que 92 sont déjà là et que 2 sont nouveaux dit tout.
+3. **Dater chaque vérification.** « Site entièrement lu » n'est vrai qu'un jour donné : lu le 24 décembre 2026, le site du Ministère a reçu trois documents le 25.
+
 ## Chercher un texte au Bulletin officiel (BO Search)
 
 [**Bulletin Officiel Search**](https://bo.ai.mmsp.gov.ma/) est le moteur de recherche officiel du Bulletin officiel, ouvert par le ministère de l'IA et de la Transition numérique ([AI Marketplace](https://ai.mmsp.gov.ma/)). Il retrouve une loi, un décret ou un arrêté sans connaître sa référence.

@@ -1,0 +1,82 @@
+"""One key per address: in Python, and the same in the userscript. And the build sees every backup."""
+import io, json, re, shutil, subprocess, sys, unittest
+from concurrent.futures import Future
+from contextlib import redirect_stderr
+from pathlib import Path
+from unittest import mock
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import crawl_sources as cs  # noqa: E402
+from urlkey import catalogue_keys, key, skipped_keys  # noqa: E402
+
+SAME = [  # every spelling in a line is one file
+    ["https://www.sante.gov.ma/Documents/2026/12/Guide%20l%27he%CC%81patite%20B%20VF.pdf",
+     "http://auth-www.sante.gov.ma/Documents/2026/12/Guide%20l'h%C3%A9patite%20b%20VF.pdf#page=2",
+     "https://sante.gov.ma/Documents/2026/12/Guide l'hépatite B VF.pdf?csf=1&e=abc"],
+    ["https://inh.ma/?page_id=148", "https://www.inh.ma/?page_id=148#top"],
+    ["https://www.capm-sante.ma/revue/1/", "https://capm-sante.ma/revue/1"],
+]
+
+
+class TestKey(unittest.TestCase):
+    def test_same_file_same_key(self):
+        for urls in SAME:
+            self.assertEqual(len({key(u) for u in urls}), 1, urls)
+        self.assertEqual(len({key(u[0]) for u in SAME}), len(SAME))
+        self.assertNotEqual(key("https://inh.ma/?page_id=148"), key("https://inh.ma/?page_id=103"))
+
+    @unittest.skipUnless(shutil.which("node"), "node not installed")
+    def test_userscript_has_the_same_rule(self):
+        js = (ROOT / "docs/assets/msps-helper.user.js").read_text(encoding="utf-8")
+        fn = re.search(r"  function key\(url\) \{.*?\n  \}\n", js, re.S).group(0)
+        docs = yaml.safe_load((ROOT / "data/documents.yml").read_text(encoding="utf-8"))["documents"]
+        urls = [u for group in SAME for u in group] + [d["url"] for d in docs if d.get("url")]
+        out = subprocess.run(["node", "-e", fn + "console.log(JSON.stringify(JSON.parse(require('fs').readFileSync(0,'utf8')).map(key)))"],
+                             input=json.dumps(urls), capture_output=True, text=True, check=True).stdout
+        self.assertEqual([(u, k) for u, k in zip(urls, json.loads(out)) if k != key(u)], [])
+
+    def test_mirrors_and_duplicates_are_known(self):
+        k = catalogue_keys([{"id": "a", "url": "https://x.ma/1.pdf", "mirrors": [{"url": "https://x.ma/2.pdf"}]},
+                            {"id": "b", "url": "https://x.ma/3.pdf", "duplicate_of": "a"}])
+        self.assertEqual(k, {"x.ma/1.pdf": "a", "x.ma/2.pdf": "a", "x.ma/3.pdf": "a"})
+        self.assertGreater(len(skipped_keys()), 1000)
+
+
+class TestCrawl(unittest.TestCase):
+    def pages(self, answers, **site):
+        first = Future()
+        with mock.patch.object(cs, "fetch", lambda u: answers[u]), redirect_stderr(io.StringIO()), cs.cf.ThreadPoolExecutor(2) as pool:
+            first.set_result(cs.try_fetch("https://s.ma/a"))
+            return cs.pages_of({"url": "https://s.ma/a", **site}, pool, first)
+
+    def test_follows_sub_pages_once(self):
+        got, missed = self.pages({"https://s.ma/a": '<a href="/r/1"><a href="/r/2">', "https://s.ma/r/1": '<a href="/r/2"><a href="/r/3">',
+                                  "https://s.ma/r/2": "", "https://s.ma/r/3": ""}, follow=r"/r/\d")
+        self.assertEqual([u.removeprefix("https://s.ma") for u, _ in got], ["/a", "/r/1", "/r/2", "/r/3"])
+        self.assertEqual(missed, 0)
+
+    def test_a_robot_check_is_not_an_answer(self):
+        got, missed = self.pages({"https://s.ma/a": "<html><title>One moment, please...</title>"})
+        self.assertEqual((got, missed), ([], 1))
+
+    def test_report_does_not_notify_or_break(self):
+        md = cs.report([{"source": "S", "title": "Guide [v2] @someone", "url": "https://s.ma/a b.pdf", "year": 2026}], [])
+        self.assertIn(r"- [ ] [Guide \[v2\] ＠someone](<https://s.ma/a b.pdf>) (2026)", md)
+        self.assertTrue(md.startswith("1 document(s)"))
+
+
+class TestBackups(unittest.TestCase):
+    def test_every_document_has_its_backup(self):
+        tracked = subprocess.run(["git", "-C", str(ROOT), "ls-files", "-z", "archive"], capture_output=True, text=True)
+        if tracked.returncode:
+            self.skipTest("not a git clone")
+        files = set(tracked.stdout.split("\0"))
+        docs = yaml.safe_load((ROOT / "data/documents.yml").read_text(encoding="utf-8"))["documents"]
+        self.assertEqual([d["id"] for d in docs if not d.get("duplicate_of") and d.get("file") not in files], [])
+
+
+if __name__ == "__main__":
+    unittest.main()
