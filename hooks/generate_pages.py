@@ -151,6 +151,11 @@ def _ia_original(d):
     r = IA.get(d["id"])
     return bool(r) and r["kind"] != "github-copy"
 
+def _official_live(d):
+    """An official address the Wayback Machine can still capture: a web address, not already an archive.org one, not dead."""
+    u = d.get("url") or ""
+    return u.startswith("http") and "archive.org/" not in u and not d.get("from_wayback")
+
 def _wayback_url(d):
     r = WAYBACK.get(d["id"])
     return f"https://web.archive.org/web/{r['timestamp']}/{r['url']}" if r and r["status"] == "success" and r["timestamp"] else None
@@ -307,6 +312,11 @@ def _doc_page(d):
     if _wayback_url(d):
         ts = WAYBACK[d["id"]]["timestamp"]
         lines.append(f"[:material-history: Capture Wayback Machine ({ts[6:8]}/{ts[4:6]}/{ts[:4]})]({_wayback_url(d)}){{ .md-button }}")
+    elif _official_live(d):
+        lines.append(f"[:material-history: Copies Wayback Machine](https://web.archive.org/web/*/{d['url']}){{ .md-button }}")
+    if _official_live(d):
+        lines.append(f"[:material-cloud-upload-outline: Sauvegarder sur la Wayback Machine](https://web.archive.org/save/{d['url']})"
+                     "{ .md-button title=\"Demande à l'Internet Archive une copie datée de l'adresse officielle, maintenant\" }")
     if _bundle_url(d, "compact"):
         what = "compressée et interactive" if _bundle_url(d, "interactive") else "compressée"
         lines.append(f"[:material-folder-zip-outline: Copie {what} (zip du thème)]({REPO['url']}{BUNDLES}){{ .md-button }}")
@@ -333,6 +343,11 @@ def _doc_page(d):
                 "redownloaded-pages": "le fichier original, téléchargé de nouveau sur le site officiel",
                 "github-copy": "la copie GitHub (l'original n'a pas encore été retrouvé)"}.get(kind, "une copie")
         notes.append(f"Deuxième copie, indépendante de GitHub : {what}, sur l'[Internet Archive]({_ia_url(d)}).")
+    elif d.get("file"):
+        notes.append("Deuxième copie sur l'Internet Archive : en cours d'envoi (archive.org accepte quelques dizaines de fichiers par jour) ; "
+                     "un bouton « Internet Archive » apparaîtra ici."
+                     + (" En attendant, « Sauvegarder sur la Wayback Machine » fait garder par l'Internet Archive une copie datée de "
+                        "l'adresse officielle." if _official_live(d) else ""))
     if _wayback_url(d):
         notes.append(f"La [Wayback Machine]({_wayback_url(d)}) a capturé l'adresse officielle : preuve que ce fichier y était publié à cette date.")
     where = "sur l'Internet Archive (pour l'impression)" if _ia_original(d) else "sur le site du MSPS"
