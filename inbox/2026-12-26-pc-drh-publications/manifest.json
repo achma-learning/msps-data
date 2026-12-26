@@ -1,0 +1,74 @@
+[
+ {
+  "file": "files/01_Guide des procedures des actes de GRH Fr.pdf",
+  "title": "Guide Des Procédures Des Actes De Gestion Des Ressources humaines Délégués aux Services Déconcentrés Fr.",
+  "number": null,
+  "date": null,
+  "url": "https://drh.sante.gov.ma/PublicationDRH/Guide%20des%20procedures%20des%20actes%20de%20GRH%20Fr.pdf",
+  "size": 824207,
+  "sha256": "9e51f7d761027949a339cae84e7a797d399b249b5dbe71b0ba3b91dba492300f",
+  "pages": 29,
+  "text": true,
+  "already_in_wiki": "guide-procedures-actes-grh-services-deconcentres-2022"
+ },
+ {
+  "file": "files/02_Guide des procedures des actes de GRH Ar.pdf",
+  "title": "Guide Des Procédures Des Actes De Gestion Des Ressources humaines Délégués aux Services Déconcentrés Ar.",
+  "number": null,
+  "date": null,
+  "url": "https://drh.sante.gov.ma/PublicationDRH/Guide%20des%20procedures%20des%20actes%20de%20GRH%20Ar.pdf",
+  "size": 868126,
+  "sha256": "67dedd53836d228828c1edc1f23c671509ed04f736ef9fc8da02108cb7a1bfb6",
+  "pages": 27,
+  "text": true,
+  "already_in_wiki": "guide-procedures-actes-grh-services-deconcentres-2022-ar"
+ },
+ {
+  "file": "files/03_Projet final -Version final 22-6-15 (1).pdf",
+  "title": "Réglement Intérieur des Instituts Supérieurs des Professions Infirmières et Techniques de Santé (ISPITS)",
+  "number": null,
+  "date": null,
+  "url": "https://drh.sante.gov.ma/PublicationDRH/Projet%20final%20-Version%20final%2022-6-15%20(1).pdf",
+  "size": 604733,
+  "sha256": "5f92f7f6c10429eb0cd8d96179da280833cfaa0618f883872efaf13d7e6500d5",
+  "pages": 25,
+  "text": true,
+  "already_in_wiki": null
+ },
+ {
+  "file": "files/04_Bilan de la Direction des Ressources Humaines au titre de l'année  2014.pdf",
+  "title": "Bilan de la Direction des Ressources Humaines au titre de l'année 2014",
+  "number": null,
+  "date": null,
+  "url": "https://drh.sante.gov.ma/PublicationDRH/Bilan%20de%20la%20Direction%20des%20Ressources%20Humaines%20au%20titre%20de%20l'ann%C3%A9e%20%202014.pdf",
+  "size": 1293899,
+  "sha256": "9e7aa6203554b420b5e6b67207f43c10636813c5657c21fc1505e589b990bd7b",
+  "pages": 11,
+  "text": true,
+  "already_in_wiki": null
+ },
+ {
+  "file": "files/05_Stratégie de développement DRH.pdf",
+  "title": "Stratégie de développement DRH",
+  "number": null,
+  "date": null,
+  "url": "https://drh.sante.gov.ma/PublicationDRH/Strat%C3%A9gie%20de%20d%C3%A9veloppement%20DRH.pdf",
+  "size": 950052,
+  "sha256": "2e90e4826bf4aed4e9bf9e12e241da84eebef72c41eb14ae654c50f6a0c07e57",
+  "pages": 7,
+  "text": true,
+  "already_in_wiki": null
+ },
+ {
+  "file": "files/06_Guide des Actes.PDF",
+  "title": "Guide des Actes",
+  "number": null,
+  "date": null,
+  "url": "https://drh.sante.gov.ma/PublicationDRH/Guide%20des%20Actes.PDF",
+  "size": 1427647,
+  "sha256": "c3f099838a6605af20148b3d029dde9c8689e138034b034536151ad670574cec",
+  "pages": 97,
+  "text": true,
+  "already_in_wiki": null
+ }
+]
