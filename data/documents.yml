@@ -4,16 +4,18 @@ documents:
   year: 2012
   theme: ressources-humaines
   type: Guide
-  source: Fichier personnel
-  url: null
-  source_page: null
+  source: DRH — Publications
+  url: https://drh.sante.gov.ma/PublicationDRH/Guide%20des%20Actes.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Publications-DRH.aspx
   file: archive/ressources-humaines/guide-des-actes-drh-2012.pdf
   pages: 97
-  note: 'Procédures administratives DRH : recrutement, résidanat, congés, détachement, disponibilité… (médical, paramédical, administratif). PDF déjà doté de signets.'
-  size: 494754
-  sha256: 7c2ea35d60536eba30ad51f312c6644e9d3fa16427a5d078dedbf8fa0d4d0deb
-  archived: '2026-12-12'
+  note: 'Procédures administratives DRH : recrutement, résidanat, congés, détachement, disponibilité… (médical, paramédical, administratif). Original de la DRH (Word, août 2012), mis à la place le 2026-12-26
+    de l''ancienne copie du wiki, recompressée avec des signets ajoutés.'
+  size: 1427647
+  sha256: c3f099838a6605af20148b3d029dde9c8689e138034b034536151ad670574cec
+  archived: '2026-12-26'
   lang: fr
+  original_sha256: c3f099838a6605af20148b3d029dde9c8689e138034b034536151ad670574cec
 - id: protocole-medical-de-prise-en-charge-des-patients-atteints-d
   title: PROTOCOLE MEDICAL DE PRISE EN CHARGE DES PATIENTS ATTEINTS DE DIPHTERIE
   year: 2026
@@ -5092,10 +5094,10 @@ documents:
   year: null
   theme: ressources-humaines
   type: Guide
-  source: Fichier personnel
-  url: null
-  source_page: null
-  note: Guide en arabe, pas à pas, pour s'inscrire sur portal.sante.gov.ma.
+  source: DRH — Publications
+  url: https://drh.sante.gov.ma/DOCUMENTS_DRH/Guide%20PortalV%20(1).pdf
+  source_page: https://drh.sante.gov.ma/Pages/Publications-DRH.aspx
+  note: Guide en arabe, pas à pas, pour s'inscrire sur portal.sante.gov.ma. Même fichier (sha256) que celui du site de la DRH.
   file: archive/ressources-humaines/guide-portail-rh-portal-sante.pdf
   size: 2026908
   sha256: f0dfd3605d9f1ba4556aa5bf084ba700485636ae3a7b635816be7c9f1a9c2143
@@ -5107,9 +5109,9 @@ documents:
   year: 2022
   theme: ressources-humaines
   type: Guide
-  source: Fichier personnel
-  url: null
-  source_page: null
+  source: DRH — Publications
+  url: https://drh.sante.gov.ma/PublicationDRH/Guide%20des%20procedures%20des%20actes%20de%20GRH%20Fr.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Publications-DRH.aspx
   file: archive/ressources-humaines/guide-procedures-actes-grh-services-deconcentres-2022.pdf
   size: 824207
   sha256: 9e51f7d761027949a339cae84e7a797d399b249b5dbe71b0ba3b91dba492300f
@@ -5117,6 +5119,8 @@ documents:
   pages: 29
   lang: fr
   original_sha256: 9e51f7d761027949a339cae84e7a797d399b249b5dbe71b0ba3b91dba492300f
+  note: Même fichier (sha256) que celui du site de la DRH.
+  mirrors: null
 - id: guide-sante-bucco-dentaire
   title: Guide de santé bucco-dentaire (Stratégie de développement du secteur bucco-dentaire 2015-2025)
   year: 2014
@@ -22246,6 +22250,9 @@ documents:
   archived: '2026-12-19'
   lang: ar
   pages: 23
+  mirrors:
+  - url: https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Exercice%20de%20la%20Fonction%20de%20m%C3%A9decine.pdf
+    label: Copie de la Direction des ressources humaines (extrait du BO n° 6342, même texte)
 - id: bulletin-de-l-institut-national-d-hygiene-inh-n-7
   title: Bulletin de l'Institut national d'hygiène (INH) n° 7
   year: 2018
@@ -30323,18 +30330,19 @@ documents:
   year: 2022
   theme: ressources-humaines
   type: Guide
-  source: Fichier personnel
-  url: null
-  source_page: null
+  source: DRH — Publications
+  url: https://drh.sante.gov.ma/PublicationDRH/Guide%20des%20procedures%20des%20actes%20de%20GRH%20Ar.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Publications-DRH.aspx
   lang: ar
   note: 'Version arabe du guide de la Direction des ressources humaines (fichier de janvier 2022, comme la version française) : recrutement régional, autorisations, congés administratifs (annuels, exceptionnels,
-    absences), chaque acte avec ses textes de référence et sa procédure.'
+    absences), chaque acte avec ses textes de référence et sa procédure. Même fichier (sha256) que celui du site de la DRH.'
   original_sha256: 67dedd53836d228828c1edc1f23c671509ed04f736ef9fc8da02108cb7a1bfb6
   file: archive/ressources-humaines/guide-procedures-actes-grh-services-deconcentres-2022-ar.pdf
   size: 868126
   sha256: 67dedd53836d228828c1edc1f23c671509ed04f736ef9fc8da02108cb7a1bfb6
   archived: '2026-12-24'
   pages: 27
+  mirrors: null
 - id: filieres-de-soins-urgences-neuro-cardiovasculaires-2023-03
   title: Filières de soins et protocoles thérapeutiques des urgences neuro-cardiovasculaires (première version, mars 2023)
   year: 2023
@@ -38858,3 +38866,1119 @@ documents:
   archived: '2026-12-26'
   pages: 64
   lang: fr
+- id: drh-circulaire-48-2026-mission-sanitaire-hajj-2027
+  title: Circulaire n° 48 du 20 juillet 2026 — préparation de la mission sanitaire du Hajj 1448 H / 2027
+  year: 2026
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire%20n%C2%B048-DRH-2026%20en%20date%20du%2020%20Juillet%202026%20relative%20%C3%A0%20la%20mission%20sanitaire%20au%20tirtre%20de%20l'ann%C3%A9e%202027-.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures pour la mission sanitaire qui accompagne les pèlerins marocains : médecins généralistes et infirmiers en poste dans les centres de santé ou aux urgences, conditions (ancienneté,
+    âge, jamais partis), dossier, dépôt à la délégation, sélection régionale ; modèles joints. Demande en ligne sur application.sante.gov.ma/msanitaire.'
+  original_sha256: 4f6518f07156f43dc1624aa7f7b349959b0f15b653cd8049ae58611397f75da6
+  file: archive/ressources-humaines/drh-circulaire-48-2026-mission-sanitaire-hajj-2027.pdf
+  size: 1178169
+  sha256: 4f6518f07156f43dc1624aa7f7b349959b0f15b653cd8049ae58611397f75da6
+  archived: '2026-12-26'
+  pages: 6
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2026/circulaire%20n%C2%B048-DRH-2026.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+- id: drh-circulaire-01-2026-decorations-royales-2026
+  title: Circulaire n° 01 du 12 janvier 2026 — candidatures aux décorations royales 2026
+  year: 2026
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire%20n%C2%B001-DRH-2025%20relative%20aux%20d%C3%A9corations%20royales%20au%20titre%20de%20l'ann%C3%A9e%202026.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures aux décorations royales (fête du Trône) : dossier, conditions d''âge, d''ancienneté et d''échelle par décoration, dépôt à la DRH (service des affaires sociales) ; fiche de
+    candidature jointe (vierge). Numérotée « 01/2025 » sur le document et sur le site ; cachet du 12 janvier 2026.'
+  original_sha256: 39b8d400a1181558f8b5ea5bde047c1220ec534d72db25060c0bd79ea0608a1d
+  file: archive/ressources-humaines/drh-circulaire-01-2026-decorations-royales-2026.pdf
+  size: 524472
+  sha256: 39b8d400a1181558f8b5ea5bde047c1220ec534d72db25060c0bd79ea0608a1d
+  archived: '2026-12-26'
+  pages: 3
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2026/Circulaire%20n%C2%B001-DRH-2025%20relative%20aux%20d%C3%A9corations%20royales%20au%20titre%20de%20l'ann%C3%A9e%202026.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+- id: drh-circulaire-29-2025-decorations-royales-2025
+  title: Circulaire n° 29 du 24 février 2025 — candidatures aux décorations royales 2025
+  year: 2025
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire%20N%C2%B029-DRH-2025%20en%20date%20du%2024%20f%C3%A9vrier%202025%20relative%20aux%20d%C3%A9corations%20royales%20au%20titre%20de%20l'ann%C3%A9e%202025.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures aux décorations royales (fête du Trône) : dossier, conditions d''âge, d''ancienneté et d''échelle par décoration, dépôt à la DRH (service des affaires sociales) ; fiche de
+    candidature jointe (vierge).'
+  original_sha256: cb97e1bde4f56d54b1cc75fb2828f11cb5b2c586063fe7b65f3b2b8079b20f9d
+  file: archive/ressources-humaines/drh-circulaire-29-2025-decorations-royales-2025.pdf
+  size: 848176
+  sha256: cb97e1bde4f56d54b1cc75fb2828f11cb5b2c586063fe7b65f3b2b8079b20f9d
+  archived: '2026-12-26'
+  pages: 3
+  superseded_by: drh-circulaire-01-2026-decorations-royales-2026
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2025/Circulaires/decoration%20royales-2025.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+- id: drh-circulaire-123-2024-mission-sanitaire-hajj-2025
+  title: Circulaire n° 123 de 2024 — préparation de la mission sanitaire du Hajj 1446 H / 2025
+  year: 2024
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire%20n%C2%B0123-DRH-2025%20relative%20%C3%A0%20la%20mission%20sanitaire%20au%20titre%20de%20l'ann%C3%A9e%202025.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures pour la mission sanitaire qui accompagne les pèlerins marocains : médecins généralistes et infirmiers en poste dans les centres de santé ou aux urgences, conditions (ancienneté,
+    âge, jamais partis), dossier, dépôt à la délégation, sélection régionale ; modèles joints. Numérotée « 123/2025 » sur le site ; cachet de 2024, dossiers à déposer avant le 8 novembre 2024.'
+  original_sha256: 83c1ebeccb3da61a6298c5ee084189abfaaf2e889ea19491daed8f1845a2fe9c
+  file: archive/ressources-humaines/drh-circulaire-123-2024-mission-sanitaire-hajj-2025.pdf
+  size: 1375970
+  sha256: 83c1ebeccb3da61a6298c5ee084189abfaaf2e889ea19491daed8f1845a2fe9c
+  archived: '2026-12-26'
+  pages: 6
+  superseded_by: drh-circulaire-48-2026-mission-sanitaire-hajj-2027
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2024/central/pelerinage%202025.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+- id: drh-circulaire-02-2024-decorations-royales-2024
+  title: Circulaire n° 02 du 4 janvier 2024 — candidatures aux décorations royales 2024
+  year: 2024
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire-n%C2%B002-DRH-2024%20Relative%20aux%20D%C3%A9corations%20Royales%20au%20titre%20de%20l'ann%C3%A9e%202024.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures aux décorations royales (fête du Trône) : dossier, conditions d''âge, d''ancienneté et d''échelle par décoration, dépôt à la DRH (service des affaires sociales) ; fiche de
+    candidature jointe (vierge).'
+  original_sha256: 8edfb39807cb6c9ac3bf9ac2f9f5a18eb6c91af6bc75924123d87745b7326923
+  file: archive/ressources-humaines/drh-circulaire-02-2024-decorations-royales-2024.pdf
+  size: 1078776
+  sha256: 8edfb39807cb6c9ac3bf9ac2f9f5a18eb6c91af6bc75924123d87745b7326923
+  archived: '2026-12-26'
+  pages: 3
+  superseded_by: drh-circulaire-29-2025-decorations-royales-2025
+  mirrors: null
+- id: drh-circulaire-134-2023-mission-sanitaire-hajj-2024
+  title: Circulaire n° 134 de 2023 — préparation de la mission sanitaire du Hajj 1445 H / 2024
+  year: 2023
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire%20n%C2%B0134-DRH-2023%20relative%20%C3%A0%20la%20mission%20sanitaire%20au%20titre%20de%20l'ann%C3%A9e%202024ssion%20sanitaire%202024.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures pour la mission sanitaire qui accompagne les pèlerins marocains : médecins généralistes et infirmiers en poste dans les centres de santé ou aux urgences, conditions (ancienneté,
+    âge, jamais partis), dossier, dépôt à la délégation, sélection régionale ; modèles joints.'
+  original_sha256: 961aa700c1a121d882ccc51724fd07aa1f5cb06500ac5ab50e406f2668a80bf3
+  file: archive/ressources-humaines/drh-circulaire-134-2023-mission-sanitaire-hajj-2024.pdf
+  size: 2497157
+  sha256: 961aa700c1a121d882ccc51724fd07aa1f5cb06500ac5ab50e406f2668a80bf3
+  archived: '2026-12-26'
+  pages: 6
+  superseded_by: drh-circulaire-123-2024-mission-sanitaire-hajj-2025
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2023/central/mission%20sanitaire%202024.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+- id: drh-circulaire-19-2023-mission-sanitaire-hajj-2023
+  title: Circulaire n° 19 de 2023 — préparation de la mission sanitaire du Hajj 1444 H / 2023
+  year: 2023
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/circulaire%20la%20mission%20sanitaire%202023.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures pour la mission sanitaire qui accompagne les pèlerins marocains : médecins généralistes et infirmiers en poste dans les centres de santé ou aux urgences, conditions (ancienneté,
+    âge, jamais partis), dossier, dépôt à la délégation, sélection régionale ; modèles joints.'
+  original_sha256: cea38a96106b81fd460d0766011c18451280bd06d735856fbd21f5f8d05fe8d7
+  file: archive/ressources-humaines/drh-circulaire-19-2023-mission-sanitaire-hajj-2023.pdf
+  size: 1750123
+  sha256: cea38a96106b81fd460d0766011c18451280bd06d735856fbd21f5f8d05fe8d7
+  archived: '2026-12-26'
+  pages: 8
+  superseded_by: drh-circulaire-134-2023-mission-sanitaire-hajj-2024
+- id: drh-circulaire-02-2023-decorations-royales-2023
+  title: Circulaire n° 02 du 16 janvier 2023 — candidatures aux décorations royales 2023
+  year: 2023
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/circulaire%20N%C2%B02-22-DRH-2023.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures aux décorations royales (fête du Trône) : dossier, conditions d''âge, d''ancienneté et d''échelle par décoration, dépôt à la DRH (service des affaires sociales) ; fiche de
+    candidature jointe (vierge). Le site la numérote « 02-22 ».'
+  original_sha256: d91dc50acb24ac7c6df5fc231ad21562b906c653c64c7835b932e7293c1308e7
+  file: archive/ressources-humaines/drh-circulaire-02-2023-decorations-royales-2023.pdf
+  size: 1200050
+  sha256: d91dc50acb24ac7c6df5fc231ad21562b906c653c64c7835b932e7293c1308e7
+  archived: '2026-12-26'
+  pages: 3
+  superseded_by: drh-circulaire-02-2024-decorations-royales-2024
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2023/d%C3%A9corations/circulaire%20N%C2%B02-22-DRH-2023.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+- id: drh-circulaire-29-2022-mission-sanitaire-hajj-2022
+  title: Circulaire n° 29 du 25 avril 2022 — préparation de la mission sanitaire du Hajj 1443 H / 2022
+  year: 2022
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/mission%20sanitaire%20pelerinage%202022.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures pour la mission sanitaire qui accompagne les pèlerins marocains : médecins généralistes et infirmiers en poste dans les centres de santé ou aux urgences, conditions (ancienneté,
+    âge, jamais partis), dossier, dépôt à la délégation, sélection régionale ; modèles joints.'
+  original_sha256: 3bbcb31e5aa09ce172abc8a07d1dfc89c106e3b8655e4b4f4b7e15a82bb7fe4d
+  file: archive/ressources-humaines/drh-circulaire-29-2022-mission-sanitaire-hajj-2022.pdf
+  size: 1362716
+  sha256: 3bbcb31e5aa09ce172abc8a07d1dfc89c106e3b8655e4b4f4b7e15a82bb7fe4d
+  archived: '2026-12-26'
+  pages: 8
+  superseded_by: drh-circulaire-19-2023-mission-sanitaire-hajj-2023
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2022/mission%20sanitaire%20pelerinage%202022.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+- id: drh-circulaire-01-2022-decorations-royales-2022
+  title: Circulaire n° 01 du 6 janvier 2022 — candidatures aux décorations royales 2022
+  year: 2022
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/circulaire%20N%C2%B01-DRH-2022%20du%206%20janvier%202022.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures aux décorations royales (fête du Trône) : dossier, conditions d''âge, d''ancienneté et d''échelle par décoration, dépôt à la DRH (service des affaires sociales) ; fiche de
+    candidature jointe (vierge).'
+  original_sha256: 149d5e1f6ed448ead86c5bf635c80aaa87ad39481e7174eb2736307736f821c7
+  file: archive/ressources-humaines/drh-circulaire-01-2022-decorations-royales-2022.pdf
+  size: 1422840
+  sha256: 149d5e1f6ed448ead86c5bf635c80aaa87ad39481e7174eb2736307736f821c7
+  archived: '2026-12-26'
+  pages: 4
+  superseded_by: drh-circulaire-02-2023-decorations-royales-2023
+- id: drh-circulaire-25-2021-elections-cap-fonctionnaires
+  title: Circulaire n° 25 du 27 avril 2021 — élection des représentants des fonctionnaires aux commissions administratives paritaires (scrutin du 16 juin 2021)
+  year: 2021
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/circulaire%20n%C2%B025-22%20du%2027%20avril%202021-Election%20CAP%20des%20repr%C3%A9sentants%20des%20fonctionnaires%20du%20MS.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Calendrier, listes électorales et réclamations, dépôt des listes de candidats, bureaux de vote, dépouillement, recours ; modèles de formulaires (vierges) en annexe.
+  original_sha256: 26589b2976e121b675090d04edf83f5e29a33c7724d6d6f9c4e47c4cb5fde3ee
+  file: archive/ressources-humaines/drh-circulaire-25-2021-elections-cap-fonctionnaires.pdf
+  size: 9379044
+  sha256: 26589b2976e121b675090d04edf83f5e29a33c7724d6d6f9c4e47c4cb5fde3ee
+  archived: '2026-12-26'
+  pages: 25
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/circulaire%20n%C2%B025-22%20du%2027%20avril%202021-Election%20CAP%20des%20repr%C3%A9sentants%20des%20fonctionnaires%20du%20MS.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+  - url: https://drh.sante.gov.ma/Documents/2021/cap/textes%20juridiques/circulaire%20n%C2%B025-22%20du%2027%20avril%202021-Election%20CAP%20des%20repr%C3%A9sentants%20des%20fonctionnaires%20du%20MS.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+- id: drh-circulaire-26-2021-elections-cap-enseignants-chercheurs
+  title: Circulaire n° 26 du 27 avril 2021 — élection des représentants des enseignants-chercheurs en médecine, pharmacie et médecine dentaire aux commissions administratives paritaires
+  year: 2021
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/circulaire%20n%C2%B026-22%20du%2027%20Avril%202021-Cap-Election%20des%20repr%C3%A9sentants%20des%20enseignants%20chercheurs%20en%20m%C3%A9decine%2C%20en%20pharmacie%2C%20et%20m%C3%A9decine%20dentaire.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Calendrier, listes électorales et réclamations, dépôt des listes de candidats, bureaux de vote, dépouillement, recours ; modèles de formulaires (vierges) en annexe.
+  original_sha256: e9ce3f98493a49abedb9461411fcba517d72a7e8fe129dea123c271e3918523d
+  file: archive/ressources-humaines/drh-circulaire-26-2021-elections-cap-enseignants-chercheurs.pdf
+  size: 2042735
+  sha256: e9ce3f98493a49abedb9461411fcba517d72a7e8fe129dea123c271e3918523d
+  archived: '2026-12-26'
+  pages: 5
+  mirrors:
+  - url: https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/circulaireCap-election%20de%20srepr%C3%A9sentants%20des%20enseignants%20chercheurs%20en%20m%C3%A9decine,%20en%20pharmacie,%20et%20m%C3%A9decine%20dentaire.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+  - url: https://drh.sante.gov.ma/Documents/2021/cap/textes%20juridiques/Circulaire%20n%C2%B0%2026-22%20du%2027%20Avril%202021-Election%20CAP%20des%20repr%C3%A9sentants%20des%20enseignants%20chercheurs%20en%20m%C3%A9decine,%20en%20pharmacie,%20et%20m%C3%A9decine%20dentaire.pdf
+    label: Autre adresse sur le site de la DRH (même fichier)
+- id: drh-circulaire-07-2020-mission-sanitaire-hajj-2020
+  title: Circulaire n° 07 du 18 février 2020 — préparation de la mission sanitaire du Hajj 1441 H / 2020
+  year: 2020
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Mission%20Sanitaire%202020.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures pour la mission sanitaire qui accompagne les pèlerins marocains : médecins généralistes et infirmiers en poste dans les centres de santé ou aux urgences, conditions (ancienneté,
+    âge, jamais partis), dossier, dépôt à la délégation, sélection régionale ; modèles joints.'
+  original_sha256: c87bfea568c59d400791fe88316819ed4a442f4bc29e4f6be5b6c7f0d6796c13
+  file: archive/ressources-humaines/drh-circulaire-07-2020-mission-sanitaire-hajj-2020.pdf
+  size: 640764
+  sha256: c87bfea568c59d400791fe88316819ed4a442f4bc29e4f6be5b6c7f0d6796c13
+  archived: '2026-12-26'
+  pages: 9
+  superseded_by: drh-circulaire-29-2022-mission-sanitaire-hajj-2022
+- id: drh-circulaire-16-2020-controle-medical-conges-maladie
+  title: Circulaire n° 16 du 29 janvier 2020 — contrôle médical des congés pour raisons de santé des fonctionnaires (conseil de santé)
+  year: 2020
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/circulaire%20conseil%20de%20sante-pivot%C3%A9.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Circulaire du conseil de santé adressée à tous les départements ministériels : procédure de contrôle médical (contre-visite) des congés de maladie des fonctionnaires régis par le statut général
+    de la fonction publique. Utile au médecin qui délivre un certificat d''arrêt de travail.'
+  original_sha256: e2c5e7475f024d964104198718cc55cb96d153a16696a43e9c89e02249ee6006
+  file: archive/ressources-humaines/drh-circulaire-16-2020-controle-medical-conges-maladie.pdf
+  size: 232122
+  sha256: e2c5e7475f024d964104198718cc55cb96d153a16696a43e9c89e02249ee6006
+  archived: '2026-12-26'
+  pages: 3
+- id: drh-circulaire-01-2020-decorations-royales-2020
+  title: Circulaire n° 01 du 13 janvier 2020 — candidatures aux décorations royales 2020
+  year: 2020
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%202020.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures aux décorations royales (fête du Trône) : dossier, conditions d''âge, d''ancienneté et d''échelle par décoration, dépôt à la DRH (service des affaires sociales) ; fiche de
+    candidature jointe (vierge).'
+  original_sha256: 1067b5d6a143b7a18efa01ff402cd53f1f4839db01e49e24fadf93daeb946d5f
+  file: archive/ressources-humaines/drh-circulaire-01-2020-decorations-royales-2020.pdf
+  size: 1199661
+  sha256: 1067b5d6a143b7a18efa01ff402cd53f1f4839db01e49e24fadf93daeb946d5f
+  archived: '2026-12-26'
+  pages: 3
+  superseded_by: drh-circulaire-01-2022-decorations-royales-2022
+- id: drh-circulaire-49-2019-retenues-sur-salaire
+  title: Circulaire n° 049 du 27 août 2019 — retenues sur salaire pour service non fait
+  year: 2019
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%B1%D9%82%D9%85%2049.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Absence irrégulière (une demi-journée non justifiée compte comme absence), retenue sur salaire selon le décret n° 2-99-1216 du 10 mai 2000, procédure disciplinaire ; délai pour informer l''administration
+    d''une maladie : deux jours en ville, trois jours en milieu rural. Le site l''intitule « منشور تدبير الاقتطاع من الراتب », sans numéro ni date ; lus sur le document.'
+  original_sha256: c10c30c5953fe5f5e5a165a12526e22c2b932d28ac5b0cff39e9f49ed1202f6b
+  file: archive/ressources-humaines/drh-circulaire-49-2019-retenues-sur-salaire.pdf
+  size: 2171209
+  sha256: c10c30c5953fe5f5e5a165a12526e22c2b932d28ac5b0cff39e9f49ed1202f6b
+  archived: '2026-12-26'
+  pages: 8
+- id: drh-circulaire-43-2019-hafl-al-wafa-retraites
+  title: Circulaire n° 43 du 16 juillet 2019 — « Hafl al-Wafa », cérémonie d'hommage aux fonctionnaires partant à la retraite
+  year: 2019
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%20%D8%A7%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D8%AD%D9%81%D9%84%20%D8%A7%D9%84%D9%88%D9%81%D8%A7%D8%A1%20copie%20originale.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Organisation, dans chaque région, d'une cérémonie annuelle d'hommage aux fonctionnaires du Ministère admis à la retraite.
+  original_sha256: f4e0a105e3120b0b90dac416696312740bfc41834618d8a42199fa124ce3877b
+  file: archive/ressources-humaines/drh-circulaire-43-2019-hafl-al-wafa-retraites.pdf
+  size: 497003
+  sha256: f4e0a105e3120b0b90dac416696312740bfc41834618d8a42199fa124ce3877b
+  archived: '2026-12-26'
+  pages: 2
+- id: drh-circulaire-21-2019-age-mission-sanitaire-2019
+  title: Circulaire n° 21 du 20 mars 2019 — modification de la condition d'âge de la circulaire n° 07 du 29 janvier 2019 (mission sanitaire du Hajj 2019)
+  year: 2019
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire%20Add%20MS%202019.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Complète la circulaire n° 07 du 29 janvier 2019 sur la mission sanitaire du Hajj 2019.
+  original_sha256: 8550360bd1d881d8e04aa1912f6dd6cbda3fbf3a415c1a6c40a93710e8d611e8
+  file: archive/ressources-humaines/drh-circulaire-21-2019-age-mission-sanitaire-2019.pdf
+  size: 62662
+  sha256: 8550360bd1d881d8e04aa1912f6dd6cbda3fbf3a415c1a6c40a93710e8d611e8
+  archived: '2026-12-26'
+  pages: 1
+- id: drh-circulaire-14-2019-accidents-de-service
+  title: Circulaire n° 14 du 13 février 2019 — procédure des accidents de service (accidents du travail des fonctionnaires)
+  year: 2019
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/circ14-merged.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Déclaration de l'accident, rapport hiérarchique détaillé sur ses circonstances, certificats médicaux et pièces du dossier ; modèles en annexe.
+  original_sha256: a8ea62bd8944ae189d48e44ae32b5a07ef1de7da06446c36b44f1394b60064d6
+  file: archive/ressources-humaines/drh-circulaire-14-2019-accidents-de-service.pdf
+  size: 1190479
+  sha256: a8ea62bd8944ae189d48e44ae32b5a07ef1de7da06446c36b44f1394b60064d6
+  archived: '2026-12-26'
+  pages: 9
+- id: drh-circulaire-13-2019-suspension-faute-grave
+  title: Circulaire n° 13 du 13 février 2019 — suspension provisoire du fonctionnaire pour faute grave
+  year: 2019
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/circ13.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Conditions et procédure de la suspension provisoire en cas de faute grave, avant le passage devant le conseil de discipline.
+  original_sha256: 066e811f9795e074cd4aedd7f5554b943824f267e1ee31aac8f3db62c18781c4
+  file: archive/ressources-humaines/drh-circulaire-13-2019-suspension-faute-grave.pdf
+  size: 346006
+  sha256: 066e811f9795e074cd4aedd7f5554b943824f267e1ee31aac8f3db62c18781c4
+  archived: '2026-12-26'
+  pages: 4
+- id: drh-circulaire-06-2019-decorations-royales-2019
+  title: Circulaire n° 06 du 29 janvier 2019 — candidatures aux décorations royales 2019
+  year: 2019
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/D%C3%A9coration%202019.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures aux décorations royales (fête du Trône) : dossier, conditions d''âge, d''ancienneté et d''échelle par décoration, dépôt à la DRH (service des affaires sociales) ; fiche de
+    candidature jointe (vierge).'
+  original_sha256: 29c6eec8b6d96971d80649e35cd7e9b3cc7f3f5ea872b737ebaa4d265cc04021
+  file: archive/ressources-humaines/drh-circulaire-06-2019-decorations-royales-2019.pdf
+  size: 160513
+  sha256: 29c6eec8b6d96971d80649e35cd7e9b3cc7f3f5ea872b737ebaa4d265cc04021
+  archived: '2026-12-26'
+  pages: 3
+  superseded_by: drh-circulaire-01-2020-decorations-royales-2020
+- id: drh-circulaire-07-2019-mission-sanitaire-hajj-2019
+  title: Circulaire n° 07 du 29 janvier 2019 — préparation de la mission sanitaire du Hajj 1440 H / 2019
+  year: 2019
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Mission%20Sanitaire%202019.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures pour la mission sanitaire qui accompagne les pèlerins marocains : médecins généralistes et infirmiers en poste dans les centres de santé ou aux urgences, conditions (ancienneté,
+    âge, jamais partis), dossier, dépôt à la délégation, sélection régionale ; modèles joints. Sa condition d''âge est modifiée par la circulaire n° 21 du 20 mars 2019.'
+  original_sha256: afa435d81c3828ed09181af00fa6624e2e2385d757edd57eb75948abd30fb0c4
+  file: archive/ressources-humaines/drh-circulaire-07-2019-mission-sanitaire-hajj-2019.pdf
+  size: 554626
+  sha256: afa435d81c3828ed09181af00fa6624e2e2385d757edd57eb75948abd30fb0c4
+  archived: '2026-12-26'
+  pages: 9
+  superseded_by: drh-circulaire-07-2020-mission-sanitaire-hajj-2020
+- id: drh-circulaire-11-2019-dialogue-social
+  title: Circulaire n° 11 du 4 février 2019 — institutionnalisation et organisation du dialogue social au Ministère de la santé
+  year: 2019
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire_dialogue-social.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Instances du dialogue social aux niveaux central, régional et provincial, avec les syndicats du secteur ; voir aussi la circulaire n° 0016 du 19 mars 2014.
+  original_sha256: e572cec73ede856ec3eec42553905ea7ef704e70b2fbbaa778b2ab08e2d26662
+  file: archive/ressources-humaines/drh-circulaire-11-2019-dialogue-social.pdf
+  size: 1645626
+  sha256: e572cec73ede856ec3eec42553905ea7ef704e70b2fbbaa778b2ab08e2d26662
+  archived: '2026-12-26'
+  pages: 7
+- id: drh-circulaire-16-2014-dialogue-social
+  title: Circulaire n° 0016 du 19 mars 2014 — institutionnalisation du dialogue social entre le Ministère de la santé et les syndicats
+  year: 2014
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Dialogue%20social.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Le site l'intitule « Circulaire relative au dialogue social », sans numéro ni date ; lus sur le document. Voir aussi la circulaire n° 11 du 4 février 2019.
+  original_sha256: ccf34dd998d555b91007c3ce23833089f0ea426ef3313406e62a6b0e9b78e2bd
+  file: archive/ressources-humaines/drh-circulaire-16-2014-dialogue-social.pdf
+  size: 154919
+  sha256: ccf34dd998d555b91007c3ce23833089f0ea426ef3313406e62a6b0e9b78e2bd
+  archived: '2026-12-26'
+  pages: 4
+- id: drh-circulaire-2018-concours-residanat
+  title: Circulaire de 2018 — participation des médecins, pharmaciens et chirurgiens-dentistes du Ministère aux concours de résidanat
+  year: 2018
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire%20Concours%20de%20r%C3%A9sidanat.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Les fonctionnaires peuvent passer les concours de résidanat des facultés de médecine, de pharmacie et de médecine dentaire sans l'accord explicite de leur hiérarchie ; demande avec la fiche de poste
+    selon le modèle joint. Sans date sur le site ; cachet du 1er octobre 2018.
+  original_sha256: 7d2a9db7460f5e10fb6dc04f3cfd841b2caf0e1cce39e1541622b76ccfed3a22
+  file: archive/ressources-humaines/drh-circulaire-2018-concours-residanat.pdf
+  size: 54590
+  sha256: 7d2a9db7460f5e10fb6dc04f3cfd841b2caf0e1cce39e1541622b76ccfed3a22
+  archived: '2026-12-26'
+  pages: 1
+- id: drh-circulaire-18-2018-absence-certificats-medicaux
+  title: Circulaire n° 018 du 19 avril 2018 — absence irrégulière et certificats médicaux produits sans motif de soins
+  year: 2018
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/CirculaireN%C2%B018-2018.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Rappelle les sanctions de l'absence irrégulière et des certificats médicaux de complaisance ; à lire par le médecin qui délivre des certificats d'arrêt de travail.
+  original_sha256: 97c28b86c8a0467d5c676c5e9731881d89d2c715b41221c8eab1831881b19be4
+  file: archive/ressources-humaines/drh-circulaire-18-2018-absence-certificats-medicaux.pdf
+  size: 101016
+  sha256: 97c28b86c8a0467d5c676c5e9731881d89d2c715b41221c8eab1831881b19be4
+  archived: '2026-12-26'
+  pages: 2
+- id: drh-circulaire-23-2018-dossiers-correspondances
+  title: Circulaire n° 23 du 9 mai 2018 — gestion des dossiers et des correspondances administratives
+  year: 2018
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire%20N%C2%B0%2023%20-2018.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Circuit des dossiers et du courrier administratif du personnel (voie hiérarchique, délais).
+  original_sha256: 813cea65b024ad86341c4406cc17f29906788384df8cf33b6820516d5e5a0d0c
+  file: archive/ressources-humaines/drh-circulaire-23-2018-dossiers-correspondances.pdf
+  size: 171175
+  sha256: 813cea65b024ad86341c4406cc17f29906788384df8cf33b6820516d5e5a0d0c
+  archived: '2026-12-26'
+  pages: 2
+- id: drh-circulaire-12-2018-statut-infirmiers
+  title: Circulaire n° 12 du 12 mars 2018 — application du statut particulier du corps des infirmiers et techniciens de santé (décret n° 2-17-535)
+  year: 2018
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%A7%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%B6%D9%8A%D9%86%20%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%20%D8%A8%D9%87%D9%8A%D8%A7%D8%A9%20%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%B6%D9%8A%D9%86.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Modalités d'application du décret n° 2-17-535 du 28 septembre 2017 (reclassement, intégration, avancement).
+  original_sha256: 72044a72c4d6fde69547540276e215ecd8daa29fb7b7c4408e09c688fc7f6fbb
+  file: archive/ressources-humaines/drh-circulaire-12-2018-statut-infirmiers.pdf
+  size: 464253
+  sha256: 72044a72c4d6fde69547540276e215ecd8daa29fb7b7c4408e09c688fc7f6fbb
+  archived: '2026-12-26'
+  pages: 8
+- id: drh-circulaire-08-2018-mission-sanitaire-hajj-2018
+  title: Circulaire n° 8 du 5 février 2018 — préparation de la mission sanitaire du Hajj 1439 H / 2018
+  year: 2018
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%A7%D9%84%D8%A8%D8%B9%D8%AB%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9%202018.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures pour la mission sanitaire qui accompagne les pèlerins marocains : médecins généralistes et infirmiers en poste dans les centres de santé ou aux urgences, conditions (ancienneté,
+    âge, jamais partis), dossier, dépôt à la délégation, sélection régionale ; modèles joints.'
+  original_sha256: c7231cfacb454282b99acc658ba4323f46bb8d7d02c655d6817d42c245733c86
+  file: archive/ressources-humaines/drh-circulaire-08-2018-mission-sanitaire-hajj-2018.pdf
+  size: 498750
+  sha256: c7231cfacb454282b99acc658ba4323f46bb8d7d02c655d6817d42c245733c86
+  archived: '2026-12-26'
+  pages: 11
+  superseded_by: drh-circulaire-07-2019-mission-sanitaire-hajj-2019
+- id: drh-circulaire-09-2018-decorations-royales-2018
+  title: Circulaire n° 9 du 5 février 2018 — candidatures aux décorations royales 2018
+  year: 2018
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/D%C3%A9coration.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures aux décorations royales (fête du Trône) : dossier, conditions d''âge, d''ancienneté et d''échelle par décoration, dépôt à la DRH (service des affaires sociales) ; fiche de
+    candidature jointe (vierge).'
+  original_sha256: ae15d8ae82dcb1880682857ed9545c81e5ae1dfbdaf58fbeec47fe1b2702f4ea
+  file: archive/ressources-humaines/drh-circulaire-09-2018-decorations-royales-2018.pdf
+  size: 137938
+  sha256: ae15d8ae82dcb1880682857ed9545c81e5ae1dfbdaf58fbeec47fe1b2702f4ea
+  archived: '2026-12-26'
+  pages: 3
+  superseded_by: drh-circulaire-06-2019-decorations-royales-2019
+- id: drh-circulaire-002-2018-enquete-satisfaction-personnel
+  title: Circulaire n° 002 du 5 janvier 2018 — enquête sur la satisfaction, l'engagement et la motivation du personnel du secteur public de la santé
+  year: 2018
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaire%20002%20du%2005%2001%202018.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: fr
+  note: Annonce et organisation de l'enquête auprès du personnel.
+  original_sha256: 5541fd69d7eebc5f41a642888e9761fb60630971112f41ad13766614dbe255a4
+  file: archive/ressources-humaines/drh-circulaire-002-2018-enquete-satisfaction-personnel.pdf
+  size: 111623
+  sha256: 5541fd69d7eebc5f41a642888e9761fb60630971112f41ad13766614dbe255a4
+  archived: '2026-12-26'
+  pages: 1
+- id: drh-circulaire-48-2017-stages-etudiants-ffi
+  title: Circulaire n° 48 du 12 octobre 2017 — stages des étudiants en médecine faisant fonction d'interne
+  year: 2017
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/CIR_Stage%20des%20medecins%20faisant%20fonction%20d'internes.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Organisation des stages des étudiants de dernière année de médecine qui font fonction d'interne dans les établissements du Ministère.
+  original_sha256: c28bd7151b6844d95d044d1790c9749c2acd80e4ea0b9171161a60ba53be08e9
+  file: archive/ressources-humaines/drh-circulaire-48-2017-stages-etudiants-ffi.pdf
+  size: 177516
+  sha256: c28bd7151b6844d95d044d1790c9749c2acd80e4ea0b9171161a60ba53be08e9
+  archived: '2026-12-26'
+  pages: 3
+- id: drh-circulaire-40-2017-prolongation-limite-age-retraite
+  title: Circulaire n° 040 du 19 juillet 2017 — prolongation de la limite d'âge de départ à la retraite
+  year: 2017
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D8%AA%D9%85%D8%AF%D9%8A%D8%AF%20%D8%AD%D8%AF%20%D8%B3%D9%86%20%D8%A7%D9%84%D8%A7%D8%AD%D8%A7%D9%84%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Conditions et procédure pour demander la prolongation ; demande selon le modèle joint.
+  original_sha256: b645f65bda8fa79547132af971ed9d688fc5fa1796edb1fa9950ca35fb27a9d6
+  file: archive/ressources-humaines/drh-circulaire-40-2017-prolongation-limite-age-retraite.pdf
+  size: 186632
+  sha256: b645f65bda8fa79547132af971ed9d688fc5fa1796edb1fa9950ca35fb27a9d6
+  archived: '2026-12-26'
+  pages: 4
+- id: drh-circulaire-18-2016-formation-continue
+  title: Circulaire n° 18 du 9 février 2016 — formation continue du personnel du Ministère de la santé
+  year: 2016
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/circulaire.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: fr
+  note: Droit à la formation continue (décret n° 2-94-285 du 21 novembre 1994), plans de formation, autorisations et suivi.
+  original_sha256: e7814453960d3afb3cdeac1b11570b7a07c74cf6972698b2c07032e2a2cbb888
+  file: archive/ressources-humaines/drh-circulaire-18-2016-formation-continue.pdf
+  size: 552099
+  sha256: e7814453960d3afb3cdeac1b11570b7a07c74cf6972698b2c07032e2a2cbb888
+  archived: '2026-12-26'
+  pages: 2
+- id: drh-note-2016-unite-accueil-orientation
+  title: Note de 2016 — unité d'accueil et d'orientation de l'administration centrale (DRH)
+  year: 2016
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84%20%D9%88%20%D8%A7%D9%84%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF%20%D8%A8%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Demande aux directions régionales d'ouvrir des unités d'accueil et d'orientation pour le personnel, en relais de celle de la DRH (circulaire du Premier ministre n° 3/2011 sur l'accueil dans les
+    administrations). Sans date sur le site ; cachet du 15 mars 2016.
+  original_sha256: d7362602246c69d6707b061e34b82948e78e3be5fb73fe7a209814e98beebdd8
+  file: archive/ressources-humaines/drh-note-2016-unite-accueil-orientation.pdf
+  size: 98706
+  sha256: d7362602246c69d6707b061e34b82948e78e3be5fb73fe7a209814e98beebdd8
+  archived: '2026-12-26'
+  pages: 1
+- id: drh-circulaire-28-2016-apprentissages-cliniques-stages
+  title: Circulaire n° 028 du 11 mars 2016 — apprentissages cliniques et stages des étudiants dans les établissements de soins hospitaliers et ambulatoires
+  year: 2016
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/num%C3%A9risation0001.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: fr
+  note: Accueil, encadrement et évaluation des étudiants (ISPITS, facultés) en stage, y compris dans les établissements de soins de santé primaires.
+  original_sha256: f5cb2ce2f75ac1876ce29f1a61d84e255ff01f757c117c8d648b40243e5255c2
+  file: archive/ressources-humaines/drh-circulaire-28-2016-apprentissages-cliniques-stages.pdf
+  size: 1180403
+  sha256: f5cb2ce2f75ac1876ce29f1a61d84e255ff01f757c117c8d648b40243e5255c2
+  archived: '2026-12-26'
+  pages: 2
+- id: drh-circulaire-20-2016-decorations-royales-2016
+  title: Circulaire n° 020 de 2016 — candidatures aux décorations royales 2016
+  year: 2016
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D8%A7%D9%84%D8%A7%D9%88%D8%B3%D9%85%D8%A9%202016.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures aux décorations royales (fête du Trône) : dossier, conditions d''âge, d''ancienneté et d''échelle par décoration, dépôt à la DRH (service des affaires sociales) ; fiche de
+    candidature jointe (vierge).'
+  original_sha256: 67512cfcc3ac6e9c244dfd56c9fb7df9e4d1344d15e5218ffcc96d9096107db8
+  file: archive/ressources-humaines/drh-circulaire-20-2016-decorations-royales-2016.pdf
+  size: 218912
+  sha256: 67512cfcc3ac6e9c244dfd56c9fb7df9e4d1344d15e5218ffcc96d9096107db8
+  archived: '2026-12-26'
+  pages: 3
+  superseded_by: drh-circulaire-09-2018-decorations-royales-2018
+- id: drh-circulaire-10-2016-aide-hajj-personnel
+  title: Circulaire n° 010 du 18 janvier 2016 — aide aux fonctionnaires et agents du Ministère pour accomplir le Hajj 1437 H / 2016
+  year: 2016
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D9%84%D8%A7%D8%AF%D8%A7%D8%A1%20%D9%81%D8%B1%D9%8A%D8%B6%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%201437-2016.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Conditions (âge, première fois), pièces à fournir, engagement ; formulaire de demande joint (vierge).
+  original_sha256: cffab3f8b02a5b704c6d0be4287a98bce3113d3956929fe988378a05174dbdc1
+  file: archive/ressources-humaines/drh-circulaire-10-2016-aide-hajj-personnel.pdf
+  size: 257268
+  sha256: cffab3f8b02a5b704c6d0be4287a98bce3113d3956929fe988378a05174dbdc1
+  archived: '2026-12-26'
+  pages: 4
+- id: drh-circulaire-11-2016-mission-sanitaire-hajj-2016
+  title: Circulaire n° 011 du 18 janvier 2016 — préparation de la mission sanitaire du Hajj 1437 H / 2016
+  year: 2016
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D8%A7%D9%84%D8%A8%D8%B9%D8%AB%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9%201437-2016.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures pour la mission sanitaire qui accompagne les pèlerins marocains : médecins généralistes et infirmiers en poste dans les centres de santé ou aux urgences, conditions (ancienneté,
+    âge, jamais partis), dossier, dépôt à la délégation, sélection régionale ; modèles joints.'
+  original_sha256: fb6a5718674d1cbe925b8e863276019d9589f6024d7b5d471d84a3498625c059
+  file: archive/ressources-humaines/drh-circulaire-11-2016-mission-sanitaire-hajj-2016.pdf
+  size: 511073
+  sha256: fb6a5718674d1cbe925b8e863276019d9589f6024d7b5d471d84a3498625c059
+  archived: '2026-12-26'
+  pages: 8
+  superseded_by: drh-circulaire-08-2018-mission-sanitaire-hajj-2018
+- id: drh-circulaire-54-2015-elections-partielles-cap-enseignants
+  title: Circulaire n° 0054 du 13 juillet 2015 — élections partielles des représentants des enseignants-chercheurs aux commissions paritaires chargées de la discipline
+  year: 2015
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A6%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%AA%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Le site l'intitule « Résultat des élections … n° 54 du 13 avril 2015 » ; le document annonce des élections partielles (renvoi à la circulaire n° 30 du 15 avril 2015) et ne nomme aucun élu. Date
+    lue sur le cachet.
+  original_sha256: ba3ff551505af1d43458252e432c94878b1a357879402c9e7e6986b4f7385272
+  file: archive/ressources-humaines/drh-circulaire-54-2015-elections-partielles-cap-enseignants.pdf
+  size: 366271
+  sha256: ba3ff551505af1d43458252e432c94878b1a357879402c9e7e6986b4f7385272
+  archived: '2026-12-26'
+  pages: 1
+- id: drh-circulaire-49-2015-prise-de-service
+  title: Circulaire n° 49 du 22 juin 2015 — règles de la prise de service après la décision de recrutement
+  year: 2015
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/op%C3%A9ration%20de%20prise%20de%20service.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Rappelle les règles de la prise de service (procès-verbal, délais) qui suit la décision de recrutement.
+  original_sha256: ffdcd9f44414619bf3f44a84c57a4691e55a34036a6ececd268b32277539c30c
+  file: archive/ressources-humaines/drh-circulaire-49-2015-prise-de-service.pdf
+  size: 95758
+  sha256: ffdcd9f44414619bf3f44a84c57a4691e55a34036a6ececd268b32277539c30c
+  archived: '2026-12-26'
+  pages: 2
+- id: drh-circulaire-30-2015-elections-cap-enseignants-chercheurs
+  title: Circulaire n° 30 du 15 avril 2015 — élection des représentants des enseignants-chercheurs en médecine, pharmacie et médecine dentaire aux commissions paritaires chargées de la discipline
+  year: 2015
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%D9%84%D8%AC%D8%A7%D9%86%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%AA%D8%B0%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86%202015.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Calendrier, listes électorales et réclamations, dépôt des listes de candidats, bureaux de vote, dépouillement, recours ; modèles de formulaires (vierges) en annexe.
+  original_sha256: 3cf5581e3b043bc316d481fe092b93d44cae2d6bc254ef6b16ec1071a721e7bd
+  file: archive/ressources-humaines/drh-circulaire-30-2015-elections-cap-enseignants-chercheurs.pdf
+  size: 349520
+  sha256: 3cf5581e3b043bc316d481fe092b93d44cae2d6bc254ef6b16ec1071a721e7bd
+  archived: '2026-12-26'
+  pages: 5
+  superseded_by: drh-circulaire-26-2021-elections-cap-enseignants-chercheurs
+- id: drh-circulaire-29-2015-elections-cap-fonctionnaires
+  title: Circulaire n° 29 du 15 avril 2015 — élection des représentants des fonctionnaires aux commissions administratives paritaires (scrutin du 3 juin 2015)
+  year: 2015
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%A7%D9%84%D9%84%D8%AC%D8%A7%D9%86%20%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9%202015.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Calendrier, listes électorales et réclamations, dépôt des listes de candidats, bureaux de vote, dépouillement, recours ; modèles de formulaires (vierges) en annexe.
+  original_sha256: d99e92f2cc51d471df16e5f950867f8e33c1b80c9449476c6d890091ea705c3f
+  file: archive/ressources-humaines/drh-circulaire-29-2015-elections-cap-fonctionnaires.pdf
+  size: 1666128
+  sha256: d99e92f2cc51d471df16e5f950867f8e33c1b80c9449476c6d890091ea705c3f
+  archived: '2026-12-26'
+  pages: 26
+  superseded_by: drh-circulaire-25-2021-elections-cap-fonctionnaires
+- id: drh-circulaire-0006-2015-commission-enquete-prealable
+  title: Circulaire n° 0006 du 30 janvier 2015 — commission d'enquête préalable (discipline) et sa procédure
+  year: 2015
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/%D9%84%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Composition de la commission (délégation, direction régionale), demande d'explication, droits du fonctionnaire (dossier, défenseur, témoins), procès-verbal.
+  original_sha256: 8f4df77470bb6bf020ec36d7e8dde059650409fd479b3dc9443c827044558948
+  file: archive/ressources-humaines/drh-circulaire-0006-2015-commission-enquete-prealable.pdf
+  size: 1661281
+  sha256: 8f4df77470bb6bf020ec36d7e8dde059650409fd479b3dc9443c827044558948
+  archived: '2026-12-26'
+  pages: 3
+- id: drh-circulaire-51-2014-retraite-proportionnelle
+  title: Circulaire n° 51 de 2014 — procédure de la retraite proportionnelle (anticipée)
+  year: 2014
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/retraite-anticipe.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Le site la date du 19 juin 2014.
+  original_sha256: 54fdf406467fcbe274f9fb2d6000692a0f95f74482fce293add47d0279d42e44
+  file: archive/ressources-humaines/drh-circulaire-51-2014-retraite-proportionnelle.pdf
+  size: 1655845
+  sha256: 54fdf406467fcbe274f9fb2d6000692a0f95f74482fce293add47d0279d42e44
+  archived: '2026-12-26'
+  pages: 4
+- id: drh-circulaire-10-2015-decorations-royales-2015
+  title: Circulaire n° 10 du 2 mars 2015 — candidatures aux décorations royales 2015
+  year: 2015
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Nominations%20pour%20l'obtention%20des%20D%C3%A9corations%20Royales.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures aux décorations royales (fête du Trône) : dossier, conditions d''âge, d''ancienneté et d''échelle par décoration, dépôt à la DRH (service des affaires sociales) ; fiche de
+    candidature jointe (vierge).'
+  original_sha256: cec650adb6eaf9ac6ca1053722f642f18d932b4d0c8519ee147a1673cd8b1f6f
+  file: archive/ressources-humaines/drh-circulaire-10-2015-decorations-royales-2015.pdf
+  size: 174761
+  sha256: cec650adb6eaf9ac6ca1053722f642f18d932b4d0c8519ee147a1673cd8b1f6f
+  archived: '2026-12-26'
+  pages: 3
+  superseded_by: drh-circulaire-20-2016-decorations-royales-2016
+- id: drh-circulaire-52-2014-mise-en-disponibilite
+  title: Circulaire n° 52 de 2014 — procédure de mise en disponibilité
+  year: 2014
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Miseendispo0001.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Demande, durée, renouvellement et réintégration (demande au moins deux mois avant la fin). Le site la date du 19 juin 2014.
+  original_sha256: be68c2549ff5abcc21ef4c8b783f7fac01c7155cff1d377e01caf5e0e8e46a40
+  file: archive/ressources-humaines/drh-circulaire-52-2014-mise-en-disponibilite.pdf
+  size: 2622155
+  sha256: be68c2549ff5abcc21ef4c8b783f7fac01c7155cff1d377e01caf5e0e8e46a40
+  archived: '2026-12-26'
+  pages: 6
+- id: drh-circulaire-003-2015-mission-sanitaire-hajj-2015
+  title: Circulaire n° 003 du 23 janvier 2015 — préparation de la mission sanitaire du Hajj 1436 H / 2015
+  year: 2015
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/haj20001.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: 'Appel à candidatures pour la mission sanitaire qui accompagne les pèlerins marocains : médecins généralistes et infirmiers en poste dans les centres de santé ou aux urgences, conditions (ancienneté,
+    âge, jamais partis), dossier, dépôt à la délégation, sélection régionale ; modèles joints.'
+  original_sha256: 0676961b33134b237dadee42f37f8dc1701390a2ea34c38a62922b966d8c8403
+  file: archive/ressources-humaines/drh-circulaire-003-2015-mission-sanitaire-hajj-2015.pdf
+  size: 3279169
+  sha256: 0676961b33134b237dadee42f37f8dc1701390a2ea34c38a62922b966d8c8403
+  archived: '2026-12-26'
+  pages: 7
+  superseded_by: drh-circulaire-11-2016-mission-sanitaire-hajj-2016
+- id: drh-circulaire-02-2014-selection-hajj-personnel
+  title: Circulaire n° 02 du 21 janvier 2014 — sélection du personnel pour accomplir le Hajj
+  year: 2014
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Haj.PDF
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Conditions et demande de participation à la sélection ; formulaire joint (vierge).
+  original_sha256: fadd7bdb68cbd8aad8cbd0ecd485dab9daae4329090f7594067850fb58c7a6ef
+  file: archive/ressources-humaines/drh-circulaire-02-2014-selection-hajj-personnel.pdf
+  size: 219936
+  sha256: fadd7bdb68cbd8aad8cbd0ecd485dab9daae4329090f7594067850fb58c7a6ef
+  archived: '2026-12-26'
+  pages: 4
+  superseded_by: drh-circulaire-10-2016-aide-hajj-personnel
+- id: drh-circulaire-31-2014-mouvement-mutations
+  title: Circulaire n° 31 du 8 mai 2014 — mouvement des mutations du personnel du Ministère
+  year: 2014
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/circulairemutation.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Principes et critères du mouvement (régional, national, zones difficiles à pourvoir, rapprochement de conjoint), barème de points, recours.
+  original_sha256: c9512e3e17fd38c8a2f67ac88742af9d91da4086c53e1e416a4ce965c62100fb
+  file: archive/ressources-humaines/drh-circulaire-31-2014-mouvement-mutations.pdf
+  size: 1577308
+  sha256: c9512e3e17fd38c8a2f67ac88742af9d91da4086c53e1e416a4ce965c62100fb
+  archived: '2026-12-26'
+  pages: 8
+- id: drh-circulaire-34-2014-absence-irreguliere
+  title: Circulaire n° 34 du 13 mai 2014 — absence irrégulière
+  year: 2014
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Circulaires
+  url: https://drh.sante.gov.ma/Circulaires/Circulaireabsence.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Circulaires.aspx
+  lang: ar
+  note: Constat de l'absence, mise en demeure, retenue sur salaire et procédure d'abandon de poste.
+  original_sha256: 04a0ce134c37f02bb3afd1dde9b27234d668e64733fd73bc797890872021aef0
+  file: archive/ressources-humaines/drh-circulaire-34-2014-absence-irreguliere.pdf
+  size: 1637663
+  sha256: 04a0ce134c37f02bb3afd1dde9b27234d668e64733fd73bc797890872021aef0
+  archived: '2026-12-26'
+  pages: 4
+- id: reglement-interieur-ispits-2015
+  title: Règlement intérieur des Instituts supérieurs des professions infirmières et techniques de santé (ISPITS)
+  year: 2015
+  theme: ressources-humaines
+  type: Référentiel
+  source: DRH — Publications
+  url: https://drh.sante.gov.ma/PublicationDRH/Projet%20final%20-Version%20final%2022-6-15%20(1).pdf
+  source_page: https://drh.sante.gov.ma/Pages/Publications-DRH.aspx
+  lang: fr
+  note: 'Version de janvier 2015 (fichier de juin 2015), Direction des ressources humaines, division de la formation : organisation des instituts, admission, études, évaluations, droits et obligations des
+    étudiants, discipline, personnel. À lire avec l''arrêté n° 1259-95 du 4 mai 1995 (règlement intérieur type des instituts de formation aux carrières de santé).'
+  original_sha256: 5f92f7f6c10429eb0cd8d96179da280833cfaa0618f883872efaf13d7e6500d5
+  file: archive/ressources-humaines/reglement-interieur-ispits-2015.pdf
+  size: 604733
+  sha256: 5f92f7f6c10429eb0cd8d96179da280833cfaa0618f883872efaf13d7e6500d5
+  archived: '2026-12-26'
+  pages: 25
+  mirrors: null
+- id: politique-gestion-ressources-humaines-sante-2015
+  title: Politique du secteur de la santé en matière de gestion des ressources humaines (bilan de la DRH 2014)
+  year: 2015
+  theme: ressources-humaines
+  type: Rapport
+  source: DRH — Publications
+  url: https://drh.sante.gov.ma/PublicationDRH/Bilan%20de%20la%20Direction%20des%20Ressources%20Humaines%20au%20titre%20de%20l'ann%C3%A9e%20%202014.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Publications-DRH.aspx
+  lang: ar
+  note: 'Titre du document : « سياسة قطاع الصحة في مجال تدبير الموارد البشرية » ; le site de la DRH l''intitule « Bilan de la Direction des Ressources Humaines au titre de l''année 2014 ». Effectifs, densité
+    pour 10 000 habitants, recrutements et postes budgétaires, intégration des résidents, formation de base et continue, mutations, régionalisation, référentiel des emplois et compétences.'
+  original_sha256: 9e7aa6203554b420b5e6b67207f43c10636813c5657c21fc1505e589b990bd7b
+  file: archive/ressources-humaines/politique-gestion-ressources-humaines-sante-2015.pdf
+  size: 1293899
+  sha256: 9e7aa6203554b420b5e6b67207f43c10636813c5657c21fc1505e589b990bd7b
+  archived: '2026-12-26'
+  pages: 11
+  mirrors: null
+- id: strategie-developpement-ressources-humaines-ms-2015
+  title: Stratégie de développement des ressources humaines du Ministère de la santé
+  year: 2015
+  theme: ressources-humaines
+  type: Stratégie / Plan
+  source: DRH — Publications
+  url: https://drh.sante.gov.ma/PublicationDRH/Strat%C3%A9gie%20de%20d%C3%A9veloppement%20DRH.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Publications-DRH.aspx
+  lang: fr
+  note: 'Plan d''actions de la DRH : schéma stratégique de gestion des RH, répertoire des métiers, référentiel des emplois et compétences, gestion prévisionnelle. Pas de date sur le document ; fichier de
+    mars 2015.'
+  original_sha256: 2e90e4826bf4aed4e9bf9e12e241da84eebef72c41eb14ae654c50f6a0c07e57
+  file: archive/ressources-humaines/strategie-developpement-ressources-humaines-ms-2015.pdf
+  size: 950052
+  sha256: 2e90e4826bf4aed4e9bf9e12e241da84eebef72c41eb14ae654c50f6a0c07e57
+  archived: '2026-12-26'
+  pages: 7
+  mirrors: null
+- id: guide-election-representants-cap-2021
+  title: Guide de l'élection des représentants des fonctionnaires aux commissions administratives paritaires (2021)
+  year: 2021
+  theme: ressources-humaines
+  type: Guide
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2021/CAP/textes%20juridiques/Guide%20CAP%202021.pdf
+  source_page: https://drh.sante.gov.ma/Pages/CAP.aspx
+  lang: ar
+  note: 'Guide de la DRH pour le scrutin du 16 juin 2021 : composition des CAP par cadre et par grade, circonscriptions (préfectures et provinces), listes électorales, candidatures, vote, dépouillement,
+    recours ; modèles vierges.'
+  original_sha256: 95670243fc5bb73dd6737aedd6553048b0e9c40de56b1c714128179bd57c70db
+  file: archive/ressources-humaines/guide-election-representants-cap-2021.pdf
+  size: 9691530
+  sha256: 95670243fc5bb73dd6737aedd6553048b0e9c40de56b1c714128179bd57c70db
+  archived: '2026-12-26'
+  pages: 54
+- id: drh-circulaire-45-2021-elections-cap-centrales
+  title: Circulaire n° 45 du 26 juillet 2021 — élection des représentants des fonctionnaires aux commissions administratives paritaires centrales
+  year: 2021
+  theme: ressources-humaines
+  type: Circulaire
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/Circulaire%20n%C2%B045%20du%2026%20juillet%202021%20cap%20central%202021%20fin.pdf
+  source_page: https://drh.sante.gov.ma/Pages/CAP.aspx
+  lang: ar
+  note: 'Scrutin pour les CAP centrales (article 32 bis du décret n° 2-59-0200) : listes de candidats jusqu''au 6 septembre 2021, vote par correspondance ; modèles vierges.'
+  original_sha256: 8e20691ec624ab524b0ba97d96b47556d4beecd94c142b8b7b65548435c860db
+  file: archive/ressources-humaines/drh-circulaire-45-2021-elections-cap-centrales.pdf
+  size: 1420094
+  sha256: 8e20691ec624ab524b0ba97d96b47556d4beecd94c142b8b7b65548435c860db
+  archived: '2026-12-26'
+  pages: 6
+- id: drh-lettre-2021-elections-cap-institut-pasteur
+  title: Lettre de 2021 au directeur de l'Institut Pasteur du Maroc — élection des représentants des fonctionnaires aux commissions administratives paritaires
+  year: 2021
+  theme: ressources-humaines
+  type: Document
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/lettre%20elections%20CAP-Institut%20Pasteur.pdf
+  source_page: https://drh.sante.gov.ma/Pages/annonces.aspx
+  lang: ar
+  note: Transmet le cadre du scrutin de 2021 (décret n° 2-59-0200, arrêté n° 1010-21 et circulaire n° 2021/01 du ministère de l'Économie et des Finances) ; voir la circulaire n° 25 du 27 avril 2021.
+  original_sha256: 4076881f631adf4974ddfffaf713c15b5435d24d75b6990709491537fe2afead
+  file: archive/ressources-humaines/drh-lettre-2021-elections-cap-institut-pasteur.pdf
+  size: 476156
+  sha256: 4076881f631adf4974ddfffaf713c15b5435d24d75b6990709491537fe2afead
+  archived: '2026-12-26'
+  pages: 1
+- id: drh-lettre-2021-elections-cap-chu
+  title: Lettre du 27 avril 2021 aux directeurs des CHU — élection des représentants des fonctionnaires aux commissions administratives paritaires
+  year: 2021
+  theme: ressources-humaines
+  type: Document
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/elections%20CAP-%20CHU.pdf
+  source_page: https://drh.sante.gov.ma/Pages/annonces.aspx
+  lang: ar
+  note: Adressée aux directeurs des CHU de Rabat, Casablanca, Marrakech, Fès et Oujda ; voir la circulaire n° 25 du 27 avril 2021.
+  original_sha256: a9bda9870b73b1114c1b0cc93421d515e83cbbb8a1d777b72d051006074a694d
+  file: archive/ressources-humaines/drh-lettre-2021-elections-cap-chu.pdf
+  size: 516885
+  sha256: a9bda9870b73b1114c1b0cc93421d515e83cbbb8a1d777b72d051006074a694d
+  archived: '2026-12-26'
+  pages: 1
+- id: drh-communique-2023-06-regularisation-situation-personnel
+  title: Communiqué de juin 2023 — régularisation de la situation administrative et financière du personnel du Ministère (point au 21 juin 2023)
+  year: 2023
+  theme: ressources-humaines
+  type: Document
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2023/central/%D8%A8%D9%84%D8%A7%D8%BA%20%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D8%B3%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B6%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%88%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%20%D9%84%D9%85%D9%88%D8%B8%D9%81%D8%A7%D8%AA%20%D9%88%20%D9%85%D9%88%D8%B8%D9%81%D9%8A%20%D9%88%D8%B2%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%20%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9.pdf
+  source_page: https://drh.sante.gov.ma/Pages/annonces.aspx
+  lang: ar
+  note: 'Chiffres par catégorie : nouveaux recrutés (postes 2022), intégrations, promotions de grade, mutations ; suite du communiqué du 17 mai 2023.'
+  original_sha256: dfb44dd1b7a8a3f757828d485a4f8e6796259dcea20464cf2b5b1e48e8e6a813
+  file: archive/ressources-humaines/drh-communique-2023-06-regularisation-situation-personnel.pdf
+  size: 1100770
+  sha256: dfb44dd1b7a8a3f757828d485a4f8e6796259dcea20464cf2b5b1e48e8e6a813
+  archived: '2026-12-26'
+  pages: 3
+- id: drh-communique-2023-05-17-regularisation-financiere
+  title: Communiqué du 17 mai 2023 — avancement de la régularisation financière des situations administratives du personnel
+  year: 2023
+  theme: ressources-humaines
+  type: Document
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2023/central/%D8%A8%D9%84%D8%A7%D8%BA%20%D8%AA%D9%88%D8%B6%D9%8A%D8%AD%D9%8A%20%D8%AD%D9%88%D9%84%20%D8%B3%D9%8A%D8%B1%20%D8%B9%D9%85%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%20%D9%84%D9%85%D8%AE%D8%AA%D9%84%D9%81%20%D8%A7%D9%84%D9%88%D8%B6%D8%B9%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A.pdf
+  source_page: https://drh.sante.gov.ma/Pages/annonces.aspx
+  lang: ar
+  note: Régularisation financière des situations administratives (avancements, promotions des infirmiers et techniciens de santé, cadres administratifs et techniques).
+  original_sha256: 9de42284311508910b56a60a64740722d2659833fac355c147a95d6832ed7aad
+  file: archive/ressources-humaines/drh-communique-2023-05-17-regularisation-financiere.pdf
+  size: 876617
+  sha256: 9de42284311508910b56a60a64740722d2659833fac355c147a95d6832ed7aad
+  archived: '2026-12-26'
+  pages: 2
+- id: communique-2021-strategie-sante-securite-travail-personnel-sante
+  title: Communiqué de 2021 — stratégie nationale de santé et sécurité au travail du personnel du secteur de la santé
+  year: 2021
+  theme: ressources-humaines
+  type: Document
+  source: DRH — Annonces et CAP
+  url: https://drh.sante.gov.ma/Documents/2021/Annonces/un%20communiqu%C3%A9%20de%20presse.pdf
+  source_page: https://drh.sante.gov.ma/Pages/annonces.aspx
+  lang: ar
+  note: Annonce la stratégie nationale de santé et sécurité au travail des professionnels de santé (médecine du travail, prévention des risques professionnels).
+  original_sha256: fb0e89e1383e4933333615a5c4f5b30c631ab03be5575648eb2f3e9cc3c4f46d
+  file: archive/ressources-humaines/communique-2021-strategie-sante-securite-travail-personnel-sante.pdf
+  size: 497691
+  sha256: fb0e89e1383e4933333615a5c4f5b30c631ab03be5575648eb2f3e9cc3c4f46d
+  archived: '2026-12-26'
+  pages: 1
+- id: decret-2-14-816-indemnites-garde-astreinte-ar
+  title: مرسوم رقم 2.14.816 صادر في 20 يناير 2015 بتغيير وتتميم المرسوم رقم 2.06.623 (décret n° 2-14-816 du 20 janvier 2015 modifiant le décret n° 2-06-623 sur les indemnités de garde, d'astreinte et de
+    permanence, arabe)
+  year: 2015
+  theme: reglementation
+  type: Décret
+  source: DRH — Bibliothèque
+  url: https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Syst%C3%A8me%20de%20Garde%20et%20d'astreinte.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Bibliotheque.aspx
+  lang: ar
+  legal: true
+  note: 'Indemnités de garde, d''astreinte et de permanence dans les établissements de santé du Ministère et les CHU. Modifié depuis par les décrets n° 2-17-445 (2018) et n° 2-22-233 (2022). Extrait de
+    3 pages du Bulletin officiel n° 6342 (édition arabe) du 12 mars 2015, tel que publié par la DRH : les pages contiennent aussi le début ou la fin de textes voisins.'
+  original_sha256: f971cc72f0dc61dcd6878db25ffa45805a93aff180d6daf4829b85bfa9acbfef
+  file: archive/reglementation/decret-2-14-816-indemnites-garde-astreinte-ar.pdf
+  size: 178737
+  sha256: f971cc72f0dc61dcd6878db25ffa45805a93aff180d6daf4829b85bfa9acbfef
+  archived: '2026-12-26'
+  pages: 3
+- id: decret-2-14-33-complement-remuneration-enseignants-ar
+  title: مرسوم رقم 2.14.33 صادر في 30 ديسمبر 2014 بتغيير وتتميم المرسوم رقم 2.90.471 (décret n° 2-14-33 du 30 décembre 2014 modifiant le décret n° 2-90-471 sur le complément de rémunération des enseignants-chercheurs
+    en médecine, pharmacie et médecine dentaire, arabe)
+  year: 2014
+  theme: reglementation
+  type: Décret
+  source: DRH — Bibliothèque
+  url: https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Statut%20des%20enseignants%20de%20la%20facult%C3%A9%20de%20Medecine.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Bibliotheque.aspx
+  lang: ar
+  legal: true
+  note: 'Extrait de 3 pages du Bulletin officiel n° 6342 (édition arabe) du 12 mars 2015, tel que publié par la DRH : les pages contiennent aussi le début ou la fin de textes voisins.'
+  original_sha256: 50a6b2801ef4459bd5d266c6336ab3c9ebe642db5b8a6ddb7ae5838582762993
+  file: archive/reglementation/decret-2-14-33-complement-remuneration-enseignants-ar.pdf
+  size: 134652
+  sha256: 50a6b2801ef4459bd5d266c6336ab3c9ebe642db5b8a6ddb7ae5838582762993
+  archived: '2026-12-26'
+  pages: 2
+- id: decret-2-12-507-medecins-prives-conventionnes-ar
+  title: مرسوم رقم 2.12.507 صادر في 20 يناير 2015 (décret n° 2-12-507 du 20 janvier 2015 relatif aux médecins et médecins dentistes du secteur privé conventionnés avec le Ministère de la santé, arabe)
+  year: 2015
+  theme: reglementation
+  type: Décret
+  source: DRH — Bibliothèque
+  url: https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Conventionnement%20M%C3%A9decin%20Priv%C3%A9.pdf
+  source_page: https://drh.sante.gov.ma/Pages/Bibliotheque.aspx
+  lang: ar
+  legal: true
+  note: 'Version arabe du décret n° 2-12-507 (la version française est au catalogue). Extrait de 3 pages du Bulletin officiel n° 6342 (édition arabe) du 12 mars 2015, tel que publié par la DRH : les pages
+    contiennent aussi le début ou la fin de textes voisins.'
+  original_sha256: 5a05894741c0aeffe20bf6d27a12e29f82f487d9020c42b8fbe24b061ef2c1da
+  file: archive/reglementation/decret-2-12-507-medecins-prives-conventionnes-ar.pdf
+  size: 219326
+  sha256: 5a05894741c0aeffe20bf6d27a12e29f82f487d9020c42b8fbe24b061ef2c1da
+  archived: '2026-12-26'
+  pages: 3

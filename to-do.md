@@ -27,10 +27,10 @@ _Owner's wish list for work that is **not for now**. Linked from [CONTEXT.md](CO
 4. **Storage, free.** Originals in git (~2.3 GB as GitHub counts it; recommended < 5 GB) and on the Internet Archive (one item per document). Derived copies in Release assets (free, no total-size or bandwidth limit, ≤ 2 GB per file); they can always be rebuilt. When git nears 4.5 GB, new documents' files go to the Internet Archive only (TRAJECTORY T020). **Never Git LFS:** the free bandwidth quota would break the download buttons.
 
 ## 2. Bookmarks for every PDF from the table of contents + OCR
-Covered by item 1 (`enhance_pdf.py`: own outline → printed table of contents → table of contents without page numbers → legal headings → large-font headings, after OCR of scans). Still to improve: tables of contents set as images, and leaflets where the large-font lines are slogans rather than headings (TRAJECTORY T015).
+Covered by item 1 (`enhance_pdf.py`: own outline → printed table of contents → table of contents without page numbers → legal headings → large-font headings, after OCR of scans). Still to improve: tables of contents set as images, and leaflets where the large-font lines are slogans rather than headings (TRAJECTORY T015). OCR of every file, for search and the future RAG: TRAJECTORY T074 (owner, 2026-12-26), in the derived copies only.
 
 ## 3. Large files on the Internet Archive
-Done more broadly (2026-12-19): every document, large or not, gets its own Internet Archive item (item 1). Still to do when git nears 4.5 GB (GitHub counted 3.2 GB on 2026-12-26, ≈ 3.4 GB after the PR #43 batch): let a catalogue entry live on the Internet Archive only (no `file` in `archive/`), with the hook's buttons pointing there.
+Done more broadly (2026-12-19): every document, large or not, gets its own Internet Archive item (item 1). Still to do when git nears 4.5 GB (GitHub counted 3.2 GB on 2026-12-26, ≈ 3.4 GB after the PR #43 batch, + 72 MB with the DRH batch): let a catalogue entry live on the Internet Archive only (no `file` in `archive/`), with the hook's buttons pointing there.
 
 ## 4. RAG search over the database
 Not now. Issue #15, TRAJECTORY T038. Builds on item 1's interactive copy (text layer + bookmarks as chunk boundaries).

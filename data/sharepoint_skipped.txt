@@ -1960,3 +1960,9 @@ https://www.sante.gov.ma/Reglementation/actualites/Documents/Syst%C3%A8me%2BG1.p
 https://www.capm-sante.ma/uploads/documents/E-cours_Vaccine-safety-E-course-manual.pdf | hors champ : cours de l'OMS « Vaccine Safety Basics », reconnu au titre ; lien mort sur le site du CAPM (404 le 2026-12-26)
 https://www.capm-sante.ma/uploads/documents/Ebook_EN%20%20Global_Manual_on_Surveillance_of_AEFI_09102015.pdf | hors champ : manuel de l'OMS « Global manual on surveillance of AEFI », reconnu au titre
 https://www.capm-sante.ma/uploads/documents/Ebook_AEFI%20Causality%20Assessment%20Paper%20%20Vaccine.pdf | hors champ : « Assessment of causality of individual AEFI », outil de l'OMS, reconnu au titre
+https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Dipl%C3%B4mes%20requis%20pour%20l'acc%C3%A8s%20%C3%A0%20la%20FP.pdf | tri manuel : texte de la Fonction publique (arrêté n° 276-15, diplômes requis), hors champ MSPS
+https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/constitution.pdf | tri manuel : Constitution, hors champ MSPS
+https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/BO_2372_ar_SGFP.PDF | numéro entier du Bulletin officiel, avec des noms de particuliers sans rapport avec la santé
+https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/BO_5962_Ar_modif%20du%20SGFP.PDF | numéro entier du Bulletin officiel, avec des noms de particuliers sans rapport avec la santé
+https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Statut%20du%20personnel%20des%20CHU.pdf | numéro entier du Bulletin officiel, avec des noms de particuliers sans rapport avec la santé
+https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/BO_5958_Fr-%20services%20deconcentres%20MS.pdf | numéro entier du Bulletin officiel, non republié par prudence (noms possibles)

@@ -70,6 +70,11 @@ BUNDLES = "/releases/latest"
 # liens-utiles.md: the owner's name for it, kept as written.
 FORMATION_CONTINUE = "formation-continue"
 OMS_NCDCCS = ("https://extranet.who.int/ncdccs/", "https://extranet.who.int/ncdccs/documents/Db", "Base OMS NCD CCS")
+# The Ministry's human-resources directorate (drh.sante.gov.ma), derived from the address (official url or a mirror),
+# so no field to keep up. Its circulars (type Circulaire, most in the folder /Circulaires/) get the owner's tag name
+# (2026-12-26); its other files (guides, publications, legal texts) get the same info row, pointing to the Publications list.
+DRH = ("https://drh.sante.gov.ma/", "https://drh.sante.gov.ma/Pages/Circulaires.aspx", "drh-circulaires",
+       "https://drh.sante.gov.ma/Circulaires/", "https://drh.sante.gov.ma/Pages/Publications-DRH.aspx")
 # Partners named in a document (field `partners: [key]`): key -> (tag, website, what the row says). A key, not the
 # name, is stored, so a partner that changes its name (the foundation now signs « Association Lalla Salma de lutte
 # contre le cancer ») is renamed here once.
@@ -164,6 +169,15 @@ def _oms_ncdccs(d):
     """True when the document (its url or a mirror) is in the WHO NCD CCS base: derived, so no field to keep up."""
     return any((u or "").startswith(OMS_NCDCCS[0]) for u in [d.get("url")] + [m["url"] for m in d.get("mirrors") or []])
 
+def _drh(d):
+    """None, "circulaire" (a circular found on the DRH site, as its url or a mirror) or "publication" (another file whose
+    official url is on the DRH site; a law the DRH only copies, as a mirror, is not one)."""
+    url = d.get("url") or ""
+    urls = [url] + [m["url"] for m in d.get("mirrors") or []]
+    if d.get("type") == "Circulaire" and any(u.startswith(DRH[0]) for u in urls):
+        return "circulaire"
+    return "publication" if url.startswith(DRH[0]) else None
+
 def _partners(d):
     return [PARTNERS[k] for k in d.get("partners") or []]
 
@@ -256,6 +270,8 @@ def _doc_page(d):
         tags.append(FORMATION_CONTINUE)
     if _oms_ncdccs(d):
         tags.append(OMS_NCDCCS[2])
+    if _drh(d) == "circulaire":
+        tags.append(DRH[2])
     tags += [p[0] for p in _partners(d)]
     if d.get("lang"):
         tags.append(LANGS.get(d["lang"], d["lang"]))
@@ -289,6 +305,13 @@ def _doc_page(d):
                      "[DU / DIU des facultés de médecine](../liens-utiles.md#formation-continue) |")
     if _oms_ncdccs(d):
         lines.append(f"| **Aussi à l'OMS** | :material-earth: [{OMS_NCDCCS[2]}]({OMS_NCDCCS[1]}) — déposé par le Ministère dans la base de l'OMS sur les maladies non transmissibles (recherche « Morocco ») |")
+    if _drh(d) == "circulaire":
+        lines.append(f"| **Ressources humaines** | :material-account-tie-outline: circulaire de la Direction des ressources humaines du Ministère — "
+                     f"[liste officielle des circulaires]({DRH[1]}) |")
+    elif _drh(d):
+        page = d.get("source_page") if (d.get("source_page") or "").startswith(DRH[0]) else DRH[4]
+        lines.append(f"| **Ressources humaines** | :material-account-tie-outline: document publié par la Direction des ressources humaines du Ministère — "
+                     f"[page officielle]({page}) |")
     for name, site, what in _partners(d):
         lines.append(f"| **Partenaire** | :material-handshake-outline: [{name}]({site}) — {what} |")
     if d.get("pages"):
@@ -460,7 +483,7 @@ def _guides2print_page(docs):
         body += "\n"
     return body
 
-EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche", "guides2print", "formation_continue", "oms_ncdccs", "partners",
+EXPORT_FIELDS = ["id", "title", "year", "theme", "theme_label", "type", "lang", "publisher", "legal", "affiche", "guides2print", "formation_continue", "oms_ncdccs", "drh_circulaires", "partners",
                  "version", "latest_version", "official_url", "backup_url", "ia_url", "ia_original", "wayback_url",
                  "compact_url", "interactive_url", "extraits",
                  "page_url", "source", "source_page",
@@ -472,7 +495,7 @@ def _record(d, site):
         "id": d["id"], "title": d["title"], "year": d.get("year"), "theme": d["theme"],
         "theme_label": THEMES[d["theme"]][0], "type": d.get("type"), "lang": d.get("lang"),
         "publisher": d.get("publisher", "MSPS"), "legal": bool(d.get("legal")), "affiche": bool(d.get("affiche")),
-        "guides2print": bool(d.get("guides2print")), "formation_continue": bool(d.get("formation_continue")), "oms_ncdccs": _oms_ncdccs(d), "partners": "; ".join(p[0] for p in _partners(d)) or None,
+        "guides2print": bool(d.get("guides2print")), "formation_continue": bool(d.get("formation_continue")), "oms_ncdccs": _oms_ncdccs(d), "drh_circulaires": _drh(d) == "circulaire", "partners": "; ".join(p[0] for p in _partners(d)) or None,
         "version": ("latest" if v["latest"] == d["id"] else "old") if v else None,
         "latest_version": v["latest"] if v and v["latest"] != d["id"] else None,
         "official_url": d.get("url"), "backup_url": _gh(d) if d.get("file") else None,

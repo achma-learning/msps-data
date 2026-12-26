@@ -29,7 +29,7 @@ Les guides, protocoles, stratégies, enquêtes et bulletins publiés par le **Mi
 - :material-pill: [Médicaments & pharmacie](themes/pharmacie.md) — politique pharmaceutique, médicaments remboursables, pharmacie hospitalière
 - :material-bottle-tonic-skull-outline: [Toxicologie & intoxications (CAPM)](themes/toxicologie.md) — conduites à tenir, *Revue Toxicologie Maroc* (N°1 à 55), toxicovigilance
 - :material-scale-balance: [Textes juridiques & réglementation](themes/reglementation.md) — lois, décrets, arrêtés, circulaires (tag *Texte juridique*)
-- :material-account-tie: [Ressources humaines](themes/ressources-humaines.md) — Guide des Actes DRH, procédures GRH
+- :material-account-tie: [Ressources humaines](themes/ressources-humaines.md) — Guide des Actes DRH, procédures GRH, [circulaires de la DRH](tags.md#tag:drh-circulaires) (absences, congés de maladie, accidents de service, retraite)
 
 </div>
 
