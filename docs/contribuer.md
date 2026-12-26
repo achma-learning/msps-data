@@ -104,6 +104,10 @@ Depuis le 25 décembre 2026, c'est la session Claude de l'ordinateur du proprié
 
 Les fiches techniques (nationale, 12 régions, 82 provinces) viennent du service web `/ws/ws_fiches.ashx` appelé par la page « Fiches signalétiques » (`cartesanitaire.sante.gov.ma/dashboard/pages2/agregat_2025.html`). Il ne répond qu'à cette page et depuis le Maroc : la session de l'ordinateur du propriétaire enregistre les 95 réponses (un JSON) et le PDF national ; le wiki refait les autres PDF à partir des données, avec le plan et les totaux du site, et un bandeau le signale.
 
+## Circulaires et publications de la DRH
+
+Le site de la Direction des ressources humaines (`drh.sante.gov.ma`) ne répond que depuis le Maroc : la session Claude de l'ordinateur du propriétaire télécharge ses fichiers et les remet dans une pull request « inbox » (jamais fusionnée), comme pour la Wayback Machine. Une entrée de type `Circulaire` dont l'adresse (ou une copie dans `mirrors`) est sur ce site reçoit d'elle-même le tag **drh-circulaires** et une ligne « Ressources humaines » vers la liste officielle : aucun champ à remplir. Les appels annuels (mission sanitaire du Hajj, décorations royales) se suivent avec `superseded_by`. On ne garde ni les résultats de concours ni les listes nominatives, ni les nominations ou délégations de signature.
+
 Seuls les documents du MSPS (et de ses structures : CAPM, Sehati, DRH…) sont gardés, y compris les affiches, images et pages web. Les textes juridiques reçoivent le tag **Texte juridique**.
 
 Un document **conçu pour être imprimé** (affiche, dépliant, fiche d'une page, logigramme) reçoit `affiche: true` : tag **Affiche**, icône d'imprimante dans les listes et page [Affiches à imprimer](affiches.md). Les types « Affiche / Dépliant » et « Logigramme » le reçoivent automatiquement.

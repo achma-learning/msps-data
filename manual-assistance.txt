@@ -63,6 +63,13 @@ DONE 2026-12-24 (carte-sanitaire-donnees-detaillees-2025) | carte-sanitaire agre
 DONE 2026-12-16 | carte-sanitaire-decoupage-sanitaire | À propos → section « Découpage Sanitaire » only, from text the owner pasted | https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
 DONE 2026-12-24 (carte-sanitaire-donnees-detaillees-2025) | carte-sanitaire about_2025 | À propos, other sections (cadre juridique, référentiel): open, wait for the figures, then Ctrl+P → Save as PDF (or Ctrl+S → Web page, complete, zipped) | https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html
 
+# drh.sante.gov.ma (the Ministry's human-resources directorate) also answers only from Morocco. Fetched by the owner's PC session on 2026-12-26 (PR #48, inbox branch, never merged):
+DONE 2026-12-26 (drh-circulaire-*, 51 entries) | DRH circulaires | every file of the official list, checked and read (OCR) | https://drh.sante.gov.ma/Pages/Circulaires.aspx
+DONE 2026-12-26 (reglement-interieur-ispits-2015, politique-gestion-ressources-humaines-sante-2015, strategie-developpement-ressources-humaines-ms-2015; guide-des-actes-drh-2012 original) | DRH publications | 6 files, 3 already held | https://drh.sante.gov.ma/Pages/Publications-DRH.aspx
+DONE 2026-12-26 (10 entries, 12 mirrors) | DRH site sweep | the pages the owner listed; inventory of 2,799 addresses in the PR's inventory.tsv | https://drh.sante.gov.ma/
+TODO | DRH exam pages (TRAJECTORY T075) | your decision first: should the wiki keep the exam circulars and blank forms of the EAP, concours, mutations and emplois-supérieurs pages (86 circulars, 8 forms)? Result and name lists are never taken | https://drh.sante.gov.ma/Pages/EAP_D.aspx · https://drh.sante.gov.ma/Pages/Concours_.aspx
+TODO | DRH, folders that ask for a sign-in | /Circulaires/2015, /Circulaires/2018, /Circulaires/2023 answer 401 (the files we hold came from the list's direct links): nothing to do unless the DRH opens them | https://drh.sante.gov.ma/Circulaires/
+
 ## Wayback captures to make by hand (Claude's sandbox cannot reach web.archive.org, and Save Page Now refuses the archive account for now)
 # Open https://web.archive.org/save, paste the address, tick nothing, click SAVE PAGE. Then mark the line DONE with the date.
 # These pages are listed on docs/liens-utiles.md with a "copie archivée" link that stays empty until captured.
