@@ -64,6 +64,7 @@ affiche-raa-2022	https://sehati.gov.ma/uploads/affiche.png	success	2022071720081
 affiche-risquer-moins-drogues-2009	https://www.sante.gov.ma/Documents/affiche%20risquer%20moins%5B1%5D.pdf	error:blocked-user			1	2026-12-26
 affiche-stigmatisation-malades-psychiques	https://sehati.gov.ma/uploads/245512032_4765581790142817_5862007375085275052_n.jpg	success	20220717200852	existing	0	2026-12-19
 affiche-vaccination-covid-19	https://sehati.gov.ma/uploads/Affiche_Vaccin_Corona.jpg	error:blocked-user			1	2026-12-26
+affiche-violence-faites-aux-femmes-2017-ar	https://sehati.gov.ma/uploads/Affiche_de_la_femme.pdf	error:blocked-user			0	2026-12-26
 aide-memoire-eipv	https://www.capm-sante.ma/uploads/documents/Aide-Memoire.pdf	success	20240802152904	existing	0	2026-12-19
 alerte-mondiale-monkeypox	https://www.sante.gov.ma/ActivitesImages/Alerte%20mondiale%20Monkeypox.pdf	success	20220813124255	existing	0	2026-12-19
 alertes-du-capm-toxicologie-maroc-n-24-1er-trimestre-2015	https://www.sante.gov.ma/Documents/Alertes%20CAPM.pdf	success	20220411175606	existing	0	2026-12-19
@@ -82,6 +83,7 @@ arrete-1850-96-tableau-b-substances-veneneuses	https://bo.ai.mmsp.gov.ma/?filter
 arrete-2380-19	https://www.sante.gov.ma/Reglementation/DELEGATIONDESIGNATURE/arr%C3%AAt%C3%A9%202380-19.docx	error:blocked-user			1	2026-12-26
 arrete-2849-18-du-3-septembre-2018-pour-delegation-de-signat	https://www.sante.gov.ma/Reglementation/DELEGATIONDESIGNATURE/2849.18.pdf	success	20220814162902	existing	0	2026-12-19
 arrete-650-26-indemnite-garde-astreinte	https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_7498_Ar.pdf%22%5D%7D&searched=1	error:blocked-user			0	2026-12-25
+arrete-706-18-ar	https://www.sante.gov.ma/sites/Ar/reglementation/DocLib5/706-18.pdf	error:blocked-user			0	2026-12-26
 arrete-conjoint-1486-09-concentration-iode-sel	https://www.onssa.gov.ma/wp-content/uploads/Reglementation/Réglementation%20Sectorielle/Produits%20Alimentaires/Sel%20Alimentaire/ARR.1486-09.FR.pdf	error:blocked-user			0	2026-12-24
 arrete-conjoint-2029-96-iodation-sel	https://www.onssa.gov.ma/wp-content/uploads/Reglementation/Réglementation%20Sectorielle/Produits%20Alimentaires/Sel%20Alimentaire/ARR.2029-96.FR.pdf	error:blocked-user			0	2026-12-24
 arrete-conjoint-281-16-etiquetage-nutritionnel	https://www.onssa.gov.ma/wp-content/uploads/2022/06/Reglementation/A.Reglementation-Transversale/4.%20Conformite-des-Produits/4.1.%20Etiquetage/ARR.281-16.FR.pdf	error:blocked-user			0	2026-12-24
@@ -451,6 +453,102 @@ carte-sanitaire-chiffres-cles-offre-de-soins-2025	https://cartesanitaire.sante.g
 carte-sanitaire-decoupage-sanitaire	https://cartesanitaire.sante.gov.ma/dashboard/pages2/about_2025.html	error:blocked-user			1	2026-12-26
 carte-sanitaire-definitions-de-l-offre-de-soins-du-ministere	https://www.sante.gov.ma/EtsSante/cartesanitaire/Documents/definitions.pdf	error:blocked-user			1	2026-12-26
 carte-sanitaire-donnees-detaillees-2025	https://cartesanitaire.sante.gov.ma/ws/ws_etab_ressp.ashx	error:blocked-user			0	2026-12-24
+carte-sanitaire-fiche-nationale-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=5	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-agadir-ida-ou-tanane-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=9&p_iddel=1	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-ain-chok-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=141014	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-ain-sebaa-hay-mohammadi-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=141012	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-al-fida-mers-sultan-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=141011	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-al-haouz-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=7&p_iddel=41	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-al-hoceima-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=1&p_iddel=51	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-aousserd-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=12&p_iddel=66	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-assa-zag-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=10&p_iddel=71	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-azilal-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=5&p_iddel=81	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-ben-msick-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=141016	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-beni-mellal-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=5&p_iddel=91	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-benslimane-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=111	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-berkane-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=2&p_iddel=113	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-berrechid-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=117	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-boujdour-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=11&p_iddel=121	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-boulemane-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=3&p_iddel=131	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-casablanca-anfa-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=141010	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-chefchaouen-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=1&p_iddel=151	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-chichaoua-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=7&p_iddel=161	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-chtouka-ait-baha-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=9&p_iddel=163	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-driouch-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=2&p_iddel=167	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-el-hajeb-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=3&p_iddel=171	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-el-jadida-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=181	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-el-kelaa-des-sraghna-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=7&p_iddel=191	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-errachidia-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=8&p_iddel=201	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-es-semara-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=11&p_iddel=221	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-essaouira-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=7&p_iddel=211	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-fahs-anjra-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=1&p_iddel=227	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-fes-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=3&p_iddel=231	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-figuig-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=2&p_iddel=251	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-fkih-ben-saleh-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=5&p_iddel=255	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-guelmim-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=10&p_iddel=261	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-guercif-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=2&p_iddel=265	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-hay-hassani-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=141013	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-ifrane-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=3&p_iddel=271	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-inezgane-ait-melloul-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=9&p_iddel=273	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-jerada-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=2&p_iddel=275	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-kenitra-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=4&p_iddel=281	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-khemisset-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=4&p_iddel=291	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-khenifra-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=5&p_iddel=301	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-khouribga-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=5&p_iddel=311	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-laayoune-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=11&p_iddel=321	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-larache-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=1&p_iddel=331	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-marrakech-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=7&p_iddel=351	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-mdiq-fnideq-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=1&p_iddel=573	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-mediouna-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=355	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-meknes-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=3&p_iddel=61	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-midelt-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=8&p_iddel=363	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-mohammedia-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=371	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-moulay-rachid-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=141017	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-moulay-yacoub-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=3&p_iddel=591	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-nador-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=2&p_iddel=381	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-nouaceur-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=385	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-ouarzazate-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=8&p_iddel=401	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-oued-ed-dahab-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=12&p_iddel=391	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-ouezzane-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=1&p_iddel=405	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-oujda-angad-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=2&p_iddel=411	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-rabat-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=4&p_iddel=421	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-rehamena-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=7&p_iddel=427	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-safi-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=7&p_iddel=431	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-sale-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=4&p_iddel=441	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-sefrou-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=3&p_iddel=451	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-settat-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=461	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-sidi-bennour-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=467	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-sidi-bernoussi-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=6&p_iddel=141015	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-sidi-ifni-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=10&p_iddel=473	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-sidi-kacem-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=4&p_iddel=481	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-sidi-slimane-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=4&p_iddel=491	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-skhirate-temara-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=4&p_iddel=501	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-tan-tan-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=10&p_iddel=521	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-tanger-assilah-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=1&p_iddel=511	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-taounate-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=3&p_iddel=531	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-taourirt-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=2&p_iddel=533	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-tarfaya-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=11&p_iddel=537	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-taroudant-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=9&p_iddel=541	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-tata-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=9&p_iddel=551	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-taza-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=3&p_iddel=561	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-tetouan-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=1&p_iddel=571	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-tinghir-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=8&p_iddel=577	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-tiznit-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=9&p_iddel=581	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-youssoufia-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=7&p_iddel=585	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-provinciale-zagora-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=3&p_idreg=8&p_iddel=587	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-beni-mellal-khenifra-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=5	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-casablanca-settat-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=6	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-draa-tafilalet-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=8	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-eddakhla-oued-eddahab-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=12	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-fes-meknes-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=3	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-guelmim-oued-noun-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=10	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-laayoune-sakia-el-hamra-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=11	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-marrakech-safi-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=7	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-oriental-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=2	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-rabat-sale-kenitra-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=4	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-souss-massa-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=9	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiche-regionale-tanger-tetouan-al-hoceima-2025	https://cartesanitaire.sante.gov.ma/ws/ws_fiches.ashx?p_idniveau=4&p_idreg=1	error:blocked-user			0	2026-12-26
+carte-sanitaire-fiches-2025-donnees	https://cartesanitaire.sante.gov.ma/dashboard/pages2/agregat_2025.html	error:blocked-user			0	2026-12-26
 catalogue-supports-educatifs-semaine-sante-scolaire-2021-2022	https://santejeunes.ma/wp-content/uploads/2022/05/catalogue-des-supports-finalis%C3%A9e.pdf	error:blocked-user			0	2026-12-24
 ce-que-ne-vous-saviez-pas-sur-les-cigarettes-electroniques-e	https://sehati.gov.ma/article/ce_que_ne_vous_saviez_pas_sur_les_cigarettes_electroniques_e_cigarettes	success	20260701020341	existing	0	2026-12-19
 ce-que-vous-devez-savoir-sur-la-maladie-rhumatismale-chroniq	https://sehati.gov.ma/article/ce_que_vous_devez_savoir_sur_la_maladie_rhumatismale_chronique	success	20260611193458	existing	0	2026-12-19
@@ -545,6 +643,7 @@ comment-renforcer-notre-systeme-immunitaire-pour-surmonter-l	https://sehati.gov.
 comment-se-fait-la-contagion-par-la-tuberculose	https://sehati.gov.ma/InfosPratique/show/comment_se_fait_la_contagion_par_la_tuberculose/	success	20260516051946	existing	0	2026-12-19
 comment-se-proteger-contre-la-grippe-saisonniere	https://sehati.gov.ma/article/comment_se_proteger_contre_la_grippe_saisonniere	success	20260819021051	existing	0	2026-12-19
 comment-se-proteger-des-rayons-du-soleil	https://sehati.gov.ma/article/comment_se_proteger_des_rayons_du_soleil	success	20260611190232	existing	0	2026-12-19
+communique-2021-strategie-sante-securite-travail-personnel-sante	https://drh.sante.gov.ma/Documents/2021/Annonces/un%20communiqu%C3%A9%20de%20presse.pdf	error:blocked-user			0	2026-12-26
 completons-la-vaccination-sauvons-nos-enfants-des-maladies	https://sehati.gov.ma/article/completons_la_vaccination	error:blocked-user			1	2026-12-26
 comptes-nationaux-de-la-sante-2001	https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Comptes%20nationaux2001.pdf	success	20240523024716	existing	0	2026-12-19
 comptes-nationaux-de-la-sante-2006	https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/Comptes_Nationaux_de_la_Sant%C3%A9_2006.pdf	success	20240523031041	existing	0	2026-12-19
@@ -650,6 +749,9 @@ decision-du-ministre-de-la-sante-n-012536-du-6-07-2015-insti	https://www.sante.g
 decision-du-ministre-de-la-sante-relative-aux-recherches-bio	https://www.sante.gov.ma/Reglementation/REGLEMENTATIONDESPRATIQUESMEDICALES/D%C3%A9cision%20du%20ministre%20de%20la%20sant%C3%A9%20relative%20aux%20recherches%20biom%C3%A9dicales%20n%C2%B0%2001%20D.R.C%2000%20du%2029-03-2012.pdf	success	20221104152426	existing	0	2026-12-19
 decision-du-ministre-de-la-sante-relative-aux-recherches-bio-2	https://www.sante.gov.ma/Reglementation/REGLEMENTATIONDESPRATIQUESMEDICALES/D%C3%A9cision%20du%20ministre%20de%20la%20sant%C3%A9%20relative%20aux%20recherches%20biom%C3%A9dicales%20interventionnelles%20n%C2%B0%2002%20D.R.C%2000%20du%2003-12-2012.pdf	success	20220814162510	existing	0	2026-12-19
 decision-n-05416-du-3-avril-2018-portant-designation-des-mem	https://www.sante.gov.ma/Reglementation/REGLEMENTATIONDESPRATIQUESMEDICALES/D%C3%A9cision%20n%2005416%20portant%20d%C3%A9signation%20des%20memebres%20du%20conseil%20consultatif%20de%20transportation%20d'organes.pdf	success	20220814162516	existing	0	2026-12-19
+decret-2-12-507-medecins-prives-conventionnes-ar	https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Conventionnement%20M%C3%A9decin%20Priv%C3%A9.pdf	error:blocked-user			0	2026-12-26
+decret-2-14-33-complement-remuneration-enseignants-ar	https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Statut%20des%20enseignants%20de%20la%20facult%C3%A9%20de%20Medecine.pdf	error:blocked-user			0	2026-12-26
+decret-2-14-816-indemnites-garde-astreinte-ar	https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Syst%C3%A8me%20de%20Garde%20et%20d'astreinte.pdf	error:blocked-user			0	2026-12-26
 decret-2-19-328-du-29-aout-2019-portant-application-du-decre	https://www.sante.gov.ma/Reglementation/ASSURANCEMALADIE/d%C3%A9cret%202-19-328%20portant%20application%20du%20d%C3%A9cret-loi%2018781%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20de%20la%20Caisse%20marocaine%20de%20l%E2%80%99assurance%20maladie.pdf	success	20220814162556	existing	0	2026-12-19
 decret-2-21-146-pratique-des-soins-infirmiers-et-le-decret-2	https://www.sante.gov.ma/Reglementation/Guidesetmanuel/BO_6983_Ar-1.pdf	error:blocked-user			1	2026-12-26
 decret-2-24-226-statut-type-professionnels-sante-gst	https://bo.ai.mmsp.gov.ma/?filters=%7B%22source%22%3A%5B%22BO_7423_Ar.pdf%22%5D%7D&searched=1	error:blocked-user			0	2026-12-25
@@ -811,6 +913,7 @@ depliant-covid-19-maladies-chroniques-2020-ar	https://sehati.gov.ma/uploads/mc.p
 depliant-depistage-du-cancer-du-col-de-l-uterus-arabe	https://www.sante.gov.ma/PublishingImages/2018/10/cancer%20du%20sein/Depliant%20Col%20R.pdf	error:blocked-user			1	2026-12-26
 depliant-depistage-du-cancer-du-col-de-l-uterus-francais	https://www.sante.gov.ma/PublishingImages/2018/10/cancer%20du%20sein/Depliant%20Col%20V.pdf	success	20220411175612	existing	0	2026-12-19
 depliant-don-de-sang	https://www.sante.gov.ma/Documents/2018/02/don/de%CC%81pliant%20%20%281%29.pdf	success	20220411175656	existing	0	2026-12-19
+depliant-etme-vih-syphilis-2019-ar	https://sehati.gov.ma/uploads/Depliant_eTME.pdf	error:blocked-user			0	2026-12-26
 depliant-femme-enceinte-et-covid19-2	https://sehati.gov.ma/uploads/article_9_depliant_francais_2eme_modele-compresse-page-001.jpg	success	20220717200902	existing	0	2026-12-19
 depliant-femme-enceinte-et-maladie-covid19	https://sehati.gov.ma/uploads/article_9_depliant_francais_2eme_modele-compresse-page-002.jpg	error:blocked-user			1	2026-12-26
 depliant-journee-mondiale-de-la-tuberculose-2018-arabe-franc	https://www.sante.gov.ma/Documents/2018/ttuberculose/D%C3%A9pliant%20JMTB%20AR_FR.pdf	success	20220411175617	existing	0	2026-12-19
@@ -854,6 +957,62 @@ dossier-de-presse-allaitement-maternel-2017-arabe	https://www.sante.gov.ma/Docum
 dossier-de-presse-allaitement-maternel-2017-francais	https://www.sante.gov.ma/Documents/2017/04/Allaitement%20Maternel%20Dossier%20de%20%20%20presse%20-Fr.pdf	error:blocked-user			1	2026-12-26
 dossier-de-presse-allaitement-maternel-optimal-arabe	https://www.sante.gov.ma/Documents/Allaitement%20maternel%20optimal%20%28Version%20Arabe%29.pdf	error:blocked-user			1	2026-12-26
 dossier-de-presse-allaitement-maternel-optimal-strategie-de	https://www.sante.gov.ma/Documents/Allaitement%20maternel%20optimal%20%28Version%20Franc%CC%A7aise%29.pdf	error:blocked-user			1	2026-12-26
+drh-circulaire-0006-2015-commission-enquete-prealable	https://drh.sante.gov.ma/Circulaires/%D9%84%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-002-2018-enquete-satisfaction-personnel	https://drh.sante.gov.ma/Circulaires/Circulaire%20002%20du%2005%2001%202018.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-003-2015-mission-sanitaire-hajj-2015	https://drh.sante.gov.ma/Circulaires/haj20001.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-01-2020-decorations-royales-2020	https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%202020.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-01-2022-decorations-royales-2022	https://drh.sante.gov.ma/Circulaires/circulaire%20N%C2%B01-DRH-2022%20du%206%20janvier%202022.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-01-2026-decorations-royales-2026	https://drh.sante.gov.ma/Circulaires/Circulaire%20n%C2%B001-DRH-2025%20relative%20aux%20d%C3%A9corations%20royales%20au%20titre%20de%20l'ann%C3%A9e%202026.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-02-2014-selection-hajj-personnel	https://drh.sante.gov.ma/Circulaires/Haj.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-02-2023-decorations-royales-2023	https://drh.sante.gov.ma/Circulaires/circulaire%20N%C2%B02-22-DRH-2023.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-02-2024-decorations-royales-2024	https://drh.sante.gov.ma/Circulaires/Circulaire-n%C2%B002-DRH-2024%20Relative%20aux%20D%C3%A9corations%20Royales%20au%20titre%20de%20l'ann%C3%A9e%202024.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-06-2019-decorations-royales-2019	https://drh.sante.gov.ma/Circulaires/D%C3%A9coration%202019.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-07-2019-mission-sanitaire-hajj-2019	https://drh.sante.gov.ma/Circulaires/Mission%20Sanitaire%202019.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-07-2020-mission-sanitaire-hajj-2020	https://drh.sante.gov.ma/Circulaires/Mission%20Sanitaire%202020.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-08-2018-mission-sanitaire-hajj-2018	https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%A7%D9%84%D8%A8%D8%B9%D8%AB%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9%202018.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-09-2018-decorations-royales-2018	https://drh.sante.gov.ma/Circulaires/D%C3%A9coration.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-10-2015-decorations-royales-2015	https://drh.sante.gov.ma/Circulaires/Nominations%20pour%20l'obtention%20des%20D%C3%A9corations%20Royales.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-10-2016-aide-hajj-personnel	https://drh.sante.gov.ma/Circulaires/%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D9%84%D8%A7%D8%AF%D8%A7%D8%A1%20%D9%81%D8%B1%D9%8A%D8%B6%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%201437-2016.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-11-2016-mission-sanitaire-hajj-2016	https://drh.sante.gov.ma/Circulaires/%D8%A7%D9%84%D8%A8%D8%B9%D8%AB%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9%201437-2016.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-11-2019-dialogue-social	https://drh.sante.gov.ma/Circulaires/Circulaire_dialogue-social.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-12-2018-statut-infirmiers	https://drh.sante.gov.ma/Circulaires/%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%A7%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%B6%D9%8A%D9%86%20%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%20%D8%A8%D9%87%D9%8A%D8%A7%D8%A9%20%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%B6%D9%8A%D9%86.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-123-2024-mission-sanitaire-hajj-2025	https://drh.sante.gov.ma/Circulaires/Circulaire%20n%C2%B0123-DRH-2025%20relative%20%C3%A0%20la%20mission%20sanitaire%20au%20titre%20de%20l'ann%C3%A9e%202025.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-13-2019-suspension-faute-grave	https://drh.sante.gov.ma/Circulaires/circ13.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-134-2023-mission-sanitaire-hajj-2024	https://drh.sante.gov.ma/Circulaires/Circulaire%20n%C2%B0134-DRH-2023%20relative%20%C3%A0%20la%20mission%20sanitaire%20au%20titre%20de%20l'ann%C3%A9e%202024ssion%20sanitaire%202024.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-14-2019-accidents-de-service	https://drh.sante.gov.ma/Circulaires/circ14-merged.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-16-2014-dialogue-social	https://drh.sante.gov.ma/Circulaires/Dialogue%20social.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-16-2020-controle-medical-conges-maladie	https://drh.sante.gov.ma/Circulaires/circulaire%20conseil%20de%20sante-pivot%C3%A9.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-18-2016-formation-continue	https://drh.sante.gov.ma/Circulaires/circulaire.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-18-2018-absence-certificats-medicaux	https://drh.sante.gov.ma/Circulaires/CirculaireN%C2%B018-2018.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-19-2023-mission-sanitaire-hajj-2023	https://drh.sante.gov.ma/Circulaires/circulaire%20la%20mission%20sanitaire%202023.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-20-2016-decorations-royales-2016	https://drh.sante.gov.ma/Circulaires/%D8%A7%D9%84%D8%A7%D9%88%D8%B3%D9%85%D8%A9%202016.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-2018-concours-residanat	https://drh.sante.gov.ma/Circulaires/Circulaire%20Concours%20de%20r%C3%A9sidanat.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-21-2019-age-mission-sanitaire-2019	https://drh.sante.gov.ma/Circulaires/Circulaire%20Add%20MS%202019.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-23-2018-dossiers-correspondances	https://drh.sante.gov.ma/Circulaires/Circulaire%20N%C2%B0%2023%20-2018.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-25-2021-elections-cap-fonctionnaires	https://drh.sante.gov.ma/Circulaires/circulaire%20n%C2%B025-22%20du%2027%20avril%202021-Election%20CAP%20des%20repr%C3%A9sentants%20des%20fonctionnaires%20du%20MS.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-26-2021-elections-cap-enseignants-chercheurs	https://drh.sante.gov.ma/Circulaires/circulaire%20n%C2%B026-22%20du%2027%20Avril%202021-Cap-Election%20des%20repr%C3%A9sentants%20des%20enseignants%20chercheurs%20en%20m%C3%A9decine%2C%20en%20pharmacie%2C%20et%20m%C3%A9decine%20dentaire.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-28-2016-apprentissages-cliniques-stages	https://drh.sante.gov.ma/Circulaires/num%C3%A9risation0001.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-29-2015-elections-cap-fonctionnaires	https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%A7%D9%84%D9%84%D8%AC%D8%A7%D9%86%20%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9%202015.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-29-2022-mission-sanitaire-hajj-2022	https://drh.sante.gov.ma/Circulaires/mission%20sanitaire%20pelerinage%202022.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-29-2025-decorations-royales-2025	https://drh.sante.gov.ma/Circulaires/Circulaire%20N%C2%B029-DRH-2025%20en%20date%20du%2024%20f%C3%A9vrier%202025%20relative%20aux%20d%C3%A9corations%20royales%20au%20titre%20de%20l'ann%C3%A9e%202025.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-30-2015-elections-cap-enseignants-chercheurs	https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%D9%84%D8%AC%D8%A7%D9%86%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%AA%D8%B0%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86%202015.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-31-2014-mouvement-mutations	https://drh.sante.gov.ma/Circulaires/circulairemutation.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-34-2014-absence-irreguliere	https://drh.sante.gov.ma/Circulaires/Circulaireabsence.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-40-2017-prolongation-limite-age-retraite	https://drh.sante.gov.ma/Circulaires/%D8%AA%D9%85%D8%AF%D9%8A%D8%AF%20%D8%AD%D8%AF%20%D8%B3%D9%86%20%D8%A7%D9%84%D8%A7%D8%AD%D8%A7%D9%84%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-43-2019-hafl-al-wafa-retraites	https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%20%D8%A7%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D8%AD%D9%81%D9%84%20%D8%A7%D9%84%D9%88%D9%81%D8%A7%D8%A1%20copie%20originale.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-45-2021-elections-cap-centrales	https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/Circulaire%20n%C2%B045%20du%2026%20juillet%202021%20cap%20central%202021%20fin.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-48-2017-stages-etudiants-ffi	https://drh.sante.gov.ma/Circulaires/CIR_Stage%20des%20medecins%20faisant%20fonction%20d'internes.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-48-2026-mission-sanitaire-hajj-2027	https://drh.sante.gov.ma/Circulaires/Circulaire%20n%C2%B048-DRH-2026%20en%20date%20du%2020%20Juillet%202026%20relative%20%C3%A0%20la%20mission%20sanitaire%20au%20tirtre%20de%20l'ann%C3%A9e%202027-.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-49-2015-prise-de-service	https://drh.sante.gov.ma/Circulaires/op%C3%A9ration%20de%20prise%20de%20service.PDF	error:blocked-user			0	2026-12-26
+drh-circulaire-49-2019-retenues-sur-salaire	https://drh.sante.gov.ma/Circulaires/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%B1%D9%82%D9%85%2049.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-51-2014-retraite-proportionnelle	https://drh.sante.gov.ma/Circulaires/retraite-anticipe.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-52-2014-mise-en-disponibilite	https://drh.sante.gov.ma/Circulaires/Miseendispo0001.pdf	error:blocked-user			0	2026-12-26
+drh-circulaire-54-2015-elections-partielles-cap-enseignants	https://drh.sante.gov.ma/Circulaires/%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A6%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%AA%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86.pdf	error:blocked-user			0	2026-12-26
+drh-communique-2023-05-17-regularisation-financiere	https://drh.sante.gov.ma/Documents/2023/central/%D8%A8%D9%84%D8%A7%D8%BA%20%D8%AA%D9%88%D8%B6%D9%8A%D8%AD%D9%8A%20%D8%AD%D9%88%D9%84%20%D8%B3%D9%8A%D8%B1%20%D8%B9%D9%85%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%20%D9%84%D9%85%D8%AE%D8%AA%D9%84%D9%81%20%D8%A7%D9%84%D9%88%D8%B6%D8%B9%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A.pdf	error:blocked-user			0	2026-12-26
+drh-communique-2023-06-regularisation-situation-personnel	https://drh.sante.gov.ma/Documents/2023/central/%D8%A8%D9%84%D8%A7%D8%BA%20%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D8%B3%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B6%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%88%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%20%D9%84%D9%85%D9%88%D8%B8%D9%81%D8%A7%D8%AA%20%D9%88%20%D9%85%D9%88%D8%B8%D9%81%D9%8A%20%D9%88%D8%B2%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%20%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9.pdf	error:blocked-user			0	2026-12-26
+drh-lettre-2021-elections-cap-chu	https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/elections%20CAP-%20CHU.pdf	error:blocked-user			0	2026-12-26
+drh-lettre-2021-elections-cap-institut-pasteur	https://drh.sante.gov.ma/Documents/2021/Annonces/circulaires%20CAP/lettre%20elections%20CAP-Institut%20Pasteur.pdf	error:blocked-user			0	2026-12-26
+drh-note-2016-unite-accueil-orientation	https://drh.sante.gov.ma/Circulaires/%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84%20%D9%88%20%D8%A7%D9%84%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF%20%D8%A8%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9.PDF	error:blocked-user			0	2026-12-26
 droits-humains-et-lutte-contre-le-vih-sida-au-maroc	https://www.sante.gov.ma/Documents/2023/04/Bonnes%20Pratiques%20Droits%20Humains%20et%20lutte%20contre%20le%20VIH_sida%20au%20Maroc.pdf	error:blocked-user			1	2026-12-26
 droits-humains-lutte-vih-sida-maroc-bonnes-pratiques	https://sehati.gov.ma/uploads/Bonnes_Pratiques_Droits_Humains_et_lutte_contre_le_VIH_sida_au_Maroc_1.pdf	error:blocked-user			0	2026-12-25
 e-book-education-therapeutique-du-diabete	https://www.sante.gov.ma/Documents/2024/11/E-Boock.pdf	error:blocked-user			1	2026-12-26
@@ -999,6 +1158,7 @@ guide-de-prise-en-charge-de-la-tuberculose-pharmaco-resistan	https://www.sante.g
 guide-de-reglementation-de-la-methadone-2018	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2018/10/GUIDE%20REGLEMENTATION%20METHADONE%202018%20(1).pdf	error:blocked-user			1	2026-12-26
 guide-de-suivi-et-evaluation-de-la-riposte-nationale-au-vih	https://www.sante.gov.ma/Documents/2021/09/Guide%20de%20Suivi%20et%20Evaluation%20%202020-2023%20VF.pdf	success	20221117082552	existing	0	2026-12-19
 guide-de-vaccination-2008	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/Guide%20de%20vaccination%20Unicef.pdf	success	20160509211648	existing	0	2026-12-19
+guide-des-actes-drh-2012	https://drh.sante.gov.ma/PublicationDRH/Guide%20des%20Actes.PDF	success	20220701031028	existing	0	2026-12-26
 guide-des-activites-de-lutte-contre-l-hydatidose-echinococco	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/paludisme/Lutte%20contre%20l%27HydatidoseEchinococcose.pdf	success	20230202140900	existing	0	2026-12-19
 guide-des-activites-de-lutte-contre-les-leishmanioses	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/paludisme/Guide%20des%20activit%C3%A9s%20de%20lutte%20contre%20les%20leishmanioses.pdf	success	20220120114206	existing	0	2026-12-19
 guide-des-evictions-scolaires	https://www.sante.gov.ma/Documents/2023/11/Guide%20des%20%C3%A9victions%20scolaires.pdf	error:blocked-user			1	2026-12-26
@@ -1010,6 +1170,7 @@ guide-des-urgences-pediatriques	https://www.sante.gov.ma/Publications/Guides-Man
 guide-des-urgences-pediatriques-edition-2018	https://www.sante.gov.ma/Documents/2018/01/Guid_Urgece_Ped_Valide_25Dec17_From_M.pdf	success	20230202144723	existing	0	2026-12-19
 guide-devaluation-et-de-prise-en-charge-du-risque-cardiovasc	https://www.sante.gov.ma/Documents/2023/03/Guide%20risque%20cardiovasculaire%20VF%20%20AZ%2008%20juillet%202019.pdf	success	20261022070411	existing	0	2026-12-19
 guide-du-developpement-psychomoteur-de-la-petite-enfance	https://www.sante.gov.ma/Documents/2024/07/Guide%20DPM.pdf	error:blocked-user			1	2026-12-26
+guide-election-representants-cap-2021	https://drh.sante.gov.ma/Documents/2021/CAP/textes%20juridiques/Guide%20CAP%202021.pdf	error:blocked-user			0	2026-12-26
 guide-formateur-diu-counseling-pf-2015	https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-doc-guide-formateurdiu-et-counseling-rhx17-fu-hvyv86kwcyic55t.pdf?sfvrsn=6e7e21b7_2	error:blocked-user			0	2026-12-24
 guide-marocain-de-nutrition-a-l-usage-des-professionnels-de	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/GUIDE-M-P.pdf	success	20230202144231	existing	0	2026-12-19
 guide-national-de-diagnostic-et-de-prise-en-charge-du-rhumat	https://www.sante.gov.ma/Documents/2026/09/guide%20clinique%20RAA%20VERSION%20FINALE.pdf	error:blocked-user			1	2026-12-26
@@ -1026,8 +1187,11 @@ guide-national-du-depistage-a-visee-diagnostique-de-l-infect	https://www.sante.g
 guide-national-pour-la-prevention-de-la-transmission-mere-en	https://www.sante.gov.ma/Documents/2023/11/GUIDE%20NATIONAL%20PTME.pdf	error:blocked-user			1	2026-12-26
 guide-national-prep-vih-2026	https://www.sante.gov.ma/Documents/2026/12/Guide%20PrEP%20VF.pdf	error:blocked-user			0	2026-12-26
 guide-national-prise-en-charge-hepatite-virale-c-2022	https://sehati.gov.ma/uploads/Guide_de_prise_en_charge_HVC_1.pdf	error:blocked-user			0	2026-12-25
+guide-portail-rh-portal-sante	https://drh.sante.gov.ma/DOCUMENTS_DRH/Guide%20PortalV%20(1).pdf	success	20220616042111	existing	0	2026-12-26
 guide-pour-la-promotion-de-l-activite-physique-et-la-lutte-c	https://extranet.who.int/ncdccs/Data/MAR_B17_S23_Livrable%204%20-%20Version%20finale%20du%20Guide%20sur%20la%20promotion%20de%20l'AP.pdf	error:blocked-user			0	2026-12-24
 guide-prestataire-detection-precoce-cancers-sein-col-2020	https://platform.who.int/docs/default-source/mca-documents/policy-documents/by-country/mar/mar-guide--du-ps-pndpcsc-rhx25-fu-r64j6fkuvcr6mmy.pdf?sfvrsn=70b40712_2	error:blocked-user			0	2026-12-24
+guide-procedures-actes-grh-services-deconcentres-2022	https://drh.sante.gov.ma/PublicationDRH/Guide%20des%20procedures%20des%20actes%20de%20GRH%20Fr.pdf	success	20220616043647	existing	0	2026-12-26
+guide-procedures-actes-grh-services-deconcentres-2022-ar	https://drh.sante.gov.ma/PublicationDRH/Guide%20des%20procedures%20des%20actes%20de%20GRH%20Ar.pdf	success	20220616043650	existing	0	2026-12-26
 guide-succinct-services-sante-scolaire-universitaire-2012-ar	https://santejeunes.ma/wp-content/uploads/2019/04/02-4.pdf	success	20240812122730	existing	0	2026-12-25
 guide-sur-les-aspects-sanitaires-dans-les-etudes-d-impact-su	https://www.sante.gov.ma/Documents/2023/2_Conf%C3%A9rence/Guide%20EIE%20sant%C3%A9%203%20mod%2060%20pages.pdf	error:blocked-user			1	2026-12-26
 gyts-maroc-2001-fiche-de-resultats-13-15-ans	https://extranet.who.int/ncdsmicrodata/index.php/catalog/311/download/2450	error:blocked-user			0	2026-12-24
@@ -1472,8 +1636,10 @@ pnpcc-2010-2019-volume-2-epidemiologie	https://www.contrelecancer.ma/site_media/
 pnpcc-2010-2019-volume-3-prise-en-charge	https://www.contrelecancer.ma/site_media/uploaded_files/PNPCC_-_Vol_3_-_AXE_PRISE_EN_CHARGE_b9bakSV.pdf	success	20260607015252	existing	0	2026-12-24
 pnpcc-2010-2019-volume-4-offre-de-soins	https://www.contrelecancer.ma/site_media/uploaded_files/PNPCC_-_Vol_4_-_AXE_OFFRE_DE_SOINS_ET_SERVICES_QaL4TWG.pdf	success	20251108175555	existing	0	2026-12-24
 pnpcc-2010-2019-volume-5-perception-et-besoins	https://www.contrelecancer.ma/site_media/uploaded_files/PNPCC_-_Vol_5_-_AXE_DEMOGRAPHIE_PERCEPTION_ET_BESOINS.pdf	success	20260413011845	existing	0	2026-12-24
+pnsbd-chevalet-semaine-nationale-sante-scolaire-2015-ar	https://www.sante.gov.ma/sites/Ar/Documents/Chevalet-SNSS.pdf	error:blocked-user			0	2026-12-26
 pnssu-guide-des-activites-2011	https://santejeunes.ma/wp-content/uploads/2019/04/01-3.pdf	success	20250504074928	existing	0	2026-12-25
 poisons-blancs	https://sehati.gov.ma/article/poisons_blancs	success	20260714002926	existing	0	2026-12-19
+politique-gestion-ressources-humaines-sante-2015	https://drh.sante.gov.ma/PublicationDRH/Bilan%20de%20la%20Direction%20des%20Ressources%20Humaines%20au%20titre%20de%20l'ann%C3%A9e%20%202014.pdf	error:blocked-user			0	2026-12-26
 politique-nationale-integree-de-la-sante-de-l-enfant	https://www.sante.gov.ma/Publications/Guides-Manuels/Documents/2020/Politique%20nationale%20int%C3%A9gr%C3%A9e%20de%20la%20sant%C3%A9%20de%20l'enfant.pdf	success	20260722084446	existing	0	2026-12-19
 politique-pharmaceutique-nationale-2015	https://www.sante.gov.ma/Documents/2016/02/PPN-Fr-2015.pdf	success	20220411175615	existing	0	2026-12-19
 politique-sante-enfant-analyse-situation-2005	https://applications.emro.who.int/dsaf/libcat/EMRDOC_6_FR.pdf	error:blocked-user			0	2026-12-24
@@ -1657,6 +1823,7 @@ registre-des-cancers-du-grand-casablanca-2008-2012	https://www.contrelecancer.ma
 registre-des-cancers-du-grand-casablanca-2013-2017	https://www.contrelecancer.ma/site_media/uploaded_files/Registre_des_Cancers_de_la_Region_du_Grand_Casablanca_2013-2017.pdf	success	20261223105102	existing	0	2026-12-24
 registre-des-cancers-du-grand-casablanca-2018-2021	https://www.contrelecancer.ma/site_media/uploaded_files/Registre_des_Cancers_de_la_Region_du_Grand_Casablanca_2018-2021_1_nJ8oeD2.pdf	success	20261105171525	existing	0	2026-12-24
 reglement-interieur-des-hopitaux	https://www.sante.gov.ma/Documents/Reglement%20Fr.pdf	success	20160418065957	existing	0	2026-12-19
+reglement-interieur-ispits-2015	https://drh.sante.gov.ma/PublicationDRH/Projet%20final%20-Version%20final%2022-6-15%20(1).pdf	error:blocked-user			0	2026-12-26
 regles-a-suivre-en-matiere-de-nutrition-pendant-le-mois-de-r	https://sehati.gov.ma/article/regles_a_suivre_en_matiere_de_nutrition_pendant_le_mois_de_ramadan	success	20260422021312	existing	0	2026-12-19
 regles-de-conduite-de-lallaitement-maternel	https://sehati.gov.ma/article/regles_de_conduite_de_lallaitement_maternel	success	20260422022005	existing	0	2026-12-19
 rentree-scolaire-les-conseils-essentiels-pour-une-rentree-sa	https://sehati.gov.ma/article/conseils_essentiels_pour_une_rentree_scolaire_saine	error:blocked-user			1	2026-12-26
@@ -1798,6 +1965,7 @@ statut-du-personnel-temporaire-des-administrations-publiques	https://www.sante.g
 steps-maroc-2017-2018-fiche-de-resultats	https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/download/4060	error:blocked-user			0	2026-12-24
 steps-maroc-2017-2018-fiche-tabac	https://extranet.who.int/ncdsmicrodata/index.php/catalog/544/download/4061	error:blocked-user			0	2026-12-24
 strategie-cooperation-maroc-oms-2023-2027	https://iris.who.int/server/api/core/bitstreams/d1d851bb-fda0-4f72-a6ef-f453fd67f695/content	success	20260920024048	existing	0	2026-12-25
+strategie-developpement-ressources-humaines-ms-2015	https://drh.sante.gov.ma/PublicationDRH/Strat%C3%A9gie%20de%20d%C3%A9veloppement%20DRH.pdf	error:blocked-user			0	2026-12-26
 strategie-nationale-de-depistage-et-de-confirmation-du-vih-2	https://www.sante.gov.ma/Documents/2023/11/strat%C3%A9gie%20d%C3%A9pistage%202021-2026.pdf	success	20260613152433	existing	0	2026-12-19
 strategie-nationale-de-developpement-du-secteur-de-la-sante	https://extranet.who.int/ncdccs/Data/MAR_B8_s21_Strat%c3%a9gie%20sant%c3%a9%20bucco%20dentaire.pdf	error:blocked-user			0	2026-12-24
 strategie-nationale-de-financement-de-la-sante-avril-2021	https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Morocco_Strat%C3%A9gie-Nationale-Financement-de-la-Sant%C3%A9_2021.pdf	error:blocked-user			0	2026-12-24
