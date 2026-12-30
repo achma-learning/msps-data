@@ -150,6 +150,8 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**Notes for the next AI agent (30 December).** [`search.md`](./search.md) now opens with the limits we met, the mistakes that looked like success, and the problems still open, with who can settle each one.
+
 **MSPS helper as a release (30 December).** The userscript is now published on the [Releases](https://github.com/achma-learning/msps-data/releases?q=msps-helper&expanded=true) page, one release per version, with the file attached (first one: 1.0.0). A new version is released by itself when `@version` goes up (`.github/workflows/msps-helper-release.yml`); installed copies keep updating from the wiki, so nobody has to reinstall. The *latest release* link still opens the zips of compressed and interactive copies.
 
 **The ministry's directorates, and 24 new documents (30 December).** *Liens utiles* now lists each central directorate with its page, its own site if it has one, and where its documents are. Only two have a site: human resources, and medicines (now the agency AMMPS). From AMMPS come 23 documents: the March 2026 forms to report a side effect (medicine, vaccine, device, reagent, cosmetic, food supplement), safety notes for health professionals (corticosteroids taken to gain weight, a-GLP1 bought online, FreeStyle Libre 3 sensors, tranexamic acid, doxorubicin, SpO₂ sensors in newborns), how a doctor gets the narcotics prescription book, seven circulars and the 2026 good pharmacy practice guideline. The 24th is the flu bulletin for week 51. The weekly check now reads three AMMPS pages too.
@@ -296,7 +298,7 @@ They sit on one page, **Documents → Guides2print**, sorted by theme with page 
 ## Later
 
 Planned, not started (details in [`to-do.md`](./to-do.md)):
-- **The last 9 originals.** Of the 224 older backups that were compressed or got bookmarks, 220 originals were found again; 4 are still missing (`manual-assistance.txt`).
+- A page on the grades of public-sector doctors (T079).
 - Large files hosted on the Internet Archive only, once the repo nears 4.5 GB.
 - AI search over the whole collection (RAG, issue #15).
 
