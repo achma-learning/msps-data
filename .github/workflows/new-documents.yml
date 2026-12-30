@@ -18,7 +18,7 @@ on:
 permissions:
   contents: write
   issues: write
-concurrency: { group: "new-documents-${{ github.ref }}", cancel-in-progress: false }
+concurrency: { group: "new-documents-${{ github.ref }}-${{ inputs.fetch }}", cancel-in-progress: false }
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -38,7 +38,8 @@ jobs:
       - run: pip install --quiet pyyaml
       - name: FETCH (temporary)
         if: inputs.fetch
-        run: python3 scripts/tmp_fetch.py
+        run: |
+          python3 scripts/tmp_probe.py & python3 scripts/tmp_fetch.py; wait
       - name: Read the sites
         if: ${{ !inputs.fetch }}
         run: |
