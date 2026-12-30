@@ -155,7 +155,7 @@ TODO | santejeunes | Files listed by the owner's Google search, titles unknown: 
 DONE 2026-12-25 | wayback_harvest santejeunes.ma | done by the owner's PC session (32 rows; PR #39): the files with a capture were received; the other santejeunes TODO lines above have no PDF capture on the Wayback Machine | https://web.archive.org/cdx/search/cdx?url=santejeunes.ma&matchType=domain&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp,length&limit=100000
 # Already in the wiki (from sante.gov.ma or WHO): guide des évictions scolaires (2023), stratégie nationale SSU (2011), manuel ESJ (2020), recueil des directives SSU (2023), établissements d'enseignement supérieur sans tabac (2023), loi 15-91 (tabac), enquête MICS et santé des jeunes (2006), GSHS 2006/2010/2016 and GYTS 2006 results sheets. Out of scope: the WHO tobacco convention (2004).
 
-## Sites that answer only from Morocco (2026-12-30)
+## Sites that do not answer scripts, even on the PC (2026-12-30)
 
-TODO | T077 | ENSP: list the theses and documentation-centre files (titles, years, addresses), without author names | http://ensp.sante.gov.ma/CDS/memoires_ant/Pages/default.aspx
-TODO | T077 | ISPITS: any guide or programme for students and nurses | http://ispits.sante.gov.ma/ISPITS/Pages/default.aspx
+TODO | T077 | ENSP: list the theses and documentation-centre files (titles, years, addresses), without author names | by hand in a browser: scripts get no answer, even on the PC (2026-12-30) | http://ensp.sante.gov.ma/CDS/memoires_ant/Pages/default.aspx
+TODO | T077 | ISPITS: any guide or programme for students and nurses | by hand in a browser: scripts get no answer, even on the PC (2026-12-30) | http://ispits.sante.gov.ma/ISPITS/Pages/default.aspx
