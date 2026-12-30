@@ -42,8 +42,8 @@ Read this before a new search. Details are in the sections named.
 
 | Problem | Who or what can settle it | Item |
 |---|---|---|
-| archive.org refuses every upload since 24 December (283 of 2,394 documents there) | The owner's message to archive.org (issue #50) | T041, T049 |
-| ENSP and ISPITS don't load, even in the owner's browser | Old copies in the Wayback Machine, being searched. The owner decides whether signed student theses belong here | T077 |
+| archive.org refuses every upload since 24 December (283 of 2,405 documents there) | The owner's message to archive.org (issue #50) | T041, T049 |
+| ENSP and ISPITS don't load, even in the owner's browser | 11 documents recovered from Common Crawl (2026-12-30); the Wayback Machine refuses the owner's PC. The teaching standards (CNP 2014) are still missing. The owner decides whether signed student theses belong here | T077 |
 | santejeunes.ma: 21 files behind a robot check | The owner browsing alone, or the site's team | T073 |
 | Plan d'action 2005-2007: only a cut copy exists | Another copy, from a library or a colleague | T072 |
 | Scans without a text layer can't be searched | OCR in the derived copies, never in `archive/` | T074 |
@@ -260,7 +260,8 @@ Some MSPS documents exist **only** on a partner's server, because the ministry u
 - **Gave no answer to WebFetch or GitHub's runners:** `ispits.sante.gov.ma`, `dmp.sante.gov.ma`, `ammps.sante.gov.ma`, `application.sante.gov.ma`, `vigiup.ammps.gov.ma`; `ensp.sante.gov.ma` only as an old stored copy of its home page. `cnts.sante.gov.ma` and `inh.sante.gov.ma` no longer exist in DNS; `inh.ma` answers 503 (suspended). `cnom-medecins.ma`: a stored copy mixes unrelated texts, so it is not linked.
 - **ENSP and ISPITS through web archives (2026-12-30, T077):** neither site opens any more, even in the owner's browser. The Wayback Machine answered « 429 Too Many Requests » (suspected bot traffic) to all 4 requests from the owner's PC: do not insist. **Common Crawl** (`scripts/commoncrawl.py lookup`, `ma,gov,sante,ensp)/` and `ma,gov,sante,ispits)/`, 26 crawls of 2014-2026, run on the owner's PC after the owner's yes; the cloud session's network settings refuse it) holds 323 ENSP and 821 ISPITS captures, all from October 2016 to September 2023.
   - **Already held:** decrees 2-12-904 (ENSP) and 2-13-658 (ISPITS), order 3082-14, the ISPITS internal rules of 2015.
-  - **Found:** 10 complete PDFs and 41 pages, kept on the owner's PC. 28 files without any person's name (25 pages on training tracks, admission and studies, 1 FEMHealth sheet on free obstetric care, manifest, README) are ready but not received here.
+  - **Found:** 10 complete PDFs and 41 pages, kept on the owner's PC. 28 files without any person's name came on the branch `inbox/2026-12-30-ensp-ispits` (never merged), after the owner's written yes. **11 kept:** 4 ENSP tracks (2020), 5 ISPITS tracks (2021), the ISPITS licence table (2023), the FEMHealth sheet. The other 15 pages are menus, a registration form, admission steps, or older versions of the same tracks.
+  - **Saved page to PDF:** open the saved HTML in Chromium with scripts and network off, hide everything but the main block (`#DeltaPlaceHolderMain` for SharePoint, `article` for Drupal), and remove the page's own styles, or a SharePoint page prints blank. Bullets in Wingdings come out as `ü` and `¨`: put back ✓ and ❑. `addStyleTag` hangs with scripts off: add the style with `evaluate`.
   - **Left out:** 281 ISPITS and 22 ENSP competition and admission files, 4 student theses, tenders, documents naming people. Three PDFs are cut at 1 MB by Common Crawl (order 2351.16, ISPITS circular 2020-2021, a newsletter).
   - **Not found:** the national teaching standards (CNP 2014), Bulletins officiels 6504 and 6601, the ENSP 2020 research and cooperation reports, 8 module sheets of 2016. About 100 other crawls were not searched.
 - **Lead:** a ministerial circular of 17 December 2026 (47 urgent measures for hospitals, « circulaire 82 » in the press) is not on sante.gov.ma's pages; look for the official copy.
