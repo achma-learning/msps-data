@@ -10,7 +10,7 @@
 
 ### ➡️ [Install MSPS helper](https://achma-learning.github.io/msps-data/assets/msps-helper.user.js)
 
-It needs the [Tampermonkey](https://www.tampermonkey.net/) extension first. In Chrome, also open the extension's details and turn on **Allow user scripts**. Updates then arrive by themselves.
+It needs the [Tampermonkey](https://www.tampermonkey.net/) extension first. In Chrome, also open the extension's details and turn on **Allow user scripts**. Updates then arrive by themselves. Each version is also kept as a [release](https://github.com/achma-learning/msps-data/releases?q=msps-helper&expanded=true), with the file attached; a copy installed from there updates the same way.
 
 On the ministry's sites and in Google results, it puts a label next to each document link:
 
@@ -146,9 +146,11 @@ GitHub is one copy. The Internet Archive (archive.org, a non-profit library) hol
 4. Upload the zip. Title: *MSPS Maroc — documents du Ministère de la Santé (snapshot 2026-12-16)*. Subjects: `Maroc; santé; Ministère de la Santé; MSPS; documents officiels`. Description: link to this repo and to the site. Same collection each time (Community texts).
 5. Note the archive.org address of the upload as a `DONE` line in [`manual-assistance.txt`](./manual-assistance.txt).
 
-First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/details/msps-data-maroc-snapshot-2026-12-20) (2.25 GB). The next one runs by itself on 1 March 2027; note each snapshot's address as a `DONE` line in `manual-assistance.txt`.
+First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/details/msps-data-maroc-snapshot-2026-12-20) (2.25 GB). The next one runs by itself on 1 January 2027; note each snapshot's address as a `DONE` line in `manual-assistance.txt`.
 
 ## What's new
+
+**MSPS helper as a release (30 December).** The userscript is now published on the [Releases](https://github.com/achma-learning/msps-data/releases?q=msps-helper&expanded=true) page, one release per version, with the file attached (first one: 1.0.0). A new version is released by itself when `@version` goes up (`.github/workflows/msps-helper-release.yml`); installed copies keep updating from the wiki, so nobody has to reinstall. The *latest release* link still opens the zips of compressed and interactive copies.
 
 **The ministry's directorates, and 24 new documents (30 December).** *Liens utiles* now lists each central directorate with its page, its own site if it has one, and where its documents are. Only two have a site: human resources, and medicines (now the agency AMMPS). From AMMPS come 23 documents: the March 2026 forms to report a side effect (medicine, vaccine, device, reagent, cosmetic, food supplement), safety notes for health professionals (corticosteroids taken to gain weight, a-GLP1 bought online, FreeStyle Libre 3 sensors, tranexamic acid, doxorubicin, SpO₂ sensors in newborns), how a doctor gets the narcotics prescription book, seven circulars and the 2026 good pharmacy practice guideline. The 24th is the flu bulletin for week 51. The weekly check now reads three AMMPS pages too.
 

@@ -37,6 +37,8 @@ python3 scripts/add_bookmarks.py --catalogue           # liste les signets possi
 
 Les deux copies vont dans `build/` (jamais dans git) et sont publiées dans les [Releases](https://github.com/achma-learning/msps-data/releases/latest) par **Actions → Build the backup and interactive bundles → Run workflow** ; chaque page de document a un bouton vers le zip de son thème.
 
+Le userscript [MSPS helper](recherche-avancee.md#des-outils-pour-le-navigateur) a aussi ses *Releases* (`msps-helper-v…`), publiées automatiquement quand son numéro `@version` augmente. Elles ne prennent jamais la place de la « dernière » *Release*, réservée aux zips.
+
 L'envoi vers l'Internet Archive suit le rythme qu'archive.org accepte : son contrôle anti-spam bloque environ 46 minutes après une rafale d'envois, alors le script cherche lui-même la bonne vitesse (il accélère un peu après chaque envoi réussi, ralentit de moitié après un refus). Deux passages par jour : un nouveau document y arrive en moins d'un jour, sans rien faire. Pour vérifier les scripts d'archivage après une modification : `python3 -m unittest discover -s tests`.
 
 ## Toute une page du site (en masse)
