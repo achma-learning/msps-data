@@ -40917,3 +40917,189 @@ documents:
   sha256: fa22afdb8fe5c024783a8f880d2dd04bc0f92512d43b3ab34cd5a44766abdcc7
   archived: '2026-12-30'
   pages: 13
+- id: ensp-filiere-sante-famille-communautaire-2020
+  title: École nationale de santé publique (ENSP) — filière Santé de la famille et santé communautaire (médecin de famille)
+  year: 2020
+  theme: ressources-humaines
+  type: Référentiel
+  source: ENSP (copie Common Crawl)
+  url: http://ensp.sante.gov.ma/index.php/fr/sfsc
+  publisher: MSPS (ENSP)
+  note: Compétences, public visé (médecins), durée de deux ans, diplôme et débouchés (médecin de famille). Le site ne répond plus ; copie du 28/10/2020 retrouvée dans l'archive publique Common Crawl (menus
+    de la page retirés). À vérifier avec les textes en vigueur avant toute démarche.
+  lang: fr
+  snapshot: true
+  file: archive/ressources-humaines/ensp-filiere-sante-famille-communautaire-2020.pdf
+  size: 18809
+  sha256: d453b32ec3b818fb03135d97b46d5d6056e5334f5e4e991fb40c99f2f118309b
+  archived: '2026-12-30'
+  pages: 1
+- id: ensp-filiere-epidemiologie-sante-publique-2020
+  title: École nationale de santé publique (ENSP) — filière Épidémiologie de santé publique (FETP-Maroc)
+  year: 2020
+  theme: ressources-humaines
+  type: Référentiel
+  source: ENSP (copie Common Crawl)
+  url: http://ensp.sante.gov.ma/index.php/fr/esp
+  publisher: MSPS (ENSP)
+  note: Compétences, public visé, durée de deux ans, diplôme et débouchés. Le site ne répond plus ; copie du 28/10/2020 retrouvée dans l'archive publique Common Crawl (menus de la page retirés). À vérifier
+    avec les textes en vigueur avant toute démarche.
+  lang: fr
+  snapshot: true
+  file: archive/ressources-humaines/ensp-filiere-epidemiologie-sante-publique-2020.pdf
+  size: 27790
+  sha256: 66e01027e70cda47de99c3e58cea4067bb4bad970b04c7b14a2f77f05ce331c4
+  archived: '2026-12-30'
+  pages: 2
+- id: ensp-filiere-gestion-programmes-sante-2020
+  title: École nationale de santé publique (ENSP) — filière Gestion des programmes de santé
+  year: 2020
+  theme: ressources-humaines
+  type: Référentiel
+  source: ENSP (copie Common Crawl)
+  url: http://ensp.sante.gov.ma/index.php/fr/gps
+  publisher: MSPS (ENSP)
+  note: Compétences, public visé, durée de deux ans, diplôme et débouchés. Le site ne répond plus ; copie du 28/10/2020 retrouvée dans l'archive publique Common Crawl (menus de la page retirés). À vérifier
+    avec les textes en vigueur avant toute démarche.
+  lang: fr
+  snapshot: true
+  file: archive/ressources-humaines/ensp-filiere-gestion-programmes-sante-2020.pdf
+  size: 24708
+  sha256: 669f262c15b60a355569643f5a3f8082cc35605385a7fb33e1570f424bc2b346
+  archived: '2026-12-30'
+  pages: 2
+- id: ensp-filiere-management-hospitalier-2020
+  title: École nationale de santé publique (ENSP) — filière Management hospitalier
+  year: 2020
+  theme: ressources-humaines
+  type: Référentiel
+  source: ENSP (copie Common Crawl)
+  url: http://ensp.sante.gov.ma/index.php/fr/mh
+  publisher: MSPS (ENSP)
+  note: Compétences, public visé, durée de deux ans, diplôme et débouchés. Le site ne répond plus ; copie du 28/10/2020 retrouvée dans l'archive publique Common Crawl (menus de la page retirés). À vérifier
+    avec les textes en vigueur avant toute démarche.
+  lang: fr
+  snapshot: true
+  file: archive/ressources-humaines/ensp-filiere-management-hospitalier-2020.pdf
+  size: 21170
+  sha256: d292865720fdcde879ae0f2d80256f29505a1770e3492ad86c73ff2d14a47321
+  archived: '2026-12-30'
+  pages: 2
+- id: ispits-licence-professionnelle-filieres-options-2023
+  title: 'ISPITS — licence professionnelle : filières et options'
+  year: 2023
+  theme: ressources-humaines
+  type: Référentiel
+  source: ISPITS (copie Common Crawl)
+  url: http://ispits.sante.gov.ma/Formation/Pages/Licence.aspx
+  publisher: MSPS (ISPITS)
+  note: Tableau des 5 filières et de leurs options (infirmier polyvalent, santé communautaire, sage-femme, laboratoire, kinésithérapie…). Le site ne répond plus ; copie du 28/03/2023 retrouvée dans l'archive
+    publique Common Crawl (menus de la page retirés). À vérifier avec les textes en vigueur avant toute démarche.
+  lang: fr
+  snapshot: true
+  file: archive/ressources-humaines/ispits-licence-professionnelle-filieres-options-2023.pdf
+  size: 42154
+  sha256: 8561ba87cca866f37361c3b504483940dbe87dfaa9b01ed0883d5f30bc75f8da
+  archived: '2026-12-30'
+  pages: 1
+- id: ispits-filiere-soins-infirmiers-2021
+  title: 'ISPITS — filière Soins infirmiers : objectifs de formation par option'
+  year: 2021
+  theme: ressources-humaines
+  type: Référentiel
+  source: ISPITS (copie Common Crawl)
+  url: http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx
+  publisher: MSPS (ISPITS)
+  note: Objectifs des options infirmier polyvalent, anesthésie-réanimation, santé mentale, urgences et soins intensifs, santé de famille et santé communautaire, néonatologie. Le site ne répond plus ; copie
+    du 22/10/2021 retrouvée dans l'archive publique Common Crawl (menus de la page retirés). À vérifier avec les textes en vigueur avant toute démarche.
+  lang: fr
+  snapshot: true
+  file: archive/ressources-humaines/ispits-filiere-soins-infirmiers-2021.pdf
+  size: 55922
+  sha256: 9cbc5c332a63fcefed1ff743fceda1d0ce719954e8ffa691bf17e43eb4a628a3
+  archived: '2026-12-30'
+  pages: 4
+- id: ispits-filiere-sage-femme-2021
+  title: 'ISPITS — filière Sage-femme : objectifs de formation'
+  year: 2021
+  theme: ressources-humaines
+  type: Référentiel
+  source: ISPITS (copie Common Crawl)
+  url: http://ispits.sante.gov.ma/Pages/Sage-Femme.aspx
+  publisher: MSPS (ISPITS)
+  note: Objectifs de la formation et champs disciplinaires (santé reproductive, PCIE, espacement des naissances, IST/VIH). Le site ne répond plus ; copie du 22/10/2021 retrouvée dans l'archive publique
+    Common Crawl (menus de la page retirés). À vérifier avec les textes en vigueur avant toute démarche.
+  lang: fr
+  snapshot: true
+  file: archive/ressources-humaines/ispits-filiere-sage-femme-2021.pdf
+  size: 48632
+  sha256: 4cf13c176f1236384ed3c31472e9533391fb1d7656af34524e5437e72d29dbf9
+  archived: '2026-12-30'
+  pages: 2
+- id: ispits-filiere-techniques-de-sante-2021
+  title: 'ISPITS — filière Techniques de santé : objectifs de formation par option'
+  year: 2021
+  theme: ressources-humaines
+  type: Référentiel
+  source: ISPITS (copie Common Crawl)
+  url: http://ispits.sante.gov.ma/Pages/Techniques-de-sant%C3%A9.aspx
+  publisher: MSPS (ISPITS)
+  note: Objectifs des options laboratoire, radiologie, santé et environnement, maintenance biomédicale, préparateur en pharmacie, diététique et nutrition, statistiques sanitaires. Le site ne répond plus
+    ; copie du 22/10/2021 retrouvée dans l'archive publique Common Crawl (menus de la page retirés). À vérifier avec les textes en vigueur avant toute démarche.
+  lang: fr
+  snapshot: true
+  file: archive/ressources-humaines/ispits-filiere-techniques-de-sante-2021.pdf
+  size: 53899
+  sha256: 140b2f6a35605476301102a8a32b0e3e287f8770cff440cfee7e1881b1ee67dc
+  archived: '2026-12-30'
+  pages: 4
+- id: ispits-filiere-reeducation-rehabilitation-2021
+  title: 'ISPITS — filière Rééducation et réhabilitation : objectifs de formation par option'
+  year: 2021
+  theme: ressources-humaines
+  type: Référentiel
+  source: ISPITS (copie Common Crawl)
+  url: http://ispits.sante.gov.ma/Pages/R%C3%A9%C3%A9ducation-et-r%C3%A9habilitation.aspx
+  publisher: MSPS (ISPITS)
+  note: Objectifs des options kinésithérapie, orthoprothésie, orthoptie, orthophonie, psychomotricité. Le site ne répond plus ; copie du 22/10/2021 retrouvée dans l'archive publique Common Crawl (menus
+    de la page retirés). À vérifier avec les textes en vigueur avant toute démarche.
+  lang: fr
+  snapshot: true
+  file: archive/ressources-humaines/ispits-filiere-reeducation-rehabilitation-2021.pdf
+  size: 48815
+  sha256: 7d48610895f0377d9cc96b3b3d40cbbff6bc4553056ea3a27d1deea2bab52552
+  archived: '2026-12-30'
+  pages: 3
+- id: ispits-filiere-assistance-medico-sociale-2021
+  title: 'ISPITS — filière Assistance médico-sociale : objectifs de formation'
+  year: 2021
+  theme: ressources-humaines
+  type: Référentiel
+  source: ISPITS (copie Common Crawl)
+  url: http://ispits.sante.gov.ma/Pages/Assistance-M%C3%A9dico-sociale.aspx
+  publisher: MSPS (ISPITS)
+  note: Objectifs et champs disciplinaires de l'option assistant social. Le site ne répond plus ; copie du 22/10/2021 retrouvée dans l'archive publique Common Crawl (menus de la page retirés). À vérifier
+    avec les textes en vigueur avant toute démarche.
+  lang: fr
+  snapshot: true
+  file: archive/ressources-humaines/ispits-filiere-assistance-medico-sociale-2021.pdf
+  size: 45064
+  sha256: 12b6f01909ee89638dab63211464b468b41e744321f11a69f25172d06605395b
+  archived: '2026-12-30'
+  pages: 2
+- id: ensp-femhealth-gratuite-soins-obstetricaux-2011-2013
+  title: 'Projet FEMHealth (2011-2013) : évaluation de la gratuité des soins obstétricaux au Maroc — fiche technique'
+  year: 2013
+  theme: mere-enfant
+  type: Fiche programme
+  source: ENSP (copie Common Crawl)
+  url: http://ensp.sante.gov.ma/sites/default/files/2018-05/FEMHealth.pdf
+  publisher: MSPS (ENSP)
+  note: 'Fiche d''une page de l''ENSP : objectifs, activités, financement, partenaires et retombées attendues. Le site ne répond plus ; copie du 06/04/2020 retrouvée dans l''archive publique Common Crawl.'
+  lang: fr
+  original_sha256: 78a23ed6ca8299fb22889ce48d33d645139f79342300a07075a5b79459207272
+  file: archive/mere-enfant/ensp-femhealth-gratuite-soins-obstetricaux-2011-2013.pdf
+  size: 33045
+  sha256: 78a23ed6ca8299fb22889ce48d33d645139f79342300a07075a5b79459207272
+  archived: '2026-12-30'
+  pages: 1
