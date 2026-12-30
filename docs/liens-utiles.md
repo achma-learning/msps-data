@@ -286,6 +286,20 @@ Les estimations du CIRC et de l'IHME sont **des modèles** ; les registres du Gr
 | [data.gov.ma — jeux de données du Ministère](https://data.gov.ma/data/fr/organization/ministere-de-la-sante) : liste de tous les établissements de soins de santé primaires (ESSP) et des hôpitaux publics par commune, avec leur catégorie ; effectifs du secteur privé | oui : situations fin 2025, 2024, 2022 (Excel, thème *Statistiques*) |
 | [Carte Sanitaire](https://cartesanitaire.sante.gov.ma/) : fiches nationale, régionales et provinciales (personnel, lits, équipements, ratios) | tableaux détaillés 2025 (un zip : chaque établissement avec son personnel, ses lits et ses équipements), fiches 2017-2021 ; les fiches 2025 restent à sauvegarder |
 
+### Assurance maladie, dépenses et accès aux soins
+
+| Source | Dans le wiki |
+|---|---|
+| [data.gov.ma — groupe Santé](https://data.gov.ma/data/fr/group/sante) : les jeux de données de santé de tous les organismes publics | les fichiers utiles, ci-dessous |
+| [ACAPS](https://data.gov.ma/data/fr/organization/autorite-de-controle-des-assurances-et-de-la-prevoyance-sociale) — Autorité de contrôle des assurances et de la prévoyance sociale | AMO de 2012 à 2024 : [taux de couverture](documents/acaps-amo-taux-couverture-population-2012-2024.md), [bénéficiaires](documents/acaps-amo-beneficiaires-2012-2024.md), [dépenses](documents/acaps-amo-depenses-2012-2024.md) |
+| [CNOPS](https://data.gov.ma/data/fr/organization/caisse-nationale-des-organismes-de-prevoyance-sociale) | [affections de longue durée en 2013, par maladie](documents/cnops-amo-ald-2013.md), études sur la [dialyse](documents/cnops-etude-dialyse-2006-2011.md) et l'[accouchement](documents/cnops-etude-accouchement-2007-2011.md) |
+| [CNSS](https://data.gov.ma/data/fr/organization/cnss) | [prestations servies en 2022](documents/cnss-prestations-servies-2022.md), [assurés par région et par âge en 2020](documents/cnss-assures-amo-region-age-2020.md) |
+| Ministère de l'Économie et des Finances | [indicateurs sociaux jusqu'à 2025](documents/mef-indicateurs-sociaux-2025.md) : habitants par médecin et par établissement de soins, espérance de vie |
+
+### Orienter un patient en situation de handicap
+
+[Liste des 80 centres d'orientation et d'assistance (COAPH)](documents/liste-coaph-centres-handicap.md), par région et par province, avec l'adresse et le téléphone (2024 ; vérifier par téléphone avant d'adresser un patient).
+
 ### VIH et vaccination
 
 | Source | Ce qu'on y trouve |

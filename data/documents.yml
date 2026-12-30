@@ -8284,6 +8284,8 @@ documents:
   source_page: https://www.sante.gov.ma/Reglementation/Pages/NOMENCLATURE-DES-ACTES-PROFESSIONNELS.aspx
   legal: true
   mirrors:
+  - url: https://data.gov.ma/data/fr/dataset/b8425cb6-828f-4fa9-9f02-cdd372d18f65/resource/f66d23ac-012f-4439-ac99-4beb129ce640/download/ngap-cnops-2014.pdf
+    label: Autre mise en page, 165 p. (CNOPS, data.gov.ma)
   - url: https://www.sante.gov.ma/Reglementation/Nomenclature/Documents/Arr%C3%AAt%C3%A9%20n%C2%B0%20177-06.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
   original_sha256: 3f126835a8c987cdfd8a9ba5aac0de711d0ff2f7d441b0d360390e9eff674f46
@@ -29745,6 +29747,9 @@ documents:
   size: 35328
   sha256: fb1202abd74d9d39ed2b490dead872fc617801722fb5d4bfe5ea07f4ab74255f
   archived: '2026-12-24'
+  mirrors:
+  - url: https://data.gov.ma/data/fr/dataset/0b957639-4a47-4db7-abf9-8cb7a0ce603b/resource/4a400757-4921-411f-a48a-70596e546933/download/offre-privees-2013.xls
+    label: Même tableau (data.gov.ma)
 - id: carte-sanitaire-fiche-nationale-2021
   title: Carte Sanitaire — Fiche nationale sur l'offre de soins de santé existante, année 2021 (4e trimestre)
   year: 2021
@@ -40377,3 +40382,538 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Documents/2026/12/BEH-G&IRA__Sem51-2026.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+- id: acaps-amo-taux-couverture-population-2012-2024
+  title: Assurance maladie obligatoire (AMO) — taux de couverture de la population marocaine, 2012-2024
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — ACAPS
+  url: https://data.gov.ma/data/fr/dataset/0742d1ff-1b3e-4eb7-880a-6c1b3130cbfc/resource/6e0fc371-4f7f-4a51-93a5-ea4232158d59/download/amo_couverture_population_marocaine_2012-2024.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/taux-de-couverture-de-la-population-marocaine-par-l-amo
+  publisher: ACAPS
+  note: 'Part de la population couverte par l''AMO, année par année : 19,7 % en 2012, 32,1 % en 2022, 44,3 % en 2023 et 77,1 % en 2024, première année où le fichier compte les ayants droit d''AMO Tadamon.'
+  lang: fr
+  original_sha256: 63c1772286bb903f527bf80a4c1bd2bd69c58c54c61493339280d224c3c8434f
+  file: archive/statistiques/acaps-amo-taux-couverture-population-2012-2024.xlsx
+  size: 9573
+  sha256: 63c1772286bb903f527bf80a4c1bd2bd69c58c54c61493339280d224c3c8434f
+  archived: '2026-12-30'
+- id: acaps-amo-beneficiaires-2012-2024
+  title: Assurance maladie obligatoire (AMO) — nombre total de bénéficiaires, 2012-2024
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — ACAPS
+  url: https://data.gov.ma/data/fr/dataset/45cacb19-93a1-47b8-a2e8-4b87454bfc50/resource/85eca9a7-84cd-4278-842f-de06b6c48227/download/amo_beneficiaires_2012-2024.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/beneficiaires-des-regimes-amo
+  publisher: ACAPS
+  note: 'Assurés et ayants droit de tous les régimes : 6,5 millions en 2012, 16,4 millions en 2023, 28,3 millions en 2024. Le chiffre de 2023 est révisé (16,1 millions dans la publication précédente).'
+  lang: fr
+  original_sha256: fbcca0ea40551ae05ba784e372c32f00633ef021e158a8b94dc63179141495c7
+  file: archive/statistiques/acaps-amo-beneficiaires-2012-2024.xlsx
+  size: 9486
+  sha256: fbcca0ea40551ae05ba784e372c32f00633ef021e158a8b94dc63179141495c7
+  archived: '2026-12-30'
+- id: acaps-amo-assures-par-regime-2012-2024
+  title: Assurance maladie obligatoire (AMO) — assurés par régime, 2012-2024
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — ACAPS
+  url: https://data.gov.ma/data/fr/dataset/1a2dc15d-163a-44ab-bd34-921ff2b12b75/resource/fb4d51bc-c243-436a-9cd2-456fda074db3/download/amo_assures_2012-2024.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/assures-des-regimes-amo
+  publisher: ACAPS
+  note: 'Assurés de chaque régime : CNOPS, étudiants, CNSS, travailleurs non salariés (TNS), AMO Achamil et AMO Tadamon (4,1 millions d''assurés en 2024).'
+  lang: fr
+  original_sha256: 322a89f2cba306b8a343d98bd3fb00281f2a21a7aaa39ea76885c454cbf264a7
+  file: archive/statistiques/acaps-amo-assures-par-regime-2012-2024.xlsx
+  size: 10458
+  sha256: 322a89f2cba306b8a343d98bd3fb00281f2a21a7aaa39ea76885c454cbf264a7
+  archived: '2026-12-30'
+- id: acaps-amo-ayants-droit-par-regime-2012-2024
+  title: Assurance maladie obligatoire (AMO) — ayants droit par régime, 2012-2024
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — ACAPS
+  url: https://data.gov.ma/data/fr/dataset/4c763c8f-8473-4101-8fc1-ed13ca36a992/resource/5eba5436-2a5a-4fd7-8603-b8594a5a6968/download/amo_ayants_droit_2012-2024.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/ayants-droit-des-regimes-amo
+  publisher: ACAPS
+  note: 'Conjoints et enfants couverts, par régime : CNOPS, CNSS, TNS, AMO Achamil et AMO Tadamon (7,0 millions en 2024, première année renseignée).'
+  lang: fr
+  original_sha256: 9fe0daa363fe63e964979a6cb41330453b188bb98f43e363bf4a1696b8119053
+  file: archive/statistiques/acaps-amo-ayants-droit-par-regime-2012-2024.xlsx
+  size: 10342
+  sha256: 9fe0daa363fe63e964979a6cb41330453b188bb98f43e363bf4a1696b8119053
+  archived: '2026-12-30'
+- id: acaps-amo-ressources-2012-2024
+  title: Assurance maladie obligatoire (AMO) — ressources des régimes, 2012-2024
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — ACAPS
+  url: https://data.gov.ma/data/fr/dataset/648e0364-4539-4faf-ad1d-de9a6f477a8f/resource/24fc49b9-7ff6-46a3-a426-e4abdab339bf/download/amo_ressources_2012-2024.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/ressources-des-regimes-amo
+  publisher: ACAPS
+  note: 'En millions de dirhams : cotisations patronales, salariales et des pensionnés, produits techniques et financiers.'
+  lang: fr
+  original_sha256: a40fdda4a5eced3cc8a2b3b0ce883df12efac17989a900b7853ec95cdadbbf11
+  file: archive/statistiques/acaps-amo-ressources-2012-2024.xlsx
+  size: 11433
+  sha256: a40fdda4a5eced3cc8a2b3b0ce883df12efac17989a900b7853ec95cdadbbf11
+  archived: '2026-12-30'
+- id: acaps-amo-depenses-2012-2024
+  title: Assurance maladie obligatoire (AMO) — dépenses des régimes, 2012-2024
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — ACAPS
+  url: https://data.gov.ma/data/fr/dataset/7da1438f-b6f8-4e13-9527-54d26ff7c387/resource/fa961c53-9001-4430-b23e-0e7f6081236d/download/depenses-regimes-amo_2012-2024.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/depenses-des-regimes-amo
+  publisher: ACAPS
+  note: 'En millions de dirhams : prestations et frais (5 286 en 2012, 27 068 en 2024), charges d''exploitation et charges des placements.'
+  lang: fr
+  original_sha256: bb4ac0cf43fcc63b4bb9aa19a2e58dfaae4bdb02686b0d189e6569cafd55f3ac
+  file: archive/statistiques/acaps-amo-depenses-2012-2024.xlsx
+  size: 11446
+  sha256: bb4ac0cf43fcc63b4bb9aa19a2e58dfaae4bdb02686b0d189e6569cafd55f3ac
+  archived: '2026-12-30'
+- id: acaps-amo-reserves-2012-2024
+  title: Assurance maladie obligatoire (AMO) — réserves des régimes, 2012-2024
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — ACAPS
+  url: https://data.gov.ma/data/fr/dataset/585c2fdd-9d51-4ed8-aca2-5f193e64cf36/resource/255120e0-4397-4083-913a-86d73e87088b/download/amo_reserves_2012-2024.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/reserves-des-regimes-amo
+  publisher: ACAPS
+  note: 'En millions de dirhams : excédents cumulés, réserve de sécurité et provisions pour sinistres à payer.'
+  lang: fr
+  original_sha256: 37e1bcbfe3a20b9b08089f0f31c41e867fbf62649b20ee99a0628b2f05414769
+  file: archive/statistiques/acaps-amo-reserves-2012-2024.xlsx
+  size: 10437
+  sha256: 37e1bcbfe3a20b9b08089f0f31c41e867fbf62649b20ee99a0628b2f05414769
+  archived: '2026-12-30'
+- id: acaps-amo-statistiques-2012-2023
+  title: Statistiques de l'assurance maladie obligatoire de base, 2012-2023
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — ACAPS
+  url: https://data.gov.ma/data/fr/dataset/64cc1126-a0ad-489d-80c4-ee87408ea276/resource/2977ac9f-ea46-4f84-8315-15af0a863775/download/statistiques-assurance-maladie-obligatoire-de-base-2023.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/statistiques-de-l-assurance-maladie-obligatoire-de-base-2012-2021
+  publisher: ACAPS
+  note: 'Tableaux réunis en un fichier : bénéficiaires, assurés actifs et retraités, ayants droit, cotisations, prestations et réserves. Les fichiers 2012-2024 révisent une partie des chiffres de 2023.'
+  lang: fr
+  original_sha256: 4adfd49cf6ff25d27e38a1d68f99bbac40fbe77f8284c7e680fb3bf6d6cd6023
+  file: archive/statistiques/acaps-amo-statistiques-2012-2023.xlsx
+  size: 16259
+  sha256: 4adfd49cf6ff25d27e38a1d68f99bbac40fbe77f8284c7e680fb3bf6d6cd6023
+  archived: '2026-12-30'
+- id: acaps-amo-principaux-indicateurs-2023
+  title: Principaux indicateurs de l'assurance maladie obligatoire de base — 2023
+  year: 2025
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — ACAPS
+  url: https://data.gov.ma/data/dataset/c669161f-9093-4939-b615-96182db3b439/resource/c629ed7c-8b7b-4b85-809d-382be8ffb3f5/download/principaux-indicateurs-de-lassurance-maladie-obligatoire-de-base-2023.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/principaux-indicateurs-de-l-assurance-maladie-obligatoire-de-base-annee-2021
+  publisher: ACAPS
+  note: 'Une page : bénéficiaires, assurés, taux de couverture de la population et des actifs occupés, cotisations, prestations, solde.'
+  lang: fr
+  original_sha256: 58ff8d268c82be8afeaf82a546d4c31ea4561eed5b94839e88e8bf15596895a7
+  file: archive/statistiques/acaps-amo-principaux-indicateurs-2023.xlsx
+  size: 9861
+  sha256: 58ff8d268c82be8afeaf82a546d4c31ea4561eed5b94839e88e8bf15596895a7
+  archived: '2026-12-30'
+- id: acaps-amo-principaux-indicateurs-2021
+  title: Principaux indicateurs de l'assurance maladie obligatoire de base — 2021
+  year: 2024
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — ACAPS
+  url: https://data.gov.ma/data/dataset/c669161f-9093-4939-b615-96182db3b439/resource/45dc0f80-8b31-42ce-af3a-24ef2f1873ee/download/principaux-indicateurs-de-lassurance-maladie-obligatoire-de-base-2021.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/principaux-indicateurs-de-l-assurance-maladie-obligatoire-de-base-annee-2021
+  publisher: ACAPS
+  note: 'Une page : 11,3 millions de bénéficiaires et 31,2 % de la population couverte en 2021, cotisations, prestations, solde.'
+  lang: fr
+  original_sha256: 7a65fb3c95d18254c54475d02065f6ff7f0d0b4753aacdf8934e4ad6b7a5ab0f
+  file: archive/statistiques/acaps-amo-principaux-indicateurs-2021.xlsx
+  size: 10304
+  sha256: 7a65fb3c95d18254c54475d02065f6ff7f0d0b4753aacdf8934e4ad6b7a5ab0f
+  archived: '2026-12-30'
+- id: cnops-amo-population-couverte-2013
+  title: CNOPS — population couverte par l'AMO en 2013
+  year: 2014
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — CNOPS
+  url: https://data.gov.ma/data/fr/dataset/643082b9-ae27-44d8-b215-95fa2be00cd9/resource/ee93a1a6-43df-4ca8-8fef-39187205d74a/download/cnopspopulations-cnops-2014.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/assurance-maladie-obligatoire
+  publisher: CNOPS
+  note: Assurés et ayants droit du secteur public par employeur, âge, sexe, région (découpage de 16 régions) et tranche de salaire.
+  lang: fr
+  original_sha256: e35a9df592b72cbeec8b391e311688eead78601a18c59b68b48e72a63a74ec5c
+  file: archive/statistiques/cnops-amo-population-couverte-2013.xlsx
+  size: 27681
+  sha256: e35a9df592b72cbeec8b391e311688eead78601a18c59b68b48e72a63a74ec5c
+  archived: '2026-12-30'
+- id: cnops-amo-cotisations-depenses-2013
+  title: CNOPS — cotisations et dépenses de l'AMO en 2013, par âge, région et famille de soins
+  year: 2014
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — CNOPS
+  url: https://data.gov.ma/data/fr/dataset/643082b9-ae27-44d8-b215-95fa2be00cd9/resource/e657c39d-8ebc-4ed0-bfca-be82074c9ea5/download/financementcotisations-cnops-2014.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/assurance-maladie-obligatoire
+  publisher: CNOPS
+  note: Dépenses par famille de soins (consultations du généraliste et du spécialiste, biologie, imagerie…), par secteur public ou privé, par âge et par région.
+  lang: fr
+  original_sha256: 00fb80d620f14d5d17a8def5bad0c35ba8489a8d0226ccdd2f39a36f808e6cc4
+  file: archive/statistiques/cnops-amo-cotisations-depenses-2013.xlsx
+  size: 32482
+  sha256: 00fb80d620f14d5d17a8def5bad0c35ba8489a8d0226ccdd2f39a36f808e6cc4
+  archived: '2026-12-30'
+- id: cnops-amo-ald-2013
+  title: 'CNOPS — affections de longue durée (ALD) en 2013 : effectifs et dépenses par maladie, âge et région'
+  year: 2014
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — CNOPS
+  url: https://data.gov.ma/data/fr/dataset/643082b9-ae27-44d8-b215-95fa2be00cd9/resource/dc31fd96-6b47-4c93-8d25-8565af74f719/download/financementald-cnops-2014.xls
+  source_page: https://data.gov.ma/data/fr/dataset/assurance-maladie-obligatoire
+  publisher: CNOPS
+  note: 'Pour chaque ALD : nombre de patients (hommes, femmes ; actifs, pensionnés) et dépenses. Le portail publie aussi le tableau par maladie dans un fichier à part, au contenu identique.'
+  lang: fr
+  original_sha256: 862684dc69a42d74711ef12aded6b9f0865ea8743c17f3c6b327a53676296c3f
+  file: archive/statistiques/cnops-amo-ald-2013.xls
+  size: 77312
+  sha256: 862684dc69a42d74711ef12aded6b9f0865ea8743c17f3c6b327a53676296c3f
+  archived: '2026-12-30'
+  mirrors:
+  - url: https://data.gov.ma/data/fr/dataset/643082b9-ae27-44d8-b215-95fa2be00cd9/resource/8c5381c3-983a-4fd3-81b9-11af6fc43f30/download/depensesparald-cnops-2014.xlsx
+    label: Tableau par maladie seul (data.gov.ma)
+- id: cnops-etude-dialyse-2006-2011
+  title: Analyse du poste de la dialyse sur la période 2006-2011 (CNOPS)
+  year: 2012
+  theme: mnt
+  type: Enquête / Étude
+  source: data.gov.ma — CNOPS
+  url: https://data.gov.ma/data/fr/dataset/5e5ef90d-3602-4ba4-9af7-fa56c66ceb4f/resource/4e95455a-47bd-4f78-aae8-b313e6d6ea5d/download/etude-du-traitement-par-dialyse-cnops-2014.doc
+  source_page: https://data.gov.ma/data/fr/dataset/dialyse
+  publisher: CNOPS
+  note: 'Étude du Département des études et de l''actuariat : population dialysée assurée à la CNOPS (âge, sexe, région, polypathologie) et dépenses par technique et par prestataire. Fichier Word.'
+  lang: fr
+  original_sha256: c4c61e34366888331ad901c41e5b271b56a896e994305ee1058a1b962f751916
+  file: archive/mnt/cnops-etude-dialyse-2006-2011.doc
+  size: 971264
+  sha256: c4c61e34366888331ad901c41e5b271b56a896e994305ee1058a1b962f751916
+  archived: '2026-12-30'
+- id: cnops-etude-accouchement-2007-2011
+  title: Analyse du poste accouchement sur la période 2007-2011 (CNOPS)
+  year: 2012
+  theme: mere-enfant
+  type: Enquête / Étude
+  source: data.gov.ma — CNOPS
+  url: https://data.gov.ma/data/fr/dataset/c09970e0-ee9c-4978-af13-4b8839259059/resource/d99d171e-4947-4078-925a-28db60cafa34/download/analyse-du-poste-accouchement-cnops-2014.doc
+  source_page: https://data.gov.ma/data/fr/dataset/accouchement
+  publisher: CNOPS
+  note: 'Accouchements des assurées de la CNOPS : voie basse et césarienne, secteur public et privé, région, mutuelle, dépenses. Fichier Word.'
+  lang: fr
+  original_sha256: 161b9d9bc17cda3b1e8f4a7a8e97d300f7d118d5270f2a8d8083ca74c37c194b
+  file: archive/mere-enfant/cnops-etude-accouchement-2007-2011.doc
+  size: 2260992
+  sha256: 161b9d9bc17cda3b1e8f4a7a8e97d300f7d118d5270f2a8d8083ca74c37c194b
+  archived: '2026-12-30'
+- id: cnops-referentiel-medicaments-2014
+  title: Référentiel des médicaments de la CNOPS — prix, princeps ou générique, taux de remboursement (2014)
+  year: 2014
+  theme: pharmacie
+  type: Référentiel
+  source: data.gov.ma — CNOPS
+  url: https://data.gov.ma/data/fr/dataset/2cdfd9f4-289d-4e9a-8998-50bd03f8e874/resource/094733f5-5434-4163-b837-df0e7b665127/download/ref-des-medicaments-cnops-2014.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/referentiel-des-medicaments
+  publisher: CNOPS
+  note: '5 917 présentations : code, nom, DCI, dosage, forme, prix public (PPV), prix hôpital, base et taux de remboursement. Prix et taux anciens : à ne pas utiliser pour prescrire aujourd''hui.'
+  lang: fr
+  original_sha256: e625e9f1db6193cde2db9f39853f2261d3a5c1bae03d1cbc4ac4809013f650d3
+  file: archive/pharmacie/cnops-referentiel-medicaments-2014.xlsx
+  size: 530243
+  sha256: e625e9f1db6193cde2db9f39853f2261d3a5c1bae03d1cbc4ac4809013f650d3
+  archived: '2026-12-30'
+- id: cnops-dispositifs-medicaux-remboursables-2014
+  title: Dispositifs médicaux admis au remboursement par la CNOPS (2014)
+  year: 2014
+  theme: pharmacie
+  type: Référentiel
+  source: data.gov.ma — CNOPS
+  url: https://data.gov.ma/data/fr/dataset/7d4d4b8f-27ee-4fe8-8006-6ce48a510585/resource/7d0d27dc-16cd-406b-9e79-a85486b2d6b4/download/dispositifs-medicaux-admis-au-remboursement-cnops-2014.xls
+  source_page: https://data.gov.ma/data/fr/dataset/dispositifs-medicaux-admis-au-rembourssement
+  publisher: CNOPS
+  note: Codes CNOPS et ANAM, tarif national de référence, accord préalable et pièces à fournir pour chaque dispositif (oxygénothérapie, prothèses, orthèses…). Tarifs de 2014.
+  lang: fr
+  original_sha256: 8322e3ef65f23397b802f8f33462616833c4a6d6ffc42c08768814c4aee28600
+  file: archive/pharmacie/cnops-dispositifs-medicaux-remboursables-2014.xls
+  size: 215040
+  sha256: 8322e3ef65f23397b802f8f33462616833c4a6d6ffc42c08768814c4aee28600
+  archived: '2026-12-30'
+- id: cnss-assures-amo-region-age-2020
+  title: CNSS — salariés déclarés et assurés de l'AMO par région et par âge, 2020
+  year: 2021
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — CNSS
+  url: https://data.gov.ma/data/fr/dataset/b5407a86-d21b-49cc-a759-ce611891fccc/resource/e9012df4-4965-488d-84b8-be9b1d32f202/download/donnees-2020-open-data_25102021.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/indicateurs-sur-les-declarations-de-salaires-effectuees-au-titre-de-l-annee-2020
+  publisher: CNSS
+  note: 2 983 708 assurés actifs et 588 461 pensionnés éligibles à l'AMO de la CNSS ; actifs par région et par tranche d'âge.
+  lang: fr
+  original_sha256: d92bee8bc8514fd41e9cf912fc24901d7c04ffff9eaa162bfb2071581478a651
+  file: archive/statistiques/cnss-assures-amo-region-age-2020.xlsx
+  size: 11921
+  sha256: d92bee8bc8514fd41e9cf912fc24901d7c04ffff9eaa162bfb2071581478a651
+  archived: '2026-12-30'
+- id: cnss-prestations-servies-2022
+  title: CNSS — prestations servies en 2022 (maladie, maternité, décès, retraite…)
+  year: 2023
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — CNSS
+  url: https://data.gov.ma/data/fr/dataset/4f030050-5a31-42be-bb4f-570d24eab9a6/resource/658fc2f3-be88-45b9-8a74-098cbd43b60b/download/prestations-servies_2022.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/prestations-de-services-de-la-cnss-en-2022
+  publisher: CNSS
+  note: 'Bénéficiaires et dépenses par prestation : 152 020 personnes indemnisées pour maladie et 32 509 pour maternité en 2022.'
+  lang: fr
+  original_sha256: c60e426f3e687452d88b8d7eace188b1de83bbdbb01a8d01436ac6b957455578
+  file: archive/statistiques/cnss-prestations-servies-2022.xlsx
+  size: 11401
+  sha256: c60e426f3e687452d88b8d7eace188b1de83bbdbb01a8d01436ac6b957455578
+  archived: '2026-12-30'
+- id: cnss-prestations-servies-2021
+  title: CNSS — prestations servies en 2021 (maladie, maternité, décès, retraite…)
+  year: 2022
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — CNSS
+  url: https://data.gov.ma/data/fr/dataset/e9e5aedc-502c-4c31-b9f5-fd056c9f8d9e/resource/c713fee2-a680-4472-9fae-c2aa6bbd6f02/download/prestations-servies_2021.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/prestations-de-services-de-la-cnss-en-2021
+  publisher: CNSS
+  note: 'Bénéficiaires et dépenses par prestation : 134 810 personnes indemnisées pour maladie et 30 788 pour maternité en 2021.'
+  lang: fr
+  original_sha256: 1940cc8339076ad7a90464a44c03f67efe715690da9a987238c6ec8e055e4cf7
+  file: archive/statistiques/cnss-prestations-servies-2021.xlsx
+  size: 10443
+  sha256: 1940cc8339076ad7a90464a44c03f67efe715690da9a987238c6ec8e055e4cf7
+  archived: '2026-12-30'
+- id: cnss-affilies-par-region-2021
+  title: CNSS — entreprises affiliées par région, décembre 2021
+  year: 2021
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — CNSS
+  url: https://data.gov.ma/data/fr/dataset/1a495dc9-71ca-40c5-9e0b-a75a10419b33/resource/cd22b17d-c03f-41c7-9abe-9fb9e3d06ce9/download/indicateur-sur-la-repartition-des-affilies-par-region.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/indicateur-sur-la-repartition-des-affilies-par-region-decembre-2021
+  publisher: CNSS
+  note: Nombre d'affiliés (employeurs) déclarant des salariés, par région. Classé par le portail dans son groupe Santé ; ce ne sont pas des assurés.
+  lang: fr
+  original_sha256: 209f38700ccc9fcec123df9c864af069d804a1839f0d91f63c0e4f00e6e264cd
+  file: archive/statistiques/cnss-affilies-par-region-2021.xlsx
+  size: 12176
+  sha256: 209f38700ccc9fcec123df9c864af069d804a1839f0d91f63c0e4f00e6e264cd
+  archived: '2026-12-30'
+- id: cnss-affilies-par-secteur-2021
+  title: CNSS — entreprises affiliées par secteur d'activité, décembre 2021
+  year: 2021
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — CNSS
+  url: https://data.gov.ma/data/fr/dataset/c10dc661-a2fe-4b29-add7-e5436bf69d07/resource/faaef531-f5ad-4ec6-a78a-72492e2e8247/download/indicateur-sur-la-repartition-des-affilies-par-secteur-dactivite.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/indicateur-sur-la-repartition-des-affilies-par-secteur-d-activite-decembre-2021
+  publisher: CNSS
+  note: Nombre d'affiliés (employeurs) déclarant des salariés, par secteur, dont la santé et l'action sociale. Classé par le portail dans son groupe Santé ; ce ne sont pas des assurés.
+  lang: fr
+  original_sha256: e6e128bfacc3d021c0d9102d6cd6293b14ba3f38258d75b23231b4884a67053b
+  file: archive/statistiques/cnss-affilies-par-secteur-2021.xlsx
+  size: 13030
+  sha256: e6e128bfacc3d021c0d9102d6cd6293b14ba3f38258d75b23231b4884a67053b
+  archived: '2026-12-30'
+- id: liste-agences-cnss-2011
+  title: Liste des agences de la CNSS (2011)
+  year: 2011
+  theme: organisation
+  type: Document
+  source: data.gov.ma — Ministère de la Santé et de la Protection sociale
+  url: https://data.gov.ma/data/ar/dataset/2b54ba83-70a2-46f7-a541-43b83f6913d3/resource/ab5017f8-0529-49a3-8518-8a814522e804/download/agences-cnss-2011.xls
+  source_page: https://data.gov.ma/data/fr/dataset/les-listes-des-agences-cnss
+  note: 'Adresses des agences de la CNSS en 2011, publiées par le Ministère de la Santé. Liste ancienne : vérifier l''adresse auprès de la CNSS avant d''orienter un patient.'
+  lang: fr
+  original_sha256: 0520cab073935ee596646c60f0bd13df8a54abb9e00771f2a0dd08e7a2abc4a8
+  file: archive/organisation/liste-agences-cnss-2011.xls
+  size: 43008
+  sha256: 0520cab073935ee596646c60f0bd13df8a54abb9e00771f2a0dd08e7a2abc4a8
+  archived: '2026-12-30'
+- id: cnra-rentes-accidents-travail-2020-2025
+  title: Rentes des accidents du travail — principaux indicateurs, 2020-2025 (CNRA)
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — CNRA
+  url: https://data.gov.ma/data/fr/dataset/36fe8b98-92fb-42ff-91d6-cb330810bd20/resource/a39f05e3-8cae-4b6a-b885-aa38dd1b88a5/download/principaux-indicateurs-des-rentes-des-accidents-du-travail.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/principaux-indicateurs-des-rentes-des-accidents-du-travail
+  publisher: CNRA
+  note: 'Dossiers reçus, capitaux, bénéficiaires et prestations réglées par la Caisse nationale de retraites et d''assurances : 74 816 bénéficiaires en 2025.'
+  lang: fr
+  original_sha256: 7de6d33e5192ee4288cc4dc61d88ae91d21168753827a496ab91d8238c6db2dc
+  file: archive/statistiques/cnra-rentes-accidents-travail-2020-2025.xlsx
+  size: 10690
+  sha256: 7de6d33e5192ee4288cc4dc61d88ae91d21168753827a496ab91d8238c6db2dc
+  archived: '2026-12-30'
+- id: mef-indicateurs-sociaux-2025
+  title: Indicateurs sociaux du Maroc — démographie, santé, emploi, éducation, niveau de vie (données jusqu'à 2025)
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de l'Économie et des Finances
+  url: https://data.gov.ma/data/fr/dataset/33eb241e-28a7-4156-bb05-09148308e7ab/resource/452b9bd2-32e7-46b3-876e-80e5f1a19c32/download/indicateurs-sociaux_fr_2025.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/indicateurs-sociaux-2012-2024
+  publisher: Ministère de l'Économie et des Finances
+  note: 'Partie Santé (7.4) : habitants par médecin (1 156 en 2025), habitants par établissement de soins de base, journées d''hospitalisation, espérance de vie (77,2 ans en 2024), prévalence contraceptive.'
+  lang: fr
+  original_sha256: 538b3cd7cfaee345bd7a33db857f25b7c8db67a55d58e2d45188ae5e25ad5a8f
+  file: archive/statistiques/mef-indicateurs-sociaux-2025.xlsx
+  size: 61813
+  sha256: 538b3cd7cfaee345bd7a33db857f25b7c8db67a55d58e2d45188ae5e25ad5a8f
+  archived: '2026-12-30'
+- id: mef-indicateurs-sociaux-2025-ar
+  title: المؤشرات الاجتماعية (Indicateurs sociaux du Maroc — données jusqu'à 2025, version arabe)
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de l'Économie et des Finances
+  url: https://data.gov.ma/data/fr/dataset/33eb241e-28a7-4156-bb05-09148308e7ab/resource/351ff3b4-7294-47e8-bff0-8b0c253b750b/download/indicateurs-sociaux_ar_2025.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/indicateurs-sociaux-2012-2024
+  publisher: Ministère de l'Économie et des Finances
+  note: Même tableau que la version française, libellés en arabe et en français.
+  lang: fr+ar
+  original_sha256: 8ed9a6db29cffc4c8c4e63254b4ebeb17a0d18241541e92fd84051a5b8463469
+  file: archive/statistiques/mef-indicateurs-sociaux-2025-ar.xlsx
+  size: 66328
+  sha256: 8ed9a6db29cffc4c8c4e63254b4ebeb17a0d18241541e92fd84051a5b8463469
+  archived: '2026-12-30'
+- id: mef-indicateurs-sociaux-2024
+  title: Indicateurs sociaux du Maroc — démographie, santé, emploi, éducation, niveau de vie (données jusqu'à 2024)
+  year: 2023
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de l'Économie et des Finances
+  url: https://data.gov.ma/data/fr/dataset/33eb241e-28a7-4156-bb05-09148308e7ab/resource/4cfc0a3d-1403-4d3d-9b2c-4985a697030f/download/indicateurs-sociaux_fr.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/indicateurs-sociaux-2012-2024
+  publisher: Ministère de l'Économie et des Finances
+  note: 'Édition précédente, gardée pour ses années 2012 à 2019. Mise en ligne en octobre 2023 : la population de 2024 y est une projection.'
+  lang: fr
+  original_sha256: a4f939fcd74adc3308a9aaf531539596b0af95b7d264130b9b39ba220d0bac2e
+  file: archive/statistiques/mef-indicateurs-sociaux-2024.xlsx
+  size: 103430
+  sha256: a4f939fcd74adc3308a9aaf531539596b0af95b7d264130b9b39ba220d0bac2e
+  archived: '2026-12-30'
+- id: mef-indicateurs-sociaux-2024-ar
+  title: المؤشرات الاجتماعية (Indicateurs sociaux du Maroc — données jusqu'à 2024, version arabe)
+  year: 2023
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de l'Économie et des Finances
+  url: https://data.gov.ma/data/fr/dataset/33eb241e-28a7-4156-bb05-09148308e7ab/resource/44724089-4883-4a20-8cea-6ad528298aea/download/indicateurs-sociaux_ar.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/indicateurs-sociaux-2012-2024
+  publisher: Ministère de l'Économie et des Finances
+  note: Même tableau que la version française de 2023, libellés en arabe et en français.
+  lang: fr+ar
+  original_sha256: e436cdd93b03859ffd923768a7e089f943a13bcfd6f1640c06f8c88c70d7cc81
+  file: archive/statistiques/mef-indicateurs-sociaux-2024-ar.xlsx
+  size: 102966
+  sha256: e436cdd93b03859ffd923768a7e089f943a13bcfd6f1640c06f8c88c70d7cc81
+  archived: '2026-12-30'
+- id: mef-indicateurs-sante-2002-2012
+  title: 'Indicateurs sociaux : Santé, 2002-2012'
+  year: 2014
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — Ministère de l'Économie et des Finances
+  url: https://data.gov.ma/data/fr/dataset/bd28fd74-6c46-4cf1-a7da-7c1f840edc85/resource/122f8c95-18fe-43c2-8876-ae1066ef72ea/download/indic-soc-sante-mef-2014-3.xls
+  source_page: https://data.gov.ma/data/fr/dataset/indicateurs-sociaux-sante
+  publisher: Ministère de l'Économie et des Finances
+  note: Habitants par médecin, par infirmier et par établissement de soins de base, journées d'hospitalisation, espérance de vie.
+  lang: fr
+  original_sha256: 3c14038999dfd69b7b20203b4976da38d1afb14f2a155a0fb4d19e0275d74922
+  file: archive/statistiques/mef-indicateurs-sante-2002-2012.xls
+  size: 40960
+  sha256: 3c14038999dfd69b7b20203b4976da38d1afb14f2a155a0fb4d19e0275d74922
+  archived: '2026-12-30'
+- id: hcp-couverture-maladie-salaries-2011-2025
+  title: Salariés de 15 ans et plus couverts par une assurance maladie liée à leur emploi, 2011-2025
+  year: 2026
+  theme: statistiques
+  type: Statistiques
+  source: data.gov.ma — HCP
+  url: https://data.gov.ma/data/dataset/a0abac37-aa76-46b3-880b-d85927ddecd0/resource/d2bd1d1c-d419-4a64-94f0-3ac8342150e2/download/i_i2865_data.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/data_i2865
+  publisher: HCP
+  note: '47,0 % en 2025 (hommes 42,7 %, femmes 64,2 %), enquête nationale sur l''emploi. Attention : dans le fichier, les lignes hommes et femmes semblent inversées de 2011 à 2013.'
+  lang: fr
+  original_sha256: 724436399214c9216b51e671631d50f6f00ac10be49d0f61e6055738d2afce7f
+  file: archive/statistiques/hcp-couverture-maladie-salaries-2011-2025.xlsx
+  size: 3925
+  sha256: 724436399214c9216b51e671631d50f6f00ac10be49d0f61e6055738d2afce7f
+  archived: '2026-12-30'
+  mirrors:
+  - url: https://data.gov.ma/data/dataset/a0abac37-aa76-46b3-880b-d85927ddecd0/resource/1cc9b046-69e9-4ee6-9efd-3288a8febb40/download/i_i2865_metadata.xlsx
+    label: Définition de l’indicateur (HCP, Excel)
+- id: liste-coaph-centres-handicap
+  title: 'مراكز التوجيه والمساعدة للأشخاص في وضعية إعاقة (Centres d''orientation et d''assistance des personnes en situation de handicap — COAPH : adresses et téléphones)'
+  year: 2024
+  theme: organisation
+  type: Document
+  source: data.gov.ma — Ministère de la Solidarité
+  url: https://data.gov.ma/data/fr/dataset/200f59f8-1904-4f36-8a11-f1fa38f9f69e/resource/c7edf103-e035-4a33-8957-ea4da820f474/download/-.xlsx
+  source_page: https://data.gov.ma/data/fr/dataset/liste-des-centres-d-orientation-et-d-assistance-des-personnes-en-situation-de-handicap-coaph
+  publisher: Ministère de la Solidarité
+  note: '80 centres par région et par province, avec l''adresse et le téléphone : où orienter un patient en situation de handicap.'
+  lang: ar
+  original_sha256: 6e00e7fd9fe66b6c3aa17723c03ef1a0e0e8ba726dedf8a8de1c4c99b89efe9b
+  file: archive/organisation/liste-coaph-centres-handicap.xlsx
+  size: 13179
+  sha256: 6e00e7fd9fe66b6c3aa17723c03ef1a0e0e8ba726dedf8a8de1c4c99b89efe9b
+  archived: '2026-12-30'
+- id: mediateur-gouvernance-secteur-sante
+  title: حكامة القطاع الصحي بالمغرب (La gouvernance du secteur de la santé au Maroc — synthèse des recommandations des institutions)
+  year: 2026
+  theme: organisation
+  type: Rapport
+  source: data.gov.ma — Médiateur du Royaume
+  url: https://data.gov.ma/data/fr/dataset/a21f247c-bb3a-40f3-b7bc-ef604943cee0/resource/6844aad1-55bb-4169-9579-33f8bb4aed24/download/-.pdf
+  source_page: https://data.gov.ma/data/fr/dataset/publications-et-recherches-de-l-institution-du-mediateur-du-royaume
+  publisher: Médiateur du Royaume
+  note: Lecture d'ensemble des recommandations du Médiateur, du Conseil économique, social et environnemental, du Conseil national des droits de l'Homme et du Parlement sur la réforme du système de santé.
+  lang: ar
+  original_sha256: aed1b5a2c93369efcc7e8a9f3bcdb80655f1429708bb0999a3818ffa135c3b16
+  file: archive/organisation/mediateur-gouvernance-secteur-sante.pdf
+  size: 492277
+  sha256: aed1b5a2c93369efcc7e8a9f3bcdb80655f1429708bb0999a3818ffa135c3b16
+  archived: '2026-12-30'
+  pages: 85
+- id: mediateur-gouvernance-etablissements-sante
+  title: حكامة المرافق الصحية كمدخل لتجويد العرض الصحي (La gouvernance des établissements de santé, pour une meilleure offre de soins)
+  year: 2026
+  theme: organisation
+  type: Document
+  source: data.gov.ma — Médiateur du Royaume
+  url: https://data.gov.ma/data/fr/dataset/a21f247c-bb3a-40f3-b7bc-ef604943cee0/resource/9939f4dc-365b-4b9a-b5bb-2c3e47e501e8/download/-_4.pdf
+  source_page: https://data.gov.ma/data/fr/dataset/publications-et-recherches-de-l-institution-du-mediateur-du-royaume
+  publisher: Médiateur du Royaume
+  note: Note de 13 pages sur le droit à la santé, l'accès aux soins et la gouvernance des établissements.
+  lang: ar
+  original_sha256: fa22afdb8fe5c024783a8f880d2dd04bc0f92512d43b3ab34cd5a44766abdcc7
+  file: archive/organisation/mediateur-gouvernance-etablissements-sante.pdf
+  size: 1386492
+  sha256: fa22afdb8fe5c024783a8f880d2dd04bc0f92512d43b3ab34cd5a44766abdcc7
+  archived: '2026-12-30'
+  pages: 13
