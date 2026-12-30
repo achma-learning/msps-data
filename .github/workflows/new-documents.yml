@@ -3,6 +3,11 @@ name: "New documents on the ministry's sites"
 # documents the wiki lacks. It changes no file: a person (or Claude) checks each one, then adds it.
 on:
   workflow_dispatch:
+    inputs:
+      library:
+        description: "Also list every file of the sante.gov.ma libraries, linked from a page or not (slow)"
+        type: boolean
+        default: false
   schedule:
     - cron: "23 5 * * 1"
   pull_request:  # when the check itself changes: run it, but leave the issues alone
@@ -14,7 +19,7 @@ concurrency: { group: "new-documents-${{ github.ref }}", cancel-in-progress: fal
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,8 +36,22 @@ jobs:
         run: |
           python3 scripts/crawl_sources.py --all --dry-run --report new.md
           cat new.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Read the document libraries
+        if: inputs.library
+        run: |
+          python3 scripts/sharepoint_list.py | tee library.txt
+          { echo "## Bibliothèques de sante.gov.ma"; cat library.txt; echo '```'; cat data/sharepoint_candidates.jsonl; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: PROBE (temporary)
+        if: inputs.library
+        run: |
+          for u in https://drh.sante.gov.ma/ http://ensp.sante.gov.ma/ http://ensp.sante.gov.ma/CDS/memoires_ant/Pages/default.aspx http://cds.ensp.ac.ma/ http://ensp.ac.ma/ http://ispits.sante.gov.ma/ISPITS/Pages/default.aspx http://cnts.sante.gov.ma/ http://inh.sante.gov.ma/ https://inh.ma/ https://ammps.sante.gov.ma/ https://dmp.sante.gov.ma/ https://www.ammps.gov.ma/ http://dmp.sante.gov.ma/onmps/web/alerte https://application.sante.gov.ma/cnom/index.aspx https://www.pasteur.ma/ http://www.ramed.ma/ https://cartesanitaire.sante.gov.ma/ https://gst-cs.ma/ https://www.gst-rsk.ma/ https://gst-tta.ma/ https://gst-fm.ma/ https://gst-sm.ma/ https://gst-lsh.ma/ https://gst-ms.ma/; do
+            curl -sSL -m 25 -A "Mozilla/5.0" -o p.html -w "PROBE %{http_code} %{size_download} %{url_effective} <- $u\n" "$u" 2>&1 || true
+            grep -oiE '<title>[^<]*' p.html | head -1 || true
+            grep -oiE 'href="[^"]+"' p.html | sort -u | head -80 || true
+            rm -f p.html
+          done
       - name: Update the issue
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
           GH_TOKEN: "${{ github.token }}"
           GH_REPO: "${{ github.repository }}"
