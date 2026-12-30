@@ -19,6 +19,10 @@ When the owner says « topgrade », and at the end of every batch, update togeth
 
 Legal AI (issue #33, T066), Adala Search, the MkDocs move (issue #31, T017): do not work on them until the owner says so.
 
+## Before a new search
+
+Read « Limits and open problems at a glance » at the top of [`search.md`](search.md): what worked, what refuses us and why, what is still open. Add what you learn there, dead ends included.
+
 ## Rules that are easy to break
 
 - Keep originals byte for byte in `archive/`: never compress them or write bookmarks into them.

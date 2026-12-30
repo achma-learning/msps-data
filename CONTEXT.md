@@ -155,7 +155,7 @@ _Last synced: 2026-12-30 (+ **data.gov.ma** read whole (760 datasets, French and
 - **Unreachable from the agent sandbox:**
   - `drh.sante.gov.ma` (connection reset). It opens from a Moroccan connection: the owner's PC session fetched it (PR #48, 2026-12-26). Its REST API answers 401; the folders `/Circulaires/2015`, `/2018`, `/2023` ask for a sign-in; eight pages of its old menu are 404 (Guideetprocedure, Bulletins, PHCS, Pharmacovigilance…).
   - SharePoint list views (`AllItems.aspx`) and `/_api/web/webs`, `/sites/Ar/_api` (401), `/_api/search/query` (500). The REST API per library works without login, and `GetSubwebsFilteredForCurrentUser` lists the sub-sites (`search.md` §2).
-  - `web.archive.org` — every request (CDX index and downloads) is reset, from curl and from WebFetch. The network policy is unrestricted, so it is the far side. `archive.org` itself (item search, `/download/`, `/wayback/available`) works.
+  - `web.archive.org` — every request (CDX index and downloads) is reset, from curl and from WebFetch. On 2026-12-19 the network settings allowed every host, so it was the far side; on 2026-12-30 the session's own settings refused it, with archive.org and sante.gov.ma (`search.md`, « Limits and open problems »). `archive.org` itself (item search, `/download/`, `/wayback/available`) works.
   - Search archive.org items: `https://archive.org/advancedsearch.php?q=...&output=json` (found the 2001 PAL guide).
 - **Search engines:** the `site:` operator is ignored by the agent's WebSearch; `allowed_domains=["sante.gov.ma"]` works.
 - **Odd but real URLs:** `/Publications/Bullten_pidmiologique/…` is the site's own spelling. Keep URLs containing `&`.
@@ -195,7 +195,7 @@ _Last synced: 2026-12-30 (+ **data.gov.ma** read whole (760 datasets, French and
 - **Next up:** the owner's own tasks are gathered in issue #50: owner writes to info@archive.org (draft in `manual-assistance.txt`) and moves the account to a lasting nameless e-mail; Plan d'action 2005-2007 needs another source; A010 and C148; run `bundles.yml` after the next big batch; see `TRAJECTORY.md`.
 
 ## Finding more documents
-→ **[`search.md`](search.md)**: the eight methods (crawl, SharePoint REST API, agent web search, owner files, Internet Archive, other official sites, field sources + gap audit, **partner databases: WHO NCD CCS https://extranet.who.int/ncdccs/documents/Db and CPCD https://extranet.who.int/cpcd/**) with their yield, which search operators work (tested), the watch list of announced guides, the unreachable targets and the checklist. Every new source site still goes into `relevant-website.txt`.
+→ **[`search.md`](search.md)**: the nine methods, with the limits, the mistakes to avoid and the open problems at a glance (crawl, SharePoint REST API, agent web search, owner files, Internet Archive, other official sites, field sources + gap audit, **partner databases: WHO NCD CCS https://extranet.who.int/ncdccs/documents/Db and CPCD https://extranet.who.int/cpcd/**) with their yield, which search operators work (tested), the watch list of announced guides, the unreachable targets and the checklist. Every new source site still goes into `relevant-website.txt`.
 
 ## 8. Update Protocol (Verbatim)
 > **For the AI Assistant:** When asked to "Update CONTEXT.md":

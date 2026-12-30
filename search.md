@@ -18,6 +18,39 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 | 6 | Other official sites, by hand (HCP, Carte Sanitaire, DRH, data.gov.ma) | browser + Playwright; the owner's PC for the Carte Sanitaire web services and drh.sante.gov.ma | 5 + **96** Carte Sanitaire 2025 fiches + **64** DRH files (2026-12-26) + **33** health files of other bodies on data.gov.ma (2026-12-30) | `HCP — Population & démographie`, `Carte Sanitaire`, `DRH — Circulaires`, `DRH — Publications`, `DRH — Bibliothèque`, `DRH — Annonces et CAP` |
 | 7 | Field sources and gap audit: what a GP actually uses | reading + `scripts/coverage.py` | gave the leads for arrêté 2519-05, the pharmacovigilance form and the hub page | (none: the documents found keep the `source` of the method that fetched them) |
 | 8 | **Partner databases where the ministry deposits its own files** (WHO NCD CCS, WHO CPCD) | Playwright (grid search) + checksum/text de-duplication | **23** new + 22 other addresses of known files (2026-12-24) | `Base OMS NCD CCS (documents déposés par le Maroc)`, `Base OMS CPCD (politiques et plans nationaux)` |
+| 9 | The owner's computer, for sites that answer only from Morocco | Remote Control, then an inbox branch | counted in methods 4, 5 and 6 | (that of the method) |
+
+## Limits and open problems at a glance (2026-12-30)
+
+Read this before a new search. Details are in the sections named.
+
+**Why a site gives no answer.** Look at the error first: there are two different walls.
+
+- **The session's own network settings:** `CONNECT tunnel failed, response 403`, "this session's network settings don't allow this host". The site is not the cause. The settings changed between sessions: on 2026-12-19 every host was allowed; on 2026-12-30 sante.gov.ma, archive.org, web.archive.org and others were refused. The owner can allow a host in the project's cloud environment. Until then: WebFetch, a GitHub Action, or the owner's computer.
+- **The site itself:** connection reset, timeout, 401, or a robot check (« One moment, please… », status 200). We don't work around it. Morocco-only sites go through the owner's computer (method 9).
+
+**Mistakes that looked like success:**
+
+- A new source can visit one page only and report nothing new: `follow=` is compared with the link as written on the page, so a site that writes full addresses needs an optional host in the pattern. Check "page(s) visited" in the log after adding a source.
+- A green job can hide a total refusal (archive.org since 24 December): read the summary line.
+- A list or an API answer with a round number of rows may be cut (Wayback lists need `limit=100000`).
+- « Fully read » is true for one day only: 3 files appeared the day after a full read.
+- A new file in `archive/` must be added to git before the unit tests, or `test_every_document_has_its_backup` fails.
+- A one-off job gets its own workflow: never replace the weekly one, even on a branch.
+
+**Still open:**
+
+| Problem | Who or what can settle it | Item |
+|---|---|---|
+| archive.org refuses every upload since 24 December (283 of 2,394 documents there) | The owner's message to archive.org (issue #50) | T041, T049 |
+| ENSP and ISPITS don't load, even in the owner's browser | Old copies in the Wayback Machine, being searched. The owner decides whether signed student theses belong here | T077 |
+| santejeunes.ma: 21 files behind a robot check | The owner browsing alone, or the site's team | T073 |
+| Plan d'action 2005-2007: only a cut copy exists | Another copy, from a library or a colleague | T072 |
+| Scans without a text layer can't be searched | OCR in the derived copies, never in `archive/` | T074 |
+| Themes, types and some titles were guessed | Review by hand | T011, T024 |
+| Doctors' grades: no page yet, although the figures are checked | [Issue #3 of the userscript](https://github.com/achma-learning/drh.sante---userscript/issues/3), part 1 | T079 |
+
+**OCR lessons from the DRH archive (6,000 pages, Arabic and French), useful for T074:** the ordinary Tesseract models drop whole Arabic lines, so use the « best » ones (`tessdata_best`). Words are good, digits are not: never quote a number from OCR without looking at the page. The hidden text of a scanned PDF is often gibberish: test it before keeping it.
 
 ---
 
