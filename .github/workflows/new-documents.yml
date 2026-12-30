@@ -39,7 +39,7 @@ jobs:
       - name: FETCH (temporary)
         if: inputs.fetch
         run: |
-          python3 scripts/tmp_probe.py & python3 scripts/tmp_fetch.py; wait
+          python3 scripts/tmp_fetch.py; wait
       - name: Read the sites
         if: ${{ !inputs.fetch }}
         run: |
