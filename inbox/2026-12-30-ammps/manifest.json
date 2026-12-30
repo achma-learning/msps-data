@@ -1,0 +1,1768 @@
+{
+ "lists": {
+  "notes": [
+   "https://www.ammps.gov.ma/notes-information-vigilances/note-dinformation-concernant-linterdiction-des-vernis-et-gels-pour-ongles-contenant-du-tpo",
+   "https://www.ammps.gov.ma/notes-information-vigilances/risque-erreurs-medicamenteuses-doxorubicine",
+   "https://www.ammps.gov.ma/notes-information-vigilances/risques-capteurs-glycemie-freestyle-libre-3",
+   "https://www.ammps.gov.ma/notes-information-vigilances/risques-associes-a-lachat-des-a-glp1-sur-internet",
+   "https://www.ammps.gov.ma/notes-information-vigilances/mise-en-garde-contre-des-produits-presentes-comme-des-complements-alimentaires-faisant-lobjet-de-publicites-trompeuses",
+   "https://www.ammps.gov.ma/notes-information-vigilances/alerte-sur-les-dangers-du-mesusage-des-corticoides-a-des-fins-de-prise-de-poids",
+   "https://www.ammps.gov.ma/notes-information-vigilances/note-information-vigilance-doxorubicine-erreurs-medicamenteuses"
+  ],
+  "alertes": [
+   "https://www.ammps.gov.ma/alertes-et-rappels/retrait-du-certificat-denregistrement-et-rappel-de-lensemble-des-lots-du-kit-de-diagnostic-in-vitro-urea-breath-test-kit-h-pylori-antigen-detection",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-du-lot-ng0631-de-la-specialite-pharmaceutique-nivestim-30-mu05-ml-solution-pour-injection-ou-perfusion-ivsc-boite-de-5-seringues-preremplies",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-du-lot-08ar26004-de-la-specialite-pharmaceutique-vinrab-1000-ui5-ml-solution-injectable",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-de-la-specialite-pharmaceutique-cardioaspirine-100-mg-comprimes-gastro-resistants",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-de-la-specialite-pharmaceutique-dicloced-1-mgml-collyre-en-solution-flacon-de-10-ml-dci-diclofenac-sodique-lot-2x14",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lots-de-specialites-pharmaceutiques-et-dun-produit-de-sante",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-du-lot-pr7347-de-la-specialite-pharmaceutique-omnitrope-5-mg15-ml-solution-injectable-en-cartouche-boite-de-5-cartouches-de-15-m-dci-somatropine",
+   "https://www.ammps.gov.ma/alertes-et-rappels/retrait-du-certificat-denregistrement-n-3868720233073-2024dmdpsdmp18-du-dispositif-medical-sterilance-medical-suzhou-tampons-alcoolises-boite-de-100-unites-et-rappel-des-lots-concernes",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-du-lot-n-17271300-de-la-specialite-pharmaceutique-visipaque-320-mg-i-ml-solution-injectable-flacon-de-100-ml-dci-iodixanolum",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-de-la-specialite-pharmaceutique-curosurf-120-mg-flacon-de-1-5-ml-suspension-pour-instillation-endotracheobronchique-dci-poractant-alfa",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-des-lots-de-la-specialite-pharmaceutique-gastrografine-370-mg-d-iode-ml-solution-buvable-ou-rectale-flacon-de-100-ml-dci-amidotrizoate-de-sodiu",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-tous-les-lots-de-la-specialite-pharmaceutique-serum-antitoxine-tetanique-1500-u-i-b-p-solution-injectable-dci-fragments-f-ab-2-d-immunoglobu",
+   "https://www.ammps.gov.ma/alertes-et-rappels/risques-lies-a-des-capteurs-de-glycemie-non-autorises-de-marques-freestyle-libres-3-et-freestyle-libre-3-plus",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-du-lot-concernat-les-specialites-pharmaceutiques-s-citap-5mg-boite-de-20-comprimes-et-s-citap-20mg-boite-de-30-comprimes-dci-escitalopram",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-plusieurs-lots-du-reactif-confirm-anti-er-sp1-primary-antibody-ref-05278414001",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-plusieurs-lots-de-la-specialite-pharmaceutique-lectil-16-mg-comprimes-secables-boite-de-30-dci-betahistidine-dichlorhydrate",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-des-lots-de-la-specialite-pharmaceutique-fucidine-250-mg-comprime-pellicule-boite-de-10-dci-fusidate-de-sodium-lot-n-c97092-peremption-18-01-20",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-des-lots-de-la-specialite-pharmaceutique-ludiomil-25mg-comprime-pellicule-boite-de-30-ludiomil-75mg-comprime-pellicule-boite-de-20-dci-chlorhyd",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-des-lots-de-la-specialite-pharmaceutique-aureomycine-1-pommade-ophtalmique-tube-de-5g-dci-chlorotetracycline-chlorhydrate",
+   "https://www.ammps.gov.ma/alertes-et-rappels/suspension-de-l-enregistrement-et-retrait-de-tous-les-lots-d-un-dispositif-medical",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-volontaire-vectibix-dci-panitumumab-20mg-ml-solution-a-diluer-pour-perfusion-iv-boite-de-01-flacon-de-5ml-100mg-5ml-lot-n-1150432a",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-piportil-l4-25mg-ml-solution-injectable-dci-pipotiazine-palmitate-lot-n-p115",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-du-produit-cetiral-1mg-ml-solution-buvable-flacon-de-60-ml-lots-n-224883-224885-224887",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lots",
+   "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-piportil-l4-25mg-ml-solution-injectable-dci-pipotiazine-palmitate-lot-n-p112"
+  ],
+  "info": [
+   "https://www.ammps.gov.ma/note-information/enregistrement-de-523-dispositifs-medicaux-dm",
+   "https://www.ammps.gov.ma/note-information/resultats-de-selection-des-candidats-a-la-commission-consultative-des-recherches-biomedicales",
+   "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dautorisation-definitive-pour-le-transfert-des-locaux-de-stockage-ou-lajout-dun-nouveau-site-de-stockage-dun-etablissement-pharmaceutique-grossiste-repartiteur",
+   "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dapprobation-des-extensions-etou-modifications-des-locaux-dun-etablissement-pharmaceutique-grossiste-repartiteur",
+   "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dapprobation-prealable-pour-le-transfert-des-locaux-ou-lajout-dun-nouveau-site-de-stockage-dun-etablissement-pharmaceutique-grossiste-repartiteur",
+   "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-de-la-demande-dautorisation-definitive-de-creation-dun-etablissement-pharmaceutique-grossiste-repartiteur",
+   "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dapprobation-prealable-pour-la-creation-dun-etablissement-pharmaceutique-grossiste-repartiteur",
+   "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dautorisation-definitive-pour-le-transfert-des-locaux-ou-lajout-dun-nouveau-site-dun-etablissement-pharmaceutique-industrie",
+   "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dapprobation-prealable-pour-le-transfert-des-locaux-ou-lajout-dun-nouveau-site-dun-etablissement-pharmaceutique-industrie",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-modalites-de-depot-de-la-demande-dapprobation-des-extension-etou-modifications-des-locaux-dun-etablissement-pharmaceutique-industriel",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-modalites-de-depot-de-la-demande-dautorisation-definitive-douverture-pour-la-creation-dun-etablissement-pharmaceutique-industriel",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-modalites-de-depot-de-la-demande-dautorisation-dapprobation-prealable-pour-la-creation-dun-etablissement-pharmaceutique-industriel",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-bonnes-pratiques-de-fabrication-bpf-des-medicaments-a-usage-humain",
+   "https://www.ammps.gov.ma/note-information/securisation-de-lapprovisionnement-en-medicaments-durant-la-periode-hivernale-2026-2027",
+   "https://www.ammps.gov.ma/note-information/lammps-annonce-le-retablissement-de-lacces-a-sa-plateforme-e-services",
+   "https://www.ammps.gov.ma/note-information/novopharma-levee-de-la-suspension-des-autorisations-de-mise-sur-le-marche-de-specialites-pharmaceutique-et-du-certificat-denregistrement-dun-produit-de-sante",
+   "https://www.ammps.gov.ma/note-information/prolongation-du-delai-de-depot-des-candidatures-dans-le-cadre-de-lappel-a-candidature-relatif-au-recrutement-des-membres-de-la-commission-consultative-des-recherches-biomedicales",
+   "https://www.ammps.gov.ma/note-information/procedure-transitoire-de-depot-des-demandes-dimportation-de-matieres-premieres-destinees-a-la-fabrication-locale-des-produits-cosmetiques-et-dhygiene-corporelle",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-regles-des-bonnes-pratiques-de-distribution-bpd-des-medicaments",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-bonnes-pratiques-officinales-bpo",
+   "https://www.ammps.gov.ma/note-information/depot-des-demandes-dagrement-des-sites-dessais-cliniques-et-dinvestigations-cliniques",
+   "https://www.ammps.gov.ma/note-information/modalites-de-designation-du-responsable-charge-exclusivement-de-la-pharmacovigilance",
+   "https://www.ammps.gov.ma/note-information/publicite-et-promotion-des-medicaments-rappel-de-lobligation-de-declaration-prealable",
+   "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-check-list-de-demande-de-liberation-de-lot-de-vaccin-serum",
+   "https://www.ammps.gov.ma/note-information/code-de-deontologie-des-delegues-medicaux-autorisation-de-port-dechantillons-medicaux",
+   "https://www.ammps.gov.ma/note-information/procedure-transitoire-de-depot-des-demandes-denregistrement-des-coffrets-de-produits-cosmetiques-et-dhygiene-corporelle",
+   "https://www.ammps.gov.ma/note-information/enregistrement-de-713-dispositifs-medicaux-dm",
+   "https://www.ammps.gov.ma/note-information/enregistrement-de-609-reactifs-a-usage-de-diagnostic-in-vitro-rudiv",
+   "https://www.ammps.gov.ma/note-information/decision-de-suspension-du-certificat-denregistrement-du-produit-cosmetique-et-dhygiene-corporelle-arthrodont-classic-pate-gingivale-tube-75-mg",
+   "https://www.ammps.gov.ma/note-information/decision-de-suspension-des-autorisations-de-mise-sur-le-marche-amm",
+   "https://www.ammps.gov.ma/note-information/mise-en-place-dune-procedure-de-prise-de-rendez-vous-pour-les-difficultes-liees-a-la-validation-des-paiements-et-a-la-facturation",
+   "https://www.ammps.gov.ma/note-information/mise-a-disposition-du-formulaire-davis-dabsence-des-pharmaciens-dofficine",
+   "https://www.ammps.gov.ma/note-information/publication-des-lignes-directrices-relatives-au-dossier-dautorisation-de-mise-sur-le-marche-amm-selon-le-format-ctd",
+   "https://www.ammps.gov.ma/note-information/declaration-des-etablissements-des-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/note-dinformation-aux-etablissements-de-fabrication-et-dimportation-des-medicaments-et-des-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/lettre-dinformation-aux-professionnels-de-sante-utilisation-des-capteurs-doxymetrie-de-pouls-spo2-reutilisables-en-neonatologie",
+   "https://www.ammps.gov.ma/note-information/mise-en-service-dune-adresse-electronique-dediee-au-depot-des-demandes-de-fixation-et-de-revision-des-prix-des-dispositifs-medicaux-de-classe-iii",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-limportation-et-a-lexportation-des-medicaments-a-usage-humain",
+   "https://www.ammps.gov.ma/note-information/enregistrement-de-1137-dispositifs-medicaux-au-maroc",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-gestion-et-a-la-tracabilite-des-medicaments-experimentaux",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-conduite-des-essais-cliniques-en-situation-durgence",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-gestion-des-reclamations",
+   "https://www.ammps.gov.ma/note-information/note-dinformation-aux-professionnels-de-sante-risque-derreurs-medicamenteuses-graves-liees-a-la-confusion-entre-les-formulations-de-la-doxorubicine",
+   "https://www.ammps.gov.ma/note-information/regles-de-gestion-et-mesures-liees-au-lancement-de-tarkhiss",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-devaluation-des-dossiers-des-etudes-de-bioequivalence-2026",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-devaluation-des-dossiers-dautorisation-de-mise-sur-le-marche-amm-2026",
+   "https://www.ammps.gov.ma/note-information/enregistrement-de-575-reactifs-a-usage-de-diagnostic-in-vitro-rudiv",
+   "https://www.ammps.gov.ma/note-information/alerte-dangers-mesusage-corticoides-prise-poids",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-publicite-des-medicaments-a-usage-humain",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-reconnaissance-des-inspections-bpf",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-pour-le-programme-de-surveillance-post-commercialisation",
+   "https://www.ammps.gov.ma/note-information/enregistrement-de-660-dispositifs-medicaux-au-maroc",
+   "https://www.ammps.gov.ma/note-information/lammps-autorise-lenregistrement-de-305-complements-alimentaires",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-consultatives-des-reactifs-pour-lannee-2026",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-nationales-consultatives-des-dispositifs-medicaux-pour-lannee-2026",
+   "https://www.ammps.gov.ma/note-information/changement-dadresse-electronique-de-lobservatoire-des-medicaments",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-consultatives-des-complements-alimentaires-pour-lannee-2026",
+   "https://www.ammps.gov.ma/note-information/lammps-annonce-lenregistrement-de-635-dispositifs-medicaux",
+   "https://www.ammps.gov.ma/note-information/planning-commissions-dispositifs-medicaux-2026",
+   "https://www.ammps.gov.ma/note-information/publication-des-lignes-directrices-relatives-aux-exigences-des-donnees-non-cliniques-et-cliniques-dun-dossier-ctd",
+   "https://www.ammps.gov.ma/note-information/publication-de-5-lignes-directrices-encadrant-les-autorisations-relatives-aux-etablissements-pharmaceutiques-grossistes-repartiteurs-epgr",
+   "https://www.ammps.gov.ma/note-information/publication-des-lignes-directrices-relatives-aux-exigences-des-donnees-qualite-dun-dossier-de-medicament-experimental",
+   "https://www.ammps.gov.ma/note-information/mise-en-garde-contre-des-produits-presentes-comme-des-complements-alimentaires-faisant-lobjet-de-publicites-trompeuses",
+   "https://www.ammps.gov.ma/note-information/tahdir-complements-alimentaires-publicites-trompeuses",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-decision-du-directeur-general-et-de-la-ligne-directrice-relatives-a-la-procedure-acceleree-pour-l-enregistrement-des-medicaments-a-i",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-liberation-des-lots-de-vaccins-et-de-serums-a-usage-humain",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-d-evaluation-des-dossiers-des-etudes-de-bioequivalence-a-ammps",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-d-evaluation-des-dossiers-d-autorisation-de-mise-sur-le-marche-amm",
+   "https://www.ammps.gov.ma/note-information/risques-associes-a-lachat-des-a-glp1-sur-internet",
+   "https://www.ammps.gov.ma/note-information/risques-glp1-internet-ar",
+   "https://www.ammps.gov.ma/note-information/lammps-annonce-lapprobation-de-lenregistrement-de-317-dispositifs-medicaux",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-dons",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-medicaments-radiopharmaceutiques-partie-qualite",
+   "https://www.ammps.gov.ma/note-information/repertoire-marocain-des-medicaments-generiques",
+   "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-certificat-des-bonnes-pratiques-de-fabrication-pour-les-produits-importes",
+   "https://www.ammps.gov.ma/note-information/commission-nationale-consultative-des-dispositifs-medicaux-du-08-janvier-2026",
+   "https://www.ammps.gov.ma/note-information/risque-deffets-indesirables-graves-lies-a-une-administration-par-erreur-de-lacide-tranexamique-injectable-par-voie-intratechale-au-lieu-de-la-voie-intraveineuse",
+   "https://www.ammps.gov.ma/note-information/publication-de-nouvelles-lignes-directrices-pour-l-autorisation-de-mise-sur-le-marche-des-medicaments-a-usage-humain",
+   "https://www.ammps.gov.ma/note-information/risques-lies-a-des-capteurs-de-glycemie-non-autorises-de-marques-freestyle-libres-3-et-freestyle-libre-3-plus",
+   "https://www.ammps.gov.ma/note-information/risque-lies-a-des-capteurs-de-glycemie-non-autorises-de-marque-freestyle-libres-3-et-freestyle-libre-3-plus",
+   "https://www.ammps.gov.ma/note-information/publication-au-bulletin-officiel-de-l-arrete-ministeriel-relatif-aux-conditions-et-modalites-d-octroi-du-certificat-de-liberation-officielle-de-lot-de",
+   "https://www.ammps.gov.ma/note-information/commission-nationale-consultative-des-dispositifs-medicaux-du-25-novembre-2025",
+   "https://www.ammps.gov.ma/note-information/publication-au-bulletin-officiel-de-l-arrete-relatif-au-certificat-de-liberation-officielle-de-lot-de-vaccins-et-de-serums-a-usage-humain",
+   "https://www.ammps.gov.ma/note-information/note-d-information-concernant-la-commission-nationale-consultative-des-dispositifs-medicaux-du-25-septembre-2025",
+   "https://www.ammps.gov.ma/note-information/note-d-information-concernant-l-interdiction-des-vernis-et-gels-pour-ongles-contenant-du-tpo-AR",
+   "https://www.ammps.gov.ma/note-information/note-d-information-concernant-l-interdiction-des-vernis-et-gels-pour-ongles-contenant-du-tpo",
+   "https://www.ammps.gov.ma/note-information/note-d-information-concernant-la-commission-nationale-consultative-des-dispositifs-medicaux-du-28-aout-2025",
+   "https://www.ammps.gov.ma/note-information/note-d-information-concernant-la-commission-nationale-consultative-des-dispositifs-medicaux-du-11-septembre-2025",
+   "https://www.ammps.gov.ma/note-information/rappel-des-exigences-relatives-a-la-reception-des-dossiers-de-medicaments-et-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/commission-nationale-consultative-des-dispositifs-medicaux-du-13-mai-2025",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-d-evaluation-des-dossiers-des-etudes-de-bioequivalence-siegeant-a-l-ammps",
+   "https://www.ammps.gov.ma/note-information/note-relative-a-l-octroi-des-carnets-a-souches-pour-la-prescription-des-stupefiants-par-les-medecins-inscrits-au-cnom",
+   "https://www.ammps.gov.ma/note-information/note-concernant-le-paiement-des-prestations-ammps",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-consultatives-d-enregistrement-des-denrees-alimentaires-destinees-a-une-alimentation-particuliere-et-des-complem",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-nationales-consultatives-des-dispositifs-medicaux-pour-l-annee-2025",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-19-06-2019-relative-aux-demandes-de-modification-de-l-autorisation-de-mise-sur-le-marche",
+   "https://www.ammps.gov.ma/note-information/note-n-15-dmp-du-23-fevrier-2016-la-composition-du-dossier-format-ctd",
+   "https://www.ammps.gov.ma/note-information/note-n-159-du-08-7-2019-concernant-les-lots-de-stabilite-et-de-validation",
+   "https://www.ammps.gov.ma/note-information/note-relatif-a-l-application-de-la-directive-ich-q3d-concernant-les-impuretes-elementaires-aux-pharmaciens-responsables-des-etablissements-pharmaceuti",
+   "https://www.ammps.gov.ma/note-information/note-n-699dmpd18-r",
+   "https://www.ammps.gov.ma/note-information/note-n-1116d-dmp-18-du-22-oct-2021-r-1",
+   "https://www.ammps.gov.ma/note-information/note-d-information-concernant-les-modalites-de-depot-des-demandes-d-autorisation-de-creation-de-transfert-d-extensions-et-ou-modifications-d-un-epi-et",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-937-a-l-attention-des-professionnels-de-sante",
+   "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-nationales-consultatives-des-dispositifs-medicaux-pour-l-annee-2024",
+   "https://www.ammps.gov.ma/note-information/note-d-informaion-n-856-concernant-rectification-du-ce-des-dispositifs-medicaux",
+   "https://www.ammps.gov.ma/note-information/planification-des-commissions-nationales-consultatives-des-dispositifs-medicaux",
+   "https://www.ammps.gov.ma/note-information/note-488-du-26-05-2023",
+   "https://www.ammps.gov.ma/note-information/note-d-information",
+   "https://www.ammps.gov.ma/note-information/suspension-des-amm-et-retrait-de-tous-les-lots-contenant-de-la-pholcodine",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-691-relative-aux-declarations-des-representants-legaux-et-leurs-suppleants",
+   "https://www.ammps.gov.ma/note-information/avis-d-information-n-662-et-n-663-relative-a-la-presentation-du-projet-de-digitalisation-des-plateformes-de-cosmetiques-et-produits-d-hygiene-corporel",
+   "https://www.ammps.gov.ma/note-information/la-dmp-la-premiere-direction-du-secteur-de-la-sante-a-obtenir-le-label-tahceine-du-covid-19",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-619-relative-au-prise-de-rendez-vous",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-609",
+   "https://www.ammps.gov.ma/note-information/note-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/avis-d-information-n-445-2022",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-422",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-416",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-413",
+   "https://www.ammps.gov.ma/note-information/avis-d-information-n-392",
+   "https://www.ammps.gov.ma/note-information/avis-d-information-n-381-2022",
+   "https://www.ammps.gov.ma/note-information/fake-news",
+   "https://www.ammps.gov.ma/note-information/avis-d-information-n-362-2022-relatif-a-la-prolongation-du-delai-de-declaration-des-representants-legaux-des-etablissements-du-secteur-du-medicament-e",
+   "https://www.ammps.gov.ma/note-information/avis-d-information-n-340-2022-relatif-a-la-declaration-des-representants-legaux-des-esmps",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-09-03-2022",
+   "https://www.ammps.gov.ma/note-information/note-aux-etablissements-des-medicaments-et-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-29-10-2021-relative-au-secteur-des-dispositifs-medicaux",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-1116-d-dmp-18-du-22-10-2021-relative-a-la-simplification-des-autorisations-des-modifications-de-l-autorisation-de-mise-sur-le-mar",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-1023-d-dmp-18-du-08-09-2021-relative-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-des-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-699dmp-d-18-du-21-05-2021-relative-a-l-autorisation-des-modification-des-informations-liees-au-renforcement-de-la-securite-du-pat",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-20-05-2021-relative-au-planning-de-depot-des-dossiers",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-06-05-2021-relative-au-rendez-vous-pour-depot-des-declaratiions-des-etablissements",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-29-04-2021-destinee-aux-etablissements-d-importation-des-matieres-premieres-des-produits-cosmetiques-et-d-hygiene-corporelle",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-17-02-2021-aux-operateurs-dans-le-domaine-des-produits-de-la-sante-relative-a-la-procedure-de-delivrance-des-declarations",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-13-01-2021-relative-a-la-delivrance-des-documents",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-05-01-2021-relative-aux-rendez-vous-pour-les-seances-de-travail",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-25-12-2020-relative-a-l-obtention-des-autorisations-avant-importation-ou-exportation-des-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-14-12-2020-relative-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-143-dmp-23-relative-a-la-declaration-des-etablissements-des-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-aux-professionnels-de-sante-du-05-juil-2020-protamine-choay-1000-uah-solution-injectable-boite-de-1-flacon-de-1-ml",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-362-00-uv-du-16-07-2020-relative-au-rappel-de-tous-les-lots-de-la-specialite-pharmaceutique-minirin-spray-10-microgrammes-dose-so",
+   "https://www.ammps.gov.ma/note-information/note-d-information-n-364-dmp-00-relative-au-planning-de-reception",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-18-06-2020-destinee-aux-representants-legaux-des-etablissements-de-fabrication-et-d-importation-des-dispositifs-medicaux",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-08-06-2020-relative-a-l-autorisation-d-importation-des-articles-utilises-dans-la-fabrication-des-medicaments",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-21-05-2020-relative-a-la-liste-des-molecules-essentielles-necessitant-une-stricte-surveillance-durant-la-crise-covid-19",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-18-05-2020-relative-a-l-importion-et-exportation-des-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-08-05-2020-relative-a-la-dematerialisation-des-autorisations-specifiques-d-importation-des-medicaments-et-produits-de-sante-pres",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-17-04-2020-relative-a-l-extension-de-la-validite-des-documents-administratifs-relatifs-aux-medicaments-et-aux-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-13-04-2020-relative-a-la-dematerialisation-de-la-procedure-d-octroi-des-autorisations-specifiques-d-exportation-des-medicaments",
+   "https://www.ammps.gov.ma/note-information/note-d-information-relative-a-la-creation-d-une-cellule-de-crise-permanante",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-18-03-2020-relative-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-05-03-2020-relative-aux-etablissements-des-dispositifs-medicaux",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-16-12-2019-relative-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-et-de-precisions-sur-les-conditions-de-conservation-de-la-specialite-endoxan",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-16-07-2019-relative-au-medicament-levothyroxe",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-19-06-2019-relative-aux-demandes-de-modification-de-l-autorisation-de-mise-sur-le-marche",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-01-04-2019-relative-a-la-procedure-d-importation-des-produits-cosmetiques-et-d-hygiene-corporelle",
+   "https://www.ammps.gov.ma/note-information/note-d-information-du-28-03-2019-relative-a-la-nouvelle-procedure-de-paiement-des-services-rendus-par-la-direction-du-medicament-et-de-la-pharmacie",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-11-02-2019-relative-a-la-suspension-de-l-autorisation-de-mise-sur-le-marche-et-le-rappel-de-tous-les-lots-de-pneumorel-80mg-co",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-25-01-2019-relative-au-retrait-de-lots-des-laits-infantiles-de-marque-modilac-fabriques-en-espagne",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-24-01-2019-relative-au-rappel-des-lots-de-certains-medicaments-a-base-de-losartan",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-23-01-2019-relative-au-rappel-des-lots-de-certains-medicaments-a-base-de-losartan",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-23-01-2019-relative-au-rappel-des-lots-de-certains-medicaments-a-base-d-irbesartan",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-23-01-2019-relative-au-renouvellement-quinquennal-des-amm-a-partir-du-deuxieme-renouvellement",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-du-20-12-2018-relative-a-l-enregistrement-des-produits-cosmetiques-et-d-hygiene-corporelle",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-07-12-2018-relative-aux-pieces-a-fournir-pour-l-octroi-d-une-attestation-de-negativite",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-07-12-2018-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-produits-de-sante",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-09-11-2018-avis-aux-societes-des-produits-cosmetiques-et-d-hygiene-corporelle",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-22-10-2018-erreurs-sur-les-etiquetages-et-notices-des-specialites-pharmaceutiques",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-18-10-2018-rappel-de-lots-des-specialites-pharmaceutiques-voltarene-emulgel-topique-1-et-otrivine-0-1-nebuliseur",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-aux-professionnels-de-sante-liste-des-matieres-premieres-et-des-articles-de-conditionnement",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-12-10-2018-rappel-des-lots-de-la-specialite-pharmaceutique-vita-c-1000-laprophan-comprime-effervescent",
+   "https://www.ammps.gov.ma/note-information/lettre-d-information-aux-professionnels-de-sante-08-10-2018-rappel-de-lots-de-la-specialite-pharmaceutique-ozurdex-700-ug-implant-intra-vitreen-avec-a",
+   "https://www.ammps.gov.ma/note-information/declaration-des-etablissements-des-dispositifs-medicaux",
+   "https://www.ammps.gov.ma/note-information/email-de-l-unite-des-dispositifs-medicaux"
+  ],
+  "pages/notifier-un-effet-indesirable": [
+   "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Pharmacovigilance_AMMPS_Mars_FF.docx",
+   "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Vaccinovigilance_AMMPS_Mars_F.docx",
+   "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Matériovigilance_AMMS_Mars_F.docx",
+   "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Reactovigilance_AMMPS_Mars_F.docx",
+   "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Cosmétovigilance_AMMPS_Mars_F.docx",
+   "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Complément_alimentaire_AMMPS_Mars_F.docx"
+  ],
+  "reglementation/circulaires": [
+   "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-771-25-10-2023-produits-cosmetiques-hygiene-corporelle.pdf",
+   "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-105-3-octobre-2025-circuit-legal-medicaments-produits-sante.pdf",
+   "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-pharmaciens-1790076205.pdf",
+   "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-klonopin-2mg.pdf",
+   "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-dmp-022202-absence-pharmaciens-officines.pdf",
+   "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-140-modalites-reglementaires-stocks-securite.pdf",
+   "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-organisation-systeme-national-pharmacovigilance.pdf",
+   "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-3-dmp-28-01-1997-commission-pharmaco-toxico-reacto-materiovigilance.pdf",
+   "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-toxicovigilance-04-2019.pdf",
+   "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-n-834-du-14-11-2023-relative-aux-compl-alimentaires.pdf"
+  ]
+ },
+ "details": {
+  "https://www.ammps.gov.ma/notes-information-vigilances/note-dinformation-concernant-linterdiction-des-vernis-et-gels-pour-ongles-contenant-du-tpo": {
+   "title": "Note d'information concernant l'interdiction des vernis et gels pour ongles contenant du TPO",
+   "h1": [],
+   "date": "25/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783526660-note-information-vigilance-interdiction-vernis-gels-ongles-tpoarabeetfrancais.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/notes-information-vigilances/risque-erreurs-medicamenteuses-doxorubicine": {
+   "title": "Risque d’erreurs médicamenteuses graves liées à la confusion entre les formulations de la Doxorubicine",
+   "h1": [],
+   "date": "22/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-vigilance-doxorubicine-erreurs-medicamenteuses.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/notes-information-vigilances/risques-capteurs-glycemie-freestyle-libre-3": {
+   "title": "Risques liés à des capteurs de glycémie non autorisés de marques FreeStyle Libre 3 et FreeStyle Libre 3 Plus",
+   "h1": [],
+   "date": "22/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-vigilance-risques-capteurs-glycemie-freestyle-libre-3.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/notes-information-vigilances/risques-associes-a-lachat-des-a-glp1-sur-internet": {
+   "title": "Risques associés à l’achat des a-GLP1 sur internet",
+   "h1": [],
+   "date": "22/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783527088-note-information-vigilance-risques-achat-aglp1-internet-fr-ar.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/notes-information-vigilances/mise-en-garde-contre-des-produits-presentes-comme-des-complements-alimentaires-faisant-lobjet-de-publicites-trompeuses": {
+   "title": "Mise en garde contre des produits présentés comme des compléments alimentaires faisant l’objet de publicités trompeuses",
+   "h1": [],
+   "date": "22/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783527249-note-information-publicites-trompeuses-complements-alimentaires-ar-fr.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/notes-information-vigilances/alerte-sur-les-dangers-du-mesusage-des-corticoides-a-des-fins-de-prise-de-poids": {
+   "title": "Alerte sur les dangers du mésusage des corticoïdes à des fins de prise de poids",
+   "h1": [],
+   "date": "22/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-vigilance-dangers-mesusage-corticoides-prise-poids.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/notes-information-vigilances/note-information-vigilance-doxorubicine-erreurs-medicamenteuses": {
+   "title": "Note d’information aux professionnels de santé – Risque d’erreurs médicamenteuses graves liées à la confusion entre les formulations de la Doxorubicine",
+   "h1": [],
+   "date": "22/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-vigilance-doxorubicine-erreurs-medicamenteuses.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/retrait-du-certificat-denregistrement-et-rappel-de-lensemble-des-lots-du-kit-de-diagnostic-in-vitro-urea-breath-test-kit-h-pylori-antigen-detection": {
+   "title": "Retrait du certificat d’enregistrement et rappel de l’ensemble des lots du kit de diagnostic in vitro Urea Breath test kit / H. pylori Antigen Detection",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-du-lot-ng0631-de-la-specialite-pharmaceutique-nivestim-30-mu05-ml-solution-pour-injection-ou-perfusion-ivsc-boite-de-5-seringues-preremplies": {
+   "title": "Rappel du lot NG0631 de la spécialité pharmaceutique : NIVESTIM 30 MU/0,5 ml – Solution pour injection ou perfusion (IV/SC) – Boîte de 5 seringues préremplies",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-du-lot-08ar26004-de-la-specialite-pharmaceutique-vinrab-1000-ui5-ml-solution-injectable": {
+   "title": "Rappel du lot 08AR26004 de la spécialité pharmaceutique VINRAB 1000 UI/5 ml, SOLUTION INJECTABLE",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-de-la-specialite-pharmaceutique-cardioaspirine-100-mg-comprimes-gastro-resistants": {
+   "title": "Rappel de lot de la spécialité pharmaceutique : CARDIOASPIRINE 100 mg – Comprimés gastro-résistants",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-de-la-specialite-pharmaceutique-dicloced-1-mgml-collyre-en-solution-flacon-de-10-ml-dci-diclofenac-sodique-lot-2x14": {
+   "title": "RAPPEL DE LOT DE LA SPÉCIALITÉ PHARMACEUTIQUE :  DICLOCED 1 mg/ml – Collyre en solution – Flacon de 10 ml   DCI : Diclofénac sodique    Lot :  2X14",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lots-de-specialites-pharmaceutiques-et-dun-produit-de-sante": {
+   "title": "Rappel de Lots de Spécialités Pharmaceutiques et d'un Produit de Santé",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-du-lot-pr7347-de-la-specialite-pharmaceutique-omnitrope-5-mg15-ml-solution-injectable-en-cartouche-boite-de-5-cartouches-de-15-m-dci-somatropine": {
+   "title": "Rappel du lot PR7347 de la spécialité pharmaceutique : OMNITROPE 5 mg/1,5 mL Solution injectable en cartouche – Boîte de 5 cartouches de 1,5 m DCI : Somatropine",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/retrait-du-certificat-denregistrement-n-3868720233073-2024dmdpsdmp18-du-dispositif-medical-sterilance-medical-suzhou-tampons-alcoolises-boite-de-100-unites-et-rappel-des-lots-concernes": {
+   "title": "Retrait du certificat d’enregistrement n° 38687/2023/3073-2024/DM/DPS/DMP/18 du dispositif médical STERILANCE MEDICAL (Suzhou) – Tampons alcoolisés – Boîte de 100 unités et rappel des lots concernés",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-du-lot-n-17271300-de-la-specialite-pharmaceutique-visipaque-320-mg-i-ml-solution-injectable-flacon-de-100-ml-dci-iodixanolum": {
+   "title": "RAPPEL DU LOT N°17271300 DE LA SPÉCIALITÉ PHARMACEUTIQUE VISIPAQUE 320 MG I/ML - SOLUTION INJECTABLE - FLACON DE 100 ML DCI : IODIXANOLUM.",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-de-la-specialite-pharmaceutique-curosurf-120-mg-flacon-de-1-5-ml-suspension-pour-instillation-endotracheobronchique-dci-poractant-alfa": {
+   "title": "RAPPEL DE LOT DE LA SPÉCIALITÉ PHARMACEUTIQUE : CUROSURF - 120 MG - FLACON DE 1,5 ML - SUSPENSION POUR INSTILLATION ENDOTRACHEOBRONCHIQUE DCI : PORACTANT ALFA",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-des-lots-de-la-specialite-pharmaceutique-gastrografine-370-mg-d-iode-ml-solution-buvable-ou-rectale-flacon-de-100-ml-dci-amidotrizoate-de-sodiu": {
+   "title": "Rappel des lots de la spÉcialitÉ pharmaceutique Gastrografine® 370 mg d’iode/ ml, Solution buvable ou rectale, Flacon de 100 ml – (DCI : Amidotrizoate de Sodium / Amidotrizoate de Meglumine)",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-tous-les-lots-de-la-specialite-pharmaceutique-serum-antitoxine-tetanique-1500-u-i-b-p-solution-injectable-dci-fragments-f-ab-2-d-immunoglobu": {
+   "title": "Rappel de tous les lots de la spÉcialitÉ pharmaceutique SERUM ANTITOXINE TETANIQUE 1500 U.I.B.P – solution injectable(DCI : Fragments F(ab')2 d’immunoglobuline antitÉtanique Équine)",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/risques-lies-a-des-capteurs-de-glycemie-non-autorises-de-marques-freestyle-libres-3-et-freestyle-libre-3-plus": {
+   "title": "Risques liés à des capteurs de glycémie non autorisés de marques FreeStyle Libres 3 et FreeStyle Libre 3 Plus .",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-du-lot-concernat-les-specialites-pharmaceutiques-s-citap-5mg-boite-de-20-comprimes-et-s-citap-20mg-boite-de-30-comprimes-dci-escitalopram": {
+   "title": "Rappel du lot concernat les spécialités pharmaceutiques S-CITAP 5mg, Boite de 20 comprimés et S-CITAP 20mg, Boite de 30 comprimés. (DCI :  Escitalopram).",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-plusieurs-lots-du-reactif-confirm-anti-er-sp1-primary-antibody-ref-05278414001": {
+   "title": "Rappel de plusieurs lots du réactif CONFIRM ANTI-ER (SP1) PRIMARY ANTIBODY/ Réf : 05278414001.",
+   "h1": [],
+   "date": "31/07/2026",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-plusieurs-lots-de-la-specialite-pharmaceutique-lectil-16-mg-comprimes-secables-boite-de-30-dci-betahistidine-dichlorhydrate": {
+   "title": "Rappel de plusieurs lots de la spécialité pharmaceutique LECTIL 16 mg comprimés sécables, boite de 30 (DCI :  Bétahistidine dichlorhydrate).",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-des-lots-de-la-specialite-pharmaceutique-fucidine-250-mg-comprime-pellicule-boite-de-10-dci-fusidate-de-sodium-lot-n-c97092-peremption-18-01-20": {
+   "title": "Rappel des lots de la spécialité pharmaceutique : FUCIDINE 250 mg comprimé pelliculé, boite de 10 ;DCI :  Fusidate de sodium ; lot N° C97092-Péremption : 18/01/2026",
+   "h1": [],
+   "date": "18/01/2026",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-des-lots-de-la-specialite-pharmaceutique-ludiomil-25mg-comprime-pellicule-boite-de-30-ludiomil-75mg-comprime-pellicule-boite-de-20-dci-chlorhyd": {
+   "title": "Rappel des lots de la spécialité pharmaceutique : LUDIOMIL 25mg comprimé pelliculé, Boite de 30/LUDIOMIL 75mg comprimé pelliculé, Boite de 20 /DCI : Chlorhydrate de Maprotiline",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-des-lots-de-la-specialite-pharmaceutique-aureomycine-1-pommade-ophtalmique-tube-de-5g-dci-chlorotetracycline-chlorhydrate": {
+   "title": "Rappel des lots de la spécialité pharmaceutique: AUREOMYCINE 1%,pommade ophtalmique ,tube de 5g ,DCI: Chlorotétracycline Chlorhydrate",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/suspension-de-l-enregistrement-et-retrait-de-tous-les-lots-d-un-dispositif-medical": {
+   "title": "Suspension de l'enregistrement et retrait de tous les lots d'un dispositif médical",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-volontaire-vectibix-dci-panitumumab-20mg-ml-solution-a-diluer-pour-perfusion-iv-boite-de-01-flacon-de-5ml-100mg-5ml-lot-n-1150432a": {
+   "title": "RAPPEL DE LOT Volontaire:  VECTIBIX (DCI: Panitumumab) 20mg/ML solution à diluer pour perfusion IV - Boite de 01 flacon de 5ml(100mg:5ml); Lot N° 1150432A",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-piportil-l4-25mg-ml-solution-injectable-dci-pipotiazine-palmitate-lot-n-p115": {
+   "title": "RAPPEL DE LOT PIPORTIL L4 25mg/ML solution injectable; DCI: Pipotiazine palmitate ; Lot N° P115",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-du-produit-cetiral-1mg-ml-solution-buvable-flacon-de-60-ml-lots-n-224883-224885-224887": {
+   "title": "Rappel de Lot du produit Cetiral 1mg/ml solution buvable (flacon de 60 ml) ; Lots N°: 224883 , 224885 , 224887",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lots": {
+   "title": "Rappel de Lots",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/alertes-et-rappels/rappel-de-lot-piportil-l4-25mg-ml-solution-injectable-dci-pipotiazine-palmitate-lot-n-p112": {
+   "title": "RAPPEL DE LOT PIPORTIL L4 25mg/ML solution injectable; DCI: Pipotiazine palmitate ; Lot N° P112",
+   "h1": [],
+   "date": "",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/enregistrement-de-523-dispositifs-medicaux-dm": {
+   "title": "Enregistrement de 523 dispositifs médicaux (DM)",
+   "h1": [],
+   "date": "26/12/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1798300761-ni-dm-1.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/resultats-de-selection-des-candidats-a-la-commission-consultative-des-recherches-biomedicales": {
+   "title": "Résultats de sélection des candidats à la Commission Consultative des Recherches Biomédicales",
+   "h1": [],
+   "date": "08/12/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1796733723-resultats-ccrb.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dautorisation-definitive-pour-le-transfert-des-locaux-de-stockage-ou-lajout-dun-nouveau-site-de-stockage-dun-etablissement-pharmaceutique-grossiste-repartiteur": null,
+  "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dapprobation-des-extensions-etou-modifications-des-locaux-dun-etablissement-pharmaceutique-grossiste-repartiteur": null,
+  "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dapprobation-prealable-pour-le-transfert-des-locaux-ou-lajout-dun-nouveau-site-de-stockage-dun-etablissement-pharmaceutique-grossiste-repartiteur": null,
+  "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-de-la-demande-dautorisation-definitive-de-creation-dun-etablissement-pharmaceutique-grossiste-repartiteur": {
+   "title": "Mise à jour de la Ligne Directrice relative aux modalités de dépôt de la demande d’autorisation définitive de création d’un établissement pharmaceutique grossiste répartiteur",
+   "h1": [],
+   "date": "08/12/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1796723881-note-ld-7-1.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dapprobation-prealable-pour-la-creation-dun-etablissement-pharmaceutique-grossiste-repartiteur": {
+   "title": "Mise à jour de la Ligne Directrice relative aux modalités de dépôt des demandes d’approbation préalable pour la création d’un établissement pharmaceutique grossiste répartiteur",
+   "h1": [],
+   "date": "08/12/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1796723725-note-ld-6.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dautorisation-definitive-pour-le-transfert-des-locaux-ou-lajout-dun-nouveau-site-dun-etablissement-pharmaceutique-industrie": null,
+  "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-ligne-directrice-relative-aux-modalites-de-depot-des-demandes-dapprobation-prealable-pour-le-transfert-des-locaux-ou-lajout-dun-nouveau-site-dun-etablissement-pharmaceutique-industrie": null,
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-modalites-de-depot-de-la-demande-dapprobation-des-extension-etou-modifications-des-locaux-dun-etablissement-pharmaceutique-industriel": null,
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-modalites-de-depot-de-la-demande-dautorisation-definitive-douverture-pour-la-creation-dun-etablissement-pharmaceutique-industriel": {
+   "title": "Publication de la Ligne Directrice relative aux modalités de dépôt de la demande d’autorisation définitive d’ouverture pour la création d’un établissement pharmaceutique industriel",
+   "h1": [],
+   "date": "08/12/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1796722880-note-ld-2.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-modalites-de-depot-de-la-demande-dautorisation-dapprobation-prealable-pour-la-creation-dun-etablissement-pharmaceutique-industriel": {
+   "title": "Publication de la Ligne Directrice relative aux modalités de dépôt de la demande d’autorisation d’approbation préalable pour la création d’un établissement pharmaceutique industriel",
+   "h1": [],
+   "date": "08/12/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1796722618-note-ld-1.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-bonnes-pratiques-de-fabrication-bpf-des-medicaments-a-usage-humain": {
+   "title": "Publication de la Ligne Directrice relative aux Bonnes Pratiques de Fabrication (BPF) des médicaments à usage humain",
+   "h1": [],
+   "date": "04/12/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1796382915-ni-bpf.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/securisation-de-lapprovisionnement-en-medicaments-durant-la-periode-hivernale-2026-2027": {
+   "title": "Sécurisation de l’approvisionnement en médicaments durant la période hivernale 2026-2027",
+   "h1": [],
+   "date": "13/11/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1794584853-ni-seucirsation-appro.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/lammps-annonce-le-retablissement-de-lacces-a-sa-plateforme-e-services": {
+   "title": "L’AMMPS annonce le rétablissement de l’accès à sa plateforme E-SERVICES",
+   "h1": [],
+   "date": "12/11/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1794474810-niprolongation-3.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/novopharma-levee-de-la-suspension-des-autorisations-de-mise-sur-le-marche-de-specialites-pharmaceutique-et-du-certificat-denregistrement-dun-produit-de-sante": {
+   "title": "NOVOPHARMA : Levée de la suspension des autorisations de mise sur le marché de spécialités pharmaceutique et du certificat d'enregistrement d'un produit de santé",
+   "h1": [],
+   "date": "03/11/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1793719512-ni-levee-suspension-2.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/prolongation-du-delai-de-depot-des-candidatures-dans-le-cadre-de-lappel-a-candidature-relatif-au-recrutement-des-membres-de-la-commission-consultative-des-recherches-biomedicales": {
+   "title": "Prolongation du délai de dépôt des candidatures dans le cadre de l’appel à candidature relatif au recrutement des membres de la Commission Consultative des Recherches Biomédicales",
+   "h1": [],
+   "date": "05/08/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1785927864-prolongation-du-delai-de-depot.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/procedure-transitoire-de-depot-des-demandes-dimportation-de-matieres-premieres-destinees-a-la-fabrication-locale-des-produits-cosmetiques-et-dhygiene-corporelle": {
+   "title": "Procédure transitoire de dépôt des demandes d’importation de matières premières destinées à la fabrication locale des produits cosmétiques et d’hygiène corporelle",
+   "h1": [],
+   "date": "26/10/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1793025845-procedure-transitoire.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-regles-des-bonnes-pratiques-de-distribution-bpd-des-medicaments": {
+   "title": "Publication de la Ligne Directrice relative aux règles des Bonnes Pratiques de Distribution (BPD) des médicaments",
+   "h1": [],
+   "date": "21/10/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1792580036-nilbpd.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-bonnes-pratiques-officinales-bpo": {
+   "title": "Publication de la Ligne Directrice relative aux Bonnes Pratiques Officinales (BPO)",
+   "h1": [],
+   "date": "21/10/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1792579821-ni-ld-bpo-1.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/depot-des-demandes-dagrement-des-sites-dessais-cliniques-et-dinvestigations-cliniques": {
+   "title": "Dépôt des demandes d’agrément des sites d’essais cliniques  et d’investigations cliniques",
+   "h1": [],
+   "date": "29/09/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1790688224-note-info-depot-des-demandes-dagrement-des-sites-dessais-cliniques-et-dinvestigations-cliniques.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/modalites-de-designation-du-responsable-charge-exclusivement-de-la-pharmacovigilance": {
+   "title": "Modalités de désignation du responsable chargé exclusivement de la pharmacovigilance",
+   "h1": [],
+   "date": "25/09/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1792416581-ni-modalites-de-designation-de-la-personne-chargee-exclisivement-de-la-pharmacogvigilantce-6.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publicite-et-promotion-des-medicaments-rappel-de-lobligation-de-declaration-prealable": {
+   "title": "Publicité et promotion des médicaments Rappel de l’obligation de déclaration préalable",
+   "h1": [],
+   "date": "24/09/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1790351385-publicite-et-promotion-des-medicaments-1.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/mise-a-jour-de-la-check-list-de-demande-de-liberation-de-lot-de-vaccin-serum": {
+   "title": "Mise à jour de la check-list de demande de libération de lot de Vaccin / Sérum",
+   "h1": [],
+   "date": "22/09/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1790350363-mise-a-jour-checklist.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/code-de-deontologie-des-delegues-medicaux-autorisation-de-port-dechantillons-medicaux": {
+   "title": "Code de déontologie des délégués médicaux – Autorisation de port d’échantillons médicaux",
+   "h1": [],
+   "date": "15/09/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1789465835-code-deonto-3.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/procedure-transitoire-de-depot-des-demandes-denregistrement-des-coffrets-de-produits-cosmetiques-et-dhygiene-corporelle": {
+   "title": "Procédure transitoire de dépôt des demandes d’enregistrement des coffrets de produits cosmétiques et d’hygiène corporelle",
+   "h1": [],
+   "date": "27/08/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1787840446-note-info-enregistrement-coffrets-produits-cosmetiques-3-1.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/enregistrement-de-713-dispositifs-medicaux-dm": {
+   "title": "Enregistrement de 713 dispositifs médicaux (DM)",
+   "h1": [],
+   "date": "03/08/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1785743974-dm-2907.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/enregistrement-de-609-reactifs-a-usage-de-diagnostic-in-vitro-rudiv": {
+   "title": "Enregistrement de 609 Réactifs à Usage De Diagnostic In Vitro (RUDIV)",
+   "h1": [],
+   "date": "03/08/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1785743867-rudiv-2907.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/decision-de-suspension-du-certificat-denregistrement-du-produit-cosmetique-et-dhygiene-corporelle-arthrodont-classic-pate-gingivale-tube-75-mg": {
+   "title": "Décision de suspension du Certificat d’Enregistrement du produit cosmétique et d’hygiène corporelle ARTHRODONT CLASSIC -Pâte Gingivale –Tube 75 mg",
+   "h1": [],
+   "date": "29/07/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1785339470-ni-arthrodont-2.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/decision-de-suspension-des-autorisations-de-mise-sur-le-marche-amm": {
+   "title": "Décision de Suspension des Autorisations de Mise sur le Marché (AMM)",
+   "h1": [],
+   "date": "28/07/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1785229834-note-suspension-amm-3.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/mise-en-place-dune-procedure-de-prise-de-rendez-vous-pour-les-difficultes-liees-a-la-validation-des-paiements-et-a-la-facturation": {
+   "title": "Mise en place d’une procédure de prise de rendez-vous pour les difficultés liées à la validation des paiements et à la facturation.",
+   "h1": [],
+   "date": "24/07/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1798626617-mise-en-place-procedure-prise-rdv.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/mise-a-disposition-du-formulaire-davis-dabsence-des-pharmaciens-dofficine": {
+   "title": "Mise à disposition du formulaire d’avis d'absence des pharmaciens d’officine",
+   "h1": [],
+   "date": "04/07/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783180823-note-notification-dabsence.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-des-lignes-directrices-relatives-au-dossier-dautorisation-de-mise-sur-le-marche-amm-selon-le-format-ctd": {
+   "title": "Publication des Lignes Directrices relatives au Dossier d’Autorisation de Mise sur le Marché (AMM) selon le format CTD",
+   "h1": [],
+   "date": "09/06/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1792500541-ammld.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/declaration-des-etablissements-des-produits-de-sante": {
+   "title": "Déclaration des établissements des produits de santé",
+   "h1": [],
+   "date": "22/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783211351-note-information-declaration-etablissements-produits-sante-22-mai-2026.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-dinformation-aux-etablissements-de-fabrication-et-dimportation-des-medicaments-et-des-produits-de-sante": {
+   "title": "Note d’information aux établissements de fabrication et d’importation des médicaments et des produits de santé",
+   "h1": [],
+   "date": "14/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-validation-paiement-services-ammps-14-mai-2026.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-dinformation-aux-professionnels-de-sante-utilisation-des-capteurs-doxymetrie-de-pouls-spo2-reutilisables-en-neonatologie": {
+   "title": "Lettre d’information aux professionnels de santé : Utilisation des capteurs d’oxymétrie de pouls (SpO₂), réutilisables en néonatologie",
+   "h1": [],
+   "date": "13/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-oxymetrie-pouls-spo2-neonatologie-13-mai-2026.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/mise-en-service-dune-adresse-electronique-dediee-au-depot-des-demandes-de-fixation-et-de-revision-des-prix-des-dispositifs-medicaux-de-classe-iii": {
+   "title": "Mise en service d’une adresse électronique dédiée au dépôt des demandes de fixation et de révision des prix des dispositifs médicaux de classe III",
+   "h1": [],
+   "date": "12/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783211496-note-information-adresse-electronique-prix-dm-classe-iii.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-limportation-et-a-lexportation-des-medicaments-a-usage-humain": {
+   "title": "Publication de la Ligne Directrice relative à l’importation et à l’exportation des médicaments à usage humain",
+   "h1": [],
+   "date": "09/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783211591-note-information-ligne-directrice-importation-exportation-medicaments-usage-humain.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/enregistrement-de-1137-dispositifs-medicaux-au-maroc": {
+   "title": "Enregistrement de 1137 dispositifs médicaux au Maroc",
+   "h1": [],
+   "date": "08/05/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1798626849-ni-dm-2.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-gestion-et-a-la-tracabilite-des-medicaments-experimentaux": {
+   "title": "Publication de la Ligne Directrice relative à la gestion et à la traçabilité des médicaments expérimentaux",
+   "h1": [],
+   "date": "24/04/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783211671-note-information-ld-gestion-tracabilite-medicaments-experimentaux.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-conduite-des-essais-cliniques-en-situation-durgence": {
+   "title": "Publication de la Ligne Directrice relative à la conduite des essais cliniques en situation d’urgence",
+   "h1": [],
+   "date": "23/04/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783212161-note-information-ld-conduite-essais-cliniques-situation-urgence.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-gestion-des-reclamations": {
+   "title": "Publication de la Ligne Directrice relative à la gestion des réclamations",
+   "h1": [],
+   "date": "23/04/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783212577-note-information-ld-gestion-reclamations.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-dinformation-aux-professionnels-de-sante-risque-derreurs-medicamenteuses-graves-liees-a-la-confusion-entre-les-formulations-de-la-doxorubicine": {
+   "title": "Note d’information aux professionnels de santé – Risque d’erreurs médicamenteuses graves liées à la confusion entre les formulations de la Doxorubicine",
+   "h1": [],
+   "date": "09/04/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-doxorubicine-erreurs-medicamenteuses.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/regles-de-gestion-et-mesures-liees-au-lancement-de-tarkhiss": {
+   "title": "Règles de gestion et mesures liées au lancement de TARKHISS",
+   "h1": [],
+   "date": "31/03/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-regles-gestion-tarkhiss.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-devaluation-des-dossiers-des-etudes-de-bioequivalence-2026": {
+   "title": "Planning prévisionnel des commissions d’évaluation des dossiers des études de bioéquivalence – 2026",
+   "h1": [],
+   "date": "31/03/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-planning-commissions-bioequivalence-2026.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-devaluation-des-dossiers-dautorisation-de-mise-sur-le-marche-amm-2026": {
+   "title": "Planning prévisionnel des commissions d’évaluation des dossiers d’Autorisation de Mise sur le Marché (AMM) – 2026",
+   "h1": [],
+   "date": "31/03/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-planning-commissions-amm-2026.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/enregistrement-de-575-reactifs-a-usage-de-diagnostic-in-vitro-rudiv": {
+   "title": "Enregistrement de 575 Réactifs à Usage De Diagnostic In Vitro (RUDIV)",
+   "h1": [],
+   "date": "27/03/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/communique-enregistrement-575-reactifs-diagnostic-in-vitro-rudiv.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/alerte-dangers-mesusage-corticoides-prise-poids": {
+   "title": "Alerte sur les dangers du mésusage des corticoïdes à des fins de prise de poids",
+   "h1": [],
+   "date": "27/03/2026",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-publicite-des-medicaments-a-usage-humain": {
+   "title": "Publication de la Ligne Directrice relative à la publicité des médicaments à usage humain",
+   "h1": [],
+   "date": "24/03/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783213092-lignedirpubhumain.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-reconnaissance-des-inspections-bpf": {
+   "title": "Publication de la Ligne Directrice relative à la reconnaissance des inspections BPF",
+   "h1": [],
+   "date": "18/03/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783213377-1773829432-81190303.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-pour-le-programme-de-surveillance-post-commercialisation": {
+   "title": "Publication de la ligne directrice pour le Programme de Surveillance Post-Commercialisation",
+   "h1": [],
+   "date": "16/03/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783213549-1773660939-72521339.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/enregistrement-de-660-dispositifs-medicaux-au-maroc": {
+   "title": "Enregistrement de 660 dispositifs médicaux au Maroc",
+   "h1": [],
+   "date": "16/03/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1798627124-ni-dm-4.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/lammps-autorise-lenregistrement-de-305-complements-alimentaires": {
+   "title": "L’AMMPS autorise l’enregistrement de 305 compléments alimentaires",
+   "h1": [],
+   "date": "16/03/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1798627057-ni-dm-3.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-consultatives-des-reactifs-pour-lannee-2026": {
+   "title": "Planning Prévisionnel des Commissions Consultatives des Réactifs pour l'année 2026.",
+   "h1": [],
+   "date": "20/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783213727-1771607605-83630769.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-nationales-consultatives-des-dispositifs-medicaux-pour-lannee-2026": {
+   "title": "Planning Prévisionnel des Commissions Nationales Consultatives des Dispositifs Médicaux pour l'année 2026.",
+   "h1": [],
+   "date": "20/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783213895-1771607561-46385157.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/changement-dadresse-electronique-de-lobservatoire-des-medicaments": {
+   "title": "Changement d'adresse électronique de l'Observatoire des Médicaments",
+   "h1": [],
+   "date": "20/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783214213-1771607461-19700772.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-consultatives-des-complements-alimentaires-pour-lannee-2026": {
+   "title": "Planning Prévisionnel des Commissions Consultatives des Compléments Alimentaires pour l'année 2026.",
+   "h1": [],
+   "date": "20/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783214035-1771607518-95095041.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/lammps-annonce-lenregistrement-de-635-dispositifs-medicaux": {
+   "title": "L’AMMPS annonce l’enregistrement de 635 dispositifs médicaux",
+   "h1": [],
+   "date": "20/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1798627280-ni-dm-5.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/planning-commissions-dispositifs-medicaux-2026": {
+   "title": "Planning Prévisionnel des Commissions Nationales Consultatives des Dispositifs Médicaux pour l’année 2026",
+   "h1": [],
+   "date": "20/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-commissions-dispositifs-medicaux-2026.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-des-lignes-directrices-relatives-aux-exigences-des-donnees-non-cliniques-et-cliniques-dun-dossier-ctd": {
+   "title": "Publication des Lignes Directrices relatives aux exigences des données non cliniques et cliniques d’un dossier CTD",
+   "h1": [],
+   "date": "19/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783215028-1771507643-13215302.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-5-lignes-directrices-encadrant-les-autorisations-relatives-aux-etablissements-pharmaceutiques-grossistes-repartiteurs-epgr": {
+   "title": "Publication de 5 Lignes Directrices encadrant les autorisations relatives aux Etablissements Pharmaceutiques Grossistes Répartiteurs (EPGR)",
+   "h1": [],
+   "date": "17/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783215351-1771331203-71648304.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-des-lignes-directrices-relatives-aux-exigences-des-donnees-qualite-dun-dossier-de-medicament-experimental": {
+   "title": "Publication des Lignes Directrices relatives aux exigences des données Qualité d'un dossier de médicament expérimental",
+   "h1": [],
+   "date": "16/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783215558-1771243907-20785540.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/mise-en-garde-contre-des-produits-presentes-comme-des-complements-alimentaires-faisant-lobjet-de-publicites-trompeuses": {
+   "title": "Mise en garde contre des produits présentés comme des compléments alimentaires faisant l’objet de publicités trompeuses",
+   "h1": [],
+   "date": "13/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-publicites-trompeuses-complements-alimentaires-fr.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/tahdir-complements-alimentaires-publicites-trompeuses": {
+   "title": "تحذير بخصوص مكملات غذائية مروجة عبر إعلانات مضللة",
+   "h1": [],
+   "date": "13/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-publicites-trompeuses-complements-alimentaires-ar.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-decision-du-directeur-general-et-de-la-ligne-directrice-relatives-a-la-procedure-acceleree-pour-l-enregistrement-des-medicaments-a-i": {
+   "title": "Publication de la Décision du Directeur Général et de la Ligne Directrice relatives à la Procédure Accélérée pour l’Enregistrement des Médicaments à Intérêt Majeur de Santé Publique",
+   "h1": [],
+   "date": "13/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1770973192-39929481.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-a-la-liberation-des-lots-de-vaccins-et-de-serums-a-usage-humain": {
+   "title": "Publication de la Ligne Directrice relative à la libération des lots de vaccins et de sérums à usage humain",
+   "h1": [],
+   "date": "09/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783216359-1770649813-80854660.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-d-evaluation-des-dossiers-des-etudes-de-bioequivalence-a-ammps": {
+   "title": "Planning prévisionnel des commissions d’évaluation des dossiers des études de bioéquivalence  à AMMPS",
+   "h1": [],
+   "date": "03/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1770118849-48987863.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-d-evaluation-des-dossiers-d-autorisation-de-mise-sur-le-marche-amm": {
+   "title": "Planning prévisionnel des commissions d’évaluation des dossiers d’Autorisation de Mise sur le Marché (AMM)",
+   "h1": [],
+   "date": "03/02/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1770118806-18105513.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/risques-associes-a-lachat-des-a-glp1-sur-internet": {
+   "title": "Risques associés à l’achat des a-GLP1 sur internet",
+   "h1": [],
+   "date": "22/01/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-risques-glp1-internet-fr.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/risques-glp1-internet-ar": {
+   "title": "المخاطر المرتبطة بشراء a-GLP1 عبر منصة الإنترنت",
+   "h1": [],
+   "date": "22/01/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-risques-glp1-internet-ar.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/lammps-annonce-lapprobation-de-lenregistrement-de-317-dispositifs-medicaux": {
+   "title": "L’AMMPS annonce l’approbation de l’enregistrement de 317 dispositifs médicaux",
+   "h1": [],
+   "date": "15/01/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1798627450-ni-dm-6.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-relative-aux-dons": {
+   "title": "Publication de la Ligne Directrice relative aux Dons",
+   "h1": [],
+   "date": "12/01/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783216654-1768223757-9806537-1.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-medicaments-radiopharmaceutiques-partie-qualite": {
+   "title": "Publication de la Ligne Directrice Médicaments radiopharmaceutiques- Partie Qualité",
+   "h1": [],
+   "date": "05/01/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783216853-1767623318-39017500-1.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/repertoire-marocain-des-medicaments-generiques": {
+   "title": "Répertoire Marocain des Médicaments Génériques.",
+   "h1": [],
+   "date": "05/01/2026",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1783217019-1767620566-1486199.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-la-ligne-directrice-certificat-des-bonnes-pratiques-de-fabrication-pour-les-produits-importes": {
+   "title": "Publication de la Ligne Directrice – Certificat des Bonnes Pratiques de Fabrication pour les produits importés",
+   "h1": [],
+   "date": "31/12/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1767187122-55430364.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/commission-nationale-consultative-des-dispositifs-medicaux-du-08-janvier-2026": {
+   "title": "Commission Nationale Consultative des Dispositifs Médicaux du 08 Janvier 2026",
+   "h1": [],
+   "date": "23/12/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1766495507-46876442.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/risque-deffets-indesirables-graves-lies-a-une-administration-par-erreur-de-lacide-tranexamique-injectable-par-voie-intratechale-au-lieu-de-la-voie-intraveineuse": {
+   "title": "Risque d'effets indésirables graves liés à une administration par erreur de l'acide tranexamique injectable par voie intratéchale au lieu de la voie intraveineuse",
+   "h1": [],
+   "date": "15/12/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1790600883-1765812770-9614057.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-de-nouvelles-lignes-directrices-pour-l-autorisation-de-mise-sur-le-marche-des-medicaments-a-usage-humain": {
+   "title": "Publication de Nouvelles Lignes Directrices pour l'Autorisation de Mise sur le Marché des Médicaments à Usage Humain",
+   "h1": [],
+   "date": "11/12/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1765453953-75806005.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/risques-lies-a-des-capteurs-de-glycemie-non-autorises-de-marques-freestyle-libres-3-et-freestyle-libre-3-plus": {
+   "title": "Risques liés à des capteurs de glycémie non autorisés de marques FreeStyle Libres 3 et FreeStyle Libre 3 Plus",
+   "h1": [],
+   "date": "05/12/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1764973658-35689904.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/risque-lies-a-des-capteurs-de-glycemie-non-autorises-de-marque-freestyle-libres-3-et-freestyle-libre-3-plus": {
+   "title": "Risque liés à des capteurs de glycémie non autorisés de marque freestyle libres 3 et freestyle libre 3 plus",
+   "h1": [],
+   "date": "05/12/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1764970527-62101246.docx"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/publication-au-bulletin-officiel-de-l-arrete-ministeriel-relatif-aux-conditions-et-modalites-d-octroi-du-certificat-de-liberation-officielle-de-lot-de": {
+   "title": "Publication au Bulletin Officiel de l’arrêté ministériel relatif aux conditions et modalités d’octroi du certificat de libération officielle de lot de vaccins et de sérums à usage humain",
+   "h1": [],
+   "date": "02/12/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1764687908-61673842.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/commission-nationale-consultative-des-dispositifs-medicaux-du-25-novembre-2025": {
+   "title": "Commission Nationale Consultative des Dispositifs Médicaux du 25 Novembre 2025",
+   "h1": [],
+   "date": "24/11/2025",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/publication-au-bulletin-officiel-de-l-arrete-relatif-au-certificat-de-liberation-officielle-de-lot-de-vaccins-et-de-serums-a-usage-humain": {
+   "title": "Publication au Bulletin Officiel de l’arrêté relatif au certificat de libération officielle de lot de vaccins et de sérums à usage humain",
+   "h1": [],
+   "date": "08/10/2025",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-concernant-la-commission-nationale-consultative-des-dispositifs-medicaux-du-25-septembre-2025": {
+   "title": "Note d'information concernant la commission nationale consultative des Dispositifs médicaux du 25 septembre 2025",
+   "h1": [],
+   "date": "19/09/2025",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-concernant-l-interdiction-des-vernis-et-gels-pour-ongles-contenant-du-tpo-AR": {
+   "title": "TPO مذكرة إخبارية بشأن منع طلاء الأظافر وأنوع \"الجل\" التي تحتوي على",
+   "h1": [],
+   "date": "29/08/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-vigilance-interdiction-vernis-gels-ongles-tpo-ar.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-concernant-l-interdiction-des-vernis-et-gels-pour-ongles-contenant-du-tpo": {
+   "title": "Note d'information concernant l'interdiction des vernis et gels pour ongles contenant du TPO",
+   "h1": [],
+   "date": "29/08/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/note-information-vigilance-interdiction-vernis-gels-ongles-tpo.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-concernant-la-commission-nationale-consultative-des-dispositifs-medicaux-du-28-aout-2025": {
+   "title": "Note d'information concernant la commission nationale consultative des Dispositifs médicaux du 28 Aout 2025",
+   "h1": [],
+   "date": "19/08/2025",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-concernant-la-commission-nationale-consultative-des-dispositifs-medicaux-du-11-septembre-2025": {
+   "title": "Note d'information concernant la commission nationale consultative des Dispositifs médicaux du 11 septembre 2025",
+   "h1": [],
+   "date": "12/08/2025",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/rappel-des-exigences-relatives-a-la-reception-des-dossiers-de-medicaments-et-produits-de-sante": {
+   "title": "Rappel des exigences relatives à la réception des dossiers de Médicaments et Produits de Santé",
+   "h1": [],
+   "date": "25/06/2025",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/commission-nationale-consultative-des-dispositifs-medicaux-du-13-mai-2025": {
+   "title": "Commission Nationale Consultative des Dispositifs Médicaux du 13 Mai 2025",
+   "h1": [],
+   "date": "12/05/2025",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-d-evaluation-des-dossiers-des-etudes-de-bioequivalence-siegeant-a-l-ammps": {
+   "title": "Planning prévisionnel des commissions d'évaluation des dossiers des études de bioéquivalence , siégeant à l'AMMPS",
+   "h1": [],
+   "date": "23/03/2025",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-relative-a-l-octroi-des-carnets-a-souches-pour-la-prescription-des-stupefiants-par-les-medecins-inscrits-au-cnom": {
+   "title": "Note relative à l'octroi des carnets à souches pour la prescription des stupéfiants par les médecins inscrits au CNOM",
+   "h1": [],
+   "date": "18/03/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/AMMPS-note relative à l'octroi des carnets.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-concernant-le-paiement-des-prestations-ammps": {
+   "title": "Note concernant le paiement des prestations AMMPS",
+   "h1": [],
+   "date": "24/02/2025",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-consultatives-d-enregistrement-des-denrees-alimentaires-destinees-a-une-alimentation-particuliere-et-des-complem": {
+   "title": "Planning prévisionnel des commissions consultatives d'enregistrement des denrées alimentaires destinées à une alimentation particulière et des compléments alimentaires",
+   "h1": [],
+   "date": "27/01/2025",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1737993468-71299691.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-nationales-consultatives-des-dispositifs-medicaux-pour-l-annee-2025": {
+   "title": "Planning prévisionnel des commissions nationales consultatives des dispositifs médicaux pour l'année 2025",
+   "h1": [],
+   "date": "20/12/2024",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1734693196-52606836.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-19-06-2019-relative-aux-demandes-de-modification-de-l-autorisation-de-mise-sur-le-marche": {
+   "title": "Note d'information du 19-06-2019 relative aux demandes de modification de l'autorisation de mise sur le marché",
+   "h1": [],
+   "date": "22/07/2024",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/Note d'information du 19-06-2019 relative aux demandes de modification de l'autorisation de mise sur le marché.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-n-15-dmp-du-23-fevrier-2016-la-composition-du-dossier-format-ctd": {
+   "title": "Note n°15 DMP du 23 février 2016-la composition du dossier format CTD",
+   "h1": [],
+   "date": "22/07/2024",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/Note n°15 DMP du 23 février 2016-la composition du dossier format CTD.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-n-159-du-08-7-2019-concernant-les-lots-de-stabilite-et-de-validation": {
+   "title": "Note N°159 DU 08-7-2019 concernant les lots de stabilité et de validation",
+   "h1": [],
+   "date": "22/07/2024",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/Note N°159 DU 08-7-2019 concernant les lots de stabilité et de validation.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-relatif-a-l-application-de-la-directive-ich-q3d-concernant-les-impuretes-elementaires-aux-pharmaciens-responsables-des-etablissements-pharmaceuti": {
+   "title": "NOTE relatif à l'application de la directive ICH q3d concernant les impuretés élémentaires aux pharmaciens responsables des établissements pharmaceutiques industriels",
+   "h1": [],
+   "date": "22/07/2024",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/NOTE relatif à l'application de la directive ICH q3d concernant les impuretés élémentaires aux pharmaciens responsables des EPI.pdf"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-n-699dmpd18-r": {
+   "title": "NOTE N°699DMPD18 R",
+   "h1": [],
+   "date": "22/07/2024",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/NOTE N°699DMPD18 R.PDF"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-n-1116d-dmp-18-du-22-oct-2021-r-1": {
+   "title": "Note n°1116D.DMP.18 du 22 oct 2021 R (1)",
+   "h1": [],
+   "date": "22/07/2024",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/Note n°1116D.DMP.18 du 22 oct 2021 R (1).PDF"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-concernant-les-modalites-de-depot-des-demandes-d-autorisation-de-creation-de-transfert-d-extensions-et-ou-modifications-d-un-epi-et": {
+   "title": "Note d'information concernant les Modalités de dépôt des demandes d’autorisation de création, de transfert, d’extensions et ou modifications d’un EPI et d’un EPGR",
+   "h1": [],
+   "date": "02/04/2024",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1712068887-35250432.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-937-a-l-attention-des-professionnels-de-sante": {
+   "title": "Note d'information N°937 à l'attention des professionnels de santé",
+   "h1": [],
+   "date": "25/12/2023",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/planning-previsionnel-des-commissions-nationales-consultatives-des-dispositifs-medicaux-pour-l-annee-2024": {
+   "title": "Planning prévisionnel des commissions nationales consultatives des dispositifs médicaux pour l'année 2024",
+   "h1": [],
+   "date": "01/12/2023",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-informaion-n-856-concernant-rectification-du-ce-des-dispositifs-medicaux": {
+   "title": "NOTE D'INFORMAION N° 856 CONCERNANT RECTIFICATION DU CE DES DISPOSITIFS MEDICAUX",
+   "h1": [],
+   "date": "21/11/2023",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1700568477-12977481.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/planification-des-commissions-nationales-consultatives-des-dispositifs-medicaux": {
+   "title": "Planification des commissions nationales consultatives des dispositifs médicaux",
+   "h1": [],
+   "date": "19/09/2023",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-488-du-26-05-2023": {
+   "title": "Note 488 du  26-05-2023",
+   "h1": [],
+   "date": "29/05/2023",
+   "files": [
+    "https://www.ammps.gov.ma/uploads/news/1685368891-21275904.jpg"
+   ]
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information": {
+   "title": "بلاغ إخباري- تسجيل الكواشف المستعملة لأغراض التثشخيص في المختبر",
+   "h1": [],
+   "date": "03/04/2023",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/suspension-des-amm-et-retrait-de-tous-les-lots-contenant-de-la-pholcodine": {
+   "title": "Suspension des AMM et retrait de tous les lots contenant de la pholcodine",
+   "h1": [],
+   "date": "17/03/2023",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-691-relative-aux-declarations-des-representants-legaux-et-leurs-suppleants": {
+   "title": "Note d'information N° 691 relative aux déclarations des représentants légaux et leurs suppléants",
+   "h1": [],
+   "date": "12/10/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/avis-d-information-n-662-et-n-663-relative-a-la-presentation-du-projet-de-digitalisation-des-plateformes-de-cosmetiques-et-produits-d-hygiene-corporel": {
+   "title": "Avis d'information N°662 et N°663 relative à la présentation du projet de digitalisation des plateformes de cosmétiques et produits d'hygiène corporelle",
+   "h1": [],
+   "date": "07/10/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/la-dmp-la-premiere-direction-du-secteur-de-la-sante-a-obtenir-le-label-tahceine-du-covid-19": {
+   "title": "LA DMP la première Direction du secteur de la santé à obtenir le label \"TAHCEINE\" du Covid-19",
+   "h1": [],
+   "date": "30/09/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-619-relative-au-prise-de-rendez-vous": {
+   "title": "Note d'information N° 619 Relative au Prise de rendez-vous",
+   "h1": [],
+   "date": "23/09/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-609": {
+   "title": "Note d'information N° 609",
+   "h1": [],
+   "date": "23/09/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-produits-de-sante": {
+   "title": "Note aux établissements de fabrication et d'importation des médicaments et produits de santé",
+   "h1": [],
+   "date": "29/08/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/avis-d-information-n-445-2022": {
+   "title": "Avis d'information N°445/2022",
+   "h1": [],
+   "date": "18/08/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-422": {
+   "title": "Note d'information N°422",
+   "h1": [],
+   "date": "06/08/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-416": {
+   "title": "Note d'information N°416",
+   "h1": [],
+   "date": "04/08/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-413": {
+   "title": "Note d'information N°413",
+   "h1": [],
+   "date": "03/08/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/avis-d-information-n-392": {
+   "title": "Avis d'information N°392",
+   "h1": [],
+   "date": "29/07/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/avis-d-information-n-381-2022": {
+   "title": "Avis d'information N°381/2022",
+   "h1": [],
+   "date": "19/07/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/fake-news": {
+   "title": "FAKE NEWS",
+   "h1": [],
+   "date": "13/07/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/avis-d-information-n-362-2022-relatif-a-la-prolongation-du-delai-de-declaration-des-representants-legaux-des-etablissements-du-secteur-du-medicament-e": {
+   "title": "AVIS D’INFORMATION N° 362     /2022  relatif à la Prolongation du délai de Déclaration des Représentants légaux des Établissements du Secteur du Médicament et des Produits de Santé et de leurs suppléants.",
+   "h1": [],
+   "date": "12/07/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/avis-d-information-n-340-2022-relatif-a-la-declaration-des-representants-legaux-des-esmps": {
+   "title": "Avis d'information N°340/2022 relatif à la déclaration des représentants légaux des ESMPS",
+   "h1": [],
+   "date": "27/06/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-09-03-2022": {
+   "title": "Note d'information du 09-03-2022",
+   "h1": [],
+   "date": "09/03/2022",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-aux-etablissements-des-medicaments-et-produits-de-sante": {
+   "title": "Note aux établissements des Médicaments et produits de santé",
+   "h1": [],
+   "date": "23/12/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-29-10-2021-relative-au-secteur-des-dispositifs-medicaux": {
+   "title": "NOTE D'INFORMATION du 29/10/2021, Relative au secteur des Dispositifs Médicaux",
+   "h1": [],
+   "date": "29/10/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-1116-d-dmp-18-du-22-10-2021-relative-a-la-simplification-des-autorisations-des-modifications-de-l-autorisation-de-mise-sur-le-mar": {
+   "title": "NOTE D'INFORMATION N° 1116 D/DMP/18 du 22/10/2021, Relative à la simplification des autorisations des modifications de l'autorisation de mise sur le marché.",
+   "h1": [],
+   "date": "22/10/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-1023-d-dmp-18-du-08-09-2021-relative-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-des-produits-de-sante": {
+   "title": "NOTE D'INFORMATION N° 1023 D/DMP/18 du 08/09/2021, Relative aux établissements de fabrication et d'importation des médicaments et des produits de santé.",
+   "h1": [],
+   "date": "08/09/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-699dmp-d-18-du-21-05-2021-relative-a-l-autorisation-des-modification-des-informations-liees-au-renforcement-de-la-securite-du-pat": {
+   "title": "NOTE D'INFORMATION N° 699DMP/D/18 du 21/05/2021 relative à l'autorisation des modification des informations liées au renforcement de la sécurité du patient au niveau du Résumé des Caractéristiques du Produit (RCP) d'un médicament.",
+   "h1": [],
+   "date": "21/05/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-20-05-2021-relative-au-planning-de-depot-des-dossiers": {
+   "title": "LETTRE D'INFORMATION DU-20/05/2021- RELATIVE AU PLANNING DE DEPOT DES DOSSIERS",
+   "h1": [],
+   "date": "20/05/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-06-05-2021-relative-au-rendez-vous-pour-depot-des-declaratiions-des-etablissements": {
+   "title": "NOTE D'INFORMATION DU- 06/05/2021 RELATIVE AU RENDEZ-VOUS POUR DEPOT DES DECLARATIIONS DES ETABLISSEMENTS",
+   "h1": [],
+   "date": "06/05/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-29-04-2021-destinee-aux-etablissements-d-importation-des-matieres-premieres-des-produits-cosmetiques-et-d-hygiene-corporelle": {
+   "title": "NOTE D'INFORMATION DU- 29/04/2021 DESTINEE AUX ETABLISSEMENTS D'IMPORTATION DES MATIERES PREMIERES DES PRODUITS COSMETIQUES ET D'HYGIENE CORPORELLE",
+   "h1": [],
+   "date": "29/04/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-17-02-2021-aux-operateurs-dans-le-domaine-des-produits-de-la-sante-relative-a-la-procedure-de-delivrance-des-declarations": {
+   "title": "LETTRE D'INFORMATION DU-17/02/2021- AUX OPERATEURS DANS LE DOMAINE DES PRODUITS DE LA SANTE, RELATIVE A LA PROCEDURE DE DELIVRANCE DES DECLARATIONS",
+   "h1": [],
+   "date": "17/02/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-13-01-2021-relative-a-la-delivrance-des-documents": {
+   "title": "LETTRE D'INFORMATION DU-13/01/2021- RELATIVE A LA DELIVRANCE DES DOCUMENTS",
+   "h1": [],
+   "date": "13/01/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-05-01-2021-relative-aux-rendez-vous-pour-les-seances-de-travail": {
+   "title": "LETTRE D'INFORMATION DU-05/01/2021- RELATIVE AUX RENDEZ-VOUS POUR LES SEANCES DE TRAVAIL",
+   "h1": [],
+   "date": "05/01/2021",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-25-12-2020-relative-a-l-obtention-des-autorisations-avant-importation-ou-exportation-des-produits-de-sante": {
+   "title": "NOTE D'INFORMATION DU- 25/12/2020 RELATIVE A L'OBTENTION DES AUTORISATIONS AVANT IMPORTATION OU EXPORTATION DES PRODUITS DE SANTE",
+   "h1": [],
+   "date": "25/12/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-14-12-2020-relative-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-produits-de-sante": {
+   "title": "LETTRE D'INFORMATION DU-14/12/2020- RELATIVE AUX ETABLISSEMENTS DE FABRICATION ET D'IMPORTATION DES MEDICAMENTS ET PRODUITS DE SANTE",
+   "h1": [],
+   "date": "14/12/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-143-dmp-23-relative-a-la-declaration-des-etablissements-des-produits-de-sante": {
+   "title": "NOTE D'INFORMATION N°143 DMP/23, RELATIVE  A LA DECLARATION DES ETABLISSEMENTS DES PRODUITS DE SANTE",
+   "h1": [],
+   "date": "23/10/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-aux-professionnels-de-sante-du-05-juil-2020-protamine-choay-1000-uah-solution-injectable-boite-de-1-flacon-de-1-ml": {
+   "title": "LETTRE D’INFORMATION AUX PROFESSIONNELS DE SANTE DU 05 JUIL 2020 : PROTAMINE CHOAY 1000 UAH, solution injectable, boite de 1 flacon de 1 ml",
+   "h1": [],
+   "date": "06/08/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-362-00-uv-du-16-07-2020-relative-au-rappel-de-tous-les-lots-de-la-specialite-pharmaceutique-minirin-spray-10-microgrammes-dose-so": {
+   "title": "NOTE D'INFORMATION N°362/00/UV  DU 16/07/2020 Relative au rappel de tous les  lots de la spécialité pharmaceutique MINIRIN SPRAY 10 microgrammes/dose, solution endonasale, flacon pulvérisateur de 25 doses - boite unitaire.",
+   "h1": [],
+   "date": "16/07/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-n-364-dmp-00-relative-au-planning-de-reception": {
+   "title": "NOTE D'INFORMATION N°364 DMP/00 RELATIVE  AU PLANNING DE RECEPTION",
+   "h1": [],
+   "date": "10/07/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-18-06-2020-destinee-aux-representants-legaux-des-etablissements-de-fabrication-et-d-importation-des-dispositifs-medicaux": {
+   "title": "NOTE D'INFORMATION DU- 18/06/2020 DESTINEE AUX REPRESENTANTS LEGAUX DES ETABLISSEMENTS DE FABRICATION ET D'IMPORTATION DES DISPOSITIFS MEDICAUX",
+   "h1": [],
+   "date": "18/06/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-08-06-2020-relative-a-l-autorisation-d-importation-des-articles-utilises-dans-la-fabrication-des-medicaments": {
+   "title": "NOTE D'INFORMATION DU- 08/06/2020 RELATIVE A L'AUTORISATION D'IMPORTATION DES ARTICLES UTILISES DANS LA FABRICATION DES MÉDICAMENTS",
+   "h1": [],
+   "date": "08/06/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-21-05-2020-relative-a-la-liste-des-molecules-essentielles-necessitant-une-stricte-surveillance-durant-la-crise-covid-19": {
+   "title": "NOTE D'INFORMATION DU- 21/05/2020 RELATIVE A LA LISTE DES MOLECULES ESSENTIELLES NECESSITANT UNE STRICTE SURVEILLANCE DURANT LA CRISE COVID-19",
+   "h1": [],
+   "date": "21/05/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-18-05-2020-relative-a-l-importion-et-exportation-des-produits-de-sante": {
+   "title": "NOTE D'INFORMATION DU- 18/05/2020 RELATIVE A  L'IMPORTION ET EXPORTATION DES PRODUITS DE SANTE",
+   "h1": [],
+   "date": "18/05/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-08-05-2020-relative-a-la-dematerialisation-des-autorisations-specifiques-d-importation-des-medicaments-et-produits-de-sante-pres": {
+   "title": "NOTE D'INFORMATION DU- 08/05/2020 RELATIVE A LA DEMATERIALISATION DES AUTORISATIONS SPECIFIQUES D’IMPORTATION DES MEDICAMENTS ET PRODUITS DE SANTE PRESCRITS ET NON COMMERCIALISES AU MAROC",
+   "h1": [],
+   "date": "08/05/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-17-04-2020-relative-a-l-extension-de-la-validite-des-documents-administratifs-relatifs-aux-medicaments-et-aux-produits-de-sante": {
+   "title": "NOTE D'INFORMATION DU-17/04/2020 RELATIVE A L'EXTENSION DE LA VALIDITE DES DOCUMENTS ADMINISTRATIFS RELATIFS AUX MEDICAMENTS ET AUX PRODUITS DE SANTE",
+   "h1": [],
+   "date": "17/04/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-13-04-2020-relative-a-la-dematerialisation-de-la-procedure-d-octroi-des-autorisations-specifiques-d-exportation-des-medicaments": {
+   "title": "NOTE D'INFORMATION DU-13/04/2020 RELATIVE A LA DÉMATÉRIALISATION DE LA PROCÉDURE D'OCTROI DES AUTORISATIONS SPECIFIQUES D’EXPORTATION DES MEDICAMENTS",
+   "h1": [],
+   "date": "13/04/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-relative-a-la-creation-d-une-cellule-de-crise-permanante": {
+   "title": "NOTE D'INFORMATION RELATIVE A LA CRÉATION D'UNE CELLULE DE CRISE PERMANANTE",
+   "h1": [],
+   "date": "18/03/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-18-03-2020-relative-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-produits-de-sante": {
+   "title": "NOTE D'INFORMATION DU -18/03/2020- RELATIVE AUX ETABLISSEMENTS DE FABRICATION ET D'IMPORTATION DES MEDICAMENTS ET PRODUITS DE SANTE",
+   "h1": [],
+   "date": "18/03/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-05-03-2020-relative-aux-etablissements-des-dispositifs-medicaux": {
+   "title": "NOTE D'INFORMATION DU-05/03/2020- RELATIVE AUX ETABLISSEMENTS DES DISPOSITIFS MEDICAUX",
+   "h1": [],
+   "date": "05/03/2020",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-16-12-2019-relative-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-produits-de-sante": {
+   "title": "LETTRE D'INFORMATION DU-16/12/2019- RELATIVE AUX ETABLISSEMENTS DE FABRICATION ET D'IMPORTATION DES MEDICAMENTS ET PRODUITS DE SANTE",
+   "h1": [],
+   "date": "16/12/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-et-de-precisions-sur-les-conditions-de-conservation-de-la-specialite-endoxan": {
+   "title": "LETTRE D'INFORMATION ET DE PRECISIONS SUR LES CONDITIONS DE CONSERVATION DE LA SPECIALITE ENDOXAN",
+   "h1": [],
+   "date": "05/11/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-16-07-2019-relative-au-medicament-levothyroxe": {
+   "title": "LETTRE D'INFORMATION DU-16/07/2019 RELATIVE AU MEDICAMENT LEVOTHYROXE",
+   "h1": [],
+   "date": "16/07/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-19-06-2019-relative-aux-demandes-de-modification-de-l-autorisation-de-mise-sur-le-marche": {
+   "title": "LETTRE D'INFORMATION DU-19/06/2019 RELATIVE AUX DEMANDES DE MODIFICATION DE L'AUTORISATION DE MISE SUR LE MARCHE",
+   "h1": [],
+   "date": "19/06/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-01-04-2019-relative-a-la-procedure-d-importation-des-produits-cosmetiques-et-d-hygiene-corporelle": {
+   "title": "NOTE D'INFORMATION DU-01/04/2019 RELATIVE A LA PROCÉDURE D’IMPORTATION DES PRODUITS COSMETIQUES ET D’HYGIENE CORPORELLE.",
+   "h1": [],
+   "date": "01/04/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/note-d-information-du-28-03-2019-relative-a-la-nouvelle-procedure-de-paiement-des-services-rendus-par-la-direction-du-medicament-et-de-la-pharmacie": {
+   "title": "NOTE D'INFORMATION DU-28/03/2019 RELATIVE A LA NOUVELLE PROCÉDURE DE PAIEMENT DES SERVICES RENDUS PAR LA DIRECTION DU MÉDICAMENT ET DE LA PHARMACIE",
+   "h1": [],
+   "date": "28/03/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-11-02-2019-relative-a-la-suspension-de-l-autorisation-de-mise-sur-le-marche-et-le-rappel-de-tous-les-lots-de-pneumorel-80mg-co": {
+   "title": "LETTRE D'INFORMATION DU-11/02/2019- RELATIVE A  LA SUSPENSION DE L'AUTORISATION DE MISE SUR LE MARCHE ET LE RAPPEL DE TOUS LES LOTS DE PNEUMOREL 80MG COMPRIMES ENORBES",
+   "h1": [],
+   "date": "11/02/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-25-01-2019-relative-au-retrait-de-lots-des-laits-infantiles-de-marque-modilac-fabriques-en-espagne": {
+   "title": "LETTRE D'INFORMATION DU-25/01/2019- RELATIVE AU RETRAIT DE LOTS DES LAITS INFANTILES DE MARQUE MODILAC FABRIQUES EN ESPAGNE.",
+   "h1": [],
+   "date": "25/01/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-24-01-2019-relative-au-rappel-des-lots-de-certains-medicaments-a-base-de-losartan": {
+   "title": "LETTRE D'INFORMATION DU-24/01/2019- RELATIVE AU RAPPEL DES LOTS DE CERTAINS MEDICAMENTS A BASE DE LOSARTAN",
+   "h1": [],
+   "date": "24/01/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-23-01-2019-relative-au-rappel-des-lots-de-certains-medicaments-a-base-de-losartan": {
+   "title": "LETTRE D'INFORMATION DU-23/01/2019- RELATIVE AU RAPPEL DES LOTS DE CERTAINS MEDICAMENTS A BASE DE LOSARTAN",
+   "h1": [],
+   "date": "23/01/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-23-01-2019-relative-au-rappel-des-lots-de-certains-medicaments-a-base-d-irbesartan": {
+   "title": "LETTRE D'INFORMATION DU-23/01/2019- RELATIVE AU RAPPEL DES LOTS DE CERTAINS MEDICAMENTS A BASE D’IRBESARTAN",
+   "h1": [],
+   "date": "23/01/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-23-01-2019-relative-au-renouvellement-quinquennal-des-amm-a-partir-du-deuxieme-renouvellement": {
+   "title": "LETTRE D'INFORMATION DU-23/01/2019- RELATIVE AU RENOUVELLEMENT QUINQUENNAL DES AMM A PARTIR DU DEUXIEME RENOUVELLEMENT",
+   "h1": [],
+   "date": "23/01/2019",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-du-20-12-2018-relative-a-l-enregistrement-des-produits-cosmetiques-et-d-hygiene-corporelle": {
+   "title": "LETTRE D'INFORMATION DU-20/12/2018- RELATIVE A L'ENREGISTREMENT  DES PRODUITS  COSMETIQUES  ET D'HYGIENE  CORPORELLE",
+   "h1": [],
+   "date": "20/12/2018",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-07-12-2018-relative-aux-pieces-a-fournir-pour-l-octroi-d-une-attestation-de-negativite": {
+   "title": "LETTRE D'INFORMATION-07/12/2018- RELATIVE AUX PIECES A FOURNIR POUR L'OCTROI D'UNE ATTESTATION DE NEGATIVITE",
+   "h1": [],
+   "date": "07/12/2018",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-07-12-2018-aux-etablissements-de-fabrication-et-d-importation-des-medicaments-et-produits-de-sante": {
+   "title": "LETTRE D'INFORMATION-07/12/2018- AUX ETABLISSEMENTS DE FABRICATION ET D'IMPORTATION DES MEDICAMENTS ET PRODUITS DE SANTE",
+   "h1": [],
+   "date": "07/12/2018",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-09-11-2018-avis-aux-societes-des-produits-cosmetiques-et-d-hygiene-corporelle": {
+   "title": "LETTRE D'INFORMATION-09/11/2018- AVIS AUX SOCIETES DES PRODUITS COSMETIQUES ET D'HYGIENE CORPORELLE",
+   "h1": [],
+   "date": "09/11/2018",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-22-10-2018-erreurs-sur-les-etiquetages-et-notices-des-specialites-pharmaceutiques": {
+   "title": "LETTRE D'INFORMATION-22/10/2018-ERREURS SUR LES ETIQUETAGES ET NOTICES DES SPECIALITES PHARMACEUTIQUES",
+   "h1": [],
+   "date": "22/10/2018",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-18-10-2018-rappel-de-lots-des-specialites-pharmaceutiques-voltarene-emulgel-topique-1-et-otrivine-0-1-nebuliseur": {
+   "title": "LETTRE D'INFORMATION-18/10/2018- RAPPEL DE LOTS DES SPECIALITES PHARMACEUTIQUES : VOLTARENE EMULGEL TOPIQUE 1% ET OTRIVINE 0,1% NEBULISEUR.",
+   "h1": [],
+   "date": "18/10/2018",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-aux-professionnels-de-sante-liste-des-matieres-premieres-et-des-articles-de-conditionnement": {
+   "title": "LETTRE D’INFORMATION AUX PROFESSIONNELS DE SANTE:Liste des matières premières et des articles de conditionnement",
+   "h1": [],
+   "date": "18/10/2018",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-12-10-2018-rappel-des-lots-de-la-specialite-pharmaceutique-vita-c-1000-laprophan-comprime-effervescent": {
+   "title": "LETTRE D'INFORMATION -12/10/2018- Rappel des lots de la spécialité pharmaceutique : VITA C 1000 Laprophan, comprimé effervescent.",
+   "h1": [],
+   "date": "12/10/2018",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/lettre-d-information-aux-professionnels-de-sante-08-10-2018-rappel-de-lots-de-la-specialite-pharmaceutique-ozurdex-700-ug-implant-intra-vitreen-avec-a": {
+   "title": "LETTRE D’INFORMATION AUX PROFESSIONNELS DE SANTE -08/10/2018- Rappel de lots de la spécialité pharmaceutique :OZURDEX 700 µg implant intra-vitréen avec applicateur",
+   "h1": [],
+   "date": "08/10/2018",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/declaration-des-etablissements-des-dispositifs-medicaux": {
+   "title": "Déclaration des établissements des Dispositifs Médicaux",
+   "h1": [],
+   "date": "02/03/2017",
+   "files": []
+  },
+  "https://www.ammps.gov.ma/note-information/email-de-l-unite-des-dispositifs-medicaux": {
+   "title": "Email de l'unité des Dispositifs Médicaux",
+   "h1": [],
+   "date": "28/02/2017",
+   "files": []
+  }
+ },
+ "files": {
+  "https://www.ammps.gov.ma/uploads/news/1783526660-note-information-vigilance-interdiction-vernis-gels-ongles-tpoarabeetfrancais.pdf": {
+   "file": "1783526660-note-information-vigilance-interdiction-vernis-gels-ongles-tpoarabeetfrancais.pdf",
+   "size": 322858,
+   "sha256": "48b2d76570293d01734b40fe8fd06450668c6693220ff5b74ff601023d765ad3"
+  },
+  "https://www.ammps.gov.ma/uploads/news/note-information-vigilance-doxorubicine-erreurs-medicamenteuses.pdf": {
+   "file": "note-information-vigilance-doxorubicine-erreurs-medicamenteuses.pdf",
+   "size": 70485,
+   "sha256": "5d146d9c8fd6bfcdda7b680abf9ee3543da68539d49689731d0d6f2a06e535c2"
+  },
+  "https://www.ammps.gov.ma/uploads/news/note-information-vigilance-risques-capteurs-glycemie-freestyle-libre-3.pdf": {
+   "file": "note-information-vigilance-risques-capteurs-glycemie-freestyle-libre-3.pdf",
+   "size": 170135,
+   "sha256": "34e10aabc98d71da32a7b5a8248ca5212b9f95834f41612a68d48d14f569aecf"
+  },
+  "https://www.ammps.gov.ma/uploads/news/1783527088-note-information-vigilance-risques-achat-aglp1-internet-fr-ar.pdf": {
+   "file": "1783527088-note-information-vigilance-risques-achat-aglp1-internet-fr-ar.pdf",
+   "size": 121144,
+   "sha256": "f6f6e74d7b22b73d10ce66941505fd183c88c3fcde557889f4ee2b77a0c50452"
+  },
+  "https://www.ammps.gov.ma/uploads/news/1783527249-note-information-publicites-trompeuses-complements-alimentaires-ar-fr.pdf": {
+   "file": "1783527249-note-information-publicites-trompeuses-complements-alimentaires-ar-fr.pdf",
+   "size": 114740,
+   "sha256": "a509d388fab7372e0a2b7d26f2f0ba37cb3534a8749184b9eb2707c5b1b43e9a"
+  },
+  "https://www.ammps.gov.ma/uploads/news/note-information-vigilance-dangers-mesusage-corticoides-prise-poids.pdf": {
+   "file": "note-information-vigilance-dangers-mesusage-corticoides-prise-poids.pdf",
+   "size": 367165,
+   "sha256": "750e326e2918e51c60e0e6bbbe935a9155bdf0f2952ccabf60e582ac16bd7040"
+  },
+  "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Pharmacovigilance_AMMPS_Mars_FF.docx": {
+   "file": "Fiche_Pharmacovigilance_AMMPS_Mars_FF.docx",
+   "size": 39031,
+   "sha256": "031af1fd49b918b95b1bee9dc59617afd17e4fe7b4ecb7b2fa8de7ee86fbcf2e"
+  },
+  "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Vaccinovigilance_AMMPS_Mars_F.docx": {
+   "file": "Fiche_Vaccinovigilance_AMMPS_Mars_F.docx",
+   "size": 39006,
+   "sha256": "0d31da09ba2c51d591629d184554daab9272978b474403e8f8dcd383eee41282"
+  },
+  "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Matériovigilance_AMMS_Mars_F.docx": {
+   "file": "Fiche_Matériovigilance_AMMS_Mars_F.docx",
+   "size": 36309,
+   "sha256": "6f5f18301ee8b224e4472a26d79b00f3ec3a0413d6788ee73e960cd350dfb2aa"
+  },
+  "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Reactovigilance_AMMPS_Mars_F.docx": {
+   "file": "Fiche_Reactovigilance_AMMPS_Mars_F.docx",
+   "size": 35107,
+   "sha256": "50b23a6c3cbcffbc8411316c66a87cc75f8bce4b77fedf271ee536c0f2706ccd"
+  },
+  "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Cosmétovigilance_AMMPS_Mars_F.docx": {
+   "file": "Fiche_Cosmétovigilance_AMMPS_Mars_F.docx",
+   "size": 37860,
+   "sha256": "e21018725534265a1bb645d26be4cfa01112db1e46e072118816faf06a50b484"
+  },
+  "https://www.ammps.gov.ma/uploads/formulaires/Fiche_Complément_alimentaire_AMMPS_Mars_F.docx": {
+   "file": "Fiche_Complément_alimentaire_AMMPS_Mars_F.docx",
+   "size": 38014,
+   "sha256": "d3c9408f383183deec5743ab46ec151f9629453aadd90715e775d69309ba4ee5"
+  },
+  "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-771-25-10-2023-produits-cosmetiques-hygiene-corporelle.pdf": {
+   "file": "circulaire-771-25-10-2023-produits-cosmetiques-hygiene-corporelle.pdf",
+   "size": 2963814,
+   "sha256": "9de407bfe3cd5437bed85cd487f6dfdce36a3408b7546b5352878bd42edcb4fb"
+  },
+  "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-105-3-octobre-2025-circuit-legal-medicaments-produits-sante.pdf": {
+   "file": "circulaire-105-3-octobre-2025-circuit-legal-medicaments-produits-sante.pdf",
+   "size": 791665,
+   "sha256": "db312ecf713dd35489d9cdb7696693443e5341020da47c4a4ea4d47f2c264607"
+  },
+  "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-pharmaciens-1790076205.pdf": {
+   "file": "circulaire-pharmaciens-1790076205.pdf",
+   "size": 308697,
+   "sha256": "c5bca31a8411a742cea10949ddad0fc8c43f19dad0058412ba1df7696b9232d8"
+  },
+  "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-klonopin-2mg.pdf": {
+   "file": "circulaire-klonopin-2mg.pdf",
+   "size": 64147,
+   "sha256": "68fb5cbf96bb42e9ce43a8010cca07366f07ffc2e6926e376e465485165e2342"
+  },
+  "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-dmp-022202-absence-pharmaciens-officines.pdf": {
+   "file": "circulaire-dmp-022202-absence-pharmaciens-officines.pdf",
+   "size": 61812,
+   "sha256": "4f8dc2b5a0aa84f6403468ad11eb3b771f7c98f5277e270ce16f74ddaac9d334"
+  },
+  "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-140-modalites-reglementaires-stocks-securite.pdf": {
+   "file": "circulaire-140-modalites-reglementaires-stocks-securite.pdf",
+   "size": 1964911,
+   "sha256": "d14b077b89cce1c94ff472a94f07f13be310b45bcb14a58255b297acb964beb8"
+  },
+  "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-organisation-systeme-national-pharmacovigilance.pdf": {
+   "file": "circulaire-organisation-systeme-national-pharmacovigilance.pdf",
+   "size": 852100,
+   "sha256": "defb639efca19db75f68c1c0eae58eef0f7c68f598430ee888093a154876b757"
+  },
+  "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-3-dmp-28-01-1997-commission-pharmaco-toxico-reacto-materiovigilance.pdf": {
+   "file": "circulaire-3-dmp-28-01-1997-commission-pharmaco-toxico-reacto-materiovigilance.pdf",
+   "size": 78985,
+   "sha256": "cefc5f9be9333f10a8fd6e21ec579e6e9a28e24d1553404d262eb8d124a055ba"
+  },
+  "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-toxicovigilance-04-2019.pdf": {
+   "file": "circulaire-toxicovigilance-04-2019.pdf",
+   "size": 2378490,
+   "sha256": "67d6789269092db89f3d06e51cebd3a48ec3900f18476f670743d5979dfaff5f"
+  },
+  "https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-n-834-du-14-11-2023-relative-aux-compl-alimentaires.pdf": {
+   "file": "circulaire-n-834-du-14-11-2023-relative-aux-compl-alimentaires.pdf",
+   "size": 5341066,
+   "sha256": "eef257121a2f209a7e8a6feac380c2c5c75a6a803c7fa169071127310e6ca37f"
+  },
+  "https://www.ammps.gov.ma/uploads/lignes-directrices/ld-bpo-20102026-1792579398.pdf": {
+   "file": "ld-bpo-20102026-1792579398.pdf",
+   "size": 1090912,
+   "sha256": "c696b6f01530aaf5f7b33cedc0449a9913c0d3a879624967d175268e213c8349"
+  },
+  "https://www.ammps.gov.ma/uploads/lignes-directrices/ligne-directrice-surveillance-post-commercialisation-medicaments-produits-sante-1-1782143882.pdf": {
+   "file": "ligne-directrice-surveillance-post-commercialisation-medicaments-produits-sante-1-1782143882.pdf",
+   "size": 632413,
+   "sha256": "529c1de8f0e5106331b3c73b1ce008cee9eb84f6f34c787539041cd6c27b7a02"
+  },
+  "https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEH-G&IRA__Sem51-2026.pdf": {
+   "file": "BEH-G_IRA__Sem51-2026.pdf",
+   "size": 421009,
+   "sha256": "4f8ff3352ce70bcf79d1241f6f983467bc5c741b5696a5e19dfeef42b6cad2a3"
+  }
+ }
+}
