@@ -5003,6 +5003,8 @@ documents:
   mirrors:
   - url: https://www.sante.gov.ma/Reglementation/chu/Documents/Attributions%20pharmaciens%20affect%C3%A9s%20aux%20niveau%20des%20centres.pdf
     label: Autre copie MSPS (bibliothèque SharePoint)
+  - url: https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-pharmaciens-1790076205.pdf
+    label: Autre lien officiel (AMMPS)
   original_sha256: 27b1d57103d1a4438dd17d81133b0bac859f65702b9406b6ac712311ec0594b9
   file: archive/pharmacie/circulaire-n-16-dmp-00-du-24-mai-2005.pdf
   size: 28051
@@ -5854,6 +5856,9 @@ documents:
   sha256: defb639efca19db75f68c1c0eae58eef0f7c68f598430ee888093a154876b757
   archived: '2026-12-13'
   lang: fr
+  mirrors:
+  - url: https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-organisation-systeme-national-pharmacovigilance.pdf
+    label: Autre lien officiel (AMMPS)
 - id: matrice-filieres-de-soins-les-maladies-buccodentaires
   title: MATRICE FILIERES DE SOINS LES MALADIES BUCCODENTAIRES
   year: null
@@ -9691,6 +9696,9 @@ documents:
   sha256: 67d6789269092db89f3d06e51cebd3a48ec3900f18476f670743d5979dfaff5f
   archived: '2026-12-13'
   lang: fr
+  mirrors:
+  - url: https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-toxicovigilance-04-2019.pdf
+    label: Autre lien officiel (AMMPS)
 - id: conduite-a-tenir-devant-une-morsure-de-serpent
   title: Conduite à tenir devant une morsure de serpent
   year: null
@@ -39982,3 +39990,390 @@ documents:
   sha256: 5a05894741c0aeffe20bf6d27a12e29f82f487d9020c42b8fbe24b061ef2c1da
   archived: '2026-12-26'
   pages: 3
+- id: ammps-alerte-mesusage-corticoides-prise-de-poids-2026
+  title: 'Alerte : dangers du mésusage des corticoïdes à des fins de prise de poids (AMMPS, 27 mars 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Alerte
+  source: AMMPS — Notes et vigilances
+  url: https://www.ammps.gov.ma/uploads/news/note-information-vigilance-dangers-mesusage-corticoides-prise-poids.pdf
+  source_page: https://www.ammps.gov.ma/notes-information-vigilances/alerte-sur-les-dangers-du-mesusage-des-corticoides-a-des-fins-de-prise-de-poids
+  publisher: AMMPS
+  original_sha256: 750e326e2918e51c60e0e6bbbe935a9155bdf0f2952ccabf60e582ac16bd7040
+  file: archive/pharmacie/ammps-alerte-mesusage-corticoides-prise-de-poids-2026.pdf
+  size: 367165
+  sha256: 750e326e2918e51c60e0e6bbbe935a9155bdf0f2952ccabf60e582ac16bd7040
+  archived: '2026-12-30'
+  lang: fr+ar
+  pages: 2
+- id: ammps-note-a-glp1-achat-internet-2026
+  title: 'Note d''information : risques associés à l''achat des a-GLP1 sur internet (AMMPS, 22 janvier 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Alerte
+  source: AMMPS — Notes et vigilances
+  url: https://www.ammps.gov.ma/uploads/news/1783527088-note-information-vigilance-risques-achat-aglp1-internet-fr-ar.pdf
+  source_page: https://www.ammps.gov.ma/notes-information-vigilances/risques-associes-a-lachat-des-a-glp1-sur-internet
+  publisher: AMMPS
+  original_sha256: f6f6e74d7b22b73d10ce66941505fd183c88c3fcde557889f4ee2b77a0c50452
+  file: archive/pharmacie/ammps-note-a-glp1-achat-internet-2026.pdf
+  size: 121144
+  sha256: f6f6e74d7b22b73d10ce66941505fd183c88c3fcde557889f4ee2b77a0c50452
+  archived: '2026-12-30'
+  lang: fr+ar
+  pages: 2
+- id: ammps-alerte-capteurs-glycemie-freestyle-libre-3-2025
+  title: 'Alerte de sécurité : capteurs de glycémie non autorisés FreeStyle Libre 3 et 3 Plus (AMMPS, décembre 2025)'
+  year: 2025
+  theme: pharmacie
+  type: Alerte
+  source: AMMPS — Notes et vigilances
+  url: https://www.ammps.gov.ma/uploads/news/note-information-vigilance-risques-capteurs-glycemie-freestyle-libre-3.pdf
+  source_page: https://www.ammps.gov.ma/notes-information-vigilances/risques-capteurs-glycemie-freestyle-libre-3
+  publisher: AMMPS
+  note: Publiée le 5 décembre 2025 sur le site de l'AMMPS ; le document n'est pas daté.
+  original_sha256: 34e10aabc98d71da32a7b5a8248ca5212b9f95834f41612a68d48d14f569aecf
+  file: archive/pharmacie/ammps-alerte-capteurs-glycemie-freestyle-libre-3-2025.pdf
+  size: 170135
+  sha256: 34e10aabc98d71da32a7b5a8248ca5212b9f95834f41612a68d48d14f569aecf
+  archived: '2026-12-30'
+  lang: fr
+  pages: 1
+- id: ammps-note-complements-alimentaires-publicites-trompeuses-2026
+  title: 'Mise en garde : produits présentés comme des compléments alimentaires, publicités trompeuses (AMMPS, 13 février 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Alerte
+  source: AMMPS — Notes et vigilances
+  url: https://www.ammps.gov.ma/uploads/news/1783527249-note-information-publicites-trompeuses-complements-alimentaires-ar-fr.pdf
+  source_page: https://www.ammps.gov.ma/notes-information-vigilances/mise-en-garde-contre-des-produits-presentes-comme-des-complements-alimentaires-faisant-lobjet-de-publicites-trompeuses
+  publisher: AMMPS
+  original_sha256: a509d388fab7372e0a2b7d26f2f0ba37cb3534a8749184b9eb2707c5b1b43e9a
+  file: archive/pharmacie/ammps-note-complements-alimentaires-publicites-trompeuses-2026.pdf
+  size: 114740
+  sha256: a509d388fab7372e0a2b7d26f2f0ba37cb3534a8749184b9eb2707c5b1b43e9a
+  archived: '2026-12-30'
+  lang: fr+ar
+  pages: 2
+- id: ammps-note-interdiction-tpo-vernis-gels-ongles-2025
+  title: 'Note d''information : interdiction des produits cosmétiques contenant du TPO, vernis et gels pour ongles (AMMPS, 29 août 2025)'
+  year: 2025
+  theme: pharmacie
+  type: Alerte
+  source: AMMPS — Notes et vigilances
+  url: https://www.ammps.gov.ma/uploads/news/1783526660-note-information-vigilance-interdiction-vernis-gels-ongles-tpoarabeetfrancais.pdf
+  source_page: https://www.ammps.gov.ma/notes-information-vigilances/note-dinformation-concernant-linterdiction-des-vernis-et-gels-pour-ongles-contenant-du-tpo
+  publisher: AMMPS
+  original_sha256: 48b2d76570293d01734b40fe8fd06450668c6693220ff5b74ff601023d765ad3
+  file: archive/pharmacie/ammps-note-interdiction-tpo-vernis-gels-ongles-2025.pdf
+  size: 322858
+  sha256: 48b2d76570293d01734b40fe8fd06450668c6693220ff5b74ff601023d765ad3
+  archived: '2026-12-30'
+  lang: fr+ar
+  pages: 2
+- id: ammps-note-doxorubicine-erreurs-medicamenteuses-2026
+  title: 'Note aux professionnels de santé : confusion entre les formulations de la doxorubicine (AMMPS, 9 avril 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Alerte
+  source: AMMPS — Notes et vigilances
+  url: https://www.ammps.gov.ma/uploads/news/note-information-vigilance-doxorubicine-erreurs-medicamenteuses.pdf
+  source_page: https://www.ammps.gov.ma/notes-information-vigilances/risque-erreurs-medicamenteuses-doxorubicine
+  publisher: AMMPS
+  original_sha256: 5d146d9c8fd6bfcdda7b680abf9ee3543da68539d49689731d0d6f2a06e535c2
+  file: archive/pharmacie/ammps-note-doxorubicine-erreurs-medicamenteuses-2026.pdf
+  size: 70485
+  sha256: 5d146d9c8fd6bfcdda7b680abf9ee3543da68539d49689731d0d6f2a06e535c2
+  archived: '2026-12-30'
+  lang: fr
+  pages: 1
+- id: ammps-lettre-capteurs-spo2-neonatologie-2026
+  title: 'Lettre aux professionnels de santé : capteurs d''oxymétrie de pouls (SpO₂) réutilisables en néonatologie (AMMPS, 13 mai 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Alerte
+  source: AMMPS — Notes et vigilances
+  url: https://www.ammps.gov.ma/uploads/news/note-information-oxymetrie-pouls-spo2-neonatologie-13-mai-2026.pdf
+  source_page: https://www.ammps.gov.ma/note-information/lettre-dinformation-aux-professionnels-de-sante-utilisation-des-capteurs-doxymetrie-de-pouls-spo2-reutilisables-en-neonatologie
+  publisher: AMMPS
+  original_sha256: f1bc0da4fb96c94de9e9896b72c62a2fa5e2b646abb0107e5cffb07c88e45d43
+  file: archive/pharmacie/ammps-lettre-capteurs-spo2-neonatologie-2026.pdf
+  size: 1512878
+  sha256: f1bc0da4fb96c94de9e9896b72c62a2fa5e2b646abb0107e5cffb07c88e45d43
+  archived: '2026-12-30'
+  lang: fr
+  pages: 3
+- id: ammps-lettre-acide-tranexamique-voie-intrathecale-2025
+  title: 'Lettre aux professionnels de santé : acide tranexamique injecté par erreur par voie intrathécale (AMMPS, 15 décembre 2025)'
+  year: 2025
+  theme: pharmacie
+  type: Alerte
+  source: AMMPS — Notes et vigilances
+  url: https://www.ammps.gov.ma/uploads/news/1790600883-1765812770-9614057.jpg
+  source_page: https://www.ammps.gov.ma/note-information/risque-deffets-indesirables-graves-lies-a-une-administration-par-erreur-de-lacide-tranexamique-injectable-par-voie-intratechale-au-lieu-de-la-voie-intraveineuse
+  publisher: AMMPS
+  original_sha256: f4412443bfd66640bd2e376b57ad3c26cc3b46b34d75ffdc3982a0065dcc612b
+  file: archive/pharmacie/ammps-lettre-acide-tranexamique-voie-intrathecale-2025.jpg
+  size: 489475
+  sha256: f4412443bfd66640bd2e376b57ad3c26cc3b46b34d75ffdc3982a0065dcc612b
+  archived: '2026-12-30'
+  lang: fr
+- id: ammps-note-carnets-a-souches-stupefiants-2025
+  title: Note relative à l'octroi des carnets à souches pour la prescription des stupéfiants par les médecins (AMMPS, 2025)
+  year: 2025
+  theme: pharmacie
+  type: Procédure
+  source: AMMPS — Notes et vigilances
+  url: https://www.ammps.gov.ma/uploads/news/AMMPS-note%20relative%20%C3%A0%20l%27octroi%20des%20carnets.pdf
+  source_page: https://www.ammps.gov.ma/note-information/note-relative-a-l-octroi-des-carnets-a-souches-pour-la-prescription-des-stupefiants-par-les-medecins-inscrits-au-cnom
+  publisher: AMMPS
+  guides2print: true
+  note: 'Secteurs public et privé ; date de publication sur le site de l''AMMPS : 18 mars 2025 (la note elle-même n''est pas datée en première page).'
+  original_sha256: 2b4064dab92b3652be39e6acf5f04c8b1e5134b031929da738ae946cd9e1e754
+  file: archive/pharmacie/ammps-note-carnets-a-souches-stupefiants-2025.pdf
+  size: 992386
+  sha256: 2b4064dab92b3652be39e6acf5f04c8b1e5134b031929da738ae946cd9e1e754
+  archived: '2026-12-30'
+  lang: fr
+  pages: 3
+- id: ammps-fiche-pharmacovigilance-2026
+  title: 'Fiche de notification d''un effet indésirable d''un médicament : pharmacovigilance (AMMPS, mars 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Formulaire
+  source: AMMPS — Formulaires de vigilance
+  url: https://www.ammps.gov.ma/uploads/formulaires/Fiche_Pharmacovigilance_AMMPS_Mars_FF.docx
+  source_page: https://www.ammps.gov.ma/pages/notifier-un-effet-indesirable
+  publisher: AMMPS
+  guides2print: true
+  note: 'Fiche Word à remplir puis à envoyer à l''adresse indiquée au bas de la fiche. En ligne : VigiMobile (https://vigiflow-eforms.who-umc.org/ma/medicaments). Le wiki garde aussi la fiche du Centre
+    Marocain de Pharmacovigilance de 2010.'
+  original_sha256: 031af1fd49b918b95b1bee9dc59617afd17e4fe7b4ecb7b2fa8de7ee86fbcf2e
+  file: archive/pharmacie/ammps-fiche-pharmacovigilance-2026.docx
+  size: 39031
+  sha256: 031af1fd49b918b95b1bee9dc59617afd17e4fe7b4ecb7b2fa8de7ee86fbcf2e
+  archived: '2026-12-30'
+  lang: fr
+- id: ammps-fiche-vaccinovigilance-2026
+  title: 'Fiche de notification d''un effet indésirable d''un vaccin : vaccinovigilance (AMMPS, mars 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Formulaire
+  source: AMMPS — Formulaires de vigilance
+  url: https://www.ammps.gov.ma/uploads/formulaires/Fiche_Vaccinovigilance_AMMPS_Mars_F.docx
+  source_page: https://www.ammps.gov.ma/pages/notifier-un-effet-indesirable
+  publisher: AMMPS
+  guides2print: true
+  note: 'Fiche Word à remplir puis à envoyer à l''adresse indiquée au bas de la fiche. En ligne : VigiMobile (https://vigiflow-eforms.who-umc.org/ma/vaccin).'
+  original_sha256: 0d31da09ba2c51d591629d184554daab9272978b474403e8f8dcd383eee41282
+  file: archive/pharmacie/ammps-fiche-vaccinovigilance-2026.docx
+  size: 39006
+  sha256: 0d31da09ba2c51d591629d184554daab9272978b474403e8f8dcd383eee41282
+  archived: '2026-12-30'
+  lang: fr
+- id: ammps-fiche-materiovigilance-2026
+  title: 'Fiche de notification : matériovigilance, dispositifs médicaux (AMMPS, mars 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Formulaire
+  source: AMMPS — Formulaires de vigilance
+  url: https://www.ammps.gov.ma/uploads/formulaires/Fiche_Mat%C3%A9riovigilance_AMMS_Mars_F.docx
+  source_page: https://www.ammps.gov.ma/pages/notifier-un-effet-indesirable
+  publisher: AMMPS
+  original_sha256: 6f5f18301ee8b224e4472a26d79b00f3ec3a0413d6788ee73e960cd350dfb2aa
+  file: archive/pharmacie/ammps-fiche-materiovigilance-2026.docx
+  size: 36309
+  sha256: 6f5f18301ee8b224e4472a26d79b00f3ec3a0413d6788ee73e960cd350dfb2aa
+  archived: '2026-12-30'
+  lang: fr
+- id: ammps-fiche-reactovigilance-2026
+  title: 'Fiche de notification : réactovigilance, réactifs de diagnostic in vitro (AMMPS, mars 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Formulaire
+  source: AMMPS — Formulaires de vigilance
+  url: https://www.ammps.gov.ma/uploads/formulaires/Fiche_Reactovigilance_AMMPS_Mars_F.docx
+  source_page: https://www.ammps.gov.ma/pages/notifier-un-effet-indesirable
+  publisher: AMMPS
+  original_sha256: 50b23a6c3cbcffbc8411316c66a87cc75f8bce4b77fedf271ee536c0f2706ccd
+  file: archive/pharmacie/ammps-fiche-reactovigilance-2026.docx
+  size: 35107
+  sha256: 50b23a6c3cbcffbc8411316c66a87cc75f8bce4b77fedf271ee536c0f2706ccd
+  archived: '2026-12-30'
+  lang: fr
+- id: ammps-fiche-cosmetovigilance-2026
+  title: 'Fiche de notification : cosmétovigilance (AMMPS, mars 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Formulaire
+  source: AMMPS — Formulaires de vigilance
+  url: https://www.ammps.gov.ma/uploads/formulaires/Fiche_Cosm%C3%A9tovigilance_AMMPS_Mars_F.docx
+  source_page: https://www.ammps.gov.ma/pages/notifier-un-effet-indesirable
+  publisher: AMMPS
+  original_sha256: e21018725534265a1bb645d26be4cfa01112db1e46e072118816faf06a50b484
+  file: archive/pharmacie/ammps-fiche-cosmetovigilance-2026.docx
+  size: 37860
+  sha256: e21018725534265a1bb645d26be4cfa01112db1e46e072118816faf06a50b484
+  archived: '2026-12-30'
+  lang: fr
+- id: ammps-fiche-complements-alimentaires-2026
+  title: 'Fiche de notification : vigilance des compléments alimentaires (AMMPS, mars 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Formulaire
+  source: AMMPS — Formulaires de vigilance
+  url: https://www.ammps.gov.ma/uploads/formulaires/Fiche_Compl%C3%A9ment_alimentaire_AMMPS_Mars_F.docx
+  source_page: https://www.ammps.gov.ma/pages/notifier-un-effet-indesirable
+  publisher: AMMPS
+  original_sha256: d3c9408f383183deec5743ab46ec151f9629453aadd90715e775d69309ba4ee5
+  file: archive/pharmacie/ammps-fiche-complements-alimentaires-2026.docx
+  size: 38014
+  sha256: d3c9408f383183deec5743ab46ec151f9629453aadd90715e775d69309ba4ee5
+  archived: '2026-12-30'
+  lang: fr
+- id: circulaire-105-circuit-legal-medicaments-2025
+  title: Circulaire n° 105 du 3 octobre 2025 relative au respect du circuit légal des médicaments et des produits de santé
+  year: 2025
+  theme: pharmacie
+  type: Circulaire
+  source: AMMPS — Circulaires
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-105-3-octobre-2025-circuit-legal-medicaments-produits-sante.pdf
+  source_page: https://www.ammps.gov.ma/reglementation/circulaires
+  legal: true
+  original_sha256: db312ecf713dd35489d9cdb7696693443e5341020da47c4a4ea4d47f2c264607
+  file: archive/pharmacie/circulaire-105-circuit-legal-medicaments-2025.pdf
+  size: 791665
+  sha256: db312ecf713dd35489d9cdb7696693443e5341020da47c4a4ea4d47f2c264607
+  archived: '2026-12-30'
+  lang: fr
+  pages: 3
+- id: circulaire-140-dmp-stocks-de-securite-2012
+  title: 'Circulaire n° 140 DMP/00 du 11 septembre 2012 : modalités réglementaires sur les stocks de sécurité des médicaments'
+  year: 2012
+  theme: pharmacie
+  type: Circulaire
+  source: AMMPS — Circulaires
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-140-modalites-reglementaires-stocks-securite.pdf
+  source_page: https://www.ammps.gov.ma/reglementation/circulaires
+  legal: true
+  original_sha256: d14b077b89cce1c94ff472a94f07f13be310b45bcb14a58255b297acb964beb8
+  file: archive/pharmacie/circulaire-140-dmp-stocks-de-securite-2012.pdf
+  size: 1964911
+  sha256: d14b077b89cce1c94ff472a94f07f13be310b45bcb14a58255b297acb964beb8
+  archived: '2026-12-30'
+  lang: fr
+  pages: 5
+- id: circulaire-771-produits-cosmetiques-2023
+  title: Circulaire n° 771 D/DMP/18 du 25 octobre 2023 relative à la procédure d'enregistrement des produits cosmétiques et d'hygiène corporelle
+  year: 2023
+  theme: pharmacie
+  type: Circulaire
+  source: AMMPS — Circulaires
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-771-25-10-2023-produits-cosmetiques-hygiene-corporelle.pdf
+  source_page: https://www.ammps.gov.ma/reglementation/circulaires
+  legal: true
+  original_sha256: 9de407bfe3cd5437bed85cd487f6dfdce36a3408b7546b5352878bd42edcb4fb
+  file: archive/pharmacie/circulaire-771-produits-cosmetiques-2023.pdf
+  size: 2963814
+  sha256: 9de407bfe3cd5437bed85cd487f6dfdce36a3408b7546b5352878bd42edcb4fb
+  archived: '2026-12-30'
+  lang: fr
+  pages: 24
+- id: circulaire-conjointe-834-alimentation-particuliere-2023
+  title: Circulaire conjointe n° 834 du 14 novembre 2023 relative aux denrées alimentaires et boissons destinées à une alimentation particulière (compléments alimentaires)
+  year: 2023
+  theme: pharmacie
+  type: Circulaire
+  source: AMMPS — Circulaires
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-n-834-du-14-11-2023-relative-aux-compl-alimentaires.pdf
+  source_page: https://www.ammps.gov.ma/reglementation/circulaires
+  legal: true
+  original_sha256: eef257121a2f209a7e8a6feac380c2c5c75a6a803c7fa169071127310e6ca37f
+  file: archive/pharmacie/circulaire-conjointe-834-alimentation-particuliere-2023.pdf
+  size: 5341066
+  sha256: eef257121a2f209a7e8a6feac380c2c5c75a6a803c7fa169071127310e6ca37f
+  archived: '2026-12-30'
+  lang: fr
+  pages: 16
+- id: lettre-circulaire-252-dmp-klonopin-2002
+  title: 'Lettre circulaire n° 252 DMP/00 du 25 décembre 2002 : régime des stupéfiants appliqué au Klonopin 2 mg'
+  year: 2002
+  theme: pharmacie
+  type: Circulaire
+  source: AMMPS — Circulaires
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-klonopin-2mg.pdf
+  source_page: https://www.ammps.gov.ma/reglementation/circulaires
+  legal: true
+  original_sha256: 68fb5cbf96bb42e9ce43a8010cca07366f07ffc2e6926e376e465485165e2342
+  file: archive/pharmacie/lettre-circulaire-252-dmp-klonopin-2002.pdf
+  size: 64147
+  sha256: 68fb5cbf96bb42e9ce43a8010cca07366f07ffc2e6926e376e465485165e2342
+  archived: '2026-12-30'
+  lang: fr
+  pages: 1
+- id: circulaire-022202-absences-pharmaciens-1995
+  title: 'Circulaire n° 022202 DR/30/31 du 12 juin 1995 : absences des pharmaciens de leurs officines'
+  year: 1995
+  theme: pharmacie
+  type: Circulaire
+  source: AMMPS — Circulaires
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-dmp-022202-absence-pharmaciens-officines.pdf
+  source_page: https://www.ammps.gov.ma/reglementation/circulaires
+  legal: true
+  original_sha256: 4f8dc2b5a0aa84f6403468ad11eb3b771f7c98f5277e270ce16f74ddaac9d334
+  file: archive/pharmacie/circulaire-022202-absences-pharmaciens-1995.pdf
+  size: 61812
+  sha256: 4f8dc2b5a0aa84f6403468ad11eb3b771f7c98f5277e270ce16f74ddaac9d334
+  archived: '2026-12-30'
+  lang: fr
+  pages: 1
+- id: circulaire-3-dmp-commission-vigilances-1997
+  title: 'Circulaire n° 3 DMP du 28 janvier 1997 : Commission nationale consultative de pharmaco-toxico-réacto-matériovigilance et essais thérapeutiques'
+  year: 1997
+  theme: pharmacie
+  type: Circulaire
+  source: AMMPS — Circulaires
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/circulaires/circulaire-3-dmp-28-01-1997-commission-pharmaco-toxico-reacto-materiovigilance.pdf
+  source_page: https://www.ammps.gov.ma/reglementation/circulaires
+  legal: true
+  original_sha256: cefc5f9be9333f10a8fd6e21ec579e6e9a28e24d1553404d262eb8d124a055ba
+  file: archive/pharmacie/circulaire-3-dmp-commission-vigilances-1997.pdf
+  size: 78985
+  sha256: cefc5f9be9333f10a8fd6e21ec579e6e9a28e24d1553404d262eb8d124a055ba
+  archived: '2026-12-30'
+  lang: fr
+  pages: 2
+- id: ammps-bonnes-pratiques-officinales-2026
+  title: 'Bonnes pratiques officinales : ligne directrice AMMPS-LD IS-012, version 1.0 (18 septembre 2026)'
+  year: 2026
+  theme: pharmacie
+  type: Référentiel
+  source: AMMPS — Lignes directrices
+  url: https://www.ammps.gov.ma/uploads/lignes-directrices/ld-bpo-20102026-1792579398.pdf
+  source_page: https://www.ammps.gov.ma/lignes_directrices
+  publisher: AMMPS
+  original_sha256: c696b6f01530aaf5f7b33cedc0449a9913c0d3a879624967d175268e213c8349
+  file: archive/pharmacie/ammps-bonnes-pratiques-officinales-2026.pdf
+  size: 1090912
+  sha256: c696b6f01530aaf5f7b33cedc0449a9913c0d3a879624967d175268e213c8349
+  archived: '2026-12-30'
+  lang: fr
+  pages: 22
+- id: beh-grippe-ira-semaine-51-2026
+  title: 'Grippe et infections respiratoires aiguës : bulletin épidémiologique hebdomadaire, semaine 51 (14 au 20 décembre 2026)'
+  year: 2026
+  theme: infectieux
+  type: Bulletin
+  source: Surveillance Epidémiologique
+  url: https://www.sante.gov.ma/Publications/Bullten_pidmiologique/BEH-G&IRA__Sem51-2026.pdf
+  source_page: https://www.sante.gov.ma/Publications/Pages/Bullten_%C3%89pid%C3%A9miologique.aspx
+  original_sha256: 4f8ff3352ce70bcf79d1241f6f983467bc5c741b5696a5e19dfeef42b6cad2a3
+  file: archive/infectieux/beh-grippe-ira-semaine-51-2026.pdf
+  size: 421009
+  sha256: 4f8ff3352ce70bcf79d1241f6f983467bc5c741b5696a5e19dfeef42b6cad2a3
+  archived: '2026-12-30'
+  lang: fr
+  pages: 5
+  mirrors:
+  - url: https://www.sante.gov.ma/Documents/2026/12/BEH-G&IRA__Sem51-2026.pdf
+    label: Autre copie MSPS (bibliothèque SharePoint)

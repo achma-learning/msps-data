@@ -60,6 +60,8 @@ Les documents du wiki rangés par **activité d'un centre de santé de niveau 1*
 ## Médicaments et vigilance
 
 - :material-stethoscope: [Liste nationale des médicaments essentiels (2024)](documents/nomenclature-nationale-des-medicaments-et-dispositifs-medica.md) · :material-stethoscope: [Fiche de déclaration d'un effet indésirable médicamenteux (pharmacovigilance)](documents/fiche-de-declaration-d-un-effet-indesirable-medicamenteux-pr.md) · :material-stethoscope: [Fiche de déclaration des intoxications (CAPM)](documents/fiche-de-declaration-des-cas-d-intoxications.md)
+- Fiches de l'AMMPS (mars 2026) : :material-stethoscope: [effet indésirable d'un médicament](documents/ammps-fiche-pharmacovigilance-2026.md) · :material-stethoscope: [effet indésirable d'un vaccin](documents/ammps-fiche-vaccinovigilance-2026.md) ; en ligne : [VigiMobile](liens-utiles.md#directions-du-ministere)
+- :material-stethoscope: [Carnets à souches pour prescrire les stupéfiants (AMMPS, 2025)](documents/ammps-note-carnets-a-souches-stupefiants-2025.md) · alertes : [corticoïdes pour prendre du poids](documents/ammps-alerte-mesusage-corticoides-prise-de-poids-2026.md), [a-GLP1 achetés sur internet](documents/ammps-note-a-glp1-achat-internet-2026.md), [capteurs de glycémie FreeStyle Libre 3](documents/ammps-alerte-capteurs-glycemie-freestyle-libre-3-2025.md)
 
 ## Système d'information sanitaire (SIS)
 

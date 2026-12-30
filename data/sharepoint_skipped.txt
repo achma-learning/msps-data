@@ -1966,3 +1966,6 @@ https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/BO_2372_ar_SGFP.PDF | 
 https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/BO_5962_Ar_modif%20du%20SGFP.PDF | numéro entier du Bulletin officiel, avec des noms de particuliers sans rapport avec la santé
 https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/Statut%20du%20personnel%20des%20CHU.pdf | numéro entier du Bulletin officiel, avec des noms de particuliers sans rapport avec la santé
 https://drh.sante.gov.ma/bibliothque_Texte_Regl_juridique/BO_5958_Fr-%20services%20deconcentres%20MS.pdf | numéro entier du Bulletin officiel, non republié par prudence (noms possibles)
+https://www.ammps.gov.ma/uploads/lignes-directrices/ligne-directrice-surveillance-post-commercialisation-medicaments-produits-sante-1-1782143882.pdf | AMMPS (2026-12-30) : programme interne de contrôle des produits sur le marché
+https://www.ammps.gov.ma/uploads/code_deontologie_delegues.pdf | AMMPS (2026-12-30) : délégués médicaux, industrie
+https://www.ammps.gov.ma/images/ammps/LA_LISTE_DES_ANR_RECONNUES_PAR_DMP.pdf | AMMPS (2026-12-30) : liste pour les dossiers d’AMM, industrie
