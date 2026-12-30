@@ -8,17 +8,14 @@ on:
         description: "Also list every file of the sante.gov.ma libraries, linked from a page or not (slow)"
         type: boolean
         default: false
-      fetch:
-        type: boolean
-        default: false
   schedule:
     - cron: "23 5 * * 1"
   pull_request:  # when the check itself changes: run it, but leave the issues alone
     paths: [.github/workflows/new-documents.yml, scripts/crawl_sources.py, scripts/urlkey.py]
 permissions:
-  contents: write
+  contents: read
   issues: write
-concurrency: { group: "new-documents-${{ github.ref }}-${{ inputs.fetch }}", cancel-in-progress: false }
+concurrency: { group: "new-documents-${{ github.ref }}", cancel-in-progress: false }
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -31,17 +28,11 @@ jobs:
           sparse-checkout: |
             /data/
             /scripts/
-            /inbox/
             /relevant-website.txt
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install --quiet pyyaml
-      - name: FETCH (temporary)
-        if: inputs.fetch
-        run: |
-          python3 scripts/tmp_fetch.py; wait
       - name: Read the sites
-        if: ${{ !inputs.fetch }}
         run: |
           python3 scripts/crawl_sources.py --all --dry-run --report new.md
           cat new.md >> "$GITHUB_STEP_SUMMARY"
@@ -50,15 +41,6 @@ jobs:
         run: |
           python3 scripts/sharepoint_list.py | tee library.txt
           { echo "## Bibliothèques de sante.gov.ma"; cat library.txt; echo '```'; cat data/sharepoint_candidates.jsonl; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: PROBE (temporary)
-        if: inputs.library
-        run: |
-          for u in https://drh.sante.gov.ma/ http://ensp.sante.gov.ma/ http://ensp.sante.gov.ma/CDS/memoires_ant/Pages/default.aspx http://cds.ensp.ac.ma/ http://ensp.ac.ma/ http://ispits.sante.gov.ma/ISPITS/Pages/default.aspx http://cnts.sante.gov.ma/ http://inh.sante.gov.ma/ https://inh.ma/ https://ammps.sante.gov.ma/ https://dmp.sante.gov.ma/ https://www.ammps.gov.ma/ http://dmp.sante.gov.ma/onmps/web/alerte https://application.sante.gov.ma/cnom/index.aspx https://www.pasteur.ma/ http://www.ramed.ma/ https://cartesanitaire.sante.gov.ma/ https://gst-cs.ma/ https://www.gst-rsk.ma/ https://gst-tta.ma/ https://gst-fm.ma/ https://gst-sm.ma/ https://gst-lsh.ma/ https://gst-ms.ma/; do
-            curl -sSL -m 25 -A "Mozilla/5.0" -o p.html -w "PROBE %{http_code} %{size_download} %{url_effective} <- $u\n" "$u" 2>&1 || true
-            grep -oiE '<title>[^<]*' p.html | head -1 || true
-            grep -oiE 'href="[^"]+"' p.html | sort -u | head -80 || true
-            rm -f p.html
-          done
       - name: Update the issue
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
