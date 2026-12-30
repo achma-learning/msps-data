@@ -1,0 +1,44 @@
+# The MSPS helper userscript as a GitHub Release: one release `msps-helper-v<version>` per @version,
+# with msps-helper.user.js attached. Runs when the script changes on main, or by hand.
+# --latest=false: « latest » must stay the bundles release (bundles.yml), because every document page
+# and the README link to /releases/latest for its zips.
+# Installed copies do not read the release: they update from GitHub Pages (@updateURL).
+name: Release the MSPS helper userscript
+on:
+  push:
+    branches: [main]
+    paths:
+      - docs/assets/msps-helper.user.js
+      - .github/workflows/msps-helper-release.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: msps-helper-release, cancel-in-progress: false }
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            docs/assets
+            .github
+      - name: Publish the version, once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCRIPT: docs/assets/msps-helper.user.js
+        run: |
+          VERSION=$(sed -nE 's|^// @version +([0-9][0-9A-Za-z.-]*) *$|\1|p' "$SCRIPT")
+          [ -n "$VERSION" ] || { echo "::error::no @version in $SCRIPT"; exit 1; }
+          TAG="msps-helper-v$VERSION"
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern msps-helper.user.js --dir "$RUNNER_TEMP"
+            cmp "$SCRIPT" "$RUNNER_TEMP/msps-helper.user.js" && { echo "$TAG is already published"; exit 0; }
+            echo "::error::the script changed but @version is still $VERSION: raise it, or installed copies won't update"
+            exit 1
+          fi
+          gh release create "$TAG" "$SCRIPT" --repo "$GITHUB_REPOSITORY" --latest=false \
+            --title "MSPS helper $VERSION (userscript)" --notes-file .github/msps-helper-release.md
+          echo "https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"

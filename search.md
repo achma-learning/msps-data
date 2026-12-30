@@ -1,6 +1,6 @@
 # search.md — how we found the documents
 
-_Last updated: 2026-12-26. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
+_Last updated: 2026-12-30. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
 
 The catalogue (`data/documents.yml`) was built with the methods below, ranked by yield. The **`source`** field of each entry says which method found it, so these counts can be recomputed at any time:
 
@@ -30,9 +30,10 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 - **Last run:** 2026-12-19 (`--all --dry-run`): 7 new links → 2 legal texts added, 4 Sehati links were dead HTML pages, 1 broken href on the Fès-Meknès map.
 - **Run of 2026-12-24** (`--all --dry-run`): 2 new links → the **Guide national de la lutte antituberculeuse, 2e édition 2025** (218 p., uploaded 22 Dec. 2026, Guides2print); the Fès-Meknès href is still broken (`https://documents/les%20centres/…`, a typo on the MSPS page; we hold the right file, `centres-antirabiques-fes-meknes`). Ignored by the script since 2026-12-26.
 - **Run of 2026-12-26:** 3 new files, all put online on 25 December, one day after a full read: PrEP guide, hepatitis B guide (Guides & Manuels), ENPSF-MICS 2025-2026 summary (Études & Enquêtes). All 17 sources answered GitHub's servers, sehati.gov.ma and capm-sante.ma included. CAPM's vaccine page also links 3 WHO manuals (recognised by their titles, not opened): out of scope, listed in `data/sharepoint_skipped.txt`. **Lesson: « fully read » is true for one day only**, so the check is now weekly (`new-documents.yml` → one issue).
+- **First scheduled weekly check, 2026-12-28** (issue #52): 1 new file, the flu and respiratory infections bulletin of week 51 (14 to 20 December 2026). The CAPM pages did not answer that day.
 - **Robot checks:** sehati.gov.ma and capm-sante.ma sometimes answer « One moment, please… » with status 200. The script used to read that page and find nothing; it now names the pages to look at again. Don't try to get past the check: run it later, or open the page in a browser with MSPS helper.
 - **Behind the page:** the library of *Guides & Manuels* holds 73 documents; the page links 32 of them (2026-12-26). Method 2 sees the rest.
-- **In the browser: MSPS helper** (`docs/assets/msps-helper.user.js`, guide on *Chercher sur le web*) compares any ministry page, or a Google result page, with the catalogue on the spot.
+- **In the browser: MSPS helper** (`docs/assets/msps-helper.user.js`, guide on *Chercher sur le web*) compares any ministry page, or a Google result page, with the catalogue on the spot. Each version is also a GitHub Release (`msps-helper-v<version>`).
 
 ## 2. The SharePoint REST API of sante.gov.ma (`sharepoint_list.py`) — best yield per hour
 
