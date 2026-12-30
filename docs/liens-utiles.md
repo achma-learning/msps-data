@@ -89,8 +89,8 @@ Relevé du 30/12/2026, à partir de l'[organigramme](https://www.sante.gov.ma/Pa
 
 | Site | Ce qu'on y trouve | État au 30/12/2026 |
 |---|---|---|
-| **[ENSP](http://ensp.sante.gov.ma/)** — École nationale de santé publique | centre de documentation et [mémoires de fin d'études](http://ensp.sante.gov.ma/CDS/memoires_ant/Pages/default.aspx) (santé publique, gestion hospitalière) | ne répond pas depuis l'étranger ; à ouvrir depuis le Maroc |
-| **[ISPITS](http://ispits.sante.gov.ma/ISPITS/Pages/default.aspx)** — Instituts supérieurs des professions infirmières et techniques de santé | filières, admission, instituts par ville | ne répond pas depuis l'étranger ; à ouvrir depuis le Maroc |
+| **[ENSP](http://ensp.sante.gov.ma/)** — École nationale de santé publique | centre de documentation et [mémoires de fin d'études](http://ensp.sante.gov.ma/CDS/memoires_ant/Pages/default.aspx) (santé publique, gestion hospitalière) | n'a pas répondu à nos essais automatiques (30/12/2026) ; à essayer dans un navigateur |
+| **[ISPITS](http://ispits.sante.gov.ma/ISPITS/Pages/default.aspx)** — Instituts supérieurs des professions infirmières et techniques de santé | filières, admission, instituts par ville | n'a pas répondu à nos essais automatiques (30/12/2026) ; à essayer dans un navigateur |
 | **[Chikaya Santé](https://www.chikayasante.ma/hc/fr)** | réclamations des patients sur les services de santé (aussi au 0801 00 53 53) | ouvert |
 | **VigiMobile** — AMMPS | déclarer en ligne un effet indésirable : [médicament](https://vigiflow-eforms.who-umc.org/ma/medicaments) · [vaccin](https://vigiflow-eforms.who-umc.org/ma/vaccin) | ouvert |
 | **[VigiUp](https://vigiup.ammps.gov.ma/vigiup/)** — AMMPS | déclarer un incident : dispositif médical, réactif, cosmétique, complément alimentaire | ne répond pas depuis l'étranger |
