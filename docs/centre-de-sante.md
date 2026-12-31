@@ -12,7 +12,7 @@ Les documents du wiki rangés par **activité d'un centre de santé de niveau 1*
 
 ## Vaccination (PNI)
 
-- :material-stethoscope: [Calendrier national de vaccination 2025](documents/calendrier-national-de-vaccination-2025.md) · [Calendrier vaccination + nutrition 2025](documents/calendrier-vaccination-nutrition-2025.md)
+- :material-stethoscope: [Calendrier national de vaccination 2025](documents/calendrier-national-de-vaccination-2025.md) · [Calendrier vaccination + nutrition 2025](documents/calendrier-vaccination-nutrition-2025.md) · [Rattrapage vaccinal avant 6 ans (2023)](documents/rattrapage-vaccinal-enfants-moins-6-ans-2023.md)
 - :material-stethoscope: [Manuel pratique sur la vaccination (2016)](documents/manuel-pratique-vaccination-professionnels-2016.md) · [Aspects pratiques de la vaccination (2013)](documents/pni-manuel-aspects-pratiques-vaccination-2013.md) · [EIPV](documents/aide-memoire-eipv.md) · [Guide marocain de vaccinologie](documents/guide-marocain-de-vaccinologie.md)
 
 ## Nutrition (micronutriments)
