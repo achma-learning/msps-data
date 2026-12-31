@@ -1,0 +1,86 @@
+# Not part of this wiki: sends a zip of the owner's other site, https://github.com/achma-learning/bac, to the
+# Internet Archive. It is here only because the archive.org keys are stored here (owner, 2026-12-31).
+# By hand only: Actions → "Internet Archive: copy of the bac site" → Run workflow. To remove it, delete this file.
+# It first sends one tiny file: if archive.org refuses it (anti-spam check, issue #50), it stops there
+# instead of sending 820 MB. The same version of the site always goes to the same item, bac-maroc-<date>.
+name: "Internet Archive: copy of the bac site"
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Version of the bac site: a branch or a tag, e.g. stable-2026-12-31."
+        default: "main"
+permissions:
+  contents: read
+concurrency: { group: ia-bac, cancel-in-progress: false }
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with: { repository: achma-learning/bac, ref: "${{ inputs.ref }}", fetch-depth: 1, persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet internetarchive
+      - name: Zip the site
+        run: |
+          NAME="bac-maroc-$(TZ=UTC git log -1 --date=format-local:%F --format=%cd)"
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+          echo "COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          mkdir "$RUNNER_TEMP/out"
+          git archive --format=zip -1 --prefix="$NAME/" -o "$RUNNER_TEMP/out/$NAME.zip" HEAD
+          ls -lh "$RUNNER_TEMP/out"
+      - name: Send it to archive.org
+        env: { IA_ACCESS_KEY: "${{ secrets.IA_ACCESS_KEY }}", IA_SECRET_KEY: "${{ secrets.IA_SECRET_KEY }}" }
+        run: |
+          cd "$RUNNER_TEMP/out"
+          python3 -I - <<'PY'
+          import hashlib, os, re, sys, time
+          from internetarchive import get_session
+
+          name, commit = os.environ["NAME"], os.environ["COMMIT"]
+          keys = os.environ["IA_ACCESS_KEY"], os.environ["IA_SECRET_KEY"]
+          if not all(keys):
+              sys.exit("::error::The secrets IA_ACCESS_KEY and IA_SECRET_KEY are missing.")
+          note, zipped = "LISEZ-MOI.txt", f"{name}.zip"
+          with open(note, "w", encoding="utf-8") as f:
+              f.write("Copie complète du site Bac Maroc : https://achma-learning.github.io/bac/\n"
+                      f"Version : https://github.com/achma-learning/bac/tree/{commit}\n"
+                      "Pour lire les PDF sans connexion, ouvrir le dossier poly du fichier zip.\n")
+          metadata = {
+              "title": f"Bac Maroc, examens et corrigés (version du {name[-10:]})",
+              "description": "Copie complète du site non officiel https://achma-learning.github.io/bac/ : examens "
+                             "nationaux et régionaux du baccalauréat marocain en PDF, avec corrigés, et cadres de référence 2025.",
+              "mediatype": "texts", "collection": "opensource", "language": ["fre", "ara", "eng"],
+              "subject": ["Maroc", "baccalauréat", "examen national", "examen régional", "corrigés"],
+          }
+          session = get_session(config={"s3": {"access": keys[0], "secret": keys[1]}})
+
+          def send(path, **options):
+              try:
+                  session.get_item(name).upload({path: path}, metadata=metadata, checksum=True, **options)
+              except Exception as e:  # archive.org writes the account's email in its messages: hide it
+                  why = re.sub(r"[\w.%+-]+@[\w.-]+", "<email>", str(e)).replace("\n", " ")[:400]
+                  sys.exit(f"::error::archive.org refused {path}: {why}")
+              print("sent", path, flush=True)
+
+          send(note)                                # a tiny file first: is the account accepted?
+          time.sleep(90)                            # the pace that archive.org's anti-spam check likes
+          send(zipped, retries=5, retries_sleep=60)
+
+          md5 = hashlib.md5()
+          with open(zipped, "rb") as f:
+              for block in iter(lambda: f.read(1 << 20), b""):
+                  md5.update(block)
+          for _ in range(30):                       # archive.org needs some minutes to list a new file
+              if any(f.get("name") == zipped and f.get("md5") == md5.hexdigest() for f in session.get_item(name).files):
+                  break
+              time.sleep(60)
+          else:
+              sys.exit(f"::error::Sent, but {zipped} is not listed after 30 minutes: look at https://archive.org/details/{name}")
+          line = f"Complete copy checked: https://archive.org/details/{name}"
+          print(line)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write(line + "\n")
+          PY
