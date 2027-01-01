@@ -16,13 +16,13 @@ Entries up to pull request 66 come word for word from the README, where the hist
 ## 2027-01-01 — project files
 
 ### Added
-- `CHANGELOG.md`: the history filled half of the README, and finished tasks had no place to go. `(T094)`
-- `TROUBLESHOOTING.md`: each exact error met so far, its cause and its fix, which were spread over several files. `(T094)`
-- `TRAJECTORY.md`: milestones with « you are here », and a section for what waits on someone. `(T094)`
+- `CHANGELOG.md`: the history filled half of the README, and finished tasks had no place to go. `(#67, T094)`
+- `TROUBLESHOOTING.md`: each exact error met so far, its cause and its fix, which were spread over several files. `(#67, T094)`
+- `TRAJECTORY.md`: milestones with « you are here », and a section for what waits on someone. `(#67, T094)`
 
 ### Changed
-- `README.md`: *What's new* keeps the latest change only. `(T094)`
-- `CONTEXT.md`: it is corrected section by section, never rewritten whole, and no longer has a line limit, so that no hard-won fix gets lost. `(T094)`
+- `README.md`: *What's new* keeps the latest change only. `(#67, T094)`
+- `CONTEXT.md`: it is corrected section by section, never rewritten whole, and no longer has a line limit, so that no hard-won fix gets lost. `(#67, T094)`
 
 ---
 
