@@ -195,6 +195,8 @@ Planned, not started (details in [`to-do.md`](./to-do.md)):
 
 The Ministry publishes great material, but it's spread over a dozen SharePoint pages, half the links are broken, and finding "that 2024 TB guide" takes ten minutes. I wanted every MSPS PDF I find in one place, sorted, searchable and downloadable.
 
+There is a lot of relevant data that we are simply unaware of. So this is a tool to have the guides and the useful data in one place, tagged, easy to find. Later, for complex questions that cross several fields, an AI agent (« Santé AI ») will search these documents and answer, and say clearly that it is an unofficial tool.
+
 ## License
 
 _No license file yet._ The documents belong to the Ministère de la Santé et de la Protection Sociale (and its bodies named on each page: CAPM, Sehati…). This repo keeps backup copies so they stay available. It is not an official site.
