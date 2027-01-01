@@ -23,7 +23,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 |---|---|---|---|
 | ✅ | **M1: the wiki is online** | each document has its page, its backup in this repo and its official link, and every merge publishes the site | none |
 | 📍 | **M2: explore in full depth** | every MSPS document we know of is found and filed, or listed as out of reach with the reason | T053, T052, T055, T062, T025, T054, T069, T077, T072, T073, T066 |
-| 📍 | **M3: the drawer of the centre de santé works** | a GP finds the right document, in its latest version, in a few seconds, on a phone too, and prints it | T089, T090, T079, T088, T092, T091, T093, T014, T011, T024, T087, T017 |
+| 📍 | **M3: the drawer of the centre de santé works** | a GP finds the right document, in its latest version, in a few seconds, on a phone too, and prints it | T090, T079, T088, T092, T091, T093, T014, T011, T024, T087, T017 |
 | 🚧 | **M4: a second home on the Internet Archive** | each original has its item on archive.org | T020, T049, T041, T098 |
 | ⏭️ | **M5: every file can be searched inside** | OCR text and a small index of names and keywords, in French and Arabic | T074, T015, T085 |
 | ⏭️ | **M6: exploit** | smart search, guide, then **Santé AI**, the GP's health chatbot or agent | T038 |
@@ -35,7 +35,6 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 ### Now
 _At most 3: what an agent can do next without waiting for anyone._
 
-- [ ] **T089** `[M3]` — Rebuild the bundles (`bundles.yml`): those of 20 Dec. lack 753 of the 2,449 documents. Zip button and export URLs are now hidden for unbundled documents (`data/bundles.tsv`, `scripts/bundles_index.py`), and `bundles.yml` refreshes `data/bundles.tsv` automatically; left: merge and run `bundles.yml` on `main` · `(audit 7)`
 - [ ] **T090** `[M3]` — `llms.txt`: says `documents.json` is about 1 MB, it is 3.9 MB; compute the size at build time · `(audit 8)`
 - [ ] **T079** `[M3]` — Page « Grades des médecins du secteur public »: the four grades, the grid in force since January 2023, the two ways up, the allowances, each figure with its decree. The checked figures and the points not to publish yet are in issue #3 of the userscript repo (part 1). Also give a clear title and a year to the entry that holds decree 2-22-682 (`decrets-relatifs-aux-organismes-paritaires-decret-n-2-22-681`): nobody looking for grades finds it · `(owner, 2026-12-26)`
 
@@ -82,6 +81,7 @@ _The owner's own tasks are in issue #50. T066, T017 and T087 wait for the owner'
 _Older ones: end of [`CHANGELOG.md`](CHANGELOG.md). Move a task there before removing it here._
 
 - [x] **T103** — Essential texts for new recruits and current staff (owner, 2027-01-01: « a simple name […] in arabic and french »): `docs/essentiel.md`, the same list in the DRH userscript (v3.13.0), and `docs/comparaison-france.md` · `(chat)`
+- [x] **T089** — The zips hold every document again (audit 7), first task done by Antigravity: the zip button shows only for a document that is in the latest zips (`data/bundles.tsv`), and `bundles.yml` keeps that list by itself (PR #77). Rebuilt on 2027-01-01: 2,449 of 2,449 documents, all 12 themes · `(audit 7)`
 - [x] **T102** — One map of the four repositories for future assistants (owner, 2027-01-01: « so future ai agent know how to work »): `REPOSITORIES.md` · `(chat)`
 - [x] **T101** — The files that wait for a tick are saved in a private repository, `msps-waiting-room` (owner's choice, 2027-01-01) · `(chat)`
 - [x] **T100** — The repositories run without Claude and with the owner away (owner, 2027-01-01: « i want the repo to be fully autonomous »): `AGENTS.md`, read by Antigravity and others; dated reminders as issues, without AI; no waiting document is dropped however long nobody ticks; what only the chats knew is written here (T099, the ruleset file) · `(chat)`
