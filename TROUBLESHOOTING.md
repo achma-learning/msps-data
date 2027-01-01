@@ -64,10 +64,10 @@ Exact errors met in this project, their cause and their fix. For the owner, and 
 
 ## A job is green but nothing was done
 
-- **Seen:** 2026-12-23
+- **Seen:** 2026-12-23 · **Fixed for archive.org:** 2027-01-01
 - **Symptom:** GitHub Actions shows a green tick, and the number of documents on archive.org does not move.
-- **Cause:** the upload job ends normally even when every file was refused.
-- **Fix:** read the summary line of the log, never only the colour. Same trap with a new source in `relevant-website.txt`: read « page(s) visited ». If it says 1, the `follow=` pattern does not match the way the site writes its links.
+- **Cause:** the upload job ended normally even when every file was refused.
+- **Fix:** `ia_upload.py` now ends in error when nothing passed (`archive.org took no file in this run`), and rests 7 days (`data/ia_status.tsv`). For any other job, read the summary line of the log, never only the colour. Same trap with a new source in `relevant-website.txt`: read « page(s) visited ». If it says 1, the `follow=` pattern does not match the way the site writes its links.
 
 ## `blocked-user`
 

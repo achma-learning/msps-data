@@ -20,10 +20,19 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - `TROUBLESHOOTING.md`: each exact error met so far, its cause and its fix, which were spread over several files. `(#67, T094)`
 - `TRAJECTORY.md`: milestones with « you are here », and a section for what waits on someone. `(#67, T094)`
 
+- The Monday job adds the documents that the owner ticked, without AI: it only made a list, and nothing was added between two chats. Each file is checked first (a real file, from a known site, not one we hold). Once a month it also reads the full file library. `(#70, T096)`
+- `data/weekly-checks.tsv`: one dated line a week (sites read, no answer, added, size of the repository), which also keeps GitHub from stopping the scheduled jobs after 60 quiet days. `(#70, T096)`
+- `ia-yearly.yml`: one full copy a year on the Internet Archive, « msps-data yearly 2026 », in place of one every 3 months. `(#70, T097)`
+- `scripts/offline_backup.py`: an offline copy on a USB drive, and the test that rebuilds everything from it. `(#70, T098)`
+
 ### Changed
+- Internet Archive uploads: one try a week while it refuses us (it was 14 refused requests a day), then 40 documents a run, one every 5 minutes. `(#70, T041)`
 - `manual-assistance.txt` opens with what still waits for the owner, most useful first; the finished requests are at the end, by date. Before, open and finished lines were mixed. The message to archive.org is ready to copy and up to date. `(#69)`
 - `README.md`: *What's new* keeps the latest change only. `(#67, T094)`
 - `CONTEXT.md`: it is corrected section by section, never rewritten whole, and no longer has a line limit, so that no hard-won fix gets lost. `(#67, T094)`
+
+### Fixed
+- The Internet Archive job stayed green when every upload was refused (13 runs from 25 to 31 December). It now turns red. `(#70, T041)`
 
 ---
 
