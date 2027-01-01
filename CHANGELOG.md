@@ -35,7 +35,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 
 ### Changed
 - `REPOSITORIES.md` says which list of saved documents lives in which repository, now that they are in three. `(#83)`
-- MSPS helper 1.4.0: « Chercher sur tout le site » reads the lists of the DRH site one by one and shows the files that the private archive does not have yet; until now each page had to be opened by hand. It starts on a click only, and stops if the site refuses. `(#PRNUM)`
+- MSPS helper 1.4.0: « Chercher sur tout le site » reads the lists of the DRH site one by one and shows the files that the private archive does not have yet; until now each page had to be opened by hand. It starts on a click only, and stops if the site refuses. `(#85)`
 - MSPS helper 1.3.0: « Connecter GitHub » reads the lists of the two private repositories (DRH archive, waiting room) with the sign-in already open in the owner's browser, then again by itself once a day; picking the files by hand was a chore. If GitHub signs out, the last lists still serve and the panel says so. No password or token is kept. `(#83)`
 - MSPS helper 1.2.0: a 🔼 button in its window updates the script, with the same sign and words as the DRH userscript; the only ways were the extension's menu or waiting. `(#82)`
 - MSPS helper 1.1.0: the panel moves to the left, because it hid the DRH userscript, and folds into a small wiki icon; a color and a word tell where a document already is (wiki, DRH archive, waiting, left out, nowhere). The private DRH list is loaded by the owner from their computer, never published. `(#80)`
