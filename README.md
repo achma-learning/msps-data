@@ -167,14 +167,14 @@ Most of it runs without anyone: every Monday the new documents are listed, every
 For the rest, any assistant that reads [`AGENTS.md`](./AGENTS.md) can take over, without the history of earlier chats. With Google Antigravity:
 
 1. Open **this repository's own folder**, not the folder above it: rules in sub-folders are not read.
-2. First message: « Which rules did you load, and what is the next task? » It should name `AGENTS.md` and `CONTEXT.md`. If not: « Read AGENTS.md first ».
+2. First message: « Which rules did you load, and what is the next task? » It should name `AGENTS.md` and `CONTEXT.md`. If not: « Read AGENTS.md first ». Tried on 1 January 2027 with the four repositories added together: it loaded all four `AGENTS.md` and named the right tasks.
 3. To let it work alone, type `/automation` and paste:
 
 ```text
 Every Wednesday at 9:00, Africa/Casablanca time: read AGENTS.md in the repository achma-learning/msps-data and follow it. Take the oldest open issue labelled agent-task that was opened by github-actions[bot]. Do it on a new branch and open one pull request. Never merge, never push to main. If there is no such issue, or a pull request for it is already open, do nothing.
 ```
 
-It is created paused: make the test run it offers, read the permissions it asks for, then switch it on. An action that was not allowed then is refused later. Steps read in [its documentation](https://antigravity.google/docs/commands/automation/) on 1 January 2027, not tried here.
+It is created paused: make the test run it offers, read the permissions it asks for, then switch it on. An action that was not allowed then is refused later. Steps read in [its documentation](https://antigravity.google/docs/commands/automation/) on 1 January 2027; the automation itself is not tried yet.
 
 You keep two things: ticking the documents, and merging the pull requests.
 

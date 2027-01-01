@@ -70,9 +70,16 @@ Exact errors met in this project, their cause and their fix. For the owner, and 
 - **Cause:** the upload job ended normally even when every file was refused.
 - **Fix:** `ia_upload.py` now ends in error when nothing passed (`archive.org took no file in this run`), and rests 7 days (`data/ia_status.tsv`). For any other job, read the summary line of the log, never only the colour. Same trap with a new source in `relevant-website.txt`: read « page(s) visited ». If it says 1, the `follow=` pattern does not match the way the site writes its links.
 
+## `DevBox environment provisioning timed out`
+
+- **Seen:** 2027-01-01, Antigravity in the cloud
+- **Symptom:** it loads the rules, then says that it could not read the files or name the next task.
+- **Cause:** its own cloud machine did not start in time. Nothing is wrong in the repository.
+- **Fix:** write « try again ». It worked the second time.
+
 ## The assistant does not know the project's rules
 
-- **Seen:** expected from the documentation, 2027-01-01
+- **Seen:** expected from the documentation, 2027-01-01; it did not happen in the owner's first test of Antigravity that day
 - **Symptom:** a new assistant works on `main`, or has never heard of « topgrade ».
 - **Cause:** each brand reads its own file. Antigravity ignores a project's `CLAUDE.md`, does not look in sub-folders, and cuts a rule file over 24,000 bytes.
 - **Fix:** open the repository's own folder, and say « Read AGENTS.md first ». Keep the rules in `AGENTS.md`, short, with links to the long files.

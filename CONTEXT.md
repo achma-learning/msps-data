@@ -66,7 +66,7 @@ _Last synced: 2027-01-01 (+ « Santé AI », its conditions and role, T038; befo
   - Greasyfork userscript 569861: linked, not bundled.
 
 ## 4. Code Map (The Important Files Only)
-- **`AGENTS.md`** — the rules for every AI assistant. Antigravity reads `AGENTS.md` and ignores a project's `CLAUDE.md` ([its documentation](https://antigravity.google/docs/rules.md), read on 2027-01-01), so the rules live there and `CLAUDE.md` holds one line, `@AGENTS.md`. Keep it under 24,000 bytes: Antigravity cuts a longer file. That is also why it links to this file instead of including it.
+- **`AGENTS.md`** — the rules for every AI assistant. Antigravity reads `AGENTS.md` and ignores a project's `CLAUDE.md` ([its documentation](https://antigravity.google/docs/rules.md), read on 2027-01-01), so the rules live there and `CLAUDE.md` holds one line, `@AGENTS.md`. Keep it under 24,000 bytes: Antigravity cuts a longer file. That is also why it links to this file instead of including it. **Tried by the owner on 2027-01-01, in Antigravity's cloud:** with the four repositories added together, it loaded the four `AGENTS.md` by itself, read `REPOSITORIES.md` and named the right next task of each. It has not done a real task yet.
 - `REPOSITORIES.md` — the map of the four repositories, its only copy. Public: say no more about the private ones than a reader needs.
 - `scripts/reminders.py`, `tests/test_reminders.py` — dated reminders (§2). `.github/rulesets/protect-main.json` — the rule the owner imports to protect `main` (T098).
 - **Project files:** `CHANGELOG.md` the past, this file the present, `TRAJECTORY.md` the future, `TROUBLESHOOTING.md` the exact errors with their fix, `search.md` the methods and dead ends of the search.
