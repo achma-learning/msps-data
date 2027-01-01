@@ -89,6 +89,8 @@ Un petit panneau, en bas à gauche, compte les documents de chaque couleur et **
 ??? note "La liste DRH (propriétaire seulement)"
     L'archive DRH est privée, donc sa liste n'est publiée nulle part. Sur drh.sante.gov.ma, cliquer sur *Connecter GitHub* dans le panneau : le script demande la liste à GitHub avec la connexion déjà ouverte dans ce navigateur. Aucun mot de passe ni jeton n'est demandé ou gardé, et un autre visiteur ne reçoit rien. Ensuite les listes se relisent seules, une fois par jour. Il lit aussi la liste de `msps-waiting-room`, pour ouvrir la copie gardée d'un document en attente.
 
+    Le bouton *Chercher sur tout le site* lit alors les listes du site des RH l'une après l'autre (une soixantaine de pages, une à deux minutes) et montre les fichiers que l'archive n'a pas encore. Il ne démarre que sur un clic, s'arrête si le site refuse une page, et ne lit que le premier écran de chaque liste, où sont les plus récents.
+
     Si GitHub se déconnecte (environ deux semaines sans l'utiliser), les dernières listes servent toujours ; le panneau l'écrit et l'icône prend un bord orange. Se reconnecter à GitHub suffit.
 
     Si GitHub ne répond pas ou si le navigateur bloque les cookies tiers : *Choisir les fichiers*, puis `fichiers.csv` et `fichiers-lies.csv` (*Releases* de `drh-sante-docs`, « Listes DRH »). La liste reste dans votre navigateur.
