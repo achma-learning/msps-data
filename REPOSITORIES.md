@@ -22,6 +22,18 @@ The two lines never mix: exams and contests stay out of the wiki.
 
 **From private to public, one way only:** through the export tool (HR data), or after the owner has approved that document (waiting room). Never by copying a file.
 
+## Which list lives where
+
+« Is this document saved already? » has four answers, in three repositories. MSPS helper reads them and shows one color each.
+
+| List | Repository | Where | Label in MSPS helper |
+|---|---|---|---|
+| Documents of the wiki | `msps-data` (public) | `data/documents.yml`, published as [`adresses.json`](https://achma-learning.github.io/msps-data/adresses.json) | wiki (green) |
+| Left out on purpose | `msps-data` (public) | `data/sharepoint_skipped.txt`, in `adresses.json` too | écarté (grey) |
+| Waiting for the owner's tick | `msps-data` (public) | the weekly issue, and `data/new-documents-waiting.jsonl` when it is full | en attente (yellow) |
+| Copies of the waiting files | `msps-waiting-room` (**private**) | `files/` and `list.csv`: the same documents as the line above, so the script does not need it | none |
+| Saved HR documents | `drh-sante-docs` (**private**) | `data/fichiers.csv` and `data/fichiers-lies.csv`, also in its release `listes-drh` | archive DRH (purple) |
+
 ## Where to start
 
 1. Open the repository the task is about, its own folder, and read its `AGENTS.md`, then the files it names.
