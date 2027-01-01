@@ -41103,3 +41103,37 @@ documents:
   sha256: 78a23ed6ca8299fb22889ce48d33d645139f79342300a07075a5b79459207272
   archived: '2026-12-30'
   pages: 1
+- id: loi-cadre-09-21-protection-sociale-fr
+  title: Dahir n° 1-21-30 du 23 mars 2021 portant promulgation de la loi-cadre n° 09-21 relative à la protection sociale (BO n° 7132, 6 octobre 2022, français)
+  year: 2022
+  theme: reglementation
+  type: Loi / Dahir
+  source: Fichier personnel
+  url: https://anss.gov.ma/sites/default/files/decrets/loi-cadre_09-21_FR.pdf
+  source_page: null
+  legal: true
+  note: 'Extrait du Bulletin officiel, pages 1505 à 1508 (la dernière porte aussi le début d''un décret sans rapport). Généralisation de l''AMO, des allocations familiales, de la retraite et de l''indemnité pour perte d''emploi. Texte arabe : BO n° 6975 du 5 avril 2021. Copie apportée par le propriétaire du wiki ; le lien en ligne mène à la copie du même texte publiée par l''Agence nationale du soutien social.'
+  lang: fr
+  original_sha256: 482770e4c1ba62a946e3f2bfcf8ae03d9436af092c37cd0cc96c42b2e2227a3f
+  file: archive/reglementation/loi-cadre-09-21-protection-sociale-fr.pdf
+  size: 83253
+  sha256: 482770e4c1ba62a946e3f2bfcf8ae03d9436af092c37cd0cc96c42b2e2227a3f
+  archived: '2026-12-31'
+  pages: 4
+- id: rattrapage-vaccinal-enfants-moins-6-ans-2023
+  title: 'Rattrapage vaccinal des enfants de moins de 6 ans : recommandations 2023, fiche technique (lettre n° 167 aux directeurs régionaux)'
+  year: 2023
+  theme: infectieux
+  type: Circulaire
+  source: Fichier personnel
+  url: null
+  source_page: null
+  guides2print: true
+  note: 'Direction de la Population, Programme national d''immunisation, novembre 2023. Six règles et trois calendriers de rattrapage : 12 mois et moins, plus de 1 an à 3 ans, plus de 3 ans à 6 ans. Antérieur au calendrier national de vaccination 2025 : vérifier les doses avec ce calendrier.'
+  lang: fr
+  original_sha256: 91ef52f7cb9e6364afa9d1acbaa422ffa553d071c10b902076512cd421518a54
+  file: archive/infectieux/rattrapage-vaccinal-enfants-moins-6-ans-2023.pdf
+  size: 1329448
+  sha256: 91ef52f7cb9e6364afa9d1acbaa422ffa553d071c10b902076512cd421518a54
+  archived: '2026-12-31'
+  pages: 6

@@ -1,6 +1,6 @@
 # search.md — how we found the documents
 
-_Last updated: 2026-12-30. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
+_Last updated: 2026-12-31. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
 
 The catalogue (`data/documents.yml`) was built with the methods below, ranked by yield. The **`source`** field of each entry says which method found it, so these counts can be recomputed at any time:
 
@@ -266,6 +266,13 @@ Some MSPS documents exist **only** on a partner's server, because the ministry u
   - **Not found:** the national teaching standards (CNP 2014), Bulletins officiels 6504 and 6601, the ENSP 2020 research and cooperation reports, 8 module sheets of 2016. About 100 other crawls were not searched.
 - **Lead:** a ministerial circular of 17 December 2026 (47 urgent measures for hospitals, « circulaire 82 » in the press) is not on sante.gov.ma's pages; look for the official copy.
 - **Whole library from GitHub:** Actions → *New documents on the ministry's sites* → Run workflow → tick `library`. It runs `sharepoint_list.py` (13 minutes) and prints the candidates in the log and summary. First run, 2026-12-30: 226 sub-sites, 3,686 document files, **1 new document** (flu bulletin of week 51, at two addresses): the directorates have nothing else on sante.gov.ma that the wiki lacks.
+
+### Health laws (2026-12-31, T081)
+- **What worked:** WebSearch with `allowed_domains=["adala.justice.gov.ma"]`, in Arabic as well as in French, gives direct PDF addresses; WebFetch reads many of them (dahir, BO number and date, repeal clauses) but keeps no file. `www.ammps.gov.ma/reglementation/lois` lists 13 laws with their PDFs, including law 27-26 of 2026.
+- **Adala's title « صيغة محينة » means an updated version** and gives its date: the 65-00 code there includes law 54-23 (29 January 2026). Its health section is `adala.justice.gov.ma/resources/43`; it did not answer WebFetch.
+- **Refused:** adala, sgg, ammps to curl (network settings); most Bulletin officiel PDFs on sgg.gov.ma to WebFetch (robots.txt unreadable). BO n° 7178 opened once from a stored copy.
+- **The owner's nurse-exam folder** (about 165 files): 2 documents kept (law 09-21 in French, 2023 catch-up schedules), at least 6 already here; the rest is course notes, private exam summaries, past papers and draft bills whose final text is here. An internal steering-committee deck (February 2025) was left out: it was not published.
+- **Not found:** an official French text of laws 07-22, 08-22, 09-22 and 11-22.
 
 ### AMMPS databases: HTML pages exported as data (2026-12-24)
 The AMMPS site offers no file for its databases, but each one is plain server-rendered HTML, 20 rows a page (`?page=N`), and the « Voir détail » boxes (prices, AMM status, presentation, RCP link) are already in the page, so **one request per page** gets everything; robots.txt allows it. `scripts/ammps_export.py` does it politely (1.5 s between pages, retries) and writes JSON (with a `meta` block: source, date, pages, empty pages) plus a CSV for Excel. First run: *Liste marocaine des médicaments* 498 pages → 9,954 presentations; *Médicaments retirés* 73 pages → 869 (same number as the « Retiré du Marché » rows of the main list, a free cross-check); *Vaccins libérés* 9 pages → 179 lot certificates, all from 2023. The generics directory (RMMG) is one JS page: it stays with the owner's userscript (`scripts/userscripts/`). Re-run every few months: prices and status change.
