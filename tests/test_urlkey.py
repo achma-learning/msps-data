@@ -53,6 +53,17 @@ class TestKey(unittest.TestCase):
         self.assertEqual([key(u) for u in got], [key(r["url"]) for r in recs])
 
     @unittest.skipUnless(shutil.which("node"), "node not installed")
+    def test_userscript_follows_only_lists_of_the_drh_site(self):
+        js = (ROOT / "docs/assets/msps-helper.user.js").read_text(encoding="utf-8")
+        code = re.search(r"  const PAGE = .*\n", js).group(0) + re.search(r"  function pageIn\(.*?\n  \}\n", js, re.S).group(0)
+        links = {"/Pages/EAP_D.aspx": "EAP_D", "https://drh.h.ma/pages/ConcoursRegion/F%C3%A9s-Mekn%C3%A8s.aspx?x=1": "ConcoursRegion/Fés-Meknès",
+                 "/Pages/AC_D_Admin.aspx": "AC_D_Admin", "/Pages/EAP_D_Medical_Ts.aspx": None, "/Pages/Accueil.aspx": None,
+                 "https://other.ma/Pages/EAP_D.aspx": None, "/Docs/EAP_D.pdf": None, "javascript:void(0)": None, "/Pages/%E9.aspx": None}
+        out = subprocess.run(["node", "-e", code + "console.log(JSON.stringify(JSON.parse(require('fs').readFileSync(0,'utf8')).map(h => pageIn(h, 'https://drh.h.ma/Pages/a.aspx'))))"],
+                             input=json.dumps(list(links)), capture_output=True, text=True, check=True).stdout
+        self.assertEqual(json.loads(out), list(links.values()))
+
+    @unittest.skipUnless(shutil.which("node"), "node not installed")
     def test_userscript_reads_the_drh_list(self):
         csv = ("\ufefffichier,etat,octets,sha256,date,adresse\r\na.pdf,ok,1,f,2026-12-26,https://h.ma/a.pdf\r\n"
                'b.pdf,erreur 404,,,2026-12-26,https://h.ma/b.pdf\r\n"c,1.pdf",ok,1,f,2026-12-26,"https://h.ma/c,1.pdf"\r\n')
