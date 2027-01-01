@@ -2,6 +2,8 @@
 
 The rules for every AI assistant working here, whatever its brand. Antigravity, Codex and others load this file by themselves; `CLAUDE.md` only points to it. Write rules here, never in `CLAUDE.md`.
 
+**One of four repositories.** What each is for, which are private, how they feed each other: [`REPOSITORIES.md`](REPOSITORIES.md).
+
 Read [`CONTEXT.md`](CONTEXT.md) first: it is this project's memory (what the wiki is, its rules, how to build and test, what is left). It is long: read it in several parts, to the end. Then [`TRAJECTORY.md`](TRAJECTORY.md) for the tasks. No chat history is needed: what matters is in the files. Learned something that the next assistant would have to ask again? Write it in the right file in the same change.
 
 ## Working alone
@@ -31,7 +33,7 @@ The owner often sends many requests and files in a row, sometimes while you are 
 
 ## « topgrade » (owner's word, 2026-12-25)
 
-When the owner says « topgrade », and at the end of every batch, update together every file that tells the project's past, present and future and its way of working: `CONTEXT.md`, `CHANGELOG.md` (one entry per change), `README.md` (*What's new*: the latest change only), `TRAJECTORY.md` (at most 3 tasks in *Now*; move the « you are here » when a milestone is reached; older finished tasks go to the end of `CHANGELOG.md`, never deleted), `TROUBLESHOOTING.md`, this file (`AGENTS.md`), `search.md`, `manual-assistance.txt` (open tasks on top, most useful first; finished lines move under « DONE », by date, newest first, never deleted), `to-do.md`, `relevant-website.txt`, `docs/contribuer.md`, and any page of that kind added later. Counts must match `data/documents.yml`.
+When the owner says « topgrade », and at the end of every batch, update together every file that tells the project's past, present and future and its way of working: `CONTEXT.md`, `CHANGELOG.md` (one entry per change), `README.md` (*What's new*: the latest change only), `TRAJECTORY.md` (at most 3 tasks in *Now*; move the « you are here » when a milestone is reached; older finished tasks go to the end of `CHANGELOG.md`, never deleted), `TROUBLESHOOTING.md`, this file (`AGENTS.md`), `search.md`, `manual-assistance.txt` (open tasks on top, most useful first; finished lines move under « DONE », by date, newest first, never deleted), `to-do.md`, `relevant-website.txt`, `docs/contribuer.md`, `REPOSITORIES.md`, and any page of that kind added later. Counts must match `data/documents.yml`.
 
 ## When something fails
 

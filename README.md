@@ -202,6 +202,7 @@ _No license file yet._ The documents belong to the Ministère de la Santé et de
 ## See also
 
 - [`AGENTS.md`](./AGENTS.md): the rules for AI assistants
+- [`REPOSITORIES.md`](./REPOSITORIES.md): the map of the four repositories
 - [`CONTEXT.md`](./CONTEXT.md): the project's memory
 - [`CHANGELOG.md`](./CHANGELOG.md): the whole history
 - [`TRAJECTORY.md`](./TRAJECTORY.md): the final goal and the to-do list
