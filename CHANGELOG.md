@@ -48,7 +48,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 
 ## 2027-01-01
 
-**The 2026 law on the Order of physicians, and four Arabic texts (1 January 2027).** Law 045-26 (BO 7533) was missing. It is not in force yet, and the laws page says what it waits for. Added with it: law 08-12 updated to August 2026, laws 43-13 and 44-13 in Arabic, law 131-13 consolidated in 2023. The page also says which articles the GST law (08-22, article 21) changed, which none of these copies show. `(#NN, T104)`
+**The 2026 law on the Order of physicians, and four Arabic texts (1 January 2027).** Law 045-26 (BO 7533) was missing. It is not in force yet, and the laws page says what it waits for. Added with it: law 08-12 updated to August 2026, laws 43-13 and 44-13 in Arabic, law 131-13 consolidated in 2023. The page also says which articles the GST law (08-22, article 21) changed, which none of these copies show. `(#79, T104)`
 
 **The essentials on one page (1 January 2027).** « [L'essentiel](https://achma-learning.github.io/msps-data/essentiel/) », second in the menu, lists 13 basic texts for new recruits and current staff: medicine, surgery, nursing, rights, on-call, sick leave, transfers. Each has a simple name in French and Arabic and one line to remember. A second page sets the French rules for doctors and nurses beside ours, for comparison. `(#78, T103)`
 
