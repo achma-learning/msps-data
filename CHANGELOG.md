@@ -27,6 +27,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - Dated reminders (`.github/reminders/`, `reminders.yml`): a GitHub issue opens by itself for each yearly check or deadline. Until now they lived in one AI account or in nobody's calendar. `(#71, T100)`
 - Private copies of the documents waiting for a tick, in the repository `msps-waiting-room`: until now a file that the ministry removed before the tick was lost. `(#72, T101)`
 - `TRAJECTORY.md`: the final tool has a name, « Santé AI », a model (the State's AI tools) and its conditions. A note only, nothing is built. `(#74, T038)`
+- `TRAJECTORY.md`: the role of « Santé AI »: an « adjoint » that can disagree, text and page in hand; a human validates and takes the responsibility. `README.md`, `CONTEXT.md` and `to-do.md` say the same. `(#75, T038)`
 - `REPOSITORIES.md`: one map of the four repositories, linked from each `AGENTS.md`. An assistant that opened one of them could not know how the others fit. `(#73, T102)`
 - `.github/rulesets/protect-main.json`: the rule to import was only in a chat. `(#71, T098)`
 - `scripts/offline_backup.py`: an offline copy on a USB drive, and the test that rebuilds everything from it. `(#70, T098)`

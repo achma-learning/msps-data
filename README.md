@@ -180,7 +180,7 @@ You keep two things: ticking the documents, and merging the pull requests.
 
 ## What's new
 
-**Any AI assistant can take over, and nothing waits on a chat (1 January 2027).** The rules are in `AGENTS.md`, which Antigravity and others read by themselves. Yearly checks and deadlines now open as issues on their day. And however long the owner is away, no document waiting for a tick is forgotten: its file is kept in a private repository, even if the ministry removes it.
+**The wiki's final goal is written down: « Santé AI » (1 January 2027).** Not built yet. An unofficial assistant that will search these documents, quote the text in force and its page, and dare to disagree. A health worker always validates and decides.
 
 [Full changelog →](./CHANGELOG.md)
 
@@ -189,7 +189,7 @@ You keep two things: ticking the documents, and merging the pull requests.
 Planned, not started (details in [`to-do.md`](./to-do.md)):
 - A page on the grades of public-sector doctors (T079).
 - Large files hosted on the Internet Archive only, once the repo nears 4.5 GB.
-- AI search over the whole collection (RAG, issue #15).
+- « Santé AI »: questions answered from the whole collection, with the document and the page (T038, issue #15).
 
 ## Why I built this
 
