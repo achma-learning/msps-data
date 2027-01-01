@@ -6,7 +6,7 @@ Usage:
   python3 scripts/crawl_sources.py --all         # every crawl=yes site, now
   python3 scripts/crawl_sources.py --only capm   # sites whose URL or name contains this text
   python3 scripts/crawl_sources.py --dry-run     # print what's new, change nothing
-  python3 scripts/crawl_sources.py --all --dry-run --report new.md   # also write the list as Markdown
+  python3 scripts/crawl_sources.py --all --dry-run --json crawl.json # also write what was found as JSON
                                                  # (used every week by .github/workflows/new-documents.yml)
 
 What it does per site: fetch the page (and sub-pages matching `follow=`), extract document links
@@ -155,24 +155,12 @@ def pages_of(s, pool, first):
         level = list(zip(todo, pool.map(try_fetch, todo)))
     return out, len(seen) - len(out)
 
-def report(new, failed):
-    """Markdown list of the new links, one section per source."""
-    out = [f"{len(new)} document(s) absent(s) du wiki."]
-    for src in dict.fromkeys(r["source"] for r in new):
-        out += ["", f"### {src}", ""]
-        for r in (r for r in new if r["source"] == src):
-            title = re.sub(r"([\[\]<])", r"\\\1", r["title"]).replace("@", "＠")  # no GitHub notification by accident
-            out.append(f"- [ ] [{title}](<{r['url']}>)" + (f" ({r['year']})" if r["year"] else ""))
-    if failed:
-        out += ["", "Sans réponse, à revoir plus tard :", ""] + [f"- {f}" for f in failed]
-    return "\n".join(out) + "\n"
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--only")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--report", type=Path, help="also write the new links to this Markdown file")
+    ap.add_argument("--json", type=Path, help="also write the new links, and the sites that gave no answer, to this file")
     a = ap.parse_args()
     known = set()
     if CAT.exists():
@@ -182,14 +170,15 @@ def main():
         sites = [s for s in sites if a.only.lower() in (s["url"] + s["name"]).lower()]
     elif not a.all:
         sites = [s for s in sites if due(s)]
-    new, seen, checked, failed = [], set(known), [], []
+    new, seen, checked, failed, read = [], set(known), [], [], 0
     pool = cf.ThreadPoolExecutor(WORKERS)
     first = {s["url"]: pool.submit(try_fetch, s["url"]) for s in sites}
     for s in sites:
         extra = s.get("extra", "-")
         pages, missed = pages_of(s, pool, first[s["url"]])
         if missed:
-            failed.append(f"{s['name']} ({missed} page(s))")
+            failed.append({"name": s["name"], "missed": missed})
+        read += len(pages)
         for p, h in pages:
             opts = extra.split(",")
             pages_re = next((o.split("=", 1)[1] for o in opts if o.startswith("pages=")), None)
@@ -210,9 +199,9 @@ def main():
         if not missed:  # else keep the old last_checked, so that the next run tries again
             checked.append(s)
         print(f"{s['name']}: {len(pages)} page(s) visited")
-    print(f"{len(new)} new document link(s)" + (f"; no answer from: {'; '.join(failed)}" if failed else ""))
-    if a.report:
-        a.report.write_text(report(new, failed), encoding="utf-8")
+    print(f"{len(new)} new document link(s)" + (f"; no answer from: {'; '.join(f['name'] for f in failed)}" if failed else ""))
+    if a.json:
+        a.json.write_text(json.dumps({"new": new, "failed": failed, "pages": read}, ensure_ascii=False), encoding="utf-8")
     if a.dry_run:
         for r in new:
             print(f"  {r['year']} | {r['title'][:80]} | {r['url']}")

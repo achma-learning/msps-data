@@ -78,7 +78,7 @@ Jamais de PDF à la racine du dépôt : tout va dans `archive/<thème>/`.
 
 ## Revérifier les sites sources (chaque semaine, automatique)
 
-Chaque lundi, une vérification automatique lit ces sites et tient à jour une *issue* GitHub, « Nouveaux documents du Ministère à ajouter au wiki », avec les liens absents du wiki. Elle n'ajoute rien toute seule : un humain (ou Claude) vérifie chaque document. Pour la lancer tout de suite : [Actions → New documents](https://github.com/achma-learning/msps-data/actions/workflows/new-documents.yml) → *Run workflow*. En naviguant, [MSPS helper](recherche-avancee.md#des-outils-pour-le-navigateur) fait la même comparaison sous vos yeux.
+Chaque lundi, une vérification automatique lit ces sites et tient à jour une *issue* GitHub, « Nouveaux documents du Ministère à ajouter au wiki », avec les liens absents du wiki. Le propriétaire ouvre chaque document et coche ceux à garder ; au passage suivant, le robot les télécharge, les vérifie et les ajoute. Rien n'entre dans le wiki sans cette coche. Le premier lundi du mois, il lit aussi toute la bibliothèque de fichiers de sante.gov.ma. Pour la lancer tout de suite : [Actions → New documents](https://github.com/achma-learning/msps-data/actions/workflows/new-documents.yml) → *Run workflow*. En naviguant, [MSPS helper](recherche-avancee.md#des-outils-pour-le-navigateur) fait la même comparaison sous vos yeux.
 
 La liste des sites à surveiller est dans [`relevant-website.txt`](https://github.com/achma-learning/msps-data/blob/main/relevant-website.txt) (sante.gov.ma, Réglementation, CAPM, Sehati, AMMPS…). Chaque ligne garde la date du dernier passage (`last_checked`).
 

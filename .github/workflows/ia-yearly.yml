@@ -1,0 +1,61 @@
+# Once a year, a zip of the whole repository on the Internet Archive: one item per year, « msps-data yearly 2026 »
+# (owner, 2027-01-01; it replaces the copy made every 3 months). Made in January, it carries the year that has just
+# ended. It tries every Sunday from January to March until the item exists, and turns red when archive.org refuses it.
+# On demand: Actions → "Yearly copy on the Internet Archive" → Run workflow.
+# Needs the repository secrets IA_ACCESS_KEY and IA_SECRET_KEY (https://archive.org/account/s3.php).
+name: Yearly copy on the Internet Archive
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * 1-3 0"
+permissions:
+  contents: read
+concurrency: { group: ia-yearly, cancel-in-progress: false }
+jobs:
+  yearly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Is this year's copy already there?
+        id: todo
+        run: |
+          Y=$(( $(date -u +%Y) - 1 ))
+          ID="msps-data-yearly-$Y"
+          { echo "Y=$Y"; echo "ID=$ID"; echo "ZIP=$ID.zip"; } >> "$GITHUB_ENV"
+          curl -sSf --retry 3 --max-time 60 "https://archive.org/metadata/$ID" -o item.json
+          if jq -e --arg f "$ID.zip" '[.files[]?.name] | index($f) != null' item.json > /dev/null; then
+            echo "https://archive.org/details/$ID exists: nothing to do" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "needed=1" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.todo.outputs.needed == '1'
+        with: { fetch-depth: 1, lfs: false }
+      - name: Zip the repository
+        if: steps.todo.outputs.needed == '1'
+        run: |
+          git archive --format=zip --prefix="$ID/" -o "$ZIP" HEAD
+          ls -lh "$ZIP"; sha256sum "$ZIP" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Upload to archive.org
+        if: steps.todo.outputs.needed == '1'
+        env: { IA_ACCESS_KEY_ID: "${{ secrets.IA_ACCESS_KEY }}", IA_SECRET_ACCESS_KEY: "${{ secrets.IA_SECRET_KEY }}" }
+        run: |
+          pip install --quiet internetarchive
+          ia upload "$ID" "$ZIP" --retries 2 --sleep 180 \
+            --metadata="mediatype:texts" --metadata="collection:opensource" \
+            --metadata="title:msps-data yearly $Y — documents du Ministère de la Santé (Maroc)" \
+            --metadata="date:$Y" \
+            --metadata="subject:Maroc;santé;Ministère de la Santé;MSPS;documents officiels" \
+            --metadata="language:fre;ara" \
+            --metadata="description:Copie complète, à la fin de l'année $Y, du dépôt https://github.com/$GITHUB_REPOSITORY (wiki https://${GITHUB_REPOSITORY%%/*}.github.io/${GITHUB_REPOSITORY#*/}/) : guides, protocoles, textes juridiques et affiches du Ministère de la Santé et de la Protection Sociale du Maroc, avec le catalogue data/documents.yml et l'empreinte SHA-256 de chaque fichier. Site non officiel." \
+            || { echo "::error::archive.org did not take the yearly copy; next try on Sunday"; exit 1; }
+          echo "https://archive.org/details/$ID" >> "$GITHUB_STEP_SUMMARY"
+      - name: Ask the Wayback Machine to capture the wiki
+        if: steps.todo.outputs.needed == '1'
+        continue-on-error: true
+        run: |
+          SITE="https://${GITHUB_REPOSITORY%%/*}.github.io/${GITHUB_REPOSITORY#*/}"
+          for u in "$SITE/" "$SITE/tous/" "$SITE/guides2print/" "$SITE/documents.json" "$SITE/llms.txt"; do
+            curl -s -o /dev/null -w "%{http_code} $u\n" --max-time 120 "https://web.archive.org/save/$u" || true
+            sleep 20
+          done

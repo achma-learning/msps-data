@@ -65,7 +65,7 @@ Read this before a new search. Details are in the sections named.
 **Mistakes that looked like success:**
 
 - A new source can visit one page only and report nothing new: `follow=` is compared with the link as written on the page, so a site that writes full addresses needs an optional host in the pattern. Check "page(s) visited" in the log after adding a source.
-- A green job can hide a total refusal (archive.org since 24 December): read the summary line.
+- A green job can hide a total refusal (archive.org from 24 to 31 December; that job now turns red): read the summary line.
 - A list or an API answer with a round number of rows may be cut (Wayback lists need `limit=100000`).
 - « Fully read » is true for one day only: 3 files appeared the day after a full read.
 - A new file in `archive/` must be added to git before the unit tests, or `test_every_document_has_its_backup` fails.

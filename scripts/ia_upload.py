@@ -44,6 +44,9 @@ Guides2print, then the rest. Problems are kept in data/ia_errors.tsv (`retry`: n
 `permanent`: not retried until the row is removed). Error text is stripped of e-mail addresses and
 keys before it reaches the public Actions log.
 
+When archive.org takes nothing at all, the run ends in error (red job) and data/ia_status.tsv says since when;
+--count then answers 0 for 7 days, so the workflow tries once a week instead of twice a day.
+
 Usage:
   python3 scripts/ia_upload.py --count             # how many documents need work (no network)
   python3 scripts/ia_upload.py --dry-run [--limit 5]
@@ -71,6 +74,7 @@ TIMEOUT = ("readtimeout", "read timed out", "connectionerror", "connection abort
 EMAIL = re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}", re.I)
 PREFIX = "msps-maroc-"
 RETRY_DAYS = 30
+REST_DAYS = 7
 TODAY = datetime.date.today().isoformat()
 UA = {"User-Agent": "msps-data-backup/1.0 (+https://github.com/achma-learning/msps-data)"}
 LANG = {"fr": ["fre"], "ar": ["ara"], "fr+ar": ["fre", "ara"], "en": ["eng"]}
@@ -127,6 +131,29 @@ def save_errors(errors):
         w.writeheader()
         for k in sorted(errors):
             w.writerow({c: errors[k].get(c, "") for c in ERROR_COLS})
+
+
+def load_status():
+    """Does archive.org take our files? {result: open|refused, since, last_try}, or {} before the first run."""
+    p = STATE.with_name("ia_status.tsv")
+    if not p.exists():
+        return {}
+    with p.open(encoding="utf-8", newline="") as f:
+        return next(csv.DictReader(f, delimiter="\t"), {})
+
+
+def save_status(result):
+    old = load_status()
+    row = {"result": result, "since": old["since"] if old.get("result") == result else TODAY, "last_try": TODAY}
+    with STATE.with_name("ia_status.tsv").open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, list(row), delimiter="\t", lineterminator="\n")
+        w.writeheader(); w.writerow(row)
+
+
+def resting(status):
+    """While archive.org refuses the account, one try a week: insisting looks like the spam it suspects."""
+    return status.get("result") == "refused" and \
+        (datetime.date.today() - datetime.date.fromisoformat(status["last_try"])).days < REST_DAYS
 
 
 def safe(message):
@@ -288,6 +315,7 @@ def metadata(d, kind, h, themes, site):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--count", action="store_true", help="print how many documents need work, then stop")
+    ap.add_argument("--force", action="store_true", help="with --count: also in the week of rest after a refusal")
     ap.add_argument("--dry-run", action="store_true", help="show what would be uploaded; no network for uploads")
     ap.add_argument("--only", nargs="*", default=[])
     ap.add_argument("--limit", type=int, default=0, help="at most this many documents (0 = all)")
@@ -310,7 +338,10 @@ def main():
     state, errors = load_state(), load_errors()
     todo = sorted((d for d in docs if needs_work(d, state.get(d["id"])) and error_due(errors.get(d["id"]))), key=priority)
     if a.count:
-        print(len(todo)); return
+        if resting(load_status()) and not a.force:
+            print(f"archive.org refused the last run ({load_status()['last_try']}): next try {REST_DAYS} days after it", file=sys.stderr)
+            todo = []
+        print(len(todo)); return 0
     if a.limit:
         todo = todo[: a.limit]
     themes, site = theme_labels(), site_url()
@@ -456,6 +487,14 @@ def main():
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(summary + "\n")
+    passed = done["uploaded"] + done["already there"]
+    if a.dry_run or not (passed or refusals or done["failed"]):
+        return 0
+    if passed or refusals:
+        save_status("open" if passed else "refused")
+    if not passed:
+        print("::error::archive.org took no file in this run (see the summary line above)")
+    return 0 if passed else 1  # a job that sent nothing must turn red: 13 runs stayed green in December 2026
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

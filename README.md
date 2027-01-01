@@ -65,7 +65,7 @@ Clone size: about 5 GB because of `archive/` (2.5 GB of files, and git keeps its
 - **Add one document:** append an entry to `data/documents.yml` (`id`, `title`, `year`, `theme`, `type`, `source`, `url`). The site rebuilds itself.
 - **How the documents were found, and how to search again:** see [`search.md`](./search.md) (methods ranked by yield, dead ends, checklist).
 - **List every file on sante.gov.ma that the wiki lacks** (through its public SharePoint API): `python3 scripts/sharepoint_list.py` → `data/sharepoint_candidates.jsonl`.
-- **Check every source site for new documents:** the sites are listed in [`relevant-website.txt`](./relevant-website.txt). Every Monday a workflow checks them all by itself and lists what is new in one GitHub issue. To do it by hand, this re-crawls the ones not checked for 6 months (`--all` for every site):
+- **Check every source site for new documents:** the sites are listed in [`relevant-website.txt`](./relevant-website.txt). Every Monday a workflow checks them all by itself, lists what is new in one GitHub issue, and adds what the owner ticked there. To do it by hand, this re-crawls the ones not checked for 6 months (`--all` for every site):
 
 ```bash
 python3 scripts/crawl_sources.py
@@ -126,17 +126,17 @@ They write into `build/` (needs `pip install pymupdf pikepdf numpy pyyaml ocrmyp
 
 GitHub is one copy. The Internet Archive (archive.org, a non-profit library) holds a second, independent one, so the collection survives even if this repo disappears. The two fail for different reasons (a company's policy versus a non-profit's lawsuits or outages), so losing both at once is much less likely than losing either.
 
-**1. Every original, one item per document (daily, automatic).** The workflow `.github/workflows/ia-originals.yml` runs every day at 02:41 UTC and on demand (**Actions → Internet Archive: originals and Wayback captures → Run workflow**):
+**1. Every original, one item per document (automatic).** The workflow `.github/workflows/ia-originals.yml` runs twice a day and on demand (**Actions → Internet Archive: originals and Wayback captures → Run workflow**):
 - it uploads each document's original to its own archive.org item `msps-maroc-<id>`, with its title, year, language, theme and official address (`scripts/ia_upload.py`). One item per document: a complaint disables a whole item, so it would hide one document, not a whole theme;
 - for the 224 modified backups it downloads the original again from the official address and checks its checksum first;
 - it makes sure the Wayback Machine has a capture of each document's official MSPS address (`scripts/wayback_save.py`). That capture proves where and when MSPS published the file, which an upload alone cannot;
 - it saves its progress in `data/ia_items.tsv`, `data/ia_errors.tsv` and `data/wayback_saved.tsv` and redeploys the wiki, so each document page gets its **Internet Archive** and **Wayback Machine** buttons.
 
-**archive.org's pace sets the speed.** The logs of the first runs (20–23 Dec. 2026) show an anti-spam check: after a burst of 5–23 quick uploads, archive.org refuses new ones for about 46 minutes ("Please reduce your request rate … appears to be spam"), then accepts again. Nobody knows the safe speed, so the uploader measures it, the way TCP finds the speed of a network: it starts at one upload every 90 seconds, goes a little faster after each success, and halves its speed when refused. A refusal is retried on the same file after 3 minutes (short blips), then after 44 minutes (the penalty), so a block costs about 2 refused requests instead of 50–80. The workflow runs twice a day; at 70–80 originals a run (what even the old loop got), the ~1,430 left take one to two weeks; then a run finds nothing new and ends in a minute. A "timeout" is not a failure: archive.org often stores the file and answers late, so the uploader checks the item before sending again. On 23 Dec. 2026, 270 documents were on archive.org and 982 of 1,671 official addresses had a Wayback capture; Save Page Now refuses this account for now, so new captures wait for archive.org to lift that (see `manual-assistance.txt`).
+**archive.org's pace sets the speed.** After a burst of quick uploads, its anti-spam check refuses new ones ("Please reduce your request rate … appears to be spam"); since 24 December 2026 it refuses them all. So the workflow goes slowly: 40 documents a run at most, one every 5 minutes. While archive.org refuses, it tries once a week, and that run turns red. How the refusals were measured: the docstring of `scripts/ia_upload.py`.
 
 **Privacy:** archive.org shows the email address of the uploading account in each item's public metadata, and prints it in its error messages (so it may appear in the public Actions logs; the uploader now hides it from its own output). The project's account uses an address without the owner's name. Keep that inbox alive: it is the only way to recover the account.
 
-**2. A zip of the whole repo (every 3 months).** The workflow `.github/workflows/ia-snapshot.yml` zips the repo, uploads it to archive.org as the item `msps-data-maroc-snapshot-<date>`, and asks the Wayback Machine to save the wiki's main pages. It runs on 1 January, April, July and October, or by hand: **Actions → Snapshot to the Internet Archive → Run workflow**. It uses free archive.org keys (https://archive.org/account/s3.php) stored as the repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (**Settings → Secrets and variables → Actions**; added 2026-12-19). The keys never appear in the repo. (The Wayback Machine itself saves web pages; a zip goes to an archive.org item.)
+**2. A zip of the whole repo, once a year.** The workflow `.github/workflows/ia-yearly.yml` uploads it to archive.org as its own item, « msps-data yearly 2026 » (`msps-data-yearly-2026`). Made in January, it carries the year that has just ended. It tries every Sunday from January to March until the item exists, and turns red when archive.org refuses it. It uses free archive.org keys (https://archive.org/account/s3.php) stored as the repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (**Settings → Secrets and variables → Actions**). The keys never appear in the repo.
 
 **By hand**, if the workflow can't be used:
 
@@ -146,11 +146,23 @@ GitHub is one copy. The Internet Archive (archive.org, a non-profit library) hol
 4. Upload the zip. Title: *MSPS Maroc — documents du Ministère de la Santé (snapshot 2026-12-16)*. Subjects: `Maroc; santé; Ministère de la Santé; MSPS; documents officiels`. Description: link to this repo and to the site. Same collection each time (Community texts).
 5. Note the archive.org address of the upload as a `DONE` line in [`manual-assistance.txt`](./manual-assistance.txt).
 
-First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/details/msps-data-maroc-snapshot-2026-12-20) (2.25 GB). The next one runs by itself on 1 January 2027; note each snapshot's address as a `DONE` line in `manual-assistance.txt`.
+First full copy: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/details/msps-data-maroc-snapshot-2026-12-20) (2.25 GB), from the time when a copy was made every 3 months.
+
+## Offline copy on a USB drive
+
+The copy that survives a hacked account, because it is unplugged. It needs Python 3.9 or later, git, and a drive with at least 32 GB free (format exFAT or NTFS). Once a month:
+
+```bash
+python scripts/offline_backup.py update E:\sauvegarde            # then unplug the drive
+python scripts/offline_backup.py check E:\sauvegarde             # read every file again, without internet
+python scripts/offline_backup.py restore E:\sauvegarde D:\essai  # rebuild everything from the drive alone
+```
+
+An update only adds: if the history on GitHub was rewritten or cut, the drive keeps the good version and the script says so. The drive also keeps its own list of SHA-256 fingerprints, so a file changed together with its list is noticed. A repository that names people goes only on an encrypted drive (`--private`).
 
 ## What's new
 
-**Four health laws exist in Arabic only (1 January 2027).** « Les lois de la santé » now says that we found no official French text of laws 07-22, 08-22, 09-22 and 11-22, searching up to the issue of 14 December 2026, and how to check again. *Liens utiles* links the search engine used: Legimaroc, the full text of the Bulletin officiel since 1912.
+**New documents every week, chosen by a tick (1 January 2027).** Every Monday a robot without AI looks for what the Ministry has published and lists it in [one issue](https://github.com/achma-learning/msps-data/issues/52). The owner ticks what to keep; the robot downloads it, checks it, adds it here and sends it to the Internet Archive. A job that could do nothing now turns red. Also new: one full copy a year on the Internet Archive, and a tool for an offline copy on a USB drive.
 
 [Full changelog →](./CHANGELOG.md)
 

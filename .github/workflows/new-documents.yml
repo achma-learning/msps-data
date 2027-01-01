@@ -1,61 +1,109 @@
 name: "New documents on the ministry's sites"
-# Every Monday: read the pages listed in relevant-website.txt and keep one issue up to date with the
-# documents the wiki lacks. It changes no file: a person (or Claude) checks each one, then adds it.
+# Every Monday, without AI: add the documents ticked in the issue « Nouveaux documents du Ministère à ajouter au wiki »,
+# read the pages listed in relevant-website.txt (and, on the first Monday of the month, every file of the sante.gov.ma
+# libraries), update the issue, and write one dated line in data/weekly-checks.tsv. That line also keeps the
+# repository active: GitHub stops scheduled jobs in a public repository after 60 days without activity.
+# The owner's rule (2027-01-01): nothing is added without a tick. Details: scripts/new_documents.py.
 on:
   workflow_dispatch:
     inputs:
       library:
-        description: "Also list every file of the sante.gov.ma libraries, linked from a page or not (slow)"
+        description: "Also list every file of the sante.gov.ma libraries, linked from a page or not (about 15 min)"
         type: boolean
         default: false
   schedule:
     - cron: "23 5 * * 1"
-  pull_request:  # when the check itself changes: run it, but leave the issues alone
-    paths: [.github/workflows/new-documents.yml, scripts/crawl_sources.py, scripts/urlkey.py]
+  pull_request:  # when the check itself changes: run it and rehearse an addition, but change nothing
+    paths: [.github/workflows/new-documents.yml, scripts/new_documents.py, scripts/crawl_sources.py, scripts/archive_files.py, scripts/urlkey.py]
 permissions:
-  contents: read
+  contents: write
   issues: write
+  actions: write
 concurrency: { group: "new-documents-${{ github.ref }}", cancel-in-progress: false }
+env:
+  GH_TOKEN: "${{ github.token }}"
+  GH_REPO: "${{ github.repository }}"
+  TITLE: "Nouveaux documents du Ministère à ajouter au wiki"
+  LIVE: "${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}"
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-        with:
+        with:  # everything but the 4 GB of archive/
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /data/
-            /scripts/
-            /relevant-website.txt
+            /*
+            !/archive/
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install --quiet pyyaml
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install --quiet -r requirements.txt pymupdf requests
+      - name: Read the issue and the size of the repository
+        run: |
+          # only the issue opened by this workflow: anyone can open one with the same title
+          gh api "repos/$GH_REPO/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100" \
+            --jq '[.[] | select(.title == env.TITLE) | .number][0] // empty' > issue.txt
+          N=$(cat issue.txt); echo "N=$N" | tee -a "$GITHUB_ENV"
+          if [ -n "$N" ]; then gh issue view "$N" --json body --jq .body > old.md; else : > old.md; fi
+          echo "GB=$(gh api "repos/$GH_REPO" --jq '.size * 1024 / 1e9')" | tee -a "$GITHUB_ENV"
+          if grep -q '^- \[[xX]\]' old.md; then echo "TICKED=1" >> "$GITHUB_ENV"; fi
+      - name: Tools for the ticked documents (language of scans, capture of web pages)
+        if: env.TICKED == '1'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-fra tesseract-ocr-ara
+          pip install --quiet playwright
+          echo "CHROMIUM_PATH=$(command -v google-chrome || command -v chromium)" >> "$GITHUB_ENV"
+      - name: Add the ticked documents
+        run: python3 scripts/new_documents.py add --body old.md --out result.json --repo-gb "$GB"
       - name: Read the sites
+        run: python3 scripts/crawl_sources.py --all --dry-run --json crawl.json
+      - name: Read the document libraries (first Monday of the month)
         run: |
-          python3 scripts/crawl_sources.py --all --dry-run --report new.md
-          cat new.md >> "$GITHUB_STEP_SUMMARY"
-      - name: Read the document libraries
-        if: inputs.library
-        run: |
-          python3 scripts/sharepoint_list.py | tee library.txt
-          { echo "## Bibliothèques de sante.gov.ma"; cat library.txt; echo '```'; cat data/sharepoint_candidates.jsonl; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Update the issue
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        env:
-          GH_TOKEN: "${{ github.token }}"
-          GH_REPO: "${{ github.repository }}"
-          TITLE: "Nouveaux documents du Ministère à ajouter au wiki"
-        run: |
-          open=$(gh issue list --state open --limit 200 --json number,title --jq '[.[] | select(.title == env.TITLE) | .number][0] // empty')
-          if ! grep -q '^- \[ \]' new.md; then
-            echo "Nothing new."
-            if [ -n "$open" ] && ! grep -q '^Sans réponse' new.md; then
-              gh issue close "$open" --comment "Tous les documents trouvés sont maintenant dans le wiki."
-            fi
-          elif [ -n "$open" ]; then
-            gh issue edit "$open" --body-file new.md
-          else
-            gh issue create --title "$TITLE" --body-file new.md
+          if [ "${{ inputs.library }}" = "true" ] || { [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%-d)" -le 7 ]; }; then
+            timeout 2400 python3 scripts/sharepoint_list.py || echo "::warning::the libraries were not read to the end"
           fi
+      - name: Write the list and the dated line
+        run: |
+          python3 scripts/new_documents.py list --body old.md --crawl crawl.json --result result.json \
+            --library data/sharepoint_candidates.jsonl --out new.md --comment comment.md --repo-gb "$GB"
+          cat new.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Rehearse an addition (pull requests)
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/new_documents.py rehearse
+      - name: Check the wiki, then save
+        if: env.LIVE == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git ls-files -z --others archive | xargs -0 -r git add --sparse --
+          git add data/documents.yml data/sharepoint_skipped.txt data/weekly-checks.tsv
+          if ! git diff --cached --quiet -- data/documents.yml; then
+            python3 -m unittest tests.test_urlkey
+            NO_MKDOCS_2_WARNING=1 mkdocs build --strict --quiet
+            echo "DEPLOY=1" >> "$GITHUB_ENV"
+          fi
+          git commit -q -m "Weekly check of the ministry's sites ($(date -u +%F))"
+          for i in 1 2 3; do
+            if git pull -q --rebase origin main && git push -q origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true; sleep $((i * 10))
+          done
+          echo "::error::could not save: the ticks stay in the issue, the next run tries again"; exit 1
+      - name: Update the issue
+        if: env.LIVE == 'true'
+        run: |
+          if [ -n "$N" ]; then
+            gh issue view "$N" --json body --jq .body > fresh.md
+            python3 scripts/new_documents.py ticks --fresh fresh.md --body new.md
+            gh issue edit "$N" --body-file new.md
+          elif [ -s comment.md ]; then
+            N=$(gh issue create --title "$TITLE" --body-file new.md | grep -oE '[0-9]+$')
+          fi
+          if [ -s comment.md ] && [ -n "$N" ]; then gh issue comment "$N" --body-file comment.md; fi
+      - name: Publish the wiki
+        if: env.LIVE == 'true' && env.DEPLOY == '1'
+        run: gh workflow run pages.yml --ref main
+      - name: Turn red if the check could not do its work
+        run: if [ "$(cat new.md.red)" = "1" ]; then exit 1; fi

@@ -9,7 +9,7 @@
 # Why first: it unblocks the second copy of every document. No upload has passed since 24 December 2026.
 # Send it from the e-mail address of the archive.org account, to info@archive.org. Copy the text between the two lines.
 
-TODO | ia-account-trust | 2026-12-30: now needed, not only faster: no upload has passed since 24 Dec. (8 runs refused from the first file; 283 of 2,405 documents sent). archive.org trusts the account little: after a burst of 5-23 uploads, uploads are refused for ~46 min ("appears to be spam"), and Save Page Now refuses it entirely ("blocked-user", 519 addresses). The uploader now finds the pace by itself and waits out each block (two runs a day, done in one to two weeks), so nothing breaks; to go faster and to get Wayback captures, write to info@archive.org with the DRAFT below, from the account's address | mailto:info@archive.org
+TODO | ia-account-trust | 2026-12-30: now needed, not only faster: no upload has passed since 24 Dec. (8 runs refused from the first file; 283 of 2,405 documents sent). archive.org trusts the account little: after a burst of 5-23 uploads, uploads are refused for ~46 min ("appears to be spam"), and Save Page Now refuses it entirely ("blocked-user", 519 addresses). Since 1 January 2027 the uploader tries once a week while refused (red job), then sends 40 documents a run, one every 5 minutes; to go faster and to get Wayback captures, write to info@archive.org with the DRAFT below, from the account's address | mailto:info@archive.org
 
 -------------------------------------------------------------
 Subject: Bulk upload of Moroccan public-health documents (items msps-maroc-*) flagged as spam
@@ -26,6 +26,10 @@ Thank you.
 -------------------------------------------------------------
 
 TODO | ia-account-email | the account's address looks like a temporary-mail address. If that inbox disappears you cannot reset the password or answer archive.org, and the account holds the second copy of every original: if archive.org lets you change the address in the account settings, switch to a lasting address you control (still without your name); the keys and items stay the same | https://archive.org/account/index.php — 2026-12-26: archive.org asks for the password, an e-mailed code or Google sign-in before it opens the settings: only the owner can do it
+
+
+TODO | protect-main | rule that forbids deleting or rewriting main, on msps-data and on drh.sante---userscript (Claude has no right to set it): Settings > Rules > Rulesets > New ruleset > Import a ruleset, with the file protect-main.json given in the chat | https://github.com/achma-learning/msps-data/settings/rules
+TODO | usb-copy | offline copy once a month on a USB drive (32 GB or more), then unplug it: README, « Offline copy on a USB drive » | —
 
 
 ## 2. Files that only you, or someone you know, can find
@@ -182,7 +186,7 @@ DONE 2026-12-24 | santejeunes | from Common Crawl: circulaire-2079-2012-espaces-
 
 DONE 2026-12-20 | comptes-nationaux-de-la-sante-2010 | original recovered by the daily workflow from its Wayback copy (raw `id_` address), checksum verified, on archive.org | https://archive.org/details/msps-maroc-comptes-nationaux-de-la-sante-2010
 DONE 2026-12-20 | manuel-pratique-vaccination-professionnels-2016 | original served again by CAPM to GitHub's servers (same page count), on archive.org | https://archive.org/details/msps-maroc-manuel-pratique-vaccination-professionnels-2016
-DONE 2026-12-20 | ia-snapshot-2026-12 | whole repo zipped (2.25 GB) and uploaded; the 5 main wiki pages sent to the Wayback Machine. Next snapshot: 1 January 2027 (the workflow runs by itself) | https://archive.org/details/msps-data-maroc-snapshot-2026-12-20
+DONE 2026-12-20 | ia-snapshot-2026-12 | whole repo zipped (2.25 GB) and uploaded; the 5 main wiki pages sent to the Wayback Machine. Since 1 January 2027: one copy a year instead (ia-yearly.yml) | https://archive.org/details/msps-data-maroc-snapshot-2026-12-20
 
 ## 2026-12-19
 
