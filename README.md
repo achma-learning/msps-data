@@ -162,7 +162,7 @@ An update only adds: if the history on GitHub was rewritten or cut, the drive ke
 
 ## With an AI assistant, or with nobody
 
-Most of it runs without anyone: every Monday the new documents are listed, every push publishes the site, and a [dated reminder](./.github/reminders/) opens as an issue when something yearly is due. If nobody ticks anything for months, the list waits.
+Most of it runs without anyone: every Monday the new documents are listed, every push publishes the site, and a [dated reminder](./.github/reminders/) opens as an issue when something yearly is due. If nobody ticks anything for months, the list waits, and a private repository keeps the files meanwhile.
 
 For the rest, any assistant that reads [`AGENTS.md`](./AGENTS.md) can take over, without the history of earlier chats. With Google Antigravity:
 
@@ -180,7 +180,7 @@ You keep two things: ticking the documents, and merging the pull requests.
 
 ## What's new
 
-**Any AI assistant can take over, and nothing waits on a chat (1 January 2027).** The rules are in `AGENTS.md`, which Antigravity and others read by themselves. Yearly checks and deadlines now open as issues on their day. And however long the owner is away, no document waiting for a tick is forgotten.
+**Any AI assistant can take over, and nothing waits on a chat (1 January 2027).** The rules are in `AGENTS.md`, which Antigravity and others read by themselves. Yearly checks and deadlines now open as issues on their day. And however long the owner is away, no document waiting for a tick is forgotten: its file is kept in a private repository, even if the ministry removes it.
 
 [Full changelog →](./CHANGELOG.md)
 
