@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         MSPS helper
 // @namespace    https://github.com/achma-learning/msps-data
-// @version      1.4.1
+// @version      1.5.0
 // @description  Sur les sites du Ministère de la Santé (Maroc) : montre par une couleur et un mot où est déjà chaque document (wiki msps-data, archive DRH, en attente) et lesquels sont nouveaux, copie les nouveaux liens, cherche du nouveau dans les autres pages du site des RH, répare les liens « auth- ».
 // @author       achma-learning
 // @homepageURL  https://achma-learning.github.io/msps-data/recherche-avancee/
@@ -404,7 +404,7 @@
       show();
       if (!result.read) say.textContent = result.stop === 'user' ? 'Recherche arrêtée.' : result.stop === 'refused' ? 'Le site a refusé la première page : arrêt, sans insister.' : 'Le site ne répond pas. Réessayez plus tard.';
     };
-    return { section, show };
+    return { section, show, run: () => running || go.onclick() };
   }
 
   function makePanel() {
@@ -413,7 +413,7 @@
     const root = host.attachShadow({ mode: 'closed' });
     const css = new CSSStyleSheet();
     css.replaceSync(`
-      div { width: 292px; box-sizing: border-box; padding: 12px 14px; border-radius: 8px; border-left: 4px solid #b3001b;
+      div { width: 320px; box-sizing: border-box; padding: 12px 14px; border-radius: 8px; border-left: 4px solid #b3001b;
         background: #fff; color: #1d1d1d; box-shadow: 0 4px 22px rgba(0,0,0,.28); font: 14px/1.4 system-ui, sans-serif; }
       div.none { border-color: #0b5d3b; } div.unsure { border-color: #5b3fa8; }
       ul { list-style: none; margin: 8px 0 0; padding: 0; font-size: 13px; } li { margin: 4px 0; }
@@ -424,11 +424,13 @@
       ol { margin: 6px 0 0; padding: 0; list-style: none; max-height: 150px; overflow: auto; font-size: 13px; } ol li { margin: 0 0 6px; overflow-wrap: anywhere; } ol a { color: #b3001b; } ol span { color: #555; }
       button.site { border-color: #1a5fa0; color: #1a5fa0; }
       small a { color: #1a5fa0; }
-      p { margin: 0 74px 0 0; } b { font-size: 16px; } small { display: block; color: #555; font-size: 13px; }
+      p { margin: 0 132px 0 0; } b { font-size: 16px; } small { display: block; color: #555; font-size: 13px; }
       button { font: inherit; cursor: pointer; margin: 10px 6px 0 0; padding: 5px 10px; border: 1px solid #b3001b; border-radius: 5px; background: #fff; color: #b3001b; }
       button.main { background: #b3001b; color: #fff; }
       button.close, button.min, a.update { position: absolute; top: 6px; right: 8px; margin: 0; padding: 2px 7px; border: 0; color: #555; font-size: 17px; }
       button.min { right: 34px; } a.update { right: 60px; padding-top: 4px; font-size: 14px; text-decoration: none; }
+      button.again { position: absolute; top: 8px; right: 90px; width: 48px; height: 24px; margin: 0; padding: 0; border: 1.5px solid #1a5fa0; border-radius: 6px; font-size: 15px; line-height: 1; }
+      footer { margin-top: 10px; color: #666; font: 11px/1.3 ui-monospace, Consolas, Menlo, monospace; text-align: right; }
       button.icon { position: relative; display: block; width: 52px; height: 52px; margin: 0; padding: 5px 0 0; border: 0; border-radius: 13px;
         background: linear-gradient(#12805a, #0b5d3b); color: #fff; font: 600 11px/14px system-ui, sans-serif; text-align: center; box-shadow: 0 3px 12px rgba(0,0,0,.32); }
       button.icon svg { display: block; margin: 0 auto; }
@@ -478,11 +480,23 @@
     const site = makeSearch();
     const box = el('div', {}, el('p', {}, count), places, note, copy, next, github, drh, file, site.section,
       el('button', { className: 'close', textContent: '×', title: 'Fermer', ariaLabel: 'Fermer', onclick: () => host.remove() }));
+    // Everything again in one click: the public lists, the private ones, then, on the HR site, the search. Two buttons wide on purpose (owner).
+    const again = el('button', { className: 'again', textContent: '🔁', title: onDrhSite ? 'Actualiser les listes, puis chercher sur tout le site' : 'Actualiser les listes', ariaLabel: onDrhSite ? 'Actualiser les listes, puis chercher sur tout le site' : 'Actualiser les listes' });
+    again.onclick = async () => {
+      again.disabled = true;
+      for (const name of ['list', 'waiting', 'waiting-more']) if (GM_getValue(name, null)) GM_setValue(name, { ...GM_getValue(name, null), at: 0 });   // too old: asked again, but still there if the site does not answer
+      await readLists().then(rescan, () => {});
+      if (link().ok || (onDrhSite && !drhList())) await connect(false);
+      if (onDrhSite && drhList()) await site.run();
+      again.disabled = false; again.textContent = '✓';
+      setTimeout(() => { again.textContent = '🔁'; }, 1500);
+    };
     const min = el('button', { className: 'min', textContent: '–', title: 'Réduire', ariaLabel: 'Réduire', onclick: () => fold(true) });
     // A plain link: the extension recognises a .user.js file and opens its own update page. Same sign and words as the DRH userscript.
     const version = typeof GM_info === 'undefined' ? '' : ` (version installée : ${GM_info.script.version})`;
     const update = el('a', { className: 'update', textContent: '🔼', title: `Mettre à jour le script${version}`, ariaLabel: 'Mettre à jour le script', href: UPDATE, target: '_blank', rel: 'noopener noreferrer' });
-    box.append(update, min);
+    box.append(again, update, min);
+    if (typeof GM_info !== 'undefined') box.append(el('footer', { textContent: `MSPS helper v${GM_info.script.version}` }));
     /* Folded: a small icon like a phone app's, with the number of new documents. The choice is kept for the next pages. */
     const number = el('b'), icon = el('button', { className: 'icon', onclick: () => fold(false) }, bookIcon(), 'wiki', number);
     const fold = (small, click = true) => {
@@ -540,10 +554,13 @@
     panel.refresh();
   }
 
-  fixAuthLinks();
-  Promise.all([loadList(), loadWaiting().catch(() => null)]).then(([data, wait]) => {
+  const readLists = () => Promise.all([loadList(), loadWaiting().catch(() => null)]).then(([data, wait]) => {
     waiting = wait;
     list = { ...data, skippedSet: new Set(data.skipped) };
+  });
+
+  fixAuthLinks();
+  readLists().then(() => {
     scan();
     let timer;
     new MutationObserver(() => { clearTimeout(timer); timer = setTimeout(scan, 400); })

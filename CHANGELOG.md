@@ -35,6 +35,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 
 ### Changed
 - `REPOSITORIES.md` says which list of saved documents lives in which repository, now that they are in three. `(#83)`
+- MSPS helper 1.5.0: a 🔁 button on the title line, twice as wide as high (owner's wish), does everything in one click: public lists, private lists, then the search of the HR site. The installed version is written at the bottom of the window. `(#86)`
 - MSPS helper 1.4.0: « Chercher sur tout le site » reads the lists of the DRH site one by one and shows the files that the private archive does not have yet; until now each page had to be opened by hand. It starts on a click only, and stops if the site refuses. `(#85)`
 - MSPS helper 1.3.0: « Connecter GitHub » reads the lists of the two private repositories (DRH archive, waiting room) with the sign-in already open in the owner's browser, then again by itself once a day; picking the files by hand was a chore. If GitHub signs out, the last lists still serve and the panel says so. No password or token is kept. `(#83)`
 - MSPS helper 1.2.0: a 🔼 button in its window updates the script, with the same sign and words as the DRH userscript; the only ways were the extension's menu or waiting. `(#82)`
@@ -45,7 +46,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - `CONTEXT.md`: it is corrected section by section, never rewritten whole, and no longer has a line limit, so that no hard-won fix gets lost. `(#67, T094)`
 
 ### Fixed
-- MSPS helper 1.4.1, after the first try of the search on the live site (55 pages, no refusal): « Voir » did nothing when the document was in a folded part of the page; a file that the site links to but no longer has (404) was shown as new, and now says « lien mort ». `(#86)`
+- MSPS helper 1.5.0, after the first try of the search on the live site (55 pages, no refusal): « Voir » did nothing when the document was in a folded part of the page; a file that the site links to but no longer has (404) was shown as new, and now says « lien mort ». `(#86)`
 - MSPS helper 1.3.1, after the first try on the live site: links broken on the ministry's site were shown as « nouveau », and now say « lien mort »; « Liste d'attente injoignable » showed while GitHub answered, probably because the overflow file is empty most weeks. `(#84)`
 - Weekly issue: beyond 80 waiting documents, the rest was forgotten if its page disappeared, and long addresses could make the text too big for GitHub. The rest now waits in `data/new-documents-waiting.jsonl`. `(#71, T100)`
 - Weekly check: when it broke, it left no dated line, and two months of breakdown could have stopped every scheduled job. It now leaves one. `(#71, T100)`
