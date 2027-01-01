@@ -44,6 +44,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - `CONTEXT.md`: it is corrected section by section, never rewritten whole, and no longer has a line limit, so that no hard-won fix gets lost. `(#67, T094)`
 
 ### Fixed
+- MSPS helper 1.3.1, after the first try on the live site: links broken on the ministry's site were shown as « nouveau », and now say « lien mort »; « Liste d'attente injoignable » showed while GitHub answered, probably because the overflow file is empty most weeks. `(#84)`
 - Weekly issue: beyond 80 waiting documents, the rest was forgotten if its page disappeared, and long addresses could make the text too big for GitHub. The rest now waits in `data/new-documents-waiting.jsonl`. `(#71, T100)`
 - Weekly check: when it broke, it left no dated line, and two months of breakdown could have stopped every scheduled job. It now leaves one. `(#71, T100)`
 - The Internet Archive job stayed green when every upload was refused (13 runs from 25 to 31 December). It now turns red. `(#70, T041)`
