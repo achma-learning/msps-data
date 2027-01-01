@@ -12,15 +12,18 @@
 
 It needs the [Tampermonkey](https://www.tampermonkey.net/) extension first. In Chrome, also open the extension's details and turn on **Allow user scripts**. Updates then arrive by themselves. Each version is also kept as a [release](https://github.com/achma-learning/msps-data/releases?q=msps-helper&expanded=true), with the file attached; a copy installed from there updates the same way.
 
-On the ministry's sites and in Google results, it puts a label next to each document link:
+On the ministry's sites and in Google results, it puts a label next to each document link, with a color and a word:
 
-| Label | Meaning |
-|---|---|
-| **nouveau** | not in the wiki yet |
-| **wiki** | already in the wiki; click to open its page |
-| **écarté** | seen before and left out on purpose |
+| Label | Color | Meaning |
+|---|---|---|
+| **nouveau** | red | not found before |
+| **en attente** | yellow | found by the Monday robot, waits for the owner's tick |
+| **wiki** | green | already in the wiki; click to open its page |
+| **archive DRH** | purple | HR document, already in the owner's private archive |
+| **DRH ?** | white, purple edge | HR document, and the archive's list is not loaded |
+| **écarté** | grey | seen before and left out on purpose |
 
-A small panel counts the new documents and copies their links in one click. The script also repairs the ministry's broken `auth-` links. It only contacts this wiki, for the list of known addresses, and sends nothing about the pages you visit.
+A small panel, bottom left, counts the documents of each color and copies the new links in one click. Its « – » button folds it into a small *wiki* icon, with the number of new documents; the choice is remembered. The script also repairs the ministry's broken `auth-` links. It reads this wiki's list of known addresses and, on GitHub, the public list of waiting documents. The HR archive's list is private: the owner loads it from their own computer and it stays in their browser. The script sends nothing about the pages you visit.
 
 To try it, open the ministry's [Guides & Manuels](https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx) page. Guide in French: [Chercher sur le web](https://achma-learning.github.io/msps-data/recherche-avancee/#des-outils-pour-le-navigateur) · Code: [`msps-helper.user.js`](./docs/assets/msps-helper.user.js)
 

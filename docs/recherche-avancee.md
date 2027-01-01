@@ -72,15 +72,21 @@ La liste complète, avec 58 sujets du médecin généraliste, est dans [`data/se
 
 ### MSPS helper : ce lien est-il déjà dans le wiki ?
 
-Sur les sites du Ministère, et dans les résultats de Google, ce script ajoute une étiquette à côté de chaque document :
+Sur les sites du Ministère, et dans les résultats de Google, ce script ajoute une étiquette à côté de chaque document, avec une couleur et un mot :
 
-| Étiquette | Sens |
-|---|---|
-| **nouveau** | absent du wiki : à signaler |
-| **wiki** | déjà catalogué ; un clic ouvre sa page |
-| **écarté** | déjà vu et laissé de côté (appel d'offres, revue de presse, copie…) |
+| Étiquette | Couleur | Sens |
+|---|---|---|
+| **nouveau** | rouge | pas encore trouvé : à signaler |
+| **en attente** | jaune | déjà trouvé par le robot du lundi, attend l'accord du propriétaire ; un clic ouvre la liste |
+| **wiki** | vert | déjà catalogué ; un clic ouvre sa page |
+| **archive DRH** | violet | document des RH, déjà dans l'archive privée du propriétaire |
+| **DRH ?** | blanc, bord violet | document des RH, mais la liste de l'archive n'est pas chargée |
+| **écarté** | gris | déjà vu et laissé de côté (appel d'offres, revue de presse, copie…) |
 
-Un petit panneau compte les nouveaux documents et **copie leurs liens** en un clic, prêts à coller dans une [demande d'ajout](contribuer.md). Le script répare aussi les liens `auth-`. Il ne contacte que ce wiki, pour lire la [liste des adresses connues](adresses.json) ; il n'envoie rien sur les pages que vous visitez.
+Un petit panneau, en bas à gauche, compte les documents de chaque couleur et **copie leurs liens** en un clic, prêts à coller dans une [demande d'ajout](contribuer.md). Le bouton « – » le réduit à une petite icône *wiki*, avec le nombre de nouveaux documents ; un clic le rouvre, et votre choix est gardé d'une page à l'autre. Le script répare aussi les liens `auth-`. Il lit la [liste des adresses connues](adresses.json) de ce wiki et, sur GitHub, la liste publique des documents en attente ; il n'envoie rien sur les pages que vous visitez.
+
+??? note "La liste DRH (propriétaire seulement)"
+    L'archive DRH est privée, donc sa liste n'est publiée nulle part. Sur drh.sante.gov.ma, cliquer sur *Charger la liste DRH* dans le panneau, puis choisir `fichiers.csv` et `fichiers-lies.csv` (dossier `data` de `drh-sante-docs`). La liste reste dans votre navigateur ; à refaire quand l'archive a grandi.
 
 1. Installer l'extension [Tampermonkey](https://www.tampermonkey.net/) (Chrome, Edge, Firefox). Dans Chrome, ouvrir ensuite les détails de l'extension et activer **Autoriser les scripts utilisateur**.
 2. Ouvrir [**msps-helper.user.js**](assets/msps-helper.user.js), puis cliquer sur *Installer*.
