@@ -53,6 +53,8 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 
 ## Limits and open problems at a glance (2026-12-30)
 
+- **The wiki's own search box (2027-01-01):** it reads titles, notes and tags, not the PDFs, and knows no synonyms. No result there does not mean the wiki lacks the document: use `scripts/coverage.py` and the words of `data/search-words.yml`.
+
 Read this before a new search. Details are in the sections named.
 
 **Why a site gives no answer.** Look at the error first: there are two different walls.

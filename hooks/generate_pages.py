@@ -19,7 +19,8 @@ Generated:
 
 Versions: an older edition has `superseded_by: <id of the newer edition>` (chains allowed).
 The newest gets the tag "Dernière version" and the list of older ones; each older one gets
-"Ancienne version", a warning box linking to the newest, and "(ancienne version)" in tables.
+"Ancienne version", a warning box linking to the newest, and "(ancienne version)" in tables and
+after its own title, so search results say it too; it also ranks lower there (OLD_BOOST).
 Duplicates: an entry with `duplicate_of: <id>` has no file and is left out of every list; its
 page only redirects to the kept entry, so links that were already shared keep working.
 """
@@ -65,6 +66,9 @@ REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"} 
 # interactive-<theme>.zip (bookmarks + « Accueil » button + OCR). Pages link to the release page (a theme zip
 # can be 850 MB: no one-click download); the exports give the direct asset URLs.
 BUNDLES = "/releases/latest"
+# Site search. Pages that only list documents repeat every title, so they stay out of the index (docs/tags.md does the same).
+NO_SEARCH = "search:\n  exclude: true\n"
+OLD_BOOST = 0.2  # score of an older edition in the search results: below the edition that replaced it, still findable
 # WHO NCD Country Capacity Survey document base: files the ministry itself deposited (search.md, method 8).
 # Training material for health professionals in post (field `formation_continue: true`), the same tag as the DU/DIU section of
 # liens-utiles.md: the owner's name for it, kept as written.
@@ -279,9 +283,13 @@ def _doc_page(d):
     if v:
         tags.append("Dernière version" if v["latest"] == d["id"] else "Ancienne version")
     tags = list(dict.fromkeys(tags))  # a publisher that is also a partner (SOMIPEV) is tagged once
-    fm = yaml.safe_dump({"title": d["title"], "tags": tags, "hide": ["toc"]}, allow_unicode=True, width=1000)
-    lines = [f"---\n{fm}---\n", f"# {d['title']}\n"]
-    if v and v["latest"] != d["id"]:
+    meta = {"title": d["title"], "tags": tags, "hide": ["toc"]}
+    old = bool(v) and v["latest"] != d["id"]
+    if old:
+        meta["search"] = {"boost": OLD_BOOST}
+    fm = yaml.safe_dump(meta, allow_unicode=True, width=1000)
+    lines = [f"---\n{fm}---\n", f"# {d['title']}{' (ancienne version)' if old else ''}\n"]
+    if old:
         n = BY_ID[v["latest"]]
         lines.append(f"!!! warning \"Ancienne version\"\n    Une version plus récente existe : **[{_md(n['title'])}]({n['id']}.md)** ({_year(n)}). "
                      "Cette ancienne version reste archivée pour référence.\n")
@@ -390,7 +398,7 @@ def _doc_page(d):
 
 def _dup_page(d):
     k = BY_ID[d["duplicate_of"]]
-    return (f"---\ntitle: {yaml.safe_dump(d['title'], allow_unicode=True, width=1000).splitlines()[0]}\nsearch:\n  exclude: true\n---\n"
+    return (f"---\ntitle: {yaml.safe_dump(d['title'], allow_unicode=True, width=1000).splitlines()[0]}\n{NO_SEARCH}---\n"
             f'<meta http-equiv="refresh" content="0; url=../{k["id"]}/">\n\n# {d["title"]}\n\n'
             f"Ce document était listé deux fois. Il est maintenant ici : **[{_md(k['title'])}]({k['id']}.md)**.\n")
 
@@ -423,17 +431,17 @@ def on_files(files, config):
 
     for slug, (label, icon) in THEMES.items():
         items = by_theme.get(slug, [])
-        body = f"# {icon} {label}\n\n{len(items)} document(s).\n\n" + (_table(items, "../") if items else "_Aucun document pour l'instant._\n")
+        body = f"---\n{NO_SEARCH}---\n# {icon} {label}\n\n{len(items)} document(s).\n\n" + (_table(items, "../") if items else "_Aucun document pour l'instant._\n")
         files.append(File.generated(config, f"themes/{slug}.md", content=body))
 
     years = sorted(by_year, key=lambda y: (y == "Année inconnue", -int(y) if y.isdigit() else 0))
-    body = "# Par année de publication\n\nL'année est celle du dossier de publication sur sante.gov.ma (`/Documents/AAAA/`), sinon celle du titre.\n\n"
+    body = f"---\n{NO_SEARCH}---\n# Par année de publication\n\nL'année est celle du dossier de publication sur sante.gov.ma (`/Documents/AAAA/`), sinon celle du titre.\n\n"
     body += " · ".join(f"[{y}](#{_anchor(y)}) ({len(by_year[y])})" for y in years) + "\n\n"
     for y in years:
         body += f"## {y} {{#{_anchor(y)}}}\n\n" + _table(by_year[y], "", show_theme=True) + "\n"
     files.append(File.generated(config, "annees.md", content=body))
 
-    body = ("---\nhide: [toc]\n---\n# Tous les documents\n\n"
+    body = (f"---\nhide: [toc]\n{NO_SEARCH}---\n# Tous les documents\n\n"
             f"{len(docs)} documents. Tapez pour filtrer le tableau (titre, année, type, thème) :\n\n"
             '<input id="doc-filter" class="doc-filter" type="search" placeholder="ex. tuberculose 2024 guide" autofocus>\n\n'
             + _table(docs, "", show_theme=True))

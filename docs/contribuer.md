@@ -90,6 +90,10 @@ python3 scripts/archive_files.py && python3 scripts/snapshot_pages.py && python3
 
 Les pages web utiles (alertes du CAPM, articles Sehati) sont aussi gardées : `snapshot_pages.py` en fait une copie PDF.
 
+## La recherche du site
+
+La barre de recherche lit les titres, les notes et les tags, pas encore le texte des PDF : un titre clair et une note avec les mots utiles rendent un document trouvable. Une ancienne version (`superseded_by`) porte « (ancienne version) » et passe après la version actuelle, sans rien faire de plus.
+
 ## Les mots de recherche
 
 Tous les scripts de recherche lisent la même liste de mots, en français et en arabe : `data/search-words.yml`. `python3 scripts/search_words.py professionnels` affiche les mots d'un thème et des liens de recherche prêts ; `--check` mesure la part des titres du wiki que ces mots trouvent. Un mot utile manque ? Ajoutez-le dans ce fichier. Le mode d'emploi pour tous est sur [Chercher sur le web](recherche-avancee.md#quels-mots-chercher).

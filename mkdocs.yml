@@ -39,6 +39,11 @@ hooks:
 plugins:
   - search:
       lang: fr
+      # Cut at spaces, hyphens and apostrophes, and drop the elided word: « organes » finds « d'organes ».
+      separator: '(?:[\s\-''’]|\b(?:[cdjlmnstCDJLMNST]|[Qq]u)[''’])+'
+      # Tags weigh as much as titles (Material's default is 1000 times more: « enfant » then put every
+      # document of the theme « Santé de la mère, de l'enfant » before the child tuberculosis guide).
+      fields: { title: { boost: 1000 }, text: { boost: 1 }, tags: { boost: 1000 } }
   - tags
 
 markdown_extensions:
