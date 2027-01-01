@@ -13,7 +13,7 @@ The owner often sends many requests and files in a row, sometimes while you are 
 
 ## « topgrade » (owner's word, 2026-12-25)
 
-When the owner says « topgrade », and at the end of every batch, update together every file that tells the project's past, present and future and its way of working: `CONTEXT.md`, `CHANGELOG.md` (one entry per change), `README.md` (*What's new*: the latest change only), `TRAJECTORY.md` (at most 3 tasks in *Now*; move the « you are here » when a milestone is reached; older finished tasks go to the end of `CHANGELOG.md`, never deleted), `TROUBLESHOOTING.md`, this file, `search.md`, `manual-assistance.txt`, `to-do.md`, `relevant-website.txt`, `docs/contribuer.md`, and any page of that kind added later. Counts must match `data/documents.yml`.
+When the owner says « topgrade », and at the end of every batch, update together every file that tells the project's past, present and future and its way of working: `CONTEXT.md`, `CHANGELOG.md` (one entry per change), `README.md` (*What's new*: the latest change only), `TRAJECTORY.md` (at most 3 tasks in *Now*; move the « you are here » when a milestone is reached; older finished tasks go to the end of `CHANGELOG.md`, never deleted), `TROUBLESHOOTING.md`, this file, `search.md`, `manual-assistance.txt` (open tasks on top, most useful first; finished lines move under « DONE », by date, newest first, never deleted), `to-do.md`, `relevant-website.txt`, `docs/contribuer.md`, and any page of that kind added later. Counts must match `data/documents.yml`.
 
 ## When something fails
 

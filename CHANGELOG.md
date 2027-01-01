@@ -21,6 +21,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - `TRAJECTORY.md`: milestones with « you are here », and a section for what waits on someone. `(#67, T094)`
 
 ### Changed
+- `manual-assistance.txt` opens with what still waits for the owner, most useful first; the finished requests are at the end, by date. Before, open and finished lines were mixed. The message to archive.org is ready to copy and up to date. `(#PRN)`
 - `README.md`: *What's new* keeps the latest change only. `(#67, T094)`
 - `CONTEXT.md`: it is corrected section by section, never rewritten whole, and no longer has a line limit, so that no hard-won fix gets lost. `(#67, T094)`
 
