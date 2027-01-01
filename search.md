@@ -12,7 +12,7 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 |---|---|---|---|---|
 | 1 | Crawl the pages listed in `relevant-website.txt` | `scripts/crawl_sources.py` | ≈ 883 | `Réglementation`, `Sehati — articles`, `Guides & Manuels`, `Etudes & Enquêtes`, `CAPM — …`, `Surveillance Epidémiologique`, `Centres antirabiques`, … |
 | 2 | Read the whole sante.gov.ma file store through its SharePoint REST API | `scripts/sharepoint_list.py` | **690** new (572 + 118) + 375 other addresses of known files (2026-12-19) | `Bibliothèque SharePoint sante.gov.ma (API)` |
-| 3 | Web search by an AI agent (search operators) | agent WebSearch | 104 | `Recherche web (agent IA)` |
+| 3 | Web search by an AI agent (search operators) | agent WebSearch | 106 | `Recherche web (agent IA)` |
 | 4 | The owner's own files | `scripts/import_local.py` | 26 | `Fichier personnel` |
 | 5 | Internet Archive (Wayback Machine, archive.org) | `scripts/wayback_harvest.py` and the owner's PC session (inbox branch, PR #39, PR #43) | 2 + **23** (2026-12-25) + 16 still online, found through the Wayback list + **236** (PR #43, 2026-12-26) | `Internet Archive (archive.org)`, `santejeunes.ma (copie Wayback Machine)`, `from_wayback:` field |
 | 6 | Other official sites, by hand (HCP, Carte Sanitaire, DRH, data.gov.ma) | browser + Playwright; the owner's PC for the Carte Sanitaire web services and drh.sante.gov.ma | 5 + **96** Carte Sanitaire 2025 fiches + **64** DRH files (2026-12-26) + **33** health files of other bodies on data.gov.ma (2026-12-30) | `HCP — Population & démographie`, `Carte Sanitaire`, `DRH — Circulaires`, `DRH — Publications`, `DRH — Bibliothèque`, `DRH — Annonces et CAP` |
@@ -30,12 +30,12 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 |---|---|---|---|
 | Reading *Guides & Manuels* | 99 | **40** | the best page of all; new guides appear there first |
 | Databases where the Ministry deposits files (WHO: NCD, MNCAH) | 49 | **16** | one in three is a working tool, often found nowhere else |
-| Web search by an agent | 104 | **18** | good for leads and for sites we do not know yet |
+| Web search by an agent | 106 | **18** | good for leads and for sites we do not know yet |
 | The owner's own files | 36 | **9** | what professionals really pass around; originals lost elsewhere |
 | The SharePoint file list of sante.gov.ma | **691** | 5 | the archive: laws, registers, bulletins, old reports |
 | Wayback Machine and Common Crawl (dead or emptied sites) | about 270 | 4 | the history; needs the owner's PC |
 | The Ministry's law pages | 255 | 5 | the legal base |
-| Adala and Bulletin Officiel Search | 14 | 0 | the newest laws, in Arabic first |
+| Adala and Bulletin Officiel Search | 42 | 0 | the newest laws and decrees, in Arabic first; needs the owner's PC |
 
 **What made the difference, in order:**
 
@@ -127,14 +127,25 @@ python3 scripts/search_words.py --check                 # how much of the catalo
 | Titles found by the health words | 67 % | 83 %, and 86 % with the words kept for health sites |
 | GP topics with 0 or 1 document | 10 of 54 | 6 of 58: anaemia, bilharzia, COPD, brucellosis, whooping cough, haemoglobinopathies |
 
-Most of the rest has no health word in its title (population census, civil-service texts, food advice): only reading a site's whole list finds those (methods 1 and 2). The new words were not run again on data.gov.ma: that is for the next yearly reading.
+Most of the rest has no health word in its title (population census, civil-service texts, food advice): only reading a site's whole list finds those (methods 1 and 2). Run on the 760 titles of data.gov.ma read on 30 December, the new words brought nothing to add (see below).
 
 **Searches run the same day (13, French and Arabic):**
 
 - On sante.gov.ma, « professionnels de santé » + « guide » + « prise en charge » gave ten results, guides for most, among them the December 2026 hepatitis B guide. `مهنيو الصحة` there gives press releases.
 - `المجموعات الصحية الترابية` + `مرسوم` + `مهنيو الصحة`, without any site filter, gave only official legal texts. The same subject in French gave mostly newspapers.
-- **5 texts the wiki lacks**, on the territorial health groups (GST) and the ministry, to fetch and read (T084): decree 2-23-1054 (24 March 2025, applies law 08-22), decrees 2-25-547 and 2-25-531 (15 July 2025, BO 7423), order 2106-25 (1 September 2025, election of the staff's members of the GST boards, BO 7459), decree 2-24-989 (the minister's powers).
-- Anaemia, brucellosis and haemoglobinopathies: still no dedicated ministry document found.
+- **5 texts the wiki lacked**, on the territorial health groups (GST) and the minister's powers: fetched and catalogued the same day (T084).
+- Brucellosis and haemoglobinopathies: still no dedicated ministry document found. Anaemia: the 2008 review of micronutrient deficiencies (found on UNICEF's evaluation site) covers it, with the national nutrition programme.
+
+**The lists read with the new words (1 January 2027, through the owner's PC):**
+
+| List | What it gave | Lesson |
+|---|---|---|
+| **Adala** (section 43 of its library and the sections near it) | 585 lines, 386 different files, 382 unknown here by address; **28 texts kept** (GST, agencies, medicines, devices, disability), 1 mirror | The best list for decrees and « version à jour » texts. Most of the rest is pensions, social support and farming. Health texts also sit in other sections (education). The list's date column is not reliable: read the BO number in the footnote of the PDF |
+| **Bulletin Officiel Search** | 32 searches with 16 terms since 2024, 101 headings | Newest issue indexed: n° 7503 (27 April 2026); for later texts use Adala. Short terms work; a three-word term ignored the period |
+| **data.gov.ma** | 41 datasets match, 23 files not in the catalogue, **none relevant** | The reading of 30 December was complete. The portal answered 503 on 1 January |
+| **Web** | the 2008 micronutrient review; a UNICEF copy identical to a guide we hold | UNICEF's evaluation site holds old ministry reports |
+
+**Left out, on purpose:** BO issues 7332, 7452, 7470 and 7475 (nurses' and interns' statutes, start dates of the GST): whole issues that also name people, so links only on `docs/lois-sante.md`. If Adala publishes these decrees one by one, take those copies. Also out: price revisions, equivalence of diplomas, orders on mutual societies.
 
 ---
 

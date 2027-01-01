@@ -67,7 +67,7 @@ https://www.ammps.gov.ma/alertes-et-rappels | AMMPS — alertes et rappels de lo
 http://ensp.sante.gov.ma/CDS/memoires_ant/Pages/default.aspx | ENSP — mémoires de fin d'études (2012-2019 vus dans la recherche web) | crawl=no | follow=- | source=- | extra=note=dead on 2026-12-30, in the owner's browser too; old copies in Common Crawl (search.md); student theses signed by name: owner to decide | last_checked=-
 http://ispits.sante.gov.ma/ISPITS/Pages/default.aspx | ISPITS — instituts des professions infirmières | crawl=no | follow=- | source=- | extra=note=dead on 2026-12-30, in the owner's browser too; old copies in Common Crawl (search.md) | last_checked=-
 https://gst-lsh.ma/reglementation | GST Laâyoune-Sakia El Hamra — portail officiel (also gst-tta.ma, gst-fm.ma) | crawl=no | follow=- | source=- | extra=note=answers GitHub's runners (2026-12-30) | last_checked=2026-12-30
-https://adala.justice.gov.ma/resources/43 | Adala (ministère de la Justice) — santé et protection sociale: laws, updated versions | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-31
+https://adala.justice.gov.ma/resources/43 | Adala (ministère de la Justice) — santé et protection sociale: laws, decrees, updated versions (585 lines read 2027-01-01 through the owner's PC, search.md) | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-31
 # --- discovery helpers (not crawled) ---
 # Which words to type on these sites and in Google, French and Arabic: data/search-words.yml (python3 scripts/search_words.py <theme>)
 https://linktr.ee/msps_gov_ma | Linktree officiel MSPS (réseaux sociaux) | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-12
