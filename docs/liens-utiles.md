@@ -319,7 +319,7 @@ Les estimations du CIRC et de l'IHME sont **des modèles** ; les registres du Gr
 | Hépatite B : **0,7 %** (Ag HBs) ; 10,3 % ont un anticorps anti-HBc | infection chronique ; contact passé ou récent avec le virus | [Enquête nationale 2019](documents/enquete-nationale-de-seroprevalence-des-hepatites-virales-20.md) |
 | Hépatite C : **0,5 %** (anticorps anti-VHC) | contact avec le virus, guérisons comprises : l'infection active (ARN viral) est donc plus rare | [Enquête nationale 2019](documents/enquete-nationale-de-seroprevalence-des-hepatites-virales-20.md) |
 
-**Ne pas confondre taux de positivité et prévalence.** L'ALCS travaille surtout avec les populations clés, plus exposées : son 1,5 % ne décrit pas la population du Maroc. Pour la même raison, une hausse de ce taux peut venir d'un dépistage mieux ciblé, pas d'une épidémie qui grandit.
+**Ne pas confondre taux de positivité et prévalence.** Les personnes testées par l'ALCS ne sont pas un échantillon de la population : 85 % des tests de 2023 concernaient les populations clés et leurs partenaires, et les autres viennent souvent parce qu'elles pensent avoir pris un risque. Le taux variait de 0,6 % chez les travailleuses du sexe à 2,4 % chez les hommes ayant des relations sexuelles avec des hommes, et il était de 1,5 % dans le grand public testé ([rapport 2023](https://alcs.ma/wp-content/uploads/2024/10/Rapport-dactivite-ALCS-2023-version-def.pdf), p. 16). Une hausse de ce taux peut donc venir d'un dépistage mieux ciblé, pas d'une épidémie qui grandit.
 
 ### Population (dénominateurs des indicateurs)
 
