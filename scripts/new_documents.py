@@ -125,7 +125,7 @@ def carry_ticks(new_body, fresh_body):
 # ---------- adding ----------
 
 def host(url):
-    return urlsplit(url).netloc.lower().removeprefix("auth-").removeprefix("www.")
+    return urlsplit(url or "").netloc.lower().removeprefix("auth-").removeprefix("www.")
 
 
 def crawled_hosts():

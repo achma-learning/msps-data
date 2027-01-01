@@ -57,6 +57,10 @@ class Issue(unittest.TestCase):
         self.assertFalse(nd.alerts_for(9, [], 4.3, [], {})[1])
         self.assertTrue(nd.alerts_for(9, [], 4.5, [], {})[1])
 
+    def test_host_of_an_entry_without_address(self):
+        self.assertEqual(nd.host(None), "")
+        self.assertEqual(nd.host("https://auth-www.sante.gov.ma/a.pdf"), "sante.gov.ma")
+
 
 class Adding(unittest.TestCase):
     def setUp(self):

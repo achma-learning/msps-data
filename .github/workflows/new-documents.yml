@@ -43,9 +43,9 @@ jobs:
       - name: Read the issue and the size of the repository
         run: |
           # only the issue opened by this workflow: anyone can open one with the same title
-          gh issue list --state open --app github-actions --limit 200 --json number,title \
+          gh api "repos/$GH_REPO/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100" \
             --jq '[.[] | select(.title == env.TITLE) | .number][0] // empty' > issue.txt
-          N=$(cat issue.txt); echo "N=$N" >> "$GITHUB_ENV"
+          N=$(cat issue.txt); echo "N=$N" | tee -a "$GITHUB_ENV"
           if [ -n "$N" ]; then gh issue view "$N" --json body --jq .body > old.md; else : > old.md; fi
           echo "GB=$(gh api "repos/$GH_REPO" --jq '.size * 1024 / 1e9')" | tee -a "$GITHUB_ENV"
           if grep -q '^- \[[xX]\]' old.md; then echo "TICKED=1" >> "$GITHUB_ENV"; fi
