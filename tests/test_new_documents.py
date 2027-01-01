@@ -57,6 +57,15 @@ class Issue(unittest.TestCase):
         self.assertFalse(nd.alerts_for(9, [], 4.3, [], {})[1])
         self.assertTrue(nd.alerts_for(9, [], 4.5, [], {})[1])
 
+    def test_library_file_takes_its_typed_title_or_its_name(self):
+        rows = [{"library": "/Documents", "ref": "/Documents/2026/12/Arrêté 12.pdf", "url": "https://www.sante.gov.ma/Documents/2026/12/a.pdf", "sp_title": t}
+                for t in ("Arrêté n° 12", None)]
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / "c.jsonl"
+            f.write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+            got = nd.library_records(f)
+        self.assertEqual([(r["title"], r["year"]) for r in got], [("Arrêté n° 12", 2026), ("Arrêté 12", 2026)])
+
     def test_host_of_an_entry_without_address(self):
         self.assertEqual(nd.host(None), "")
         self.assertEqual(nd.host("https://auth-www.sante.gov.ma/a.pdf"), "sante.gov.ma")
