@@ -2,7 +2,7 @@ name: "One-off: download the missing health laws (inbox branch only, never merge
 on:
   push:
     branches: [inbox/2027-01-01-lois-sante]
-    paths: [inbox/2027-01-01-lois/urls.txt]
+    paths: [inbox/2027-01-01-lois/urls.txt, .github/workflows/tmp-laws.yml]
 permissions: { contents: write }
 jobs:
   fetch:
@@ -13,14 +13,15 @@ jobs:
         with: { filter: "blob:none", sparse-checkout-cone-mode: false, sparse-checkout: "/inbox/2027-01-01-lois/" }
       - name: Download
         run: |
-          cd inbox/2027-01-01-lois; n=0; : > log.txt
-          while read -r u; do
-            n=$((n+1)); f=$(printf '%02d.pdf' $n)
-            s=$(curl -sSL -m 60 --retry 2 -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36" -o "$f" -w '%{http_code} %{size_download}' "$u" 2>&1 || true)
+          cd inbox/2027-01-01-lois
+          one() {
+            f=$(printf '%02d.pdf' "$1")
+            s=$(curl -sSL --connect-timeout 20 -m 90 -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36" -o "$f" -w '%{http_code} %{size_download}' "$2" 2>&1 || true)
             [ "$(head -c 5 "$f" 2>/dev/null)" = "%PDF-" ] || rm -f "$f"
-            echo "$f | $s | $(sha256sum "$f" 2>/dev/null | cut -c1-64) | $u" | tee -a log.txt
-            sleep 1
-          done < urls.txt
+            echo "$f | $(echo $s) | $(sha256sum "$f" 2>/dev/null | cut -c1-64) | $2"
+          }
+          export -f one
+          nl -ba -w1 -s' ' urls.txt | xargs -P 4 -L 1 bash -c 'one "$0" "$1"' | tee log.txt
       - name: Save on this branch
         run: |
           git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
