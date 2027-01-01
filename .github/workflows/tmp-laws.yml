@@ -1,0 +1,27 @@
+name: "One-off: download the missing health laws (inbox branch only, never merged)"
+on:
+  push:
+    branches: [inbox/2027-01-01-lois-sante]
+    paths: [inbox/2027-01-01-lois/urls.txt]
+permissions: { contents: write }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { filter: "blob:none", sparse-checkout-cone-mode: false, sparse-checkout: "/inbox/2027-01-01-lois/" }
+      - name: Download
+        run: |
+          cd inbox/2027-01-01-lois; n=0; : > log.txt
+          while read -r u; do
+            n=$((n+1)); f=$(printf '%02d.pdf' $n)
+            s=$(curl -sSL -m 60 --retry 2 -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36" -o "$f" -w '%{http_code} %{size_download}' "$u" 2>&1 || true)
+            [ "$(head -c 5 "$f" 2>/dev/null)" = "%PDF-" ] || rm -f "$f"
+            echo "$f | $s | $(sha256sum "$f" 2>/dev/null | cut -c1-64) | $u" | tee -a log.txt
+            sleep 1
+          done < urls.txt
+      - name: Save on this branch
+        run: |
+          git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add --sparse inbox/2027-01-01-lois; git commit -qm "Inbox: health laws downloaded from the official sites"; git push
