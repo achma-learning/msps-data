@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         MSPS helper
 // @namespace    https://github.com/achma-learning/msps-data
-// @version      1.1.0
+// @version      1.2.0
 // @description  Sur les sites du Ministère de la Santé (Maroc) : montre par une couleur et un mot où est déjà chaque document (wiki msps-data, archive DRH, en attente) et lesquels sont nouveaux, copie les nouveaux liens, répare les liens « auth- ».
 // @author       achma-learning
 // @homepageURL  https://achma-learning.github.io/msps-data/recherche-avancee/
@@ -36,6 +36,7 @@
   'use strict';
 
   const LIST = 'https://achma-learning.github.io/msps-data/adresses.json';
+  const UPDATE = 'https://achma-learning.github.io/msps-data/assets/msps-helper.user.js';   // same as @downloadURL
   const REPO = 'achma-learning/msps-data';
   const ISSUES = `https://api.github.com/repos/${REPO}/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100`;
   const ISSUE_TITLE = 'Nouveaux documents du Ministère à ajouter au wiki';   // TITLE in new-documents.yml
@@ -215,24 +216,24 @@
     const root = host.attachShadow({ mode: 'closed' });
     const css = new CSSStyleSheet();
     css.replaceSync(`
-      div { width: 264px; box-sizing: border-box; padding: 12px 14px; border-radius: 8px; border-left: 4px solid #b3001b;
+      div { width: 292px; box-sizing: border-box; padding: 12px 14px; border-radius: 8px; border-left: 4px solid #b3001b;
         background: #fff; color: #1d1d1d; box-shadow: 0 4px 22px rgba(0,0,0,.28); font: 14px/1.4 system-ui, sans-serif; }
       div.none { border-color: #0b5d3b; } div.unsure { border-color: #5b3fa8; }
       ul { list-style: none; margin: 8px 0 0; padding: 0; font-size: 13px; } li { margin: 4px 0; }
       li i { display: inline-block; min-width: 74px; margin-right: 8px; padding: 0 6px; border: 1px solid; border-radius: 9px; text-align: center; font: 600 11px/16px system-ui, sans-serif; }
       small:not(:empty) { margin-top: 8px; }
       button.drh { border-color: #5b3fa8; color: #5b3fa8; }
-      p { margin: 0 24px 0 0; } b { font-size: 16px; } small { display: block; color: #555; font-size: 13px; }
+      p { margin: 0 74px 0 0; } b { font-size: 16px; } small { display: block; color: #555; font-size: 13px; }
       button { font: inherit; cursor: pointer; margin: 10px 6px 0 0; padding: 5px 10px; border: 1px solid #b3001b; border-radius: 5px; background: #fff; color: #b3001b; }
       button.main { background: #b3001b; color: #fff; }
-      button.close, button.min { position: absolute; top: 6px; right: 8px; margin: 0; padding: 2px 7px; border: 0; color: #555; font-size: 17px; }
-      button.min { right: 34px; }
+      button.close, button.min, a.update { position: absolute; top: 6px; right: 8px; margin: 0; padding: 2px 7px; border: 0; color: #555; font-size: 17px; }
+      button.min { right: 34px; } a.update { right: 60px; padding-top: 4px; font-size: 14px; text-decoration: none; }
       button.icon { position: relative; display: block; width: 52px; height: 52px; margin: 0; padding: 5px 0 0; border: 0; border-radius: 13px;
         background: linear-gradient(#12805a, #0b5d3b); color: #fff; font: 600 11px/14px system-ui, sans-serif; text-align: center; box-shadow: 0 3px 12px rgba(0,0,0,.32); }
       button.icon svg { display: block; margin: 0 auto; }
       button.icon b { position: absolute; top: -7px; right: -7px; box-sizing: border-box; min-width: 22px; padding: 0 5px; border: 2px solid #fff; border-radius: 11px;
         background: #b3001b; font: 700 12px/18px system-ui, sans-serif; } button.icon b.unsure { background: #5b3fa8; }
-      button:focus-visible { outline: 2px solid #1a6fb5; outline-offset: 2px; }
+      button:focus-visible, a:focus-visible { outline: 2px solid #1a6fb5; outline-offset: 2px; }
       [hidden], button.icon[hidden] { display: none; }`);
     root.adoptedStyleSheets = [css];
     const count = el('b'), places = el('ul'), note = el('small', { role: 'status' });
@@ -253,7 +254,10 @@
     const box = el('div', {}, el('p', {}, count), places, note, copy, next, drh, file,
       el('button', { className: 'close', textContent: '×', title: 'Fermer', ariaLabel: 'Fermer', onclick: () => host.remove() }));
     const min = el('button', { className: 'min', textContent: '–', title: 'Réduire', ariaLabel: 'Réduire', onclick: () => fold(true) });
-    box.append(min);
+    // A plain link: the extension recognises a .user.js file and opens its own update page. Same sign and words as the DRH userscript.
+    const version = typeof GM_info === 'undefined' ? '' : ` (version installée : ${GM_info.script.version})`;
+    const update = el('a', { className: 'update', textContent: '🔼', title: `Mettre à jour le script${version}`, ariaLabel: 'Mettre à jour le script', href: UPDATE, target: '_blank', rel: 'noopener noreferrer' });
+    box.append(update, min);
     /* Folded: a small icon like a phone app's, with the number of new documents. The choice is kept for the next pages. */
     const number = el('b'), icon = el('button', { className: 'icon', onclick: () => fold(false) }, bookIcon(), 'wiki', number);
     const fold = (small, click = true) => {
