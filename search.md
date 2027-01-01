@@ -22,7 +22,7 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 
 ## Research guide: start here (2027-01-01)
 
-**What the wiki is for.** A second brain for health in Morocco: a place where an AI agent, or later a RAG, finds the right official document. So the work has two phases. **Explore in full depth now** (find, check and file everything relevant), **exploit later** (chatbot, RAG: issue #15, not before the owner says so). A document that is not here, or that is here without its year, version and source, cannot be used later.
+**What the wiki is for.** A second brain for health in Morocco: a place where an AI agent, or later a RAG, finds the right official document. So the work has two phases. **Explore in full depth now** (find, check and file everything relevant), **exploit later** (the owner's word for what gets built on the data: a smart search, the wiki as a guide and documentation, then an AI assistant, issue #15; not before the owner says so). A document that is not here, or that is here without its year, version and source, cannot be used later.
 
 **Which methods brought us data.** Volume and usefulness are not the same thing. The last column counts the documents a GP keeps on the desk (*Guides2print*, 112 on 1 January 2027):
 
