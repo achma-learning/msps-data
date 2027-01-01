@@ -43,6 +43,7 @@ Read this before a new search. Details are in the sections named.
 | Problem | Who or what can settle it | Item |
 |---|---|---|
 | archive.org refuses every upload since 24 December (283 of 2,405 documents there) | The owner's message to archive.org (issue #50) | T041, T049 |
+| ALCS (alcs.ma): refused by the cloud session's network settings; WebFetch reads its pages, the owner's PC downloads its files. Reports 2018 and 2020 answer 404. Its journal articles stay links (publishers' copyright) | Links only here; snapshot of 2027-01-01 in the private `drh-sante-docs`. Worth a new snapshot when a yearly report appears | T082 |
 | ENSP and ISPITS don't load, even in the owner's browser | 11 documents recovered from Common Crawl (2026-12-30); the Wayback Machine refuses the owner's PC. The teaching standards (CNP 2014) are still missing. The owner decides whether signed student theses belong here | T077 |
 | santejeunes.ma: 21 files behind a robot check | The owner browsing alone, or the site's team | T073 |
 | Plan d'action 2005-2007: only a cut copy exists | Another copy, from a library or a colleague | T072 |
