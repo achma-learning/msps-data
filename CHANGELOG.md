@@ -25,6 +25,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - `ia-yearly.yml`: one full copy a year on the Internet Archive, « msps-data yearly 2026 », in place of one every 3 months. `(#70, T097)`
 - `AGENTS.md`: the rules for any AI assistant. They were in `CLAUDE.md`, which Antigravity ignores, so another assistant started without them. `CLAUDE.md` now only points there. `(#71, T100)`
 - Dated reminders (`.github/reminders/`, `reminders.yml`): a GitHub issue opens by itself for each yearly check or deadline. Until now they lived in one AI account or in nobody's calendar. `(#71, T100)`
+- Private copies of the documents waiting for a tick, in the repository `msps-waiting-room`: until now a file that the ministry removed before the tick was lost. `(#72, T101)`
 - `.github/rulesets/protect-main.json`: the rule to import was only in a chat. `(#71, T098)`
 - `scripts/offline_backup.py`: an offline copy on a USB drive, and the test that rebuilds everything from it. `(#70, T098)`
 
@@ -232,6 +233,7 @@ They sit on one page, **Documents → Guides2print**, sorted by theme with page 
 
 `TRAJECTORY.md` keeps the 10 latest finished tasks. The older ones come here, word for word, newest on top.
 
+- [x] **T082** — ALCS and hepatitis data (owner, 2026-12-31; « i want to add links and snapshot of current data », 2027-01-01): links and the table « VIH et hépatites virales : lire les chiffres » on *Liens utiles*, testing centres on *Le centre de santé*; the ministry's 2019 hepatitis survey was already here. **No ALCS file in this public repo** (no reuse licence seen): the dated snapshot goes to the private `drh-sante-docs`, `alcs/2027-01-01/` · `(chat)`
 - [x] **T080** — data.gov.ma (owner, 2026-12-30): the 760 datasets read with French and Arabic words, 74 files fetched by the owner's PC and checked (sha256), **33 new documents** (AMO figures of ACAPS, CNOPS and CNSS, social indicators, COAPH disability centres, Médiateur on health governance), 4 mirrors, 25 files left out with their reason; `scripts/datagov_search.py` and its tests. Health contests since 2012 go to `drh-sante-docs` · `(chat)`
 - [x] **T078** — MSPS helper published as a GitHub Release, 2026-12-30: `msps-helper-release.yml` makes one release per `@version` with the script attached, never marked « latest » (that link serves the bundles) · `(chat)`
 - [x] **T076** — Ministry directorates (owner, 2026-12-30): the eight central directorates and their sites on *Liens utiles* § 3, the new organisation (decree 2-25-615), ENSP, ISPITS, Chikaya, VigiMobile, VigiUp, GST Laâyoune-Sakia El Hamra; **24 new documents** (23 AMMPS, 1 flu bulletin), 4 mirrors; the whole sante.gov.ma library read again (3,686 files, 1 new); AMMPS pages in the weekly check · `(chat)`
