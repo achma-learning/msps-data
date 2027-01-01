@@ -81,6 +81,7 @@ Sur les sites du Ministère, et dans les résultats de Google, ce script ajoute 
 | **wiki** | vert | déjà catalogué ; un clic ouvre sa page |
 | **archive DRH** | violet | document des RH, déjà dans l'archive privée du propriétaire |
 | **DRH ?** | blanc, bord violet | document des RH, mais la liste de l'archive n'est pas chargée |
+| **lien mort** | blanc, bord gris | document des RH dont le lien est cassé sur le site : rien à enregistrer |
 | **écarté** | gris | déjà vu et laissé de côté (appel d'offres, revue de presse, copie…) |
 
 Un petit panneau, en bas à gauche, compte les documents de chaque couleur et **copie leurs liens** en un clic, prêts à coller dans une [demande d'ajout](contribuer.md). Le bouton « – » le réduit à une petite icône *wiki*, avec le nombre de nouveaux documents ; un clic le rouvre, et votre choix est gardé d'une page à l'autre. Le bouton 🔼 ouvre la dernière version du script dans l'extension : confirmer, puis recharger la page. Le script répare aussi les liens `auth-`. Il lit la [liste des adresses connues](adresses.json) de ce wiki et, sur GitHub, la liste publique des documents en attente ; il n'envoie rien sur les pages que vous visitez.

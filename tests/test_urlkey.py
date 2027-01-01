@@ -57,6 +57,7 @@ class TestKey(unittest.TestCase):
         csv = ("\ufefffichier,etat,octets,sha256,date,adresse\r\na.pdf,ok,1,f,2026-12-26,https://h.ma/a.pdf\r\n"
                'b.pdf,erreur 404,,,2026-12-26,https://h.ma/b.pdf\r\n"c,1.pdf",ok,1,f,2026-12-26,"https://h.ma/c,1.pdf"\r\n')
         self.assertEqual(self.run_js("savedIn", csv, "rowsOf"), ["https://h.ma/a.pdf", "https://h.ma/c,1.pdf"])
+        self.assertEqual(self.run_js("deadIn", csv, "rowsOf"), ["https://h.ma/b.pdf"])
         self.assertEqual(self.run_js("savedIn", "autre,fichier\n1,2\n", "rowsOf"), [])
 
     @unittest.skipUnless(shutil.which("node"), "node not installed")

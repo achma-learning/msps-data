@@ -21,6 +21,7 @@ On the ministry's sites and in Google results, it puts a label next to each docu
 | **wiki** | green | already in the wiki; click to open its page |
 | **archive DRH** | purple | HR document, already in the owner's private archive |
 | **DRH ?** | white, purple edge | HR document, and the archive's list is not loaded |
+| **lien mort** | white, grey edge | HR document whose link is broken on the ministry's site: nothing to save |
 | **écarté** | grey | seen before and left out on purpose |
 
 A small panel, bottom left, counts the documents of each color and copies the new links in one click. Its « – » button folds it into a small *wiki* icon, with the number of new documents; the choice is remembered. The 🔼 button opens the latest version in the extension: confirm, then reload the page. The script also repairs the ministry's broken `auth-` links. It reads this wiki's list of known addresses and, on GitHub, the public list of waiting documents. The HR archive's list is private: « Connecter GitHub » reads it, and the private waiting room's list, with the owner's own GitHub sign-in in that browser (no password or token is kept, and anyone else gets nothing), or the owner picks the files by hand. It stays in their browser. If GitHub signs out, the last lists still serve and the panel says so. The script sends nothing about the pages you visit.

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         MSPS helper
 // @namespace    https://github.com/achma-learning/msps-data
-// @version      1.3.0
+// @version      1.3.1
 // @description  Sur les sites du Ministère de la Santé (Maroc) : montre par une couleur et un mot où est déjà chaque document (wiki msps-data, archive DRH, en attente) et lesquels sont nouveaux, copie les nouveaux liens, répare les liens « auth- ».
 // @author       achma-learning
 // @homepageURL  https://achma-learning.github.io/msps-data/recherche-avancee/
@@ -114,6 +114,7 @@
     return [...body.matchAll(/^- \[[ xX]\] .*?\]\(<([^>]+)>\)/gm)].map(m => m[1]);
   }
 
+  /* The issue is what counts: without the overflow, the list is still right most weeks. */
   async function loadWaiting() {
     const [issue, more] = await Promise.all([
       load('waiting', ISSUES, r => {
@@ -124,8 +125,9 @@
       load('waiting-more', OVERFLOW, r => {
         if (r.status === 404) return [];   // the file exists only when the issue is full
         if (r.status !== 200) throw 0;
-        return r.responseText.split('\n').filter(Boolean).map(line => JSON.parse(line).url);
-      }),
+        return (r.responseText || '').split('\n')   // empty most weeks: Tampermonkey may then give no text at all
+          .filter(Boolean).map(line => JSON.parse(line).url);
+      }).catch(() => []),
     ]);
     return { page: issue.page, keys: new Set([...issue.urls, ...more].map(key)) };
   }
@@ -143,6 +145,11 @@
     return rowsOf(csv).filter(r => r.etat === 'ok' && /^https?:/.test(r.adresse)).map(r => r.adresse);
   }
 
+  /* Links that the DRH archive tried in vain: broken on the ministry's site, so nothing to save. */
+  function deadIn(csv) {
+    return rowsOf(csv).filter(r => r.etat && r.etat !== 'ok' && /^https?:/.test(r.adresse)).map(r => r.adresse);
+  }
+
   /* Documents still waiting, in list.csv of the waiting room, with their private copy if there is one. */
   function roomIn(csv) {
     return rowsOf(csv).filter(r => r.status === 'waiting' && /^https?:/.test(r.url)).map(r => ({ url: r.url, title: r.title, file: r.file }));
@@ -150,13 +157,15 @@
 
   /* Read only when a page has a DRH link: the list is long. */
   let drhSaved;
-  const drhList = () => drhSaved ??= (v => v && { at: v.at, keys: new Set(v.keys) })(GM_getValue('drh', null));
+  const drhList = () => drhSaved ??= (v => v && { at: v.at, keys: new Set(v.keys), dead: new Set(v.dead) })(GM_getValue('drh', null));
 
   /* Added to the list already there: the archive only grows. Returns false if nothing was read. */
   function keepDrh(csvs) {
     const urls = csvs.flatMap(savedIn);
     if (!urls.length) return false;
-    GM_setValue('drh', { at: Date.now(), keys: [...new Set([...(drhList()?.keys || []), ...urls.map(key)])] });
+    const before = drhList();
+    GM_setValue('drh', { at: Date.now(), keys: [...new Set([...(before?.keys || []), ...urls.map(key)])],
+      dead: [...new Set([...(before?.dead || []), ...csvs.flatMap(deadIn).map(key)])] });
     drhSaved = undefined; trouble = false;
     return true;
   }
@@ -192,6 +201,7 @@
     waiting: ['en attente', '#5c3b00', '#ffe3a3', '#c98a00', 'Déjà trouvé : attend votre coche (copie dans msps-waiting-room)'],
     known: ['wiki', '#0b5d3b', '#e3f3ea', '#0b5d3b', 'Déjà dans le wiki msps-data : ouvrir sa page'],
     drh: ['archive DRH', '#fff', '#5b3fa8', '#5b3fa8', 'Déjà dans votre archive privée drh-sante-docs'],
+    dead: ['lien mort', '#444', '#fff', '#8a8a8a', 'Lien cassé sur le site du Ministère : l’archive DRH l’a déjà essayé, rien à enregistrer'],
     unsure: ['DRH ?', '#5b3fa8', '#fff', '#5b3fa8', 'Document des RH : chargez la liste DRH pour savoir s’il est déjà dans votre archive'],
     skipped: ['écarté', '#444', '#e8e8e8', '#8a8a8a', 'Déjà vu, laissé hors du wiki'],
   };
@@ -216,6 +226,7 @@
     if (DRH.test(new URL(url).hostname)) {
       if (!drhList()) return 'unsure';
       if (drhList().keys.has(k)) return 'drh';
+      if (drhList().dead.has(k)) return 'dead';
     }
     return list.skippedSet.has(k) ? 'skipped' : roomList()[k] ? 'waiting' : 'new';
   }
@@ -323,7 +334,11 @@
       } finally { github.disabled = false; }
     };
     github.onclick = () => connect(false);
-    const refresh = () => { if (link().ok && Date.now() > link().next) connect(true); };
+    let asked = false;   // a list kept by version 1.3.0 has no dead links: read again at once, one time
+    const refresh = () => {
+      const old = !asked && GM_getValue('drh', null) && !GM_getValue('drh', null).dead;
+      if (link().ok && (Date.now() > link().next || old)) { asked = true; connect(true); }
+    };
     const box = el('div', {}, el('p', {}, count), places, note, copy, next, github, drh, file,
       el('button', { className: 'close', textContent: '×', title: 'Fermer', ariaLabel: 'Fermer', onclick: () => host.remove() }));
     const min = el('button', { className: 'min', textContent: '–', title: 'Réduire', ariaLabel: 'Réduire', onclick: () => fold(true) });
