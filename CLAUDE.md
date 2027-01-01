@@ -23,6 +23,8 @@ Legal AI (issue #33, T066), Adala Search, the MkDocs move (issue #31, T017): do 
 
 Read « Limits and open problems at a glance » at the top of [`search.md`](search.md): what worked, what refuses us and why, what is still open. Add what you learn there, dead ends included.
 
+Choose the words with `python3 scripts/search_words.py <theme or topic>`: always French **and** Arabic, a family of words (santé, sanitaire, médical, professionnels de santé…), never one word. New useful words go into `data/search-words.yml`, not into a script.
+
 ## Rules that are easy to break
 
 - Keep originals byte for byte in `archive/`: never compress them or write bookmarks into them.

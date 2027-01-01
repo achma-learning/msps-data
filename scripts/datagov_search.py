@@ -3,7 +3,7 @@
 
 The portal runs CKAN, whose public API gives every dataset with its files. This script reads a saved copy of
 that list and searches it whole: French and Arabic words, accents ignored, in the titles, descriptions, tags,
-organisations and file names (the portal's own box only finds the exact word). See search.md, section 6.
+organisations and file names (the portal's own box only finds the exact word). The words are those of data/search-words.yml. See search.md, section 6.
 
 Usage:
   python3 scripts/datagov_search.py list-*.json                          # health words
@@ -13,40 +13,16 @@ The saved list: https://data.gov.ma/data/api/3/action/package_search?rows=100&st
 one page per file. It changes no file of the catalogue: read each file first (scope: CONTEXT.md, section 5),
 because files are sometimes filed in the wrong dataset.
 """
-import argparse, json, re, unicodedata
+import argparse, json, re
 from pathlib import Path
 
 import yaml
 
 import urlkey
+from search_words import fold, load, pattern, stems
 
-# beginnings of words, written without accents
-WORDS = """sante medic hopita hospital clinique soins maladie malade patient infirmier pharmac
-dentaire dentiste chirurg vaccin epidemi covid mortalite morbidite deces naissance natalite fecondite
-accouchement maternel contracept handicap dialyse cancer tuberculose vih sida diabete nutrition
-amo ramed cnops anam mutuelle sage-femme ambulance biolog radiolog psychiatr toxico ispits chu
-صح طب طبيب مستشف مستوصف تمريض ممرض صيدل دواء ادويه مرض امراض لقاح تلقيح وفيات ولاد التغطيه الاجباري كوفيد اعاقه""".split()
-
-
-def fold(text):
-    """Lower case, no accents, one spelling for the Arabic letters written in several ways."""
-    text = unicodedata.normalize("NFD", text or "")
-    text = "".join(c for c in text if not unicodedata.combining(c) and c != "ـ").lower()
-    return text.translate(str.maketrans("أإآٱىة", "اااايه"))
-
-
-def pattern(words):
-    """Latin words match at the start of a word; Arabic ones also after an article or a preposition."""
-    parts = []
-    for w in map(fold, words):
-        arabic = re.search(r"[\u0600-\u06ff]", w)
-        whole = r"\b" if len(w) <= (2 if arabic else 4) else ""  # amo, chu, sida: the whole word only
-        if w == "صح":
-            whole = "(?:ه|ي|يه)" + whole  # صحة، صحي، صحية
-        elif w == "طب":
-            whole = "(?:ي|يه)?" + whole
-        parts.append((r"\b(?:[وبلك]?ال|لل|[وبلك])?" if arabic else r"\b") + re.escape(w) + whole)
-    return re.compile("|".join(parts))
+# health words without the broad ones: « sanitaire » also finds plumbing prices
+WORDS = stems(load())
 
 
 def official(url):

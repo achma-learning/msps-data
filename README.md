@@ -150,6 +150,8 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
+**Better search words (1 January 2027).** « Chercher sur le web » now says which words to search, in French and Arabic: santé, sanitaire, médical, professionnels de santé, établissements, médicaments, assurance maladie and their neighbours, each with a ready Google link. The same list ([`data/search-words.yml`](./data/search-words.yml)) drives the search scripts: it finds 83 % of our own titles, against 67 % before.
+
 **HIV and hepatitis figures (1 January 2027).** *Liens utiles* now links ALCS (testing centres, clinics, yearly figures, publications) and explains how to read the numbers: prevalence from the Ministry's reports, test positivity from ALCS.
 
 **The laws of the health sector on one page (1 January 2027).** « Les lois de la santé » lists the laws to know by subject, with what changed in 2026 (medicines code, CNOPS to CNSS). 14 documents added, so every law on the page has its copy here, among them the 2026 amendment of the medicines code and the health insurance code as updated in January 2026; also framework law 09-21 on social protection in French, and the Ministry's 2023 vaccination catch-up schedules for children under 6 (Guides2print).
