@@ -20,6 +20,37 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 | 8 | **Partner databases where the ministry deposits its own files** (WHO NCD CCS, WHO CPCD) | Playwright (grid search) + checksum/text de-duplication | **23** new + 22 other addresses of known files (2026-12-24) | `Base OMS NCD CCS (documents déposés par le Maroc)`, `Base OMS CPCD (politiques et plans nationaux)` |
 | 9 | The owner's computer, for sites that answer only from Morocco | Remote Control, then an inbox branch | counted in methods 4, 5 and 6 | (that of the method) |
 
+## Research guide: start here (2027-01-01)
+
+**What the wiki is for.** A second brain for health in Morocco: a place where an AI agent, or later a RAG, finds the right official document. So the work has two phases. **Explore in full depth now** (find, check and file everything relevant), **exploit later** (chatbot, RAG: issue #15, not before the owner says so). A document that is not here, or that is here without its year, version and source, cannot be used later.
+
+**Which methods brought us data.** Volume and usefulness are not the same thing. The last column counts the documents a GP keeps on the desk (*Guides2print*, 112 on 1 January 2027):
+
+| Method | Documents | of which for the GP's desk | What to expect |
+|---|---|---|---|
+| Reading *Guides & Manuels* | 99 | **40** | the best page of all; new guides appear there first |
+| Databases where the Ministry deposits files (WHO: NCD, MNCAH) | 49 | **16** | one in three is a working tool, often found nowhere else |
+| Web search by an agent | 104 | **18** | good for leads and for sites we do not know yet |
+| The owner's own files | 36 | **9** | what professionals really pass around; originals lost elsewhere |
+| The SharePoint file list of sante.gov.ma | **691** | 5 | the archive: laws, registers, bulletins, old reports |
+| Wayback Machine and Common Crawl (dead or emptied sites) | about 270 | 4 | the history; needs the owner's PC |
+| The Ministry's law pages | 255 | 5 | the legal base |
+| Adala and Bulletin Officiel Search | 14 | 0 | the newest laws, in Arabic first |
+
+**What made the difference, in order:**
+
+1. **Read the list behind the page.** An API or a file list (SharePoint, CKAN, a site's own web service) shows what no page links. It gave the most files for the least work.
+2. **Start from a need, not from a site.** Ask what a GP uses today, then look for it (method 7, `coverage.py`).
+3. **Look where the Ministry deposits, not only where it publishes:** WHO, UNICEF, Adala, data.gov.ma.
+4. **Search a family of words, in French and in Arabic** (next section).
+5. **Change the door, not the lock.** A site that refuses one tool often answers another: WebFetch, a GitHub job, the owner's PC, an old copy. A robot check is a stop, not a door.
+6. **Compare before you collect.** `coverage.py <address>` first: most finds are already here.
+7. **Read before you file.** File names lie: the number, year and title come from the document itself.
+
+**How to run an exploration:** choose the words (`search_words.py`) → ask the lists, then the web, in both languages → check each lead (`coverage.py`) → download, checksum, read → catalogue → write here what worked and what did not. **Stop** when two different methods only bring back what we already have.
+
+**For an AI agent that uses the wiki:** start with `llms.txt` and `documents.json` on the site (page *Données*), take the newest edition (`version`, `latest_version`), prefer `guides2print` for a clinical question and `legal` for a right or a duty, widen the question with `data/search-words.yml`, and cite the document's page and its year.
+
 ## Limits and open problems at a glance (2026-12-30)
 
 Read this before a new search. Details are in the sections named.
