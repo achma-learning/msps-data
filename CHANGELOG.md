@@ -26,6 +26,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - `AGENTS.md`: the rules for any AI assistant. They were in `CLAUDE.md`, which Antigravity ignores, so another assistant started without them. `CLAUDE.md` now only points there. `(#71, T100)`
 - Dated reminders (`.github/reminders/`, `reminders.yml`): a GitHub issue opens by itself for each yearly check or deadline. Until now they lived in one AI account or in nobody's calendar. `(#71, T100)`
 - Private copies of the documents waiting for a tick, in the repository `msps-waiting-room`: until now a file that the ministry removed before the tick was lost. `(#72, T101)`
+- `REPOSITORIES.md`: one map of the four repositories, linked from each `AGENTS.md`. An assistant that opened one of them could not know how the others fit. `(#73, T102)`
 - `.github/rulesets/protect-main.json`: the rule to import was only in a chat. `(#71, T098)`
 - `scripts/offline_backup.py`: an offline copy on a USB drive, and the test that rebuilds everything from it. `(#70, T098)`
 
@@ -233,6 +234,7 @@ They sit on one page, **Documents → Guides2print**, sorted by theme with page 
 
 `TRAJECTORY.md` keeps the 10 latest finished tasks. The older ones come here, word for word, newest on top.
 
+- [x] **T081** — Health laws (owner, 2026-12-31): page `docs/lois-sante.md` by subject, 14 documents (13 legal texts, 1 vaccination schedule); framework law 34-09 marked as repealed by 06-22. Not found: an official French text of laws 07-22, 08-22, 09-22, 11-22 · `(chat)`
 - [x] **T082** — ALCS and hepatitis data (owner, 2026-12-31; « i want to add links and snapshot of current data », 2027-01-01): links and the table « VIH et hépatites virales : lire les chiffres » on *Liens utiles*, testing centres on *Le centre de santé*; the ministry's 2019 hepatitis survey was already here. **No ALCS file in this public repo** (no reuse licence seen): the dated snapshot goes to the private `drh-sante-docs`, `alcs/2027-01-01/` · `(chat)`
 - [x] **T080** — data.gov.ma (owner, 2026-12-30): the 760 datasets read with French and Arabic words, 74 files fetched by the owner's PC and checked (sha256), **33 new documents** (AMO figures of ACAPS, CNOPS and CNSS, social indicators, COAPH disability centres, Médiateur on health governance), 4 mirrors, 25 files left out with their reason; `scripts/datagov_search.py` and its tests. Health contests since 2012 go to `drh-sante-docs` · `(chat)`
 - [x] **T078** — MSPS helper published as a GitHub Release, 2026-12-30: `msps-helper-release.yml` makes one release per `@version` with the script attached, never marked « latest » (that link serves the bundles) · `(chat)`
