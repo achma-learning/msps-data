@@ -1,7 +1,7 @@
 # msps-data: manual assistance, what only the owner can do
 # Open tasks come first, most useful first. You can stop reading at the line "DONE": below it is only history.
 # Your own tasks are also in GitHub issue #50, with boxes to tick.
-# When something is done, or a file is found, just say so or drop the file in the chat: Claude moves the line down to DONE, with its date.
+# When something is done, or a file is found, just say so or drop the file in the chat: the AI assistant moves the line down to DONE, with its date.
 # Each line reads: STATUS | name | what to do | address.   TODO = waiting for you.   PAUSED = you put it on hold.
 
 
@@ -28,7 +28,7 @@ Thank you.
 TODO | ia-account-email | the account's address looks like a temporary-mail address. If that inbox disappears you cannot reset the password or answer archive.org, and the account holds the second copy of every original: if archive.org lets you change the address in the account settings, switch to a lasting address you control (still without your name); the keys and items stay the same | https://archive.org/account/index.php — 2026-12-26: archive.org asks for the password, an e-mailed code or Google sign-in before it opens the settings: only the owner can do it
 
 
-TODO | protect-main | rule that forbids deleting or rewriting main, on msps-data and on drh.sante---userscript (Claude has no right to set it): Settings > Rules > Rulesets > New ruleset > Import a ruleset, with the file protect-main.json given in the chat | https://github.com/achma-learning/msps-data/settings/rules
+TODO | protect-main | rule that forbids deleting or rewriting main, on msps-data and on drh.sante---userscript (Claude has no right to set it): Settings > Rules > Rulesets > New ruleset > Import a ruleset, with the file .github/rulesets/protect-main.json of this repository (open it on GitHub, « Download raw file ») | https://github.com/achma-learning/msps-data/settings/rules
 TODO | usb-copy | offline copy once a month on a USB drive (32 GB or more), then unplug it: README, « Offline copy on a USB drive » | —
 
 

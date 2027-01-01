@@ -13,7 +13,8 @@ Run by .github/workflows/new-documents.yml, in this order:
   rehearse  (pull requests only) add one known document again for real, and check that it is the same
 
 Each line of the issue carries its own record in an HTML comment, so a document waiting for a tick is kept
-even in a week when its site does not answer.
+even in a week when its site does not answer. Those the issue has no room for wait in
+data/new-documents-waiting.jsonl, so nothing is lost if the owner ticks nothing for months.
 
 Checks before a file is added: its site is one we crawl (relevant-website.txt); the address is not in the
 catalogue; it is a real file of the announced kind, not an error page; a PDF opens; its sha256 is not that of a
@@ -37,7 +38,9 @@ EXTS = {"pdf", "doc", "docx", "xls", "xlsx", "ppt", "pptx", "png", "jpg", "jpeg"
 KEEP = ("title", "url", "year", "source", "source_page", "legal", "publisher", "snapshot")
 ITEM = re.compile(r"^- \[([ xX])\] .*<!--(\{.*\})-->\s*$")
 REFUSE = re.compile(r"^\s+- \[([ xX])\] ne pas garder\s*$")
-MAX_ITEMS = 80            # GitHub refuses an issue text over 65,536 characters
+WAITING = ROOT / "data" / "new-documents-waiting.jsonl"
+MAX_ITEMS = 80
+MAX_BYTES = 55_000        # of the list; GitHub refuses an issue text over 65,536 characters
 WARN_GB, STOP_GB = 4.2, 4.5  # GitHub: « less than 5 GB is strongly recommended »; owner's threshold: 4.5 (T020)
 SILENT_WEEKS = 4
 LIBRARY = "Bibliothèque SharePoint sante.gov.ma (API)"
@@ -75,6 +78,20 @@ def render_item(r):
             f"  - [{box(r.get('refuse'))}] ne pas garder"]
 
 
+def room(items):
+    """How many of the first items fit in the issue."""
+    size = 0
+    for n, r in enumerate(items[:MAX_ITEMS]):
+        size += len("\n".join(render_item(r)).encode()) + 1
+        if size > MAX_BYTES:
+            return n
+    return min(len(items), MAX_ITEMS)
+
+
+def read_waiting():
+    return [json.loads(x) for x in WAITING.read_text(encoding="utf-8").splitlines() if x] if WAITING.exists() else []
+
+
 def render(items, failed, notes=(), alerts=()):
     out = []
     if alerts:
@@ -83,7 +100,7 @@ def render(items, failed, notes=(), alerts=()):
             "Cochez ceux à garder : le robot les télécharge, les vérifie et les ajoute le lundi suivant (ou tout de suite : "
             "Actions → « New documents on the ministry's sites » → Run workflow). « Ne pas garder » les écarte pour toujours.",
             "**Ouvrez chaque document avant de cocher : ce dépôt est public, aucune liste de personnes ne doit y entrer.**"]
-    shown = items[:MAX_ITEMS]
+    shown = items[:room(items)]
     for src in dict.fromkeys(r["source"] for r in shown):
         out += ["", f"### {src}", ""]
         for r in (r for r in shown if r["source"] == src):
@@ -295,7 +312,7 @@ def cmd_list(a):
     res = json.loads(Path(a.result).read_text(encoding="utf-8"))
     docs = load()
     known = set(catalogue_keys(docs)) | skipped_keys()
-    old = merge(parse(Path(a.body).read_text(encoding="utf-8")), [], known)
+    old = merge(parse(Path(a.body).read_text(encoding="utf-8")) + read_waiting(), [], known)
     found = crawl["new"] + (library_records(a.library) if a.library and Path(a.library).exists() else [])
     items = merge(old, found, known)
     new = len(items) - len(old)
@@ -310,6 +327,8 @@ def cmd_list(a):
     with LOG.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, FIELDS, delimiter="\t", lineterminator="\n")
         w.writeheader(); w.writerows(rows + [row])
+    WAITING.write_text("".join(json.dumps({k: r[k] for k in KEEP if r.get(k)}, ensure_ascii=False) + "\n"
+                               for r in items[room(items):]), encoding="utf-8")
     failed = [f"{f['name']} ({f['missed']} page(s))" for f in crawl["failed"]]
     Path(a.out).write_text(render(items, failed, res["notes"], alerts), encoding="utf-8")
     # A comment notifies the owner; an edit of the issue does not. So: only when there is something to know.

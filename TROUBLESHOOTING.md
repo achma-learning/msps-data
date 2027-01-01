@@ -18,6 +18,7 @@ Exact errors met in this project, their cause and their fix. For the owner, and 
 | [`One moment, please…`](#one-moment-please-with-status-200) | a robot check |
 | [`Please reduce your request rate`](#please-reduce-your-request-rate--appears-to-be-spam) | archive.org uploads |
 | [A green job that did nothing](#a-job-is-green-but-nothing-was-done) | our own workflows |
+| [The assistant ignores the rules](#the-assistant-does-not-know-the-projects-rules) | the file it reads |
 | [`blocked-user`](#blocked-user) | Save Page Now |
 | [`test_every_document_has_its_backup` fails](#test_every_document_has_its_backup-fails) | a file not added to git |
 | [404 on « Copie GitHub »](#404-on-the-github-copy-button) | before the merge |
@@ -68,6 +69,13 @@ Exact errors met in this project, their cause and their fix. For the owner, and 
 - **Symptom:** GitHub Actions shows a green tick, and the number of documents on archive.org does not move.
 - **Cause:** the upload job ended normally even when every file was refused.
 - **Fix:** `ia_upload.py` now ends in error when nothing passed (`archive.org took no file in this run`), and rests 7 days (`data/ia_status.tsv`). For any other job, read the summary line of the log, never only the colour. Same trap with a new source in `relevant-website.txt`: read « page(s) visited ». If it says 1, the `follow=` pattern does not match the way the site writes its links.
+
+## The assistant does not know the project's rules
+
+- **Seen:** expected from the documentation, 2027-01-01
+- **Symptom:** a new assistant works on `main`, or has never heard of « topgrade ».
+- **Cause:** each brand reads its own file. Antigravity ignores a project's `CLAUDE.md`, does not look in sub-folders, and cuts a rule file over 24,000 bytes.
+- **Fix:** open the repository's own folder, and say « Read AGENTS.md first ». Keep the rules in `AGENTS.md`, short, with links to the long files.
 
 ## `blocked-user`
 

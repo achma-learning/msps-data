@@ -160,9 +160,27 @@ python scripts/offline_backup.py restore E:\sauvegarde D:\essai  # rebuild every
 
 An update only adds: if the history on GitHub was rewritten or cut, the drive keeps the good version and the script says so. The drive also keeps its own list of SHA-256 fingerprints, so a file changed together with its list is noticed. A repository that names people goes only on an encrypted drive (`--private`).
 
+## With an AI assistant, or with nobody
+
+Most of it runs without anyone: every Monday the new documents are listed, every push publishes the site, and a [dated reminder](./.github/reminders/) opens as an issue when something yearly is due. If nobody ticks anything for months, the list waits.
+
+For the rest, any assistant that reads [`AGENTS.md`](./AGENTS.md) can take over, without the history of earlier chats. With Google Antigravity:
+
+1. Open **this repository's own folder**, not the folder above it: rules in sub-folders are not read.
+2. First message: « Which rules did you load, and what is the next task? » It should name `AGENTS.md` and `CONTEXT.md`. If not: « Read AGENTS.md first ».
+3. To let it work alone, type `/automation` and paste:
+
+```text
+Every Wednesday at 9:00, Africa/Casablanca time: read AGENTS.md in the repository achma-learning/msps-data and follow it. Take the oldest open issue labelled agent-task that was opened by github-actions[bot]. Do it on a new branch and open one pull request. Never merge, never push to main. If there is no such issue, or a pull request for it is already open, do nothing.
+```
+
+It is created paused: make the test run it offers, read the permissions it asks for, then switch it on. An action that was not allowed then is refused later. Steps read in [its documentation](https://antigravity.google/docs/commands/automation/) on 1 January 2027, not tried here.
+
+You keep two things: ticking the documents, and merging the pull requests.
+
 ## What's new
 
-**New documents every week, chosen by a tick (1 January 2027).** Every Monday a robot without AI looks for what the Ministry has published and lists it in [one issue](https://github.com/achma-learning/msps-data/issues/52). The owner ticks what to keep; the robot downloads it, checks it, adds it here and sends it to the Internet Archive. A job that could do nothing now turns red. Also new: one full copy a year on the Internet Archive, and a tool for an offline copy on a USB drive.
+**Any AI assistant can take over, and nothing waits on a chat (1 January 2027).** The rules are in `AGENTS.md`, which Antigravity and others read by themselves. Yearly checks and deadlines now open as issues on their day. And however long the owner is away, no document waiting for a tick is forgotten.
 
 [Full changelog →](./CHANGELOG.md)
 
@@ -183,7 +201,8 @@ _No license file yet._ The documents belong to the Ministère de la Santé et de
 
 ## See also
 
-- [`CONTEXT.md`](./CONTEXT.md): for AI assistants joining the project
+- [`AGENTS.md`](./AGENTS.md): the rules for AI assistants
+- [`CONTEXT.md`](./CONTEXT.md): the project's memory
 - [`CHANGELOG.md`](./CHANGELOG.md): the whole history
 - [`TRAJECTORY.md`](./TRAJECTORY.md): the final goal and the to-do list
 - [`TROUBLESHOOTING.md`](./TROUBLESHOOTING.md): exact errors, their cause and their fix
