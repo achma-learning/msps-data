@@ -57,7 +57,7 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 
 Read this before a new search. Details are in the sections named.
 
-**Why a site gives no answer.** Look at the error first: there are two different walls.
+**Why a site gives no answer.** Look at the error first: there are two different walls. (Exact error texts and fixes: [`TROUBLESHOOTING.md`](TROUBLESHOOTING.md).)
 
 - **The session's own network settings:** `CONNECT tunnel failed, response 403`, "this session's network settings don't allow this host". The site is not the cause. The settings changed between sessions: on 2026-12-19 every host was allowed; on 2026-12-30 sante.gov.ma, archive.org, web.archive.org and others were refused. The owner can allow a host in the project's cloud environment. Until then: WebFetch, a GitHub Action, or the owner's computer.
 - **The site itself:** connection reset, timeout, 401, or a robot check (« One moment, please… », status 200). We don't work around it. Morocco-only sites go through the owner's computer (method 9).
