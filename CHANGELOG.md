@@ -23,6 +23,9 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - The Monday job adds the documents that the owner ticked, without AI: it only made a list, and nothing was added between two chats. Each file is checked first (a real file, from a known site, not one we hold). Once a month it also reads the full file library. `(#70, T096)`
 - `data/weekly-checks.tsv`: one dated line a week (sites read, no answer, added, size of the repository), which also keeps GitHub from stopping the scheduled jobs after 60 quiet days. `(#70, T096)`
 - `ia-yearly.yml`: one full copy a year on the Internet Archive, « msps-data yearly 2026 », in place of one every 3 months. `(#70, T097)`
+- `AGENTS.md`: the rules for any AI assistant. They were in `CLAUDE.md`, which Antigravity ignores, so another assistant started without them. `CLAUDE.md` now only points there. `(#71, T100)`
+- Dated reminders (`.github/reminders/`, `reminders.yml`): a GitHub issue opens by itself for each yearly check or deadline. Until now they lived in one AI account or in nobody's calendar. `(#71, T100)`
+- `.github/rulesets/protect-main.json`: the rule to import was only in a chat. `(#71, T098)`
 - `scripts/offline_backup.py`: an offline copy on a USB drive, and the test that rebuilds everything from it. `(#70, T098)`
 
 ### Changed
@@ -32,6 +35,8 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - `CONTEXT.md`: it is corrected section by section, never rewritten whole, and no longer has a line limit, so that no hard-won fix gets lost. `(#67, T094)`
 
 ### Fixed
+- Weekly issue: beyond 80 waiting documents, the rest was forgotten if its page disappeared, and long addresses could make the text too big for GitHub. The rest now waits in `data/new-documents-waiting.jsonl`. `(#71, T100)`
+- Weekly check: when it broke, it left no dated line, and two months of breakdown could have stopped every scheduled job. It now leaves one. `(#71, T100)`
 - The Internet Archive job stayed green when every upload was refused (13 runs from 25 to 31 December). It now turns red. `(#70, T041)`
 
 ---
@@ -227,6 +232,9 @@ They sit on one page, **Documents → Guides2print**, sorted by theme with page 
 
 `TRAJECTORY.md` keeps the 10 latest finished tasks. The older ones come here, word for word, newest on top.
 
+- [x] **T080** — data.gov.ma (owner, 2026-12-30): the 760 datasets read with French and Arabic words, 74 files fetched by the owner's PC and checked (sha256), **33 new documents** (AMO figures of ACAPS, CNOPS and CNSS, social indicators, COAPH disability centres, Médiateur on health governance), 4 mirrors, 25 files left out with their reason; `scripts/datagov_search.py` and its tests. Health contests since 2012 go to `drh-sante-docs` · `(chat)`
+- [x] **T078** — MSPS helper published as a GitHub Release, 2026-12-30: `msps-helper-release.yml` makes one release per `@version` with the script attached, never marked « latest » (that link serves the bundles) · `(chat)`
+- [x] **T076** — Ministry directorates (owner, 2026-12-30): the eight central directorates and their sites on *Liens utiles* § 3, the new organisation (decree 2-25-615), ENSP, ISPITS, Chikaya, VigiMobile, VigiUp, GST Laâyoune-Sakia El Hamra; **24 new documents** (23 AMMPS, 1 flu bulletin), 4 mirrors; the whole sante.gov.ma library read again (3,686 files, 1 new); AMMPS pages in the weekly check · `(chat)`
 - [x] **T013b** — DRH (drh.sante.gov.ma), 2026-12-26, fetched by the owner's PC session (PR #48, not merged; the site resets the sandbox): its 51 circulars, 6 publications and 13 files of a site sweep checked against `manifest.json` and read in full (OCR ara+fra of every page; no list of names) → **64 new entries** (51 circulars tagged **drh-circulaires**, yearly calls chained with `superseded_by`; ISPITS rules, HR policy, DRH strategy; CAP 2021 guide, letters and communiqués; decrees 2-14-816, 2-14-33, 2-12-507 in Arabic), the DRH original of the *Guide des Actes* in place of a recompressed copy, the official address of 3 guides, 12 mirrors; 6 files left out (Constitution, a Fonction publique order, 4 whole BO issues naming private persons) · `(chat, PC session)`
 - [x] **T068** — MSPS helper (userscript), weekly check for new documents, tests and strict build on every pull request, publishing without downloading `archive/`, faster crawler that knows mirrors and left-out files and reports robot checks, 2026-12-26; 3 documents of 25 Dec. added (PrEP guide, hepatitis B guide, ENPSF-MICS 2025-2026 summary) · `(chat)`
 - [x] **T071** — PR #43, the owner's PC session, 2026-12-25/26: the 279 files of `wayback-wanted.tsv` checked against `manifest.json` (sha256, size), titles and years read in each file (OCR for the 95 scans, every page of the legal scans) → **236 new entries** (SMI-PF system: user manual, 11 procedures, 10 registers, daily sheets and monthly reports; PFA, trachoma and surveillance-norms guides; MDO form 2003; violence, meningitis and medico-legal-certificate circulars; AMO, RAMED, narcotics, Ordre and practice-of-medicine texts FR + AR; hospital-list arrêtés; 2nd health conference 2013; offre-de-soins fiches 2004 and 2007 for every region and province), 6 kept as `mirrors`, 37 left out (delegations of signature, named officials, wrong BO pages, CNSS pensions, veterinary law). Not obtained: A010, C148; damaged: Plan d'action 2005-2007 (only capture stops at 196 of 233 MB) · `(PC session, chat)`

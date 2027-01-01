@@ -79,7 +79,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git ls-files -z --others archive | xargs -0 -r git add --sparse --
-          git add data/documents.yml data/sharepoint_skipped.txt data/weekly-checks.tsv
+          git add data/documents.yml data/sharepoint_skipped.txt data/weekly-checks.tsv data/new-documents-waiting.jsonl
           if ! git diff --cached --quiet -- data/documents.yml; then
             python3 -m unittest tests.test_urlkey
             NO_MKDOCS_2_WARNING=1 mkdocs build --strict --quiet
@@ -87,7 +87,7 @@ jobs:
           fi
           git commit -q -m "Weekly check of the ministry's sites ($(date -u +%F))"
           for i in 1 2 3; do
-            if git pull -q --rebase origin main && git push -q origin HEAD:main; then exit 0; fi
+            if git pull -q --rebase origin main && git push -q origin HEAD:main; then echo "SAVED=1" >> "$GITHUB_ENV"; exit 0; fi
             git rebase --abort 2>/dev/null || true; sleep $((i * 10))
           done
           echo "::error::could not save: the ticks stay in the issue, the next run tries again"; exit 1
@@ -107,3 +107,14 @@ jobs:
         run: gh workflow run pages.yml --ref main
       - name: Turn red if the check could not do its work
         run: if [ "$(cat new.md.red)" = "1" ]; then exit 1; fi
+      - name: Leave a dated line even when the check breaks
+        # without it, two months of breakdown would look like a dead repository, and GitHub would stop every scheduled job
+        if: failure() && env.LIVE == 'true' && env.SAVED != '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rebase --abort 2>/dev/null || true
+          git fetch -q --depth=1 origin main && git reset -q --hard FETCH_HEAD
+          printf '%s\t0\t\t0\t0\t0\t0\t\t\t\tpassage en échec\n' "$(date -u +%F)" >> data/weekly-checks.tsv
+          git commit -q -m "Weekly check failed ($(date -u +%F))" -- data/weekly-checks.tsv
+          git push -q origin HEAD:main

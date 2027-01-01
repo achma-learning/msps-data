@@ -49,6 +49,26 @@ class Issue(unittest.TestCase):
         many = [dict(B, title="Arrêté " + "x" * 150, url=f"https://www.sante.gov.ma/Documents/{'d' * 80}{i}.pdf") for i in range(300)]
         self.assertLess(len(nd.render(many, [])), 65536)
 
+    def test_months_without_a_tick_lose_nothing(self):
+        """300 documents found one week, then silent sites and no tick: all still wait, and the issue stays small."""
+        many = [dict(B, title=f"Arrêté {i}", url=f"https://www.sante.gov.ma/{'%D8%A7' * 60}{i}.pdf") for i in range(300)]
+        with tempfile.TemporaryDirectory() as tmp:
+            t = Path(tmp)
+            (t / "old.md").write_text("")
+            (t / "res.json").write_text(json.dumps({"added": [], "refused": [], "failed": [], "notes": []}))
+            a = argparse.Namespace(crawl=t / "crawl.json", result=t / "res.json", body=t / "old.md", out=str(t / "old.md"),
+                                   comment=t / "c.md", library=None, repo_gb=1.0)
+            with mock.patch.object(nd, "WAITING", t / "w.jsonl"), mock.patch.object(nd, "LOG", t / "log.tsv"), \
+                 mock.patch.object(nd, "load", lambda: []), redirect_stdout(io.StringIO()):
+                for found in (many, [], []):
+                    (t / "crawl.json").write_text(json.dumps({"new": found, "pages": 5, "failed": []}))
+                    nd.cmd_list(a)
+                    body = (t / "old.md").read_text()
+                    self.assertLess(len(body.encode()), 65536)
+                    self.assertEqual([r["url"] for r in nd.parse(body) + nd.read_waiting()], [r["url"] for r in many])
+                self.assertEqual((t / "c.md").read_text(), "")  # nothing new: no notification
+                self.assertEqual([r["waiting"] for r in nd.read_log()], ["300"] * 3)
+
     def test_alerts(self):
         rows = [{"no_answer": "CAPM"}] * 3
         self.assertEqual(nd.alerts_for(9, ["CAPM"], 1, rows[:2], {}), ([], False))

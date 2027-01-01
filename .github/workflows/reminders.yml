@@ -1,0 +1,25 @@
+# Opens an issue when the day of a reminder comes (.github/reminders/*.md): yearly checks, refreshes, deadlines.
+# No AI, and no reminder kept in anyone's account. Here, not in the other repositories, because GitHub stops the
+# scheduled jobs of a public repository after 60 quiet days, and this one is active every week.
+name: Dated reminders
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 6 * * 2"
+permissions:
+  contents: read
+  issues: write
+concurrency: { group: reminders, cancel-in-progress: false }
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            .github
+      - run: python3 scripts/reminders.py --open
+        env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
