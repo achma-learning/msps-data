@@ -7,6 +7,9 @@ hide: [toc]
 
 Les guides, protocoles, stratégies, enquêtes et bulletins publiés par le **Ministère de la Santé et de la Protection Sociale** (Maroc), rassemblés en un seul endroit, classés par **thème**, **type** et **année**, avec un lien de téléchargement direct.
 
+!!! info "Nouvelle recrue, ou déjà en poste ? · <span lang="ar" dir="rtl">الأساسي</span>"
+    **[L'essentiel à connaître](essentiel.md)** : les textes de base sur une page. Médecine, chirurgie, soins infirmiers, droits, garde, congé de maladie, mutation.
+
 !!! tip "Trouver un document"
     - Barre de recherche en haut (touche ++s++ ou ++f++) — cherche dans tous les titres.
     - [Tous les documents](tous.md) — un seul tableau filtrable (ex. `tuberculose 2024 guide`).

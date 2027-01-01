@@ -180,7 +180,7 @@ You keep two things: ticking the documents, and merging the pull requests.
 
 ## What's new
 
-**The wiki's final goal is written down: « Santé AI » (1 January 2027).** Not built yet. An unofficial assistant that will search these documents, quote the text in force and its page, and dare to disagree. A health worker always validates and decides.
+**The essentials on one page (1 January 2027).** « [L'essentiel](https://achma-learning.github.io/msps-data/essentiel/) », second in the menu, lists 13 basic texts for new recruits and current staff: medicine, surgery, nursing, rights, on-call, sick leave, transfers. Each has a simple name in French and Arabic and one line to remember. A second page sets the French rules for doctors and nurses beside ours, for comparison.
 
 [Full changelog →](./CHANGELOG.md)
 
