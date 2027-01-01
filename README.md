@@ -23,7 +23,7 @@ On the ministry's sites and in Google results, it puts a label next to each docu
 | **DRH ?** | white, purple edge | HR document, and the archive's list is not loaded |
 | **écarté** | grey | seen before and left out on purpose |
 
-A small panel, bottom left, counts the documents of each color and copies the new links in one click. The script also repairs the ministry's broken `auth-` links. It reads this wiki's list of known addresses and, on GitHub, the public list of waiting documents. The HR archive's list is private: the owner loads it from their own computer and it stays in their browser. The script sends nothing about the pages you visit.
+A small panel, bottom left, counts the documents of each color and copies the new links in one click. Its « – » button folds it into a small *wiki* icon, with the number of new documents; the choice is remembered. The script also repairs the ministry's broken `auth-` links. It reads this wiki's list of known addresses and, on GitHub, the public list of waiting documents. The HR archive's list is private: the owner loads it from their own computer and it stays in their browser. The script sends nothing about the pages you visit.
 
 To try it, open the ministry's [Guides & Manuels](https://www.sante.gov.ma/Publications/Guides-Manuels/Pages/default.aspx) page. Guide in French: [Chercher sur le web](https://achma-learning.github.io/msps-data/recherche-avancee/#des-outils-pour-le-navigateur) · Code: [`msps-helper.user.js`](./docs/assets/msps-helper.user.js)
 

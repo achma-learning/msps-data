@@ -34,7 +34,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - `scripts/offline_backup.py`: an offline copy on a USB drive, and the test that rebuilds everything from it. `(#70, T098)`
 
 ### Changed
-- MSPS helper 1.1.0: the panel moves to the left, because it hid the DRH userscript; a color and a word tell where a document already is (wiki, DRH archive, waiting, left out, nowhere). The private DRH list is loaded by the owner from their computer, never published. `(#80)`
+- MSPS helper 1.1.0: the panel moves to the left, because it hid the DRH userscript, and folds into a small wiki icon; a color and a word tell where a document already is (wiki, DRH archive, waiting, left out, nowhere). The private DRH list is loaded by the owner from their computer, never published. `(#80)`
 - Internet Archive uploads: one try a week while it refuses us (it was 14 refused requests a day), then 40 documents a run, one every 5 minutes. `(#70, T041)`
 - `manual-assistance.txt` opens with what still waits for the owner, most useful first; the finished requests are at the end, by date. Before, open and finished lines were mixed. The message to archive.org is ready to copy and up to date. `(#69)`
 - `README.md`: *What's new* keeps the latest change only. `(#67, T094)`

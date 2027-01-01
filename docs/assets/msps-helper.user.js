@@ -197,6 +197,18 @@
     scan();
   }
 
+  /* An open book. Built node by node: Google refuses innerHTML. */
+  function bookIcon() {
+    const make = (tag, props) => {
+      const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+      for (const [name, value] of Object.entries(props)) node.setAttribute(name, value);
+      return node;
+    };
+    const svg = make('svg', { viewBox: '0 0 24 24', width: 26, height: 26, fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8, 'stroke-linejoin': 'round', 'aria-hidden': 'true' });
+    svg.append(make('path', { d: 'M12 6.5C10 5 7 4.5 3 4.5v13c4 0 7 .5 9 2 2-1.5 5-2 9-2v-13c-4 0-7 .5-9 2zM12 6.5v13' }));
+    return svg;
+  }
+
   function makePanel() {
     const host = el('div');   // on the left: the DRH userscript has its button and panel on the right
     host.style.cssText = 'all:initial;position:fixed;left:16px;bottom:16px;z-index:2147483647';
@@ -213,9 +225,15 @@
       p { margin: 0 24px 0 0; } b { font-size: 16px; } small { display: block; color: #555; font-size: 13px; }
       button { font: inherit; cursor: pointer; margin: 10px 6px 0 0; padding: 5px 10px; border: 1px solid #b3001b; border-radius: 5px; background: #fff; color: #b3001b; }
       button.main { background: #b3001b; color: #fff; }
-      button.close { position: absolute; top: 6px; right: 8px; margin: 0; padding: 2px 7px; border: 0; color: #555; font-size: 17px; }
+      button.close, button.min { position: absolute; top: 6px; right: 8px; margin: 0; padding: 2px 7px; border: 0; color: #555; font-size: 17px; }
+      button.min { right: 34px; }
+      button.icon { position: relative; display: block; width: 52px; height: 52px; margin: 0; padding: 5px 0 0; border: 0; border-radius: 13px;
+        background: linear-gradient(#12805a, #0b5d3b); color: #fff; font: 600 11px/14px system-ui, sans-serif; text-align: center; box-shadow: 0 3px 12px rgba(0,0,0,.32); }
+      button.icon svg { display: block; margin: 0 auto; }
+      button.icon b { position: absolute; top: -7px; right: -7px; box-sizing: border-box; min-width: 22px; padding: 0 5px; border: 2px solid #fff; border-radius: 11px;
+        background: #b3001b; font: 700 12px/18px system-ui, sans-serif; } button.icon b.unsure { background: #5b3fa8; }
       button:focus-visible { outline: 2px solid #1a6fb5; outline-offset: 2px; }
-      [hidden] { display: none; }`);
+      [hidden], button.icon[hidden] { display: none; }`);
     root.adoptedStyleSheets = [css];
     const count = el('b'), places = el('ul'), note = el('small', { role: 'status' });
     const copy = el('button', { className: 'main', textContent: 'Copier les liens' });
@@ -234,6 +252,15 @@
     };
     const box = el('div', {}, el('p', {}, count), places, note, copy, next, drh, file,
       el('button', { className: 'close', textContent: '×', title: 'Fermer', ariaLabel: 'Fermer', onclick: () => host.remove() }));
+    const min = el('button', { className: 'min', textContent: '–', title: 'Réduire', ariaLabel: 'Réduire', onclick: () => fold(true) });
+    box.append(min);
+    /* Folded: a small icon like a phone app's, with the number of new documents. The choice is kept for the next pages. */
+    const number = el('b'), icon = el('button', { className: 'icon', onclick: () => fold(false) }, bookIcon(), 'wiki', number);
+    const fold = (small, click = true) => {
+      box.hidden = small; icon.hidden = !small;
+      if (click) { GM_setValue('small', small); (small ? icon : min).focus({ preventScroll: true }); }
+    };
+    fold(GM_getValue('small', false), false);
     const fresh = () => [...found.values()].filter(f => f.state === 'new');
     copy.onclick = () => {
       const part = (title, all) => (all.length ? `${title}, trouvés sur ${location.href} :\n` + all.map(f => `- ${f.title} | ${f.url}`).join('\n') + '\n' : '');
@@ -248,9 +275,9 @@
       jump = (jump + 1) % all.length;
       all[jump].link.scrollIntoView({ block: 'center' });
     };
-    root.append(box);
+    root.append(box, icon);
     document.documentElement.append(host);
-    return { box, count, places, note, copy, next, drh, fresh };
+    return { box, count, places, note, copy, next, drh, icon, number, fresh };
   }
 
   function draw() {
@@ -260,6 +287,10 @@
     panel.box.className = fresh ? '' : unsure ? 'unsure' : 'none';
     panel.count.textContent = fresh ? `${fresh} ${fresh > 1 ? 'nouveaux documents' : 'nouveau document'}`
       : unsure ? `${unsure} ${unsure > 1 ? 'documents' : 'document'} DRH à vérifier` : 'Rien de nouveau';
+    panel.number.textContent = fresh || (unsure ? '?' : '');
+    panel.number.hidden = !fresh && !unsure;
+    panel.number.className = fresh ? '' : 'unsure';
+    panel.icon.title = panel.icon.ariaLabel = `MSPS helper : ${panel.count.textContent}. Ouvrir`;
     panel.places.replaceChildren(...Object.entries(LOOK).filter(([state]) => n(state)).map(([state, [word, color, background, border]]) => {
       const mark = el('i', { textContent: word });
       mark.style.cssText = `color:${color};background:${background};border-color:${border}`;
