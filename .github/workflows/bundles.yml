@@ -13,6 +13,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency: { group: bundles, cancel-in-progress: false }
 jobs:
   release:
@@ -23,7 +24,7 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           TAG="bundles-$(date -u +%F)-${{ github.run_number }}"
-          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false \
             --title "Copies de sauvegarde et interactives ($(date -u +%F))" \
             --notes "Built from commit $GITHUB_SHA. The originals, for printing, stay in archive/ in the repo. compact-<theme>.zip: compressed copy for a local backup. interactive-<theme>.zip: bookmarks + « Accueil » button on every page + text layer (OCR), for browsing. See to-do.md §1."
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
@@ -68,3 +69,29 @@ jobs:
           ls -lh compact-"$T".z* interactive-"$T".z* ./*-report-"$T".tsv
           gh release upload "$TAG" compact-"$T".z* interactive-"$T".z* ./*-report-"$T".tsv --repo "$GITHUB_REPOSITORY" --clobber
           echo "$T: https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"
+  publish:
+    needs: [release, build]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            data
+            scripts
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Record bundled documents
+        id: save
+        env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ needs.release.outputs.tag }}" }
+        run: |
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest
+          mkdir -p reports
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" -p "*-report-*.tsv" -D reports
+          python3 scripts/bundles_index.py reports --release "$TAG" --out data/bundles.tsv
+          bash scripts/commit_state.sh data/bundles.tsv "Bundles: update list of bundled documents ($TAG)"
+      - name: Redeploy the wiki
+        if: steps.save.outputs.changed == '1'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main

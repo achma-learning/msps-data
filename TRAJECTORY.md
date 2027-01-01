@@ -35,7 +35,7 @@ A MkDocs-style wiki where I "gather and organise all MSPS files I found" — goa
 ### Now
 _At most 3: what an agent can do next without waiting for anyone._
 
-- [ ] **T089** `[M3]` — Rebuild the bundles (`bundles.yml`): those of 20 Dec. lack 753 of the 2,449 documents, whose pages still show the zip button; hide the button when the document is not in the release · `(audit 7)`
+- [ ] **T089** `[M3]` — Rebuild the bundles (`bundles.yml`): those of 20 Dec. lack 753 of the 2,449 documents. Zip button and export URLs are now hidden for unbundled documents (`data/bundles.tsv`, `scripts/bundles_index.py`), and `bundles.yml` refreshes `data/bundles.tsv` automatically; left: merge and run `bundles.yml` on `main` · `(audit 7)`
 - [ ] **T090** `[M3]` — `llms.txt`: says `documents.json` is about 1 MB, it is 3.9 MB; compute the size at build time · `(audit 8)`
 - [ ] **T079** `[M3]` — Page « Grades des médecins du secteur public »: the four grades, the grid in force since January 2023, the two ways up, the allowances, each figure with its decree. The checked figures and the points not to publish yet are in issue #3 of the userscript repo (part 1). Also give a clear title and a year to the entry that holds decree 2-22-682 (`decrets-relatifs-aux-organismes-paritaires-decret-n-2-22-681`): nobody looking for grades finds it · `(owner, 2026-12-26)`
 

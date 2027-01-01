@@ -60,6 +60,7 @@ EXTRAITS = {}   # id -> extracts to print cut from that document (data/extraits.
 EXTRAIT_KINDS = {"logigramme": ":material-sitemap: Logigramme", "formulaire": ":material-form-select: Formulaire, registre",
                  "tableau": ":material-table: Tableau, fiche"}
 WAYBACK = {}    # id -> row of data/wayback_saved.tsv (capture of the official address), by scripts/wayback_save.py
+BUNDLED = {}    # id -> row of data/bundles.tsv (documents in the latest bundles release), by .github/workflows/bundles.yml
 
 REPO = {"url": "https://github.com/achma-learning/msps-data", "branch": "main"}  # set from mkdocs.yml in on_config
 # Theme bundles built by .github/workflows/bundles.yml: compact-<theme>.zip (compressed copy, local backup) and
@@ -188,6 +189,9 @@ def _partners(d):
 def _bundle_url(d, kind):
     """Direct URL of the theme zip holding this document's compressed or interactive copy."""
     if not d.get("file") or (kind == "interactive" and not d["file"].lower().endswith(".pdf")):
+        return None
+    row = BUNDLED.get(d["id"])
+    if not row or row.get(kind) != "1" or row.get("theme") != d["theme"]:
         return None
     return f"{REPO['url']}{BUNDLES}/download/{kind}-{d['theme']}.zip"
 
@@ -348,8 +352,9 @@ def _doc_page(d):
     if _official_live(d):
         lines.append(f"[:material-cloud-upload-outline: Sauvegarder sur la Wayback Machine](https://web.archive.org/save/{d['url']})"
                      "{ .md-button title=\"Demande à l'Internet Archive une copie datée de l'adresse officielle, maintenant\" }")
-    if _bundle_url(d, "compact"):
-        what = "compressée et interactive" if _bundle_url(d, "interactive") else "compressée"
+    has_c, has_i = bool(_bundle_url(d, "compact")), bool(_bundle_url(d, "interactive"))
+    if has_c or has_i:
+        what = "compressée et interactive" if (has_c and has_i) else ("compressée" if has_c else "interactive")
         lines.append(f"[:material-folder-zip-outline: Copie {what} (zip du thème)]({REPO['url']}{BUNDLES}){{ .md-button }}")
     if v:
         rows = []
@@ -407,6 +412,7 @@ def on_files(files, config):
     BY_ID.clear(); BY_ID.update({d["id"]: d for d in alldocs})
     IA.clear(); IA.update(_tsv(config, "ia_items.tsv"))
     WAYBACK.clear(); WAYBACK.update(_tsv(config, "wayback_saved.tsv"))
+    BUNDLED.clear(); BUNDLED.update(_tsv(config, "bundles.tsv"))
     EXTRAITS.clear(); EXTRAITS.update(_load_extraits(config))
     for k in EXTRAITS:
         assert k in BY_ID and not BY_ID[k].get("duplicate_of"), f"data/extraits.yml: unknown document {k}"
