@@ -69,6 +69,7 @@ http://ispits.sante.gov.ma/ISPITS/Pages/default.aspx | ISPITS — instituts des 
 https://gst-lsh.ma/reglementation | GST Laâyoune-Sakia El Hamra — portail officiel (also gst-tta.ma, gst-fm.ma) | crawl=no | follow=- | source=- | extra=note=answers GitHub's runners (2026-12-30) | last_checked=2026-12-30
 https://adala.justice.gov.ma/resources/43 | Adala (ministère de la Justice) — santé et protection sociale: laws, updated versions | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-31
 # --- discovery helpers (not crawled) ---
+# Which words to type on these sites and in Google, French and Arabic: data/search-words.yml (python3 scripts/search_words.py <theme>)
 https://linktr.ee/msps_gov_ma | Linktree officiel MSPS (réseaux sociaux) | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-12
 https://greasyfork.org/fr/scripts/569861-sante-gov-ma-fix-auth-broken-links | Userscript: fix auth- broken links on sante.gov.ma | crawl=no | follow=- | source=- | extra=- | last_checked=2026-12-12
 https://www.sante.gov.ma/Medicaments/Pages/default.aspx | Médicaments — guides, formulaire de fixation/homologation des prix | crawl=yes | follow=/Medicaments/Pages/[^"]+\.aspx | source=Médicaments | extra=- | last_checked=2026-12-26

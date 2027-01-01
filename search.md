@@ -20,6 +20,37 @@ python3 -c "import yaml,collections; d=yaml.safe_load(open('data/documents.yml')
 | 8 | **Partner databases where the ministry deposits its own files** (WHO NCD CCS, WHO CPCD) | Playwright (grid search) + checksum/text de-duplication | **23** new + 22 other addresses of known files (2026-12-24) | `Base OMS NCD CCS (documents déposés par le Maroc)`, `Base OMS CPCD (politiques et plans nationaux)` |
 | 9 | The owner's computer, for sites that answer only from Morocco | Remote Control, then an inbox branch | counted in methods 4, 5 and 6 | (that of the method) |
 
+## Research guide: start here (2027-01-01)
+
+**What the wiki is for.** A second brain for health in Morocco: a place where an AI agent, or later a RAG, finds the right official document. So the work has two phases. **Explore in full depth now** (find, check and file everything relevant), **exploit later** (chatbot, RAG: issue #15, not before the owner says so). A document that is not here, or that is here without its year, version and source, cannot be used later.
+
+**Which methods brought us data.** Volume and usefulness are not the same thing. The last column counts the documents a GP keeps on the desk (*Guides2print*, 112 on 1 January 2027):
+
+| Method | Documents | of which for the GP's desk | What to expect |
+|---|---|---|---|
+| Reading *Guides & Manuels* | 99 | **40** | the best page of all; new guides appear there first |
+| Databases where the Ministry deposits files (WHO: NCD, MNCAH) | 49 | **16** | one in three is a working tool, often found nowhere else |
+| Web search by an agent | 104 | **18** | good for leads and for sites we do not know yet |
+| The owner's own files | 36 | **9** | what professionals really pass around; originals lost elsewhere |
+| The SharePoint file list of sante.gov.ma | **691** | 5 | the archive: laws, registers, bulletins, old reports |
+| Wayback Machine and Common Crawl (dead or emptied sites) | about 270 | 4 | the history; needs the owner's PC |
+| The Ministry's law pages | 255 | 5 | the legal base |
+| Adala and Bulletin Officiel Search | 14 | 0 | the newest laws, in Arabic first |
+
+**What made the difference, in order:**
+
+1. **Read the list behind the page.** An API or a file list (SharePoint, CKAN, a site's own web service) shows what no page links. It gave the most files for the least work.
+2. **Start from a need, not from a site.** Ask what a GP uses today, then look for it (method 7, `coverage.py`).
+3. **Look where the Ministry deposits, not only where it publishes:** WHO, UNICEF, Adala, data.gov.ma.
+4. **Search a family of words, in French and in Arabic** (next section).
+5. **Change the door, not the lock.** A site that refuses one tool often answers another: WebFetch, a GitHub job, the owner's PC, an old copy. A robot check is a stop, not a door.
+6. **Compare before you collect.** `coverage.py <address>` first: most finds are already here.
+7. **Read before you file.** File names lie: the number, year and title come from the document itself.
+
+**How to run an exploration:** choose the words (`search_words.py`) → ask the lists, then the web, in both languages → check each lead (`coverage.py`) → download, checksum, read → catalogue → write here what worked and what did not. **Stop** when two different methods only bring back what we already have.
+
+**For an AI agent that uses the wiki:** start with `llms.txt` and `documents.json` on the site (page *Données*), take the newest edition (`version`, `latest_version`), prefer `guides2print` for a clinical question and `legal` for a right or a duty, widen the question with `data/search-words.yml`, and cite the document's page and its year.
+
 ## Limits and open problems at a glance (2026-12-30)
 
 Read this before a new search. Details are in the sections named.
@@ -52,6 +83,58 @@ Read this before a new search. Details are in the sections named.
 | Doctors' grades: no page yet, although the figures are checked | [Issue #3 of the userscript](https://github.com/achma-learning/drh.sante---userscript/issues/3), part 1 | T079 |
 
 **OCR lessons from the DRH archive (6,000 pages, Arabic and French), useful for T074:** the ordinary Tesseract models drop whole Arabic lines, so use the « best » ones (`tessdata_best`). Words are good, digits are not: never quote a number from OCR without looking at the page. The hidden text of a scanned PDF is often gibberish: test it before keeping it.
+
+---
+
+## Which words to search (2027-01-01)
+
+The list is in one file, [`data/search-words.yml`](data/search-words.yml): 13 themes (santé, sanitaire, médical, professionnels de santé, métiers, établissements, médicaments, assurance maladie, maladies, indicateurs, documents, textes, emploi) and 58 topics of a GP, each in **French and Arabic**. `coverage.py` and `datagov_search.py` read it, so a word added there serves every search.
+
+```bash
+python3 scripts/search_words.py                         # the themes and topics
+python3 scripts/search_words.py professionnels asthme   # their words, and ready links for Google and BO Search
+python3 scripts/search_words.py --check                 # how much of the catalogue the words find, and what they miss
+```
+
+**The method, in this order:**
+
+1. **Take one theme or topic, not one word.** « Santé » (or `صحة`) is in the title of only 27 % of our own documents. Search the family: *santé, sanitaire, médical, soins, professionnels de santé, prise en charge*.
+2. **Say it in the two languages.** The Arabic search is not a translation of the French one, it returns other files: laws and orders are often published in Arabic only.
+3. **Use the words of the Moroccan administration:** ESSP, centre de santé, groupement sanitaire territorial, formation sanitaire, AMO, circulaire, « à l'usage des professionnels de la santé ».
+4. **Cross two families:** a subject with a kind of document (*tuberculose + guide*, *infirmiers + décret*, `مهنيو الصحة` + `مرسوم`).
+5. **Then the neighbours:** if a topic gives nothing, search the wider subject that holds it (`neighbours` in the list): anaemia is in the national nutrition programme, whooping cough in vaccination.
+6. **Name the country, or the site.** Outside an `allowed_domains` search, add « Maroc » or « المغرب »: without it, France, Belgium and Senegal answer.
+
+**How to write it, by engine:**
+
+| Engine | How |
+|---|---|
+| Google, in a browser | words joined by `OR`, quotes around a phrase, `site:` at the end |
+| The agent's WebSearch | one short query per word (3 to 6 words), `allowed_domains`; no operators (method 3) |
+| Bulletin Officiel Search | Arabic, 1 or 2 words per term, up to 12 terms |
+| data.gov.ma, Wayback lists, SharePoint lists | beginnings of words (`stems`), accents ignored |
+
+**Traps:**
+
+- « Sanitaire » is also plumbing, « croissance » the economy, « scolaire » school transport. The list marks these words (`broad`, `ambiguous`): use them on a health site, or with « santé ».
+- A short beginning drifts: `ist` used to count every « min**ist**re » and « l**ist**e » (502 documents for sexually transmitted infections; the real figure is 13), and `السل` (tuberculosis) also begins `السلع` (goods). Up to 4 letters in French, 2 in Arabic, the scripts take the whole word only.
+- Plural and case change the Arabic word: `مهنيو الصحة` and `مهنيي الصحة`, `طبيب` and `أطباء`. Search both.
+
+**Measured on 1 January 2027**, on the titles of the 2,430 entries of the catalogue:
+
+| | Before | Now |
+|---|---|---|
+| Titles found by the health words | 67 % | 83 %, and 86 % with the words kept for health sites |
+| GP topics with 0 or 1 document | 10 of 54 | 6 of 58: anaemia, bilharzia, COPD, brucellosis, whooping cough, haemoglobinopathies |
+
+Most of the rest has no health word in its title (population census, civil-service texts, food advice): only reading a site's whole list finds those (methods 1 and 2). The new words were not run again on data.gov.ma: that is for the next yearly reading.
+
+**Searches run the same day (13, French and Arabic):**
+
+- On sante.gov.ma, « professionnels de santé » + « guide » + « prise en charge » gave ten results, guides for most, among them the December 2026 hepatitis B guide. `مهنيو الصحة` there gives press releases.
+- `المجموعات الصحية الترابية` + `مرسوم` + `مهنيو الصحة`, without any site filter, gave only official legal texts. The same subject in French gave mostly newspapers.
+- **5 texts the wiki lacks**, on the territorial health groups (GST) and the ministry, to fetch and read (T084): decree 2-23-1054 (24 March 2025, applies law 08-22), decrees 2-25-547 and 2-25-531 (15 July 2025, BO 7423), order 2106-25 (1 September 2025, election of the staff's members of the GST boards, BO 7459), decree 2-24-989 (the minister's powers).
+- Anaemia, brucellosis and haemoglobinopathies: still no dedicated ministry document found.
 
 ---
 
@@ -200,7 +283,7 @@ The owner's PC session (method 9) reaches web.archive.org. It did the whole Wayb
 - **Method:** read a real account of work in a centre de santé (here the owner's 3rd-year immersion internship report, CSU level 1, 2025; **not stored in the repo, and no names published**) and list every text, register, form and guide it cites. Then look each one up in the catalogue, and search for the missing ones with methods 2 and 3.
 - **Yield (2026-12-19):** the hub page `docs/centre-de-sante.md`; arrêté **2519-05** (pregnancy follow-up: 4 prenatal visits, 3 after delivery) and the **pharmacovigilance form** found in the SharePoint libraries; arrêté 683-95 (notifiable diseases) made Guides2print. Not found anywhere: the blank SIS registers and monthly report forms (only PNLAT's are online), arrêté 2822-97.
 - **Why it works:** it searches by *need* rather than by *site*, so it finds gaps that crawling never reveals. Repeat it with other field sources (a CS2 or hospital report, a résidanat programme).
-- **Gap audit (2026-12-24): `python3 scripts/coverage.py`.** It counts the documents on 54 GP topics (accent-blind stems in titles and ids) and prints those with 0–1. `python3 scripts/coverage.py <url|words> …` says whether a lead is already known (url, mirrors or title words): run it **before** downloading anything.
+- **Gap audit (2026-12-24): `python3 scripts/coverage.py`.** It counts the documents on the GP topics of `data/search-words.yml` (58 since 2027-01-01, French and Arabic stems in titles and ids) and prints those with 0–1. `python3 scripts/coverage.py <url|words> …` says whether a lead is already known (url, mirrors or title words): run it **before** downloading anything.
   - Gaps on 2026-12-24: anaemia, bilharzia, COPD, brucellosis, whooping cough, growth, diarrhoea/dehydration, sickle cell/thalassaemia, sterilisation (0); depression, malnutrition (1).
   - **Limit:** it reads titles only. Several gaps are covered *inside* broader guides (diarrhoea and zinc in the PCIME guide, iron supplementation in the Programme national de nutrition, growth charts in the carnet de santé de l'enfant). A full-text index (the RAG issue) would close this blind spot.
 
@@ -328,6 +411,7 @@ None is needed: `curl` and web search reach everything that is reachable. Cloud-
 
 1. Read the weekly issue « Nouveaux documents du Ministère à ajouter au wiki », or run `python3 scripts/crawl_sources.py --all --dry-run` (method 1).
 2. `python3 scripts/sharepoint_list.py`, review `data/sharepoint_candidates.jsonl`, add what fits, append the rest to `data/sharepoint_skipped.txt` with a reason (method 2).
+2b. Choose the words: `python3 scripts/search_words.py <theme or topic>` (French, Arabic, neighbours, ready links). A word that found something new goes into `data/search-words.yml`.
 3. `python3 scripts/coverage.py` for the gaps, then a short web search with `allowed_domains` (no operators: method 3) for those gaps and for new MSPS sites or programmes.
 3b. Re-read the WHO NCD grid for `Morocco` (method 8) and compare with the 48 files of 2026-12-24; check the watch list.
 4. `python3 scripts/coverage.py <url>` for each lead, then de-duplicate (sha256, then page count + text) before adding; same text at another address → `mirrors`; new edition → `superseded_by` on the old one.

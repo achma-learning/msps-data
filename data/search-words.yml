@@ -1,0 +1,131 @@
+# The words of our cause: health in Morocco, in French and in Arabic. ONE list for every search.
+# Read by scripts/search_words.py (ready queries), scripts/coverage.py (gaps) and scripts/datagov_search.py.
+# Method: search.md, « Which words to search ».
+#
+# fr, ar   words to type in a search engine, best first. Arabic terms have 1 or 2 words when possible: beyond that,
+#          Bulletin Officiel Search leaves the exact phrase and searches by meaning.
+# stems    beginnings of words, without accents, for the scripts. 4 letters or less (2 in Arabic) = the whole word only.
+# broad    beginnings that are also used outside health (« sanitaire » is also plumbing): only used on a health site.
+
+core:
+  - id: sante
+    fr: [santé, santé publique, ministère de la santé, santé et protection sociale]
+    ar: [الصحة, وزارة الصحة, وزير الصحة, الصحة العمومية, الحماية الاجتماعية]
+    stems: [sante, صح]
+  - id: sanitaire
+    fr: [sanitaire, carte sanitaire, offre de soins, système de santé, formation sanitaire]
+    ar: [صحي, صحية, الخريطة الصحية, عرض العلاجات, المنظومة الصحية]
+    stems: [carte sanitaire, offre de soins, groupement sanitaire, groupements sanitaires, securite sanitaire, controle sanitaire, veille sanitaire, علاج]
+    broad: [sanitair]
+  - id: medical
+    fr: [médical, médecine, soins, prise en charge, conduite à tenir]
+    ar: [طبي, طبية, الطب, العلاج, التكفل]
+    stems: [medic, medec, soins, therapeut, clinique, طب]
+    broad: [prise en charge, conduite a tenir, diagnostic, depistage, traitement]
+  - id: professionnels
+    fr: [professionnels de santé, professionnels de la santé, personnel de santé, professions de santé, personnel soignant]
+    ar: [مهنيي الصحة, مهنيو الصحة, المهن الصحية, الأطر الصحية, موظفي الصحة]
+    stems: [professionnels de sante, professions de sante, personnel soignant, personnels soignants]
+  - id: metiers
+    fr: [médecin, médecin généraliste, infirmier, sage-femme, pharmacien, chirurgien-dentiste, technicien de santé, kinésithérapeute]
+    ar: [طبيب, أطباء, طبيب عام, ممرض, ممرضين, قابلات, صيدلي, صيادلة, أطباء الأسنان, تقنيي الصحة]
+    stems: [infirm, sage-femme, sages-femmes, pharmac, dentiste, chirurg, kinesither, ambulanc, paramedic, biolog, radiolog, aide-soignant,
+            طبيب, اطباء, ممرض, تمريض, قابلات, صيدل, صيادل, مولدات]
+  - id: etablissements
+    fr: [centre de santé, établissements de soins de santé primaires, ESSP, hôpital, centre hospitalier, CHU, clinique, dispensaire, groupement sanitaire territorial]
+    ar: [المراكز الصحية, مركز صحي, المستشفيات, مستشفى, مستوصف, المصحات, المراكز الاستشفائية, المجموعات الصحية, المؤسسات الصحية]
+    stems: [hopita, hospital, chu, essp, ispits, مستشف, مستوصف, مصحه, مصحات, استشفا]
+    broad: [centre de reference, centres de reference, dispensaire]
+  - id: medicaments
+    fr: [médicament, produits de santé, pharmacie, dispositifs médicaux, pharmacovigilance, AMMPS, stupéfiants]
+    ar: [الأدوية, دواء, المنتجات الصحية, الصيدلة, المستلزمات الطبية, اليقظة الدوائية, المخدرات]
+    stems: [pharmacovigil, ammps, stupefiant, antibio, vaccin, دواء, دوائي, ادويه, لقاح, تلقيح]
+  - id: assurance
+    fr: [assurance maladie obligatoire, AMO, RAMED, tiers payant, CNOPS, CNSS, ANAM, remboursement, affections de longue durée]
+    ar: [التأمين الإجباري, التغطية الصحية, المساعدة الطبية, التعويض عن المرض, الأمراض المزمنة]
+    stems: [assurance maladie, amo, ramed, cnops, anam, mutuelle, التغطيه, الاجباري عن المرض, التامين الصحي]
+  - id: maladies
+    fr: [maladie, épidémie, surveillance épidémiologique, maladies transmissibles, maladies non transmissibles, maladies à déclaration obligatoire]
+    ar: [الأمراض, الأوبئة, الأمراض المعدية, الأمراض السارية, اليقظة الوبائية, التصريح الإجباري]
+    stems: [maladi, malade, patient, epidemi, covid, coronavirus, virus, infecti, syndrome, transplant, don d'organe, hemoderiv, transfusion, fievre, زرع الاعضاء, مرض, امراض, وبائ, اوبئ, كوفيد, فيروس]
+    broad: [surveillance, intoxication, riposte]
+  - id: indicateurs
+    fr: [mortalité, natalité, indicateurs de santé, santé en chiffres, certificat de décès]
+    ar: [الوفيات, الولادات, مؤشرات صحية, شهادة الوفاة]
+    stems: [mortalite, morbidite, deces, naissance, natalite, fecondite, وفيات, وفاه, ولاد]
+  - id: documents
+    fr: [guide, manuel, protocole, référentiel, recommandations, logigramme, circulaire, plan national, programme national]
+    ar: [دليل, بروتوكول, دورية, مذكرة وزارية, البرنامج الوطني, المخطط الوطني, توصيات]
+    stems: []
+  - id: textes
+    fr: [loi, décret, arrêté du ministre de la santé, dahir, "exercice de la médecine", ordre national des médecins]
+    ar: [قرار لوزير الصحة, مزاولة الطب, هيئة الأطباء, مرسوم, ظهير شريف, القانون]
+    stems: []
+  # jobs and exams: the documents go to drh.sante---userscript and drh-sante-docs, never into this wiki
+  - id: emploi
+    scope: drh
+    fr: [concours ministère de la santé, recrutement médecins, examen d'aptitude professionnelle, mouvement de mutation, postes budgétaires santé]
+    ar: [مباراة توظيف, توظيف أطباء, الكفاءة المهنية, الحركة الانتقالية, المناصب المالية]
+    stems: []
+
+# What a GP in a centre de santé deals with (docs/centre-de-sante.md). `neighbours`: the wider subject under which the Ministry files it.
+# `ambiguous`: its stems also mean something else (« croissance » is also the economy): outside a health site, add « santé » / « الصحة ».
+topics:
+  - {id: hypertension, fr: [hypertension artérielle, HTA], ar: [ضغط الدم], stems: [hypertension, hta, ضغط الدم], neighbours: [risque cardiovasculaire]}
+  - {id: diabete, fr: [diabète, diabétique], ar: [السكري, داء السكري], stems: [diabet, insulin, داء السكري, السكري], neighbours: [maladies non transmissibles]}
+  - {id: cardiovasculaire, fr: [risque cardiovasculaire], ar: [أمراض القلب, القلب والشرايين], stems: [cardiovasc, القلب]}
+  - {id: asthme, fr: [asthme], ar: [الربو], stems: [asthm, ربو]}
+  - {id: bpco, fr: [BPCO, maladies respiratoires chroniques], ar: [الانسداد الرئوي, الأمراض التنفسية], stems: [bpco, respiratoires chroniques, الانسداد الرئوي], neighbours: [asthme, tabac]}
+  - {id: tuberculose, fr: [tuberculose, PNLAT], ar: [السل, داء السل], stems: [tubercul, antitubercul, pnlat, سل]}
+  - {id: vih, fr: [VIH, sida, PrEP], ar: [السيدا, فيروس نقص المناعة], stems: [vih, sida, السيدا, المناعه البشري]}
+  - {id: hepatites, fr: [hépatite virale], ar: [التهاب الكبد], stems: [hepatit, التهاب الكبد, الالتهاب الكبدي]}
+  - {id: ist, fr: [infections sexuellement transmissibles, IST], ar: [الأمراض المنقولة جنسيا], stems: [sexuellement, ist, جنسيا]}
+  - {id: planification-familiale, fr: [planification familiale, contraception], ar: [تنظيم الأسرة, منع الحمل], stems: [planification familiale, contracept, تنظيم الاسره, منع الحمل]}
+  - {id: grossesse, fr: [grossesse, consultation prénatale, santé maternelle], ar: [الحمل, المرأة الحامل, صحة الأم], stems: [grossesse, prenat, maternel, enceinte, الحوامل, الحامل]}
+  - {id: accouchement, fr: [accouchement, post-partum], ar: [الولادة, النفاس], stems: [accouchement, post-partum, postnatal, obstetric, نفاس]}
+  - {id: nouveau-ne, fr: [nouveau-né, néonatal], ar: [المولود الجديد, حديثي الولادة], stems: [nouveau-ne, neonat, المولود, حديثي الولاده]}
+  - {id: allaitement, fr: [allaitement maternel], ar: [الرضاعة الطبيعية], stems: [allait, رضاعه]}
+  - {id: pcime, fr: [PCIME, prise en charge intégrée de l'enfant, santé de l'enfant], ar: [صحة الطفل], stems: [pcime, integree de l'enfant, integree des maladies de l'enfant, صحه الطفل]}
+  - {id: vaccination, fr: [vaccination, calendrier vaccinal, PNI], ar: [التلقيح, اللقاح, التلقيح الإجباري], stems: [vaccin, تلقيح, لقاح]}
+  - {id: croissance, ambiguous: true, fr: [croissance, courbes de croissance, carnet de santé de l'enfant], ar: [نمو الطفل, الدفتر الصحي], stems: [croissance, carnet de sante, نمو الطفل, الدفتر الصحي]}
+  - {id: malnutrition, fr: [malnutrition, nutrition, obésité], ar: [سوء التغذية, التغذية, السمنة], stems: [malnutri, nutrition, obesite, سوء التغذيه, سمنه], broad: [aliment, تغذيه]}
+  - {id: anemie, fr: [anémie, carence en fer], ar: [فقر الدم], stems: [anemi, فقر الدم], neighbours: [programme national de nutrition, micronutriments]}
+  - {id: iode, fr: [iode, goitre, thyroïde], ar: [اليود, الغدة الدرقية], stems: [iode, goitre, thyroid, اليود, الدرقيه]}
+  - {id: diarrhee, fr: [diarrhée, déshydratation], ar: [الإسهال], stems: [diarrh, deshydrat, اسهال], neighbours: [PCIME]}
+  - {id: rougeole, fr: [rougeole, rubéole], ar: [الحصبة, بوحمرون], stems: [rougeole, rubeole, حصبه, بوحمرون]}
+  - {id: diphterie, fr: [diphtérie], ar: [الدفتيريا, الخناق], stems: [diphter, دفتيريا, الخناق]}
+  - {id: coqueluche, fr: [coqueluche], ar: [السعال الديكي], stems: [coqueluch, السعال الديكي], neighbours: [vaccination]}
+  - {id: grippe, fr: [grippe, infections respiratoires aiguës], ar: [الأنفلونزا], stems: [gripp, influenza, ira, respiratoires aigues, انفلونزا]}
+  - {id: rage, fr: [rage, vaccination antirabique], ar: [داء السعار, السعار], stems: [rage, antirabi, سعار]}
+  - {id: scorpion, fr: [piqûre de scorpion, envenimation], ar: [لسعات العقارب], stems: [scorpi, عقارب, عقرب]}
+  - {id: morsures, fr: [morsure, serpent, vipère], ar: [لدغات الأفاعي], stems: [morsure, serpent, vipere, ophidien, افاعي]}
+  - {id: intoxication, fr: [intoxication, antipoison, monoxyde de carbone], ar: [التسمم, مكافحة التسمم], stems: [intoxic, toxico, antipoison, monoxyde, تسمم]}
+  - {id: leishmaniose, fr: [leishmaniose], ar: [الليشمانيا, الليشمانيوز], stems: [leishman, ليشماني]}
+  - {id: paludisme, fr: [paludisme], ar: [الملاريا], stems: [palud, antipalud, ملاريا]}
+  - {id: brucellose, fr: [brucellose, zoonoses], ar: [الحمى المالطية, البروسيلا], stems: [brucell, zoonos, المالطيه, بروسيلا]}
+  - {id: bilharziose, fr: [bilharziose, schistosomiase], ar: [البلهارسيا], stems: [bilharz, schistosom, بلهارسيا]}
+  - {id: hygiene, fr: [hygiène hospitalière, infections associées aux soins], ar: [النظافة الاستشفائية, النظافة], stems: [hygien, infections associees, nosocom, نظافه]}
+  - {id: sterilisation, fr: [stérilisation, désinfection], ar: [التعقيم], stems: [sterilis, desinfect, تعقيم], neighbours: [hygiène hospitalière]}
+  - {id: dechets, ambiguous: true, fr: [déchets médicaux et pharmaceutiques], ar: [النفايات الطبية], stems: [dechet, نفايات]}
+  - {id: sante-mentale, fr: [santé mentale, psychiatrie, mhGAP], ar: [الصحة النفسية, الأمراض العقلية], stems: [sante mentale, mhgap, psychiatr, maladies mentales, نفسيه, العقليه]}
+  - {id: depression, fr: [dépression, suicide], ar: [الاكتئاب, الانتحار], stems: [depressi, suicid, اكتئاب, انتحار], neighbours: [santé mentale]}
+  - {id: epilepsie, fr: [épilepsie], ar: [الصرع], stems: [epilep, antiepilep, صرع]}
+  - {id: addictions, fr: [addictologie, tabac, drogues], ar: [الإدمان, التدخين, المخدرات], stems: [addict, tabac, tabag, drogue, ادمان, تدخين, مخدرات]}
+  - {id: violence, ambiguous: true, fr: [violence, femmes et enfants victimes de violence], ar: [العنف, ضحايا العنف], stems: [violence, العنف]}
+  - {id: handicap, fr: [handicap, réadaptation], ar: [الإعاقة, الأشخاص المعاقين], stems: [handicap, readapt, reeducation, اعاقه, معاق]}
+  - {id: personnes-agees, fr: [personnes âgées, gériatrie], ar: [المسنين, الأشخاص المسنين], stems: [personnes agees, personne agee, geriatr, مسنين]}
+  - {id: sante-scolaire, ambiguous: true, fr: [santé scolaire et universitaire, santé des jeunes], ar: [الصحة المدرسية, صحة الشباب], stems: [sante scolaire, scolaire, sante des jeunes, adolescent, الصحه المدرسيه, صحه الشباب]}
+  - {id: bucco-dentaire, fr: [santé bucco-dentaire, carie], ar: [صحة الفم, الأسنان], stems: [bucco, dentaire, carie, صحه الفم, اسنان]}
+  - {id: cancer-du-sein, fr: [cancer du sein], ar: [سرطان الثدي], stems: [cancer du sein, cancers du sein, سرطان الثدي]}
+  - {id: cancer-du-col, fr: [cancer du col de l'utérus, HPV], ar: [سرطان عنق الرحم], stems: [col uterin, col de l'uterus, cancer du col, hpv, عنق الرحم]}
+  - {id: cancer, fr: [cancer, PNPCC, registre des cancers], ar: [السرطان, داء السرطان], stems: [cancer, oncolog, tumeur, سرطان]}
+  - {id: douleur, fr: [douleur, soins palliatifs], ar: [الألم, العلاجات التلطيفية], stems: [douleur, palliat, تلطيفي]}
+  - {id: hemoglobinopathies, fr: [thalassémie, drépanocytose], ar: [الثلاسيميا], stems: [drepano, thalass, hemoglobinopath, hemophil, ثلاسيميا]}
+  - {id: reins, fr: [insuffisance rénale, dialyse], ar: [القصور الكلوي, تصفية الدم], stems: [renale, reins, dialyse, nephro, glomerul, كلوي, تصفيه الدم]}
+  - {id: antibiotiques, fr: [antibiotiques, résistance aux antimicrobiens], ar: [المضادات الحيوية], stems: [antibio, antimicrob, مضادات الحيويه, المضادات]}
+  - {id: medicaments-essentiels, fr: [médicaments essentiels], ar: [الأدوية الأساسية], stems: [medicaments essentiels, الادويه الاساسيه]}
+  - {id: certificats, ambiguous: true, fr: [certificat médical, certificat de décès], ar: [شهادة طبية, شهادة الوفاة], stems: [certificat, شهاده طبيه, شهاده الوفاه]}
+  - {id: mdo, fr: [maladies à déclaration obligatoire, MDO], ar: [التصريح الإجباري, الأمراض المعدية], stems: [maladies a declaration, declaration obligatoire, mdo, التصريح الاجباري]}
+  - {id: urgences, ambiguous: true, fr: [urgence, SAMU, premiers secours], ar: [المستعجلات, الإسعافات الأولية], stems: [urgence, samu, smur, premiers secours, مستعجلات, اسعاف]}
+  - {id: meningite, fr: [méningite], ar: [التهاب السحايا], stems: [mening, السحايا]}
+  - {id: hajj, fr: [conseils santé Hajj et Omra, pèlerins], ar: [صحة الحجاج], stems: [hajj, pelerin, حجاج]}
