@@ -7,7 +7,7 @@ Les documents du wiki rangés par **activité d'un centre de santé de niveau 1*
 
 ## Rôle du centre de santé
 
-- Le CS1 assure les consultations de médecine générale, les soins infirmiers, la santé de la mère et de l'enfant, le suivi des maladies chroniques, la santé des jeunes et la santé scolaire, et l'éducation pour la santé. Le CS2 ajoute les soins obstétricaux d'urgence de base, la biologie de base et l'échographie obstétricale. Source : [Décret n° 2-14-562 (offre de soins, loi-cadre 34-09)](documents/decret-n-2-14-562-du-24-juillet-2015-pris-pour-lapplication.md) · [version arabe](documents/2-14-562-34-09-decret-n-2-14-562.md) · [loi-cadre 34-09](documents/dahir-n-1-11-83-du-2-juillet-2011-portant-promulgation-de-la.md).
+- Le CS1 assure les consultations de médecine générale, les soins infirmiers, la santé de la mère et de l'enfant, le suivi des maladies chroniques, la santé des jeunes et la santé scolaire, et l'éducation pour la santé. Le CS2 ajoute les soins obstétricaux d'urgence de base, la biologie de base et l'échographie obstétricale. Source : [Décret n° 2-14-562 (offre de soins, loi-cadre 34-09)](documents/decret-n-2-14-562-du-24-juillet-2015-pris-pour-lapplication.md) · [version arabe](documents/2-14-562-34-09-decret-n-2-14-562.md) · [loi-cadre 34-09](documents/dahir-n-1-11-83-du-2-juillet-2011-portant-promulgation-de-la.md) (abrogée, remplacée par la [loi-cadre 06-22](documents/loi-cadre-06-22-systeme-national-de-sante-fr.md)).
 - Les fiches des programmes nationaux (immunisation, nutrition, PF, tuberculose, IST/sida, MNT, santé scolaire…) sont dans le thème [Organisation & stratégie](themes/organisation.md) et dans chaque thème.
 
 ## Vaccination (PNI)

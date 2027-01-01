@@ -1,6 +1,6 @@
 # search.md — how we found the documents
 
-_Last updated: 2026-12-31. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
+_Last updated: 2027-01-01. Linked from [CONTEXT.md](CONTEXT.md). Update this file after every search: what you tried, what it gave, what failed._
 
 The catalogue (`data/documents.yml`) was built with the methods below, ranked by yield. The **`source`** field of each entry says which method found it, so these counts can be recomputed at any time:
 
@@ -270,6 +270,7 @@ Some MSPS documents exist **only** on a partner's server, because the ministry u
 ### Health laws (2026-12-31, T081)
 - **What worked:** WebSearch with `allowed_domains=["adala.justice.gov.ma"]`, in Arabic as well as in French, gives direct PDF addresses; WebFetch reads many of them (dahir, BO number and date, repeal clauses) but keeps no file. `www.ammps.gov.ma/reglementation/lois` lists 13 laws with their PDFs, including law 27-26 of 2026.
 - **Adala's title « صيغة محينة » means an updated version** and gives its date: the 65-00 code there includes law 54-23 (29 January 2026). Its health section is `adala.justice.gov.ma/resources/43`; it did not answer WebFetch.
+- **Files (2027-01-01, with the owner's yes):** a one-off GitHub job on `inbox/2027-01-01-lois-sante` (never merged) downloaded from AMMPS and ONSSA; adala.justice.gov.ma and www.sgg.gov.ma time out from GitHub's servers. The owner's PC got all 7 Adala files on the first try.
 - **Refused:** adala, sgg, ammps to curl (network settings); most Bulletin officiel PDFs on sgg.gov.ma to WebFetch (robots.txt unreadable). BO n° 7178 opened once from a stored copy.
 - **The owner's nurse-exam folder** (about 165 files): 2 documents kept (law 09-21 in French, 2023 catch-up schedules), at least 6 already here; the rest is course notes, private exam summaries, past papers and draft bills whose final text is here. An internal steering-committee deck (February 2025) was left out: it was not published.
 - **Not found:** an official French text of laws 07-22, 08-22, 09-22 and 11-22.
