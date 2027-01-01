@@ -31,7 +31,7 @@ The two lines never mix: exams and contests stay out of the wiki.
 | Documents of the wiki | `msps-data` (public) | `data/documents.yml`, published as [`adresses.json`](https://achma-learning.github.io/msps-data/adresses.json) | wiki (green) |
 | Left out on purpose | `msps-data` (public) | `data/sharepoint_skipped.txt`, in `adresses.json` too | écarté (grey) |
 | Waiting for the owner's tick | `msps-data` (public) | the weekly issue, and `data/new-documents-waiting.jsonl` when it is full | en attente (yellow) |
-| Copies of the waiting files | `msps-waiting-room` (**private**) | `files/` and `list.csv`: the same documents as the line above, so the script does not need it | none |
+| Copies of the waiting files | `msps-waiting-room` (**private**) | `files/` and `list.csv` | en attente (yellow), with a link to the copy once GitHub is connected |
 | Saved HR documents | `drh-sante-docs` (**private**) | `data/fichiers.csv` and `data/fichiers-lies.csv`, also in its release `listes-drh` | archive DRH (purple) |
 
 ## Where to start

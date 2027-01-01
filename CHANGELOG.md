@@ -35,7 +35,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 
 ### Changed
 - `REPOSITORIES.md` says which list of saved documents lives in which repository, now that they are in three. `(#83)`
-- MSPS helper 1.3.0: « Connecter GitHub » reads the private DRH list with the sign-in already open in the owner's browser, then again by itself once a day; picking the files by hand was a chore. No password or token is kept. `(#83)`
+- MSPS helper 1.3.0: « Connecter GitHub » reads the lists of the two private repositories (DRH archive, waiting room) with the sign-in already open in the owner's browser, then again by itself once a day; picking the files by hand was a chore. If GitHub signs out, the last lists still serve and the panel says so. No password or token is kept. `(#83)`
 - MSPS helper 1.2.0: a 🔼 button in its window updates the script, with the same sign and words as the DRH userscript; the only ways were the extension's menu or waiting. `(#82)`
 - MSPS helper 1.1.0: the panel moves to the left, because it hid the DRH userscript, and folds into a small wiki icon; a color and a word tell where a document already is (wiki, DRH archive, waiting, left out, nowhere). The private DRH list is loaded by the owner from their computer, never published. `(#80)`
 - Internet Archive uploads: one try a week while it refuses us (it was 14 refused requests a day), then 40 documents a run, one every 5 minutes. `(#70, T041)`

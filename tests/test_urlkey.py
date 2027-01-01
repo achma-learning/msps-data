@@ -38,9 +38,9 @@ class TestKey(unittest.TestCase):
                              input=json.dumps(urls), capture_output=True, text=True, check=True).stdout
         self.assertEqual([(u, k) for u, k in zip(urls, json.loads(out)) if k != key(u)], [])
 
-    def run_js(self, name, arg):
+    def run_js(self, name, arg, *helpers):
         js = (ROOT / "docs/assets/msps-helper.user.js").read_text(encoding="utf-8")
-        fn = re.search(rf"  function {name}\(.*?\n  \}}\n", js, re.S).group(0)
+        fn = "".join(re.search(rf"  function {n}\(.*?\n  \}}\n", js, re.S).group(0) for n in (name, *helpers))
         return json.loads(subprocess.run(["node", "-e", fn + f"console.log(JSON.stringify({name}(JSON.parse(require('fs').readFileSync(0,'utf8')))))"],
                                          input=json.dumps(arg), capture_output=True, text=True, check=True).stdout)
 
@@ -56,8 +56,15 @@ class TestKey(unittest.TestCase):
     def test_userscript_reads_the_drh_list(self):
         csv = ("\ufefffichier,etat,octets,sha256,date,adresse\r\na.pdf,ok,1,f,2026-12-26,https://h.ma/a.pdf\r\n"
                'b.pdf,erreur 404,,,2026-12-26,https://h.ma/b.pdf\r\n"c,1.pdf",ok,1,f,2026-12-26,"https://h.ma/c,1.pdf"\r\n')
-        self.assertEqual(self.run_js("savedIn", csv), ["https://h.ma/a.pdf", "https://h.ma/c,1.pdf"])
-        self.assertEqual(self.run_js("savedIn", "autre,fichier\n1,2\n"), [])
+        self.assertEqual(self.run_js("savedIn", csv, "rowsOf"), ["https://h.ma/a.pdf", "https://h.ma/c,1.pdf"])
+        self.assertEqual(self.run_js("savedIn", "autre,fichier\n1,2\n", "rowsOf"), [])
+
+    @unittest.skipUnless(shutil.which("node"), "node not installed")
+    def test_userscript_reads_the_waiting_room(self):
+        csv = ('title,url,year,source,status,file,sha256,size,saved,last_error\n"Guide, ""A""",https://h.ma/a.pdf,,x,waiting,files/a.pdf,f,1,2027-01-01,\n'
+               "B,https://h.ma/b.pdf,,x,in the wiki,files/b.pdf,f,1,2027-01-01,\nC,https://h.ma/c.pdf,,x,waiting,,,,,2027-01-01: no answer\n")
+        self.assertEqual(self.run_js("roomIn", csv, "rowsOf"), [{"url": "https://h.ma/a.pdf", "title": 'Guide, "A"', "file": "files/a.pdf"},
+                                                                {"url": "https://h.ma/c.pdf", "title": "C", "file": ""}])
 
     def test_mirrors_and_duplicates_are_known(self):
         k = catalogue_keys([{"id": "a", "url": "https://x.ma/1.pdf", "mirrors": [{"url": "https://x.ma/2.pdf"}]},
