@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         MSPS helper
 // @namespace    https://github.com/achma-learning/msps-data
-// @version      1.4.0
+// @version      1.5.0
 // @description  Sur les sites du Ministère de la Santé (Maroc) : montre par une couleur et un mot où est déjà chaque document (wiki msps-data, archive DRH, en attente) et lesquels sont nouveaux, copie les nouveaux liens, cherche du nouveau dans les autres pages du site des RH, répare les liens « auth- ».
 // @author       achma-learning
 // @homepageURL  https://achma-learning.github.io/msps-data/recherche-avancee/
@@ -219,7 +219,7 @@
     waiting: ['en attente', '#5c3b00', '#ffe3a3', '#c98a00', 'Déjà trouvé : attend votre coche (copie dans msps-waiting-room)'],
     known: ['wiki', '#0b5d3b', '#e3f3ea', '#0b5d3b', 'Déjà dans le wiki msps-data : ouvrir sa page'],
     drh: ['archive DRH', '#fff', '#5b3fa8', '#5b3fa8', 'Déjà dans votre archive privée drh-sante-docs'],
-    dead: ['lien mort', '#444', '#fff', '#8a8a8a', 'Lien cassé sur le site du Ministère : l’archive DRH l’a déjà essayé, rien à enregistrer'],
+    dead: ['lien mort', '#444', '#fff', '#8a8a8a', 'Lien cassé sur le site du Ministère : rien à enregistrer'],
     unsure: ['DRH ?', '#5b3fa8', '#fff', '#5b3fa8', 'Document des RH : chargez la liste DRH pour savoir s’il est déjà dans votre archive'],
     skipped: ['écarté', '#444', '#e8e8e8', '#8a8a8a', 'Déjà vu, laissé hors du wiki'],
   };
@@ -238,13 +238,15 @@
     return text.length > 8 ? text : decodeURI(url).split('/').pop();
   };
 
+  let gone = new Set(GM_getValue('gone', []));   // links that the last search found broken (404)
+
   function stateOf(k, url) {
     if (list.known[k]) return 'known';
     if (waiting?.keys.has(k)) return 'waiting';
     if (DRH.test(new URL(url).hostname)) {
       if (!drhList()) return 'unsure';
       if (drhList().keys.has(k)) return 'drh';
-      if (drhList().dead.has(k)) return 'dead';
+      if (drhList().dead.has(k) || gone.has(k)) return 'dead';
     }
     return list.skippedSet.has(k) ? 'skipped' : roomList()[k] ? 'waiting' : 'new';
   }
@@ -296,6 +298,12 @@
     } catch { return { why: 'failed' }; }
   }
 
+  /* True only if the site says that the file does not exist. Asks for the headers, not the file. */
+  async function isGone(url, signal) {
+    if (new URL(url).origin !== location.origin) return false;
+    try { return (await fetch(url, { method: 'HEAD', credentials: 'same-origin', signal: AbortSignal.any([signal, AbortSignal.timeout(20000)]) })).status === 404; } catch { return false; }
+  }
+
   /* Reads the lists one after the other, with a pause: the server is fragile. Stops at the first refusal, or after 3 failures in a row. */
   async function searchSite(signal, progress) {
     const queue = [...START], asked = new Set(queue.map(n => n.toLowerCase())), docs = new Map(), failed = [];
@@ -318,7 +326,20 @@
       await new Promise(ok => setTimeout(ok, 400));
     }
     // only what is new is kept: it stays in the extension's storage, and leaves the list once it is saved
-    return { at: Date.now(), read, missing, stop, unread: [...failed, ...queue], total: docs.size, docs: [...docs.values()].filter(d => stateOf(key(d.url), d.url) === 'new') };
+    const before = gone;
+    gone = new Set();   // asked again each time: a file can come back
+    let fresh = [...docs].filter(([k, d]) => stateOf(k, d.url) === 'new');
+    if (stop) gone = before;
+    else if (fresh.length <= 30) {   // more than that: the archive's list is late, not the site's links
+      for (const [k, d] of fresh) {
+        if (signal.aborted) break;
+        if (await isGone(d.url, signal)) gone.add(k);
+        await new Promise(ok => setTimeout(ok, 400));
+      }
+    }
+    GM_setValue('gone', [...gone]);
+    fresh = fresh.filter(([k]) => !gone.has(k));
+    return { at: Date.now(), read, missing, stop, dead: gone.size, unread: [...failed, ...queue], total: docs.size, docs: fresh.map(([, d]) => d) };
   }
 
   /* An open book. Built node by node: Google refuses innerHTML. */
@@ -365,6 +386,7 @@
       say.replaceChildren(el('b', { textContent: docs.length ? plural(docs.length, 'nouveau fichier', 'nouveaux fichiers') : 'Aucun nouveau fichier' }),
         ` sur ${plural(last.read, 'page lue', 'pages lues')} (${new Date(last.at).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' })}). `,
         el('strong', { textContent: why }), last.unread.length ? el('span', { textContent: `${plural(last.unread.length, 'page non lue', 'pages non lues')}. `, title: last.unread.join('\n') }) : '',
+        last.dead ? `${plural(last.dead, 'lien mort laissé', 'liens morts laissés')} de côté. ` : '',
         last.missing ? `${plural(last.missing, 'lien du site ne mène', 'liens du site ne mènent')} à rien. ` : '', 'Seul le premier écran de chaque liste est lu.');
     };
     go.onclick = async () => {
@@ -378,10 +400,11 @@
       // a search cut short does not erase what the last one found
       if (result.stop) result.docs = [...new Map([...(GM_getValue('search', null)?.docs || []), ...result.docs].map(d => [d.url, d])).values()];
       if (result.read) GM_setValue('search', result);
+      rescan();
       show();
       if (!result.read) say.textContent = result.stop === 'user' ? 'Recherche arrêtée.' : result.stop === 'refused' ? 'Le site a refusé la première page : arrêt, sans insister.' : 'Le site ne répond pas. Réessayez plus tard.';
     };
-    return { section, show };
+    return { section, show, run: () => running || go.onclick() };
   }
 
   function makePanel() {
@@ -390,7 +413,7 @@
     const root = host.attachShadow({ mode: 'closed' });
     const css = new CSSStyleSheet();
     css.replaceSync(`
-      div { width: 292px; box-sizing: border-box; padding: 12px 14px; border-radius: 8px; border-left: 4px solid #b3001b;
+      div { width: 320px; box-sizing: border-box; padding: 12px 14px; border-radius: 8px; border-left: 4px solid #b3001b;
         background: #fff; color: #1d1d1d; box-shadow: 0 4px 22px rgba(0,0,0,.28); font: 14px/1.4 system-ui, sans-serif; }
       div.none { border-color: #0b5d3b; } div.unsure { border-color: #5b3fa8; }
       ul { list-style: none; margin: 8px 0 0; padding: 0; font-size: 13px; } li { margin: 4px 0; }
@@ -401,11 +424,13 @@
       ol { margin: 6px 0 0; padding: 0; list-style: none; max-height: 150px; overflow: auto; font-size: 13px; } ol li { margin: 0 0 6px; overflow-wrap: anywhere; } ol a { color: #b3001b; } ol span { color: #555; }
       button.site { border-color: #1a5fa0; color: #1a5fa0; }
       small a { color: #1a5fa0; }
-      p { margin: 0 74px 0 0; } b { font-size: 16px; } small { display: block; color: #555; font-size: 13px; }
+      p { margin: 0 132px 0 0; } b { font-size: 16px; } small { display: block; color: #555; font-size: 13px; }
       button { font: inherit; cursor: pointer; margin: 10px 6px 0 0; padding: 5px 10px; border: 1px solid #b3001b; border-radius: 5px; background: #fff; color: #b3001b; }
       button.main { background: #b3001b; color: #fff; }
       button.close, button.min, a.update { position: absolute; top: 6px; right: 8px; margin: 0; padding: 2px 7px; border: 0; color: #555; font-size: 17px; }
       button.min { right: 34px; } a.update { right: 60px; padding-top: 4px; font-size: 14px; text-decoration: none; }
+      button.again { position: absolute; top: 8px; right: 90px; width: 48px; height: 24px; margin: 0; padding: 0; border: 1.5px solid #1a5fa0; border-radius: 6px; font-size: 15px; line-height: 1; }
+      footer { margin-top: 10px; color: #666; font: 11px/1.3 ui-monospace, Consolas, Menlo, monospace; text-align: right; }
       button.icon { position: relative; display: block; width: 52px; height: 52px; margin: 0; padding: 5px 0 0; border: 0; border-radius: 13px;
         background: linear-gradient(#12805a, #0b5d3b); color: #fff; font: 600 11px/14px system-ui, sans-serif; text-align: center; box-shadow: 0 3px 12px rgba(0,0,0,.32); }
       button.icon svg { display: block; margin: 0 auto; }
@@ -455,11 +480,23 @@
     const site = makeSearch();
     const box = el('div', {}, el('p', {}, count), places, note, copy, next, github, drh, file, site.section,
       el('button', { className: 'close', textContent: '×', title: 'Fermer', ariaLabel: 'Fermer', onclick: () => host.remove() }));
+    // Everything again in one click: the public lists, the private ones, then, on the HR site, the search. Two buttons wide on purpose (owner).
+    const again = el('button', { className: 'again', textContent: '🔁', title: onDrhSite ? 'Actualiser les listes, puis chercher sur tout le site' : 'Actualiser les listes', ariaLabel: onDrhSite ? 'Actualiser les listes, puis chercher sur tout le site' : 'Actualiser les listes' });
+    again.onclick = async () => {
+      again.disabled = true;
+      for (const name of ['list', 'waiting', 'waiting-more']) if (GM_getValue(name, null)) GM_setValue(name, { ...GM_getValue(name, null), at: 0 });   // too old: asked again, but still there if the site does not answer
+      await readLists().then(rescan, () => {});
+      if (link().ok || (onDrhSite && !drhList())) await connect(false);
+      if (onDrhSite && drhList()) await site.run();
+      again.disabled = false; again.textContent = '✓';
+      setTimeout(() => { again.textContent = '🔁'; }, 1500);
+    };
     const min = el('button', { className: 'min', textContent: '–', title: 'Réduire', ariaLabel: 'Réduire', onclick: () => fold(true) });
     // A plain link: the extension recognises a .user.js file and opens its own update page. Same sign and words as the DRH userscript.
     const version = typeof GM_info === 'undefined' ? '' : ` (version installée : ${GM_info.script.version})`;
     const update = el('a', { className: 'update', textContent: '🔼', title: `Mettre à jour le script${version}`, ariaLabel: 'Mettre à jour le script', href: UPDATE, target: '_blank', rel: 'noopener noreferrer' });
-    box.append(update, min);
+    box.append(again, update, min);
+    if (typeof GM_info !== 'undefined') box.append(el('footer', { textContent: `MSPS helper v${GM_info.script.version}` }));
     /* Folded: a small icon like a phone app's, with the number of new documents. The choice is kept for the next pages. */
     const number = el('b'), icon = el('button', { className: 'icon', onclick: () => fold(false) }, bookIcon(), 'wiki', number);
     const fold = (small, click = true) => {
@@ -472,6 +509,8 @@
     next.onclick = () => {
       const all = fresh();
       jump = (jump + 1) % all.length;
+      // the document may be in a folded part of the page: unfold it
+      for (let node = all[jump].link; node; node = node.parentElement) if (getComputedStyle(node).display === 'none') node.style.display = 'revert';
       all[jump].link.scrollIntoView({ block: 'center' });
     };
     root.append(box, icon);
@@ -515,10 +554,13 @@
     panel.refresh();
   }
 
-  fixAuthLinks();
-  Promise.all([loadList(), loadWaiting().catch(() => null)]).then(([data, wait]) => {
+  const readLists = () => Promise.all([loadList(), loadWaiting().catch(() => null)]).then(([data, wait]) => {
     waiting = wait;
     list = { ...data, skippedSet: new Set(data.skipped) };
+  });
+
+  fixAuthLinks();
+  readLists().then(() => {
     scan();
     let timer;
     new MutationObserver(() => { clearTimeout(timer); timer = setTimeout(scan, 400); })
