@@ -57,16 +57,23 @@ Quatre numéros du Bulletin officiel portent d'autres textes récents. Ils nomme
 
 | Loi | Objet | Texte |
 |---|---|---|
-| **Loi 131-13** | Exercice de la médecine | [français](documents/loi-n-131-13-relative-a-l-exercice-de-la-medecine-bo-n-6344.md) · [arabe](documents/131-13-loi-n-131-13-arabe.md) |
+| **Loi 131-13** | Exercice de la médecine | [français](documents/loi-n-131-13-relative-a-l-exercice-de-la-medecine-bo-n-6344.md) · [arabe](documents/131-13-loi-n-131-13-arabe.md) · [arabe, version consolidée au 29 novembre 2023](documents/loi-131-13-exercice-medecine-version-novembre-2023-ar.md) |
 | **Loi 33-21** | Modifie la loi 131-13 (2021) | [français](documents/loi-33-21-modifiant-loi-131-13-exercice-medecine-fr.md) · [arabe](documents/loi-33-21-modifiant-loi-131-13-exercice-medecine-ar.md) |
 | **Loi 08-12** | Ordre national des médecins | [français](documents/la-loi-n-08-12-promulguee-par-le-dahir-n-1-13-16-du-13-03-20.md) · [arabe](documents/loi-08-12-ordre-national-medecins-ar.md) |
+| **Loi 045-26** | Modifie la loi 08-12 (2026) ; **pas encore en vigueur**, voir la note sous ce tableau | [arabe, BO n° 7533, pages 26 à 38](documents/loi-045-26-modifiant-loi-08-12-ordre-medecins-ar.md) · [loi 08-12 avec ces changements, arabe](documents/loi-08-12-ordre-medecins-version-aout-2026-ar.md) |
 | **Loi 07-05** | Ordre national des médecins dentistes | [français](documents/la-loi-n-07-05-relative-a-lordre-national-des-medecins-denti.md) |
 | **Loi 98-18** | Ordre national des pharmaciens (BO français n° 7280 du 7 mars 2024) ; remplace le [dahir de 1976](documents/dahir-portant-loi-n-1-75-453-du-25-hija-1396-17-decembre-197.md) à son entrée en vigueur | [français](documents/loi-98-18-ordre-national-pharmaciens-fr.md) · [arabe](documents/loi-98-18-ordre-national-pharmaciens-ar.md) |
-| **Loi 43-13** | Professions infirmières | [français](documents/dahir-1-16-82-du-22-juin-2016-portant-promulgation-de-la-loi.md) |
-| **Loi 44-13** | Sages-femmes | [français](documents/dahir-n-1-16-83-du-22-juin-2016-portant-promulgation-de-la-l.md) |
+| **Loi 43-13** | Professions infirmières | [français](documents/dahir-1-16-82-du-22-juin-2016-portant-promulgation-de-la-loi.md) · [arabe](documents/loi-43-13-professions-infirmieres-ar.md) |
+| **Loi 44-13** | Sages-femmes | [français](documents/dahir-n-1-16-83-du-22-juin-2016-portant-promulgation-de-la-l.md) · [arabe](documents/loi-44-13-sage-femme-ar.md) |
 | **Loi 45-13** | Kinésithérapeute, opticien, orthophoniste, orthoptiste, audioprothésiste, orthoprothésiste, psychomotricien, podologue (BO français n° 6892 du 18 juin 2020) | [français](documents/loi-45-13-professions-de-reeducation-fr.md) |
 | **Loi 12-01** | Laboratoires privés d'analyses | [français](documents/dahir-n-1-02-252-du-3-octobre-2002-portant-promulgation-de-l.md) |
 | **Loi 77-17** | Médecine légale (BO français n° 6962 du 18 février 2021) | [français](documents/loi-77-17-medecine-legale-fr.md) |
+
+!!! note "Loi 045-26 : l'Ordre des médecins va changer"
+    Publiée le 10 août 2026, elle n'entre en vigueur qu'à la publication du texte réglementaire prévu à l'article 38 de la loi 08-12 (article 8). Nous ne l'avons pas trouvé au 1er janvier 2027. Les élections des conseils régionaux et du conseil national doivent ensuite se tenir dans les neuf mois ; les conseils actuels restent en place jusque-là (article 6). Nous n'avons pas trouvé de version française.
+
+!!! note "Lois 131-13, 43-13 et 44-13 : des articles changés par la loi GST"
+    L'article 21 de la [loi 08-22](documents/1-23-50-08-22-loi-n-08-22.md) modifie plusieurs articles de ces lois, surtout sur l'exercice dans le privé : le groupement sanitaire territorial (GST) y remplace l'administration. Nos copies, même la version consolidée, ne contiennent pas ces changements. Un décret fixe la date de démarrage de chaque GST (article 23).
 
 **Textes d'application :** [statut des internes, décret royal 747-67, version à jour au 30 octobre 2025](documents/decret-royal-747-67-statut-internes-version-octobre-2025-ar.md) (arabe) · [guide de bonne exécution des analyses, arrêté 2598-10](documents/arrete-2598-10-guide-bonne-execution-analyses-fr.md) (français)
 

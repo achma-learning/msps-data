@@ -366,6 +366,9 @@ Some MSPS documents exist **only** on a partner's server, because the ministry u
 
 ### Health laws (2026-12-31, T081)
 - **What worked:** WebSearch with `allowed_domains=["adala.justice.gov.ma"]`, in Arabic as well as in French, gives direct PDF addresses; WebFetch reads many of them (dahir, BO number and date, repeal clauses) but keeps no file. `www.ammps.gov.ma/reglementation/lois` lists 13 laws with their PDFs, including law 27-26 of 2026.
+- **Laws of the health professions (2027-01-01, T104), through the owner's PC:** Adala has most of them in Arabic, one file per law, often « محينة ». The SGG keeps consolidated texts at `sgg.gov.ma/Portals/1/textesconsolides/<number>.pdf` (131_13 worked) and each bulletin at `sgg.gov.ma/BO/AR/…/BO_<n>_Ar.pdf`.
+  - **« محينة » does not mean « in force »:** Adala's 08-12 of 10 August 2026 already includes law 045-26, which waits for the text of article 38 of law 08-12 (none up to BO 7573, 28 December 2026). Look for that text at the next check.
+  - **« Consolidated » does not mean « complete »:** the SGG's 131-13 (November 2023) leaves out article 21 of law 08-22. Law 045-26 in French: not found.
 - **Adala's title « صيغة محينة » means an updated version** and gives its date: the 65-00 code there includes law 54-23 (29 January 2026). Its health section is `adala.justice.gov.ma/resources/43`; it did not answer WebFetch.
 - **Files (2027-01-01, with the owner's yes):** a one-off GitHub job on `inbox/2027-01-01-lois-sante` (never merged) downloaded from AMMPS and ONSSA; adala.justice.gov.ma and www.sgg.gov.ma time out from GitHub's servers. The owner's PC got all 7 Adala files on the first try.
 - **Refused:** adala, sgg, ammps to curl (network settings); most Bulletin officiel PDFs on sgg.gov.ma to WebFetch (robots.txt unreadable). BO n° 7178 opened once from a stored copy.

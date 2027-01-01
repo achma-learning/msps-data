@@ -41891,3 +41891,88 @@ documents:
   sha256: dac0904697fae08fb914a79e06bb5da42b150ed231a91f64b6cbcfc83fca7a0a
   archived: '2027-01-01'
   pages: 61
+- id: loi-045-26-modifiant-loi-08-12-ordre-medecins-ar
+  title: 'ظهير شريف رقم 1.26.66 بتنفيذ القانون رقم 045.26 بتغيير وتتميم القانون رقم 08.12 المتعلق بالهيئة الوطنية للطبيبات والأطباء (loi n° 045-26 modifiant la loi n° 08-12 relative à l''Ordre national des médecins, BO n° 7533, 10 août 2026)'
+  year: 2026
+  theme: reglementation
+  type: Loi / Dahir
+  source: SGG — Bulletin officiel
+  url: http://www.sgg.gov.ma/BO/AR/3111/2026/BO_7533_Ar.pdf
+  source_page: null
+  legal: true
+  note: 'Numéro entier du Bulletin officiel (176 pages) : la loi est aux pages 26 à 38 du PDF. Pas encore en vigueur au 1er janvier 2027 : son article 8 attend la publication du texte réglementaire prévu à l''article 38 de la loi 08-12, que nous n''avons pas trouvé. Pour lire la loi 08-12 avec ces changements, voir sa version à jour.'
+  lang: ar
+  original_sha256: 73c0841b234f54bf35b6e571a34ed8d2a4f97ed16d12fc91790de85a17279ff9
+  file: archive/reglementation/loi-045-26-modifiant-loi-08-12-ordre-medecins-ar.pdf
+  size: 5387164
+  sha256: 73c0841b234f54bf35b6e571a34ed8d2a4f97ed16d12fc91790de85a17279ff9
+  archived: '2027-01-01'
+  pages: 176
+- id: loi-08-12-ordre-medecins-version-aout-2026-ar
+  title: 'القانون رقم 08.12 المتعلق بالهيئة الوطنية للطبيبات والأطباء، صيغة محينة بتاريخ 10 أغسطس 2026 (loi n° 08-12 relative à l''Ordre national des médecins, version mise à jour au 10 août 2026, arabe)'
+  year: 2026
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/09/08/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.13.16%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2008.12%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9%20%D8%A7-1788872302913.pdf
+  source_page: null
+  legal: true
+  note: 'Version mise à jour par le ministère de la Justice : elle intègre déjà la loi 045-26, qui n''est pas encore en vigueur au 1er janvier 2027. Jusque-là, c''est le texte de 2013 qui s''applique.'
+  lang: ar
+  original_sha256: 4364fb326994b82dde3b0d5bc441f44cad6f882828084df54d9b53dbcc0cfd71
+  file: archive/reglementation/loi-08-12-ordre-medecins-version-aout-2026-ar.pdf
+  size: 833287
+  sha256: 4364fb326994b82dde3b0d5bc441f44cad6f882828084df54d9b53dbcc0cfd71
+  archived: '2027-01-01'
+  pages: 40
+- id: loi-131-13-exercice-medecine-version-novembre-2023-ar
+  title: 'القانون رقم 131.13 المتعلق بمزاولة مهنة الطب، صيغة موطدة بتاريخ 29 نوفمبر 2023 (loi n° 131-13 relative à l''exercice de la médecine, version consolidée au 29 novembre 2023, arabe)'
+  year: 2023
+  theme: reglementation
+  type: Loi / Dahir
+  source: SGG — Textes consolidés
+  url: http://www.sgg.gov.ma/Portals/1/textesconsolides/131_13.pdf
+  source_page: null
+  legal: true
+  note: 'Version consolidée par le Secrétariat général du gouvernement : elle intègre la loi 33-21, mais pas les changements de l''article 21 de la loi 08-22 (GST). Seul le Bulletin officiel fait foi.'
+  lang: ar
+  original_sha256: 0f56b2b32b572e6d3d3939a394903731c2c3572af5aadce473dcb60088bb8886
+  file: archive/reglementation/loi-131-13-exercice-medecine-version-novembre-2023-ar.pdf
+  size: 783107
+  sha256: 0f56b2b32b572e6d3d3939a394903731c2c3572af5aadce473dcb60088bb8886
+  archived: '2027-01-01'
+  pages: 52
+- id: loi-43-13-professions-infirmieres-ar
+  title: 'ظهير شريف رقم 1.16.82 بتنفيذ القانون رقم 43.13 المتعلق بمزاولة مهن التمريض (loi n° 43-13 relative à l''exercice des professions infirmières, BO n° 6480, 7 juillet 2016, arabe)'
+  year: 2016
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2024/09/20/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%201.16.82%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2043.13%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D9%85%D8%B2%D8%A7%D9%88%D9%84%D8%A9%20%D9%85%D9%87%D9%86%20%D8%A7%D9%84%D8%AA%D9%85%D8%B1%D9%8A%D8%B6-1726843163665.pdf
+  source_page: null
+  legal: true
+  note: 'Texte d''origine : il ne contient pas les changements de l''article 21 de la loi 08-22 (GST). La version française est aussi dans le wiki.'
+  lang: ar
+  original_sha256: b6307ecaa646eb7d4a7d48af95013378a875451531b4a4deffda035d07e30444
+  file: archive/reglementation/loi-43-13-professions-infirmieres-ar.pdf
+  size: 583665
+  sha256: b6307ecaa646eb7d4a7d48af95013378a875451531b4a4deffda035d07e30444
+  archived: '2027-01-01'
+  pages: 17
+- id: loi-44-13-sage-femme-ar
+  title: 'ظهير شريف رقم 1.16.83 بتنفيذ القانون رقم 44.13 المتعلق بمزاولة مهنة القبالة (loi n° 44-13 relative à l''exercice de la profession de sage-femme, BO n° 6480, 7 juillet 2016, arabe)'
+  year: 2016
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2024/09/20/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%201.16.83%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2044.13%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D9%85%D8%B2%D8%A7%D9%88%D9%84%D8%A9%20%D9%85%D9%87%D9%86%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D8%A7%D9%84%D8%A9-1726842995528.pdf
+  source_page: null
+  legal: true
+  note: 'Texte d''origine : il ne contient pas les changements de l''article 21 de la loi 08-22 (GST). La version française est aussi dans le wiki.'
+  lang: ar
+  original_sha256: 9a57a002d72a00c1c097abd6bf4a88da98fe2e3c96c49894bed5a9e23fe05327
+  file: archive/reglementation/loi-44-13-sage-femme-ar.pdf
+  size: 644653
+  sha256: 9a57a002d72a00c1c097abd6bf4a88da98fe2e3c96c49894bed5a9e23fe05327
+  archived: '2027-01-01'
+  pages: 18
