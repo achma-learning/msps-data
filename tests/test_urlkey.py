@@ -38,6 +38,27 @@ class TestKey(unittest.TestCase):
                              input=json.dumps(urls), capture_output=True, text=True, check=True).stdout
         self.assertEqual([(u, k) for u, k in zip(urls, json.loads(out)) if k != key(u)], [])
 
+    def run_js(self, name, arg):
+        js = (ROOT / "docs/assets/msps-helper.user.js").read_text(encoding="utf-8")
+        fn = re.search(rf"  function {name}\(.*?\n  \}}\n", js, re.S).group(0)
+        return json.loads(subprocess.run(["node", "-e", fn + f"console.log(JSON.stringify({name}(JSON.parse(require('fs').readFileSync(0,'utf8')))))"],
+                                         input=json.dumps(arg), capture_output=True, text=True, check=True).stdout)
+
+    @unittest.skipUnless(shutil.which("node"), "node not installed")
+    def test_userscript_reads_the_weekly_issue(self):
+        import new_documents as nd
+        recs = [{"title": "Guide [B] (2026)", "url": "https://www.sante.gov.ma/a (1).pdf", "source": "x"},
+                {"title": "Bulletin", "url": "https://www.sante.gov.ma/BEH-G&IRA.pdf", "source": "x", "tick": True}]
+        got = self.run_js("waitingIn", nd.render(recs, []))
+        self.assertEqual([key(u) for u in got], [key(r["url"]) for r in recs])
+
+    @unittest.skipUnless(shutil.which("node"), "node not installed")
+    def test_userscript_reads_the_drh_list(self):
+        csv = ("\ufefffichier,etat,octets,sha256,date,adresse\r\na.pdf,ok,1,f,2026-12-26,https://h.ma/a.pdf\r\n"
+               'b.pdf,erreur 404,,,2026-12-26,https://h.ma/b.pdf\r\n"c,1.pdf",ok,1,f,2026-12-26,"https://h.ma/c,1.pdf"\r\n')
+        self.assertEqual(self.run_js("savedIn", csv), ["https://h.ma/a.pdf", "https://h.ma/c,1.pdf"])
+        self.assertEqual(self.run_js("savedIn", "autre,fichier\n1,2\n"), [])
+
     def test_mirrors_and_duplicates_are_known(self):
         k = catalogue_keys([{"id": "a", "url": "https://x.ma/1.pdf", "mirrors": [{"url": "https://x.ma/2.pdf"}]},
                             {"id": "b", "url": "https://x.ma/3.pdf", "duplicate_of": "a"}])
