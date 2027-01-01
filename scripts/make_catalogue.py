@@ -61,6 +61,27 @@ def slug(s, n=60):
     s = re.sub(r"[^a-z0-9]+", "-", norm(s)).strip("-")
     return s[:n].rstrip("-") or "document"
 
+def entry(x, ids):
+    """Catalogue entry of a new link, with guessed `theme` and `type`, and an id that is not in `ids`."""
+    base = slug(x["title"]); i, n = base, 2
+    while i in ids:
+        i, n = f"{base}-{n}", n + 1
+    hay = x["title"] + " " + x["source"]
+    d = {"id": i, "title": x["title"], "year": x.get("year"),
+         "theme": guess(THEMES, hay, "organisation"),
+         "type": guess(TYPES, x["title"], "Document"),
+         "source": x["source"], "url": x["url"], "source_page": x.get("source_page")}
+    if x.get("legal"):  # from a legal-texts source (relevant-website.txt extra=legal)
+        d["legal"] = True
+        d["theme"] = "reglementation"
+        d["type"] = guess(LEGAL_TYPES, x["title"], "Texte juridique")
+    if d["type"] in ("Affiche / Dépliant", "Logigramme") or x.get("affiche"):
+        d["affiche"] = True  # made to be printed (tag "Affiche"); review short one-pagers by hand
+    for k in ("note", "publisher", "mirrors", "snapshot", "affiche", "guides2print"):
+        if x.get(k):
+            d[k] = x[k]
+    return d
+
 def main():
     data = yaml.safe_load(CAT.read_text(encoding="utf-8")) if CAT.exists() else {"documents": []}
     docs = data["documents"]
@@ -72,24 +93,8 @@ def main():
             x = json.loads(line)
             if x["url"] in by_url:
                 continue
-            base = slug(x["title"]); i, n = base, 2
-            while i in ids:
-                i, n = f"{base}-{n}", n + 1
-            ids.add(i)
-            hay = x["title"] + " " + x["source"]
-            d = {"id": i, "title": x["title"], "year": x["year"],
-                 "theme": guess(THEMES, hay, "organisation"),
-                 "type": guess(TYPES, x["title"], "Document"),
-                 "source": x["source"], "url": x["url"], "source_page": x["source_page"]}
-            if x.get("legal"):  # from a legal-texts source (relevant-website.txt extra=legal)
-                d["legal"] = True
-                d["theme"] = "reglementation"
-                d["type"] = guess(LEGAL_TYPES, x["title"], "Texte juridique")
-            if d["type"] in ("Affiche / Dépliant", "Logigramme") or x.get("affiche"):
-                d["affiche"] = True  # made to be printed (tag "Affiche"); review short one-pagers by hand
-            for k in ("note", "publisher", "mirrors", "snapshot", "affiche", "guides2print"):
-                if x.get(k):
-                    d[k] = x[k]
+            d = entry(x, ids)
+            ids.add(d["id"])
             docs.append(d); by_url[x["url"]] = d; added += 1
     CAT.parent.mkdir(exist_ok=True)
     CAT.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=200), encoding="utf-8")

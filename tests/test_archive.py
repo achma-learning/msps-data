@@ -4,7 +4,7 @@ Run from the repo root:  python3 -m unittest discover -s tests -v
 Needs: pyyaml, requests (pymupdf only for modified backups, which these tests do not use).
 """
 import csv, datetime, hashlib, io, os, sys, tempfile, unittest
-from contextlib import redirect_stdout
+from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 from unittest import mock
 
@@ -143,7 +143,7 @@ class MainLoop(unittest.TestCase):
                 mock.patch.object(up.signal, "signal"), \
                 mock.patch.dict(os.environ, {"IA_ACCESS_KEY": "AK", "IA_SECRET_KEY": "SK", "GITHUB_STEP_SUMMARY": ""}), \
                 redirect_stdout(io.StringIO()) as out:
-            up.main()
+            self.code = up.main()
         def rows(p):
             if not p.exists():
                 return {}
@@ -189,6 +189,21 @@ class MainLoop(unittest.TestCase):
         out, items, errors, _ = self.run_main(s, "--max-blocked", "60")
         self.assertIn("refused for more than 60 min in a row", out)   # 3 + 44 = 47, then +15 > 60
         self.assertEqual(items, {})
+        self.assertEqual(up.load_status()["result"], "refused")
+        self.assertEqual(self.code, 1)                       # a run that sent nothing turns the job red
+        with redirect_stdout(io.StringIO()) as n, redirect_stderr(io.StringIO()), mock.patch.object(sys, "argv", ["x", "--count"]):
+            up.main()
+        self.assertEqual(n.getvalue().strip(), "0")          # then a week of rest ...
+        with redirect_stdout(io.StringIO()) as n, mock.patch.object(sys, "argv", ["x", "--count", "--force"]):
+            up.main()
+        self.assertEqual(n.getvalue().strip(), "6")          # ... unless the owner asks
+        old = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
+        self.assertFalse(up.resting({"result": "refused", "last_try": old}))
+
+    def test_one_file_taken_reopens(self):
+        (self.root / "data/ia_status.tsv").write_text("result\tsince\tlast_try\nrefused\t2026-12-24\t2026-12-24\n")
+        self.run_main(FakeSession({}), "--limit", "1")
+        self.assertEqual((up.load_status()["result"], self.code), ("open", 0))
 
     def test_timeout_but_stored_counts_as_uploaded(self):
         s = FakeSession({"msps-maroc-doc0": ["timeout-stored"]})

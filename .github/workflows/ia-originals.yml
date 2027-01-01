@@ -1,8 +1,9 @@
 # Second home for the originals, independent of GitHub: one archive.org item per document
 # (msps-maroc-<id>), plus a Wayback Machine capture of each document's official MSPS address.
 # Runs twice a day and on demand (Actions → "Internet Archive: originals and Wayback captures" → Run workflow).
-# Each run works up to ~5 h at the pace archive.org's anti-spam check allows (it blocks for ~46 min after a
-# burst of uploads; ia_upload.py finds the pace by itself, see its docstring), saves its progress in data/ia_items.tsv,
+# Slow on purpose (owner, 2027-01-01): 40 documents a run at most, one every 5 minutes. While archive.org refuses
+# the account (data/ia_status.tsv), one try a week, and that run turns red: GitHub then warns by e-mail.
+# Each run saves its progress in data/ia_items.tsv,
 # data/ia_errors.tsv and data/wayback_saved.tsv (committed to main by the bot), then redeploys the wiki so
 # the new "Internet Archive" buttons show. Once everything is archived, a run finds nothing to do and ends
 # in a minute; new documents are picked up by the next run. The runs never overlap (concurrency group below).
@@ -13,11 +14,11 @@ on:
   workflow_dispatch:
     inputs:
       limit:
-        description: "Upload at most this many documents (0 = as many as the paced 5-hour run allows)."
-        default: "0"
+        description: "Upload at most this many documents (0 = as many as the 5-hour run allows)."
+        default: "40"
   schedule:
     - cron: "41 2 * * *"   # every day at 02:41 UTC (GitHub may start it hours late: 09:03 on 23 Dec. 2026)
-    - cron: "17 15 * * *"  # and at 15:17 UTC: each run is limited by its 5 h, not by work, so two runs ≈ twice as fast
+    - cron: "17 15 * * *"  # and at 15:17 UTC: two runs of 40 a day
 permissions:
   contents: write
   actions: write
@@ -41,7 +42,8 @@ jobs:
       - run: pip install --quiet internetarchive pymupdf pyyaml requests
       - name: Anything to upload?
         id: todo
-        run: echo "n=$(python3 scripts/ia_upload.py --count)" | tee -a "$GITHUB_OUTPUT"
+        env: { FORCE: "${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}" }
+        run: echo "n=$(python3 scripts/ia_upload.py --count $FORCE)" | tee -a "$GITHUB_OUTPUT"
       - name: Get the files (only when there is work)
         if: steps.todo.outputs.n != '0'
         run: git sparse-checkout disable
@@ -50,13 +52,14 @@ jobs:
         env:
           IA_ACCESS_KEY: "${{ secrets.IA_ACCESS_KEY }}"
           IA_SECRET_KEY: "${{ secrets.IA_SECRET_KEY }}"
-          LIMIT: "${{ inputs.limit || '0' }}"
-        run: python3 scripts/ia_upload.py --budget 290 --limit "$LIMIT"
+          LIMIT: "${{ inputs.limit || '40' }}"
+        # One file every 5 minutes; a refusal is retried once, 3 minutes later, then the run stops.
+        run: python3 scripts/ia_upload.py --budget 290 --limit "$LIMIT" --spacing 300 --min-spacing 300 --max-blocked 5
       - name: Save the list of items
         id: save
         if: always() && steps.todo.outputs.n != '0'
         run: |
-          bash scripts/commit_state.sh data/ia_items.tsv data/ia_errors.tsv "Internet Archive: update the list of uploaded originals"
+          bash scripts/commit_state.sh data/ia_items.tsv data/ia_errors.tsv data/ia_status.tsv "Internet Archive: update the list of uploaded originals"
   wayback:
     runs-on: ubuntu-latest
     timeout-minutes: 340

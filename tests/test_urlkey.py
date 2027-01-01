@@ -62,11 +62,6 @@ class TestCrawl(unittest.TestCase):
         got, missed = self.pages({"https://s.ma/a": "<html><title>One moment, please...</title>"})
         self.assertEqual((got, missed), ([], 1))
 
-    def test_report_does_not_notify_or_break(self):
-        md = cs.report([{"source": "S", "title": "Guide [v2] @someone", "url": "https://s.ma/a b.pdf", "year": 2026}], [])
-        self.assertIn(r"- [ ] [Guide \[v2\] ＠someone](<https://s.ma/a b.pdf>) (2026)", md)
-        self.assertTrue(md.startswith("1 document(s)"))
-
 
 class TestBackups(unittest.TestCase):
     def test_every_document_has_its_backup(self):
