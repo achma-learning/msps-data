@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         MSPS helper
 // @namespace    https://github.com/achma-learning/msps-data
-// @version      1.4.0
+// @version      1.4.1
 // @description  Sur les sites du Ministère de la Santé (Maroc) : montre par une couleur et un mot où est déjà chaque document (wiki msps-data, archive DRH, en attente) et lesquels sont nouveaux, copie les nouveaux liens, cherche du nouveau dans les autres pages du site des RH, répare les liens « auth- ».
 // @author       achma-learning
 // @homepageURL  https://achma-learning.github.io/msps-data/recherche-avancee/
@@ -219,7 +219,7 @@
     waiting: ['en attente', '#5c3b00', '#ffe3a3', '#c98a00', 'Déjà trouvé : attend votre coche (copie dans msps-waiting-room)'],
     known: ['wiki', '#0b5d3b', '#e3f3ea', '#0b5d3b', 'Déjà dans le wiki msps-data : ouvrir sa page'],
     drh: ['archive DRH', '#fff', '#5b3fa8', '#5b3fa8', 'Déjà dans votre archive privée drh-sante-docs'],
-    dead: ['lien mort', '#444', '#fff', '#8a8a8a', 'Lien cassé sur le site du Ministère : l’archive DRH l’a déjà essayé, rien à enregistrer'],
+    dead: ['lien mort', '#444', '#fff', '#8a8a8a', 'Lien cassé sur le site du Ministère : rien à enregistrer'],
     unsure: ['DRH ?', '#5b3fa8', '#fff', '#5b3fa8', 'Document des RH : chargez la liste DRH pour savoir s’il est déjà dans votre archive'],
     skipped: ['écarté', '#444', '#e8e8e8', '#8a8a8a', 'Déjà vu, laissé hors du wiki'],
   };
@@ -238,13 +238,15 @@
     return text.length > 8 ? text : decodeURI(url).split('/').pop();
   };
 
+  let gone = new Set(GM_getValue('gone', []));   // links that the last search found broken (404)
+
   function stateOf(k, url) {
     if (list.known[k]) return 'known';
     if (waiting?.keys.has(k)) return 'waiting';
     if (DRH.test(new URL(url).hostname)) {
       if (!drhList()) return 'unsure';
       if (drhList().keys.has(k)) return 'drh';
-      if (drhList().dead.has(k)) return 'dead';
+      if (drhList().dead.has(k) || gone.has(k)) return 'dead';
     }
     return list.skippedSet.has(k) ? 'skipped' : roomList()[k] ? 'waiting' : 'new';
   }
@@ -296,6 +298,12 @@
     } catch { return { why: 'failed' }; }
   }
 
+  /* True only if the site says that the file does not exist. Asks for the headers, not the file. */
+  async function isGone(url, signal) {
+    if (new URL(url).origin !== location.origin) return false;
+    try { return (await fetch(url, { method: 'HEAD', credentials: 'same-origin', signal: AbortSignal.any([signal, AbortSignal.timeout(20000)]) })).status === 404; } catch { return false; }
+  }
+
   /* Reads the lists one after the other, with a pause: the server is fragile. Stops at the first refusal, or after 3 failures in a row. */
   async function searchSite(signal, progress) {
     const queue = [...START], asked = new Set(queue.map(n => n.toLowerCase())), docs = new Map(), failed = [];
@@ -318,7 +326,20 @@
       await new Promise(ok => setTimeout(ok, 400));
     }
     // only what is new is kept: it stays in the extension's storage, and leaves the list once it is saved
-    return { at: Date.now(), read, missing, stop, unread: [...failed, ...queue], total: docs.size, docs: [...docs.values()].filter(d => stateOf(key(d.url), d.url) === 'new') };
+    const before = gone;
+    gone = new Set();   // asked again each time: a file can come back
+    let fresh = [...docs].filter(([k, d]) => stateOf(k, d.url) === 'new');
+    if (stop) gone = before;
+    else if (fresh.length <= 30) {   // more than that: the archive's list is late, not the site's links
+      for (const [k, d] of fresh) {
+        if (signal.aborted) break;
+        if (await isGone(d.url, signal)) gone.add(k);
+        await new Promise(ok => setTimeout(ok, 400));
+      }
+    }
+    GM_setValue('gone', [...gone]);
+    fresh = fresh.filter(([k]) => !gone.has(k));
+    return { at: Date.now(), read, missing, stop, dead: gone.size, unread: [...failed, ...queue], total: docs.size, docs: fresh.map(([, d]) => d) };
   }
 
   /* An open book. Built node by node: Google refuses innerHTML. */
@@ -365,6 +386,7 @@
       say.replaceChildren(el('b', { textContent: docs.length ? plural(docs.length, 'nouveau fichier', 'nouveaux fichiers') : 'Aucun nouveau fichier' }),
         ` sur ${plural(last.read, 'page lue', 'pages lues')} (${new Date(last.at).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' })}). `,
         el('strong', { textContent: why }), last.unread.length ? el('span', { textContent: `${plural(last.unread.length, 'page non lue', 'pages non lues')}. `, title: last.unread.join('\n') }) : '',
+        last.dead ? `${plural(last.dead, 'lien mort laissé', 'liens morts laissés')} de côté. ` : '',
         last.missing ? `${plural(last.missing, 'lien du site ne mène', 'liens du site ne mènent')} à rien. ` : '', 'Seul le premier écran de chaque liste est lu.');
     };
     go.onclick = async () => {
@@ -378,6 +400,7 @@
       // a search cut short does not erase what the last one found
       if (result.stop) result.docs = [...new Map([...(GM_getValue('search', null)?.docs || []), ...result.docs].map(d => [d.url, d])).values()];
       if (result.read) GM_setValue('search', result);
+      rescan();
       show();
       if (!result.read) say.textContent = result.stop === 'user' ? 'Recherche arrêtée.' : result.stop === 'refused' ? 'Le site a refusé la première page : arrêt, sans insister.' : 'Le site ne répond pas. Réessayez plus tard.';
     };
@@ -472,6 +495,8 @@
     next.onclick = () => {
       const all = fresh();
       jump = (jump + 1) % all.length;
+      // the document may be in a folded part of the page: unfold it
+      for (let node = all[jump].link; node; node = node.parentElement) if (getComputedStyle(node).display === 'none') node.style.display = 'revert';
       all[jump].link.scrollIntoView({ block: 'center' });
     };
     root.append(box, icon);
