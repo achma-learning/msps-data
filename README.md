@@ -150,7 +150,7 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
-**Search that finds more, with the latest version first (1 January 2027).** An audit of the site showed that finding things was its weak point. Now an older edition says « (ancienne version) » in the results and comes after the current one: « calendrier vaccinal » opens on the 2027 calendar instead of the 2016 one. « organes » also finds « d'organes » (18 results instead of 6), and the search loads about 65 % less. The search still reads titles and notes, not the text inside the PDFs: that is the next big step (T085 in [`TRAJECTORY.md`](./TRAJECTORY.md)).
+**Four health laws exist in Arabic only (1 January 2027).** « Les lois de la santé » now says that we found no official French text of laws 07-22, 08-22, 09-22 and 11-22, searching up to the issue of 14 December 2026, and how to check again. *Liens utiles* links the search engine used: Legimaroc, the full text of the Bulletin officiel since 1912.
 
 [Full changelog →](./CHANGELOG.md)
 

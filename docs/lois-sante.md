@@ -27,6 +27,9 @@ Les lois à connaître, par sujet. Chaque lien ouvre la page du texte dans ce wi
 | Loi-cadre 34-09 | **Abrogée** par l'article 34 de la loi-cadre 06-22. Le décret 2-14-562 sur l'offre de soins avait été pris pour l'appliquer | [français](documents/dahir-n-1-11-83-du-2-juillet-2011-portant-promulgation-de-la.md) · [arabe](documents/34-09-loi-n-34-09.md) · [décret 2-14-562](documents/decret-n-2-14-562-du-24-juillet-2015-pris-pour-lapplication.md) |
 | **Loi 70-13** | Centres hospitalo-universitaires (BO n° 6480 du 7 juillet 2016) ; son article 25 abroge la [loi 37-80](documents/la-loi-n-37-80-relative-aux-centres-hospitaliers.md) à la publication du texte prévu à l'article 5 | [français](documents/loi-70-13-centres-hospitalo-universitaires-fr.md) |
 
+!!! note "Lois 07-22, 08-22, 09-22 et 11-22 : texte arabe seulement"
+    Nous n'avons pas trouvé leur publication en français au Bulletin officiel (recherche du 1er janvier 2027, jusqu'au BO n° 7569 bis du 14 décembre 2026). Le texte à utiliser est donc l'arabe. La loi 10-22 n'est parue en français qu'en décembre 2025, deux ans après son dahir : les autres peuvent suivre. Pour vérifier : [recherche du SGG dans le texte des BO](http://www.sgg.gov.ma/legimaroc/).
+
 **Textes d'application** (en arabe) :
 
 - **GST (loi 08-22) :** [décret 2-23-1054](documents/decret-2-23-1054-application-loi-08-22-gst-ar.md) (conseil d'administration) · élection des représentants du personnel, [arrêté 2106-25](documents/arrete-2106-25-election-conseils-gst-ar.md), et des enseignants-chercheurs, [arrêté conjoint 2529-25](documents/arrete-conjoint-2529-25-election-enseignants-conseils-gst-ar.md) · [décrets 2-25-547 et 2-25-531](documents/decrets-2-25-547-et-2-25-531-gst-tanger-indemnites-ar.md) (démarrage du GST de Tanger-Tétouan-Al Hoceïma)
