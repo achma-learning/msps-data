@@ -45,10 +45,13 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - Weekly check: when it broke, it left no dated line, and two months of breakdown could have stopped every scheduled job. It now leaves one. `(#71, T100)`
 - The Internet Archive job stayed green when every upload was refused (13 runs from 25 to 31 December). It now turns red. `(#70, T041)`
 - Document pages and JSON/CSV exports showed the theme-bundle zip button and URLs even for the 753 documents absent from the 20 December release. The hook now checks `data/bundles.tsv`, which `bundles.yml` refreshes from each release's reports via `scripts/bundles_index.py`. `(#77, T089)`
+- The zips of 20 December lacked 753 documents. Rebuilt: `bundles-2027-01-01-2` holds all 2,449, and their zip buttons are back. `(#81, T089)`
 
 ---
 
 ## 2027-01-01
+
+**The 2026 law on the Order of physicians, and four Arabic texts (1 January 2027).** Law 045-26 (BO 7533) was missing. It is not in force yet, and the laws page says what it waits for. Added with it: law 08-12 updated to August 2026, laws 43-13 and 44-13 in Arabic, law 131-13 consolidated in 2023. The page also says which articles the GST law (08-22, article 21) changed, which none of these copies show. `(#79, T104)`
 
 **The essentials on one page (1 January 2027).** « [L'essentiel](https://achma-learning.github.io/msps-data/essentiel/) », second in the menu, lists 13 basic texts for new recruits and current staff: medicine, surgery, nursing, rights, on-call, sick leave, transfers. Each has a simple name in French and Arabic and one line to remember. A second page sets the French rules for doctors and nurses beside ours, for comparison. `(#78, T103)`
 
@@ -243,6 +246,7 @@ They sit on one page, **Documents → Guides2print**, sorted by theme with page 
 
 `TRAJECTORY.md` keeps the 10 latest finished tasks. The older ones come here, word for word, newest on top.
 
+- [x] **T084** — The files found with the new words (owner, 2027-01-01: « add the relevant file to our cause »): **30 documents** fetched by the owner's PC, checksums checked, read, catalogued: the 5 missing texts (GST, minister's powers), 24 more from Adala's list of 585 lines, the 2008 micronutrient review; 3 mirrors; linked on `docs/lois-sante.md`. Left out: 4 whole BO issues that name people (links only). data.gov.ma: nothing new · `(chat)`
 - [x] **T083** — Search words (owner, 2027-01-01: « update methode of search, with relevant words to our cause »): one list in French and Arabic, `data/search-words.yml`, used by `search_words.py`, `coverage.py` and `datagov_search.py`; method in `search.md`, table with links on *Chercher sur le web*. Titles found: 67 % → 83 %. `coverage.py` no longer counts « ministre » as IST. Research guide at the top of `search.md`: which methods brought useful documents · `(chat)`
 - [x] **T081** — Health laws (owner, 2026-12-31): page `docs/lois-sante.md` by subject, 14 documents (13 legal texts, 1 vaccination schedule); framework law 34-09 marked as repealed by 06-22. Not found: an official French text of laws 07-22, 08-22, 09-22, 11-22 · `(chat)`
 - [x] **T082** — ALCS and hepatitis data (owner, 2026-12-31; « i want to add links and snapshot of current data », 2027-01-01): links and the table « VIH et hépatites virales : lire les chiffres » on *Liens utiles*, testing centres on *Le centre de santé*; the ministry's 2019 hepatitis survey was already here. **No ALCS file in this public repo** (no reuse licence seen): the dated snapshot goes to the private `drh-sante-docs`, `alcs/2027-01-01/` · `(chat)`
