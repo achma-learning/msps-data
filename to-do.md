@@ -37,4 +37,4 @@ Done more broadly (2026-12-19): every document, large or not, gets its own Inter
 - **Synonyms, ready since 2027-01-01:** `data/search-words.yml` pairs French and Arabic words by theme and topic. Use it to widen a question (« rage » → « antirabique », `السعار`).
 - **What the website audit showed (2027-01-01, T086):** an agent can find a document but not read it: no text version exists, 1,568 of 2,419 documents have no note and 1,011 no page count. The site's own search has the same limit (« asthme », « metformine »: no result), so the keyword index can serve both.
 - **Two levels (owner, 2027-01-01), TRAJECTORY T085:** first a compact index, each file reduced to its name and keywords, for the quick search; then the full OCR text, only for the files it picked.
-Not now. Issue #15, TRAJECTORY T038. Builds on item 1's interactive copy (text layer + bookmarks as chunk boundaries).
+Not now. Issue #15, TRAJECTORY T038 (« Santé AI »). Builds on item 1's interactive copy (text layer + bookmarks as chunk boundaries).
