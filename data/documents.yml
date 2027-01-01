@@ -269,6 +269,9 @@ documents:
   lang: fr
   guides2print: true
   pages: 65
+  mirrors:
+  - url: https://www.unicef.org/morocco/media/4756/file/Guide%20AFFECTIONS%20RESPIRATOIRES%20DE%20L%20ENFANT%20(1).pdf.pdf
+    label: Copie UNICEF Maroc, fichier identique
 - id: guide-du-developpement-psychomoteur-de-la-petite-enfance
   title: Guide du Developpement Psychomoteur de la Petite Enfance
   year: 2024
@@ -39999,6 +40002,9 @@ documents:
   sha256: 5a05894741c0aeffe20bf6d27a12e29f82f487d9020c42b8fbe24b061ef2c1da
   archived: '2026-12-26'
   pages: 3
+  mirrors:
+  - url: https://adala.justice.gov.ma/api/uploads/2024/10/16/%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20%D8%A8%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D8%A7%D9%82%D8%AF%D9%8A%D9%86%20%D9%85%D8%B9%20%D9%88%D8%B2%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-1729072717055.pdf
+    label: Copie Adala (ministère de la Justice), texte seul
 - id: ammps-alerte-mesusage-corticoides-prise-de-poids-2026
   title: 'Alerte : dangers du mésusage des corticoïdes à des fins de prise de poids (AMMPS, 27 mars 2026)'
   year: 2026
@@ -41345,3 +41351,539 @@ documents:
   sha256: d18888420127a62098758a1445e522954200f759345fe29c07e322549d8091e7
   archived: '2027-01-01'
   pages: 25
+- id: decret-2-23-1054-application-loi-08-22-gst-ar
+  title: مرسوم رقم 2.23.1054 بتطبيق بعض أحكام القانون رقم 08.22 (décret n° 2-23-1054 du 24 mars 2025 pris pour l'application de la loi n° 08-22 relative aux groupements sanitaires territoriaux, BO n° 7393
+    du 7 avril 2025)
+  year: 2025
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/12/01/2.23.1054-1764600524368.pdf
+  source_page: null
+  legal: true
+  note: Composition du conseil d'administration des GST et autres règles d'application de la loi 08-22. Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 4e493802b432afc758be8912195844184ad0adbc782fea6b45e45c0615f7495a
+  file: archive/reglementation/decret-2-23-1054-application-loi-08-22-gst-ar.pdf
+  size: 1227779
+  sha256: 4e493802b432afc758be8912195844184ad0adbc782fea6b45e45c0615f7495a
+  archived: '2027-01-01'
+  pages: 6
+- id: decrets-2-25-547-et-2-25-531-gst-tanger-indemnites-ar
+  title: 'مرسومان رقم 2.25.547 و2.25.531 (décrets n° 2-25-547 et 2-25-531 du 15 juillet 2025 : date de démarrage du GST de Tanger-Tétouan-Al Hoceïma, et complément de rémunération des enseignants-chercheurs
+    en médecine, BO n° 7423 du 21 juillet 2025)'
+  year: 2025
+  theme: reglementation
+  type: Décret
+  source: Recherche web (agent IA)
+  url: https://www.mmsp.gov.ma/sites/default/files/publications/Decret_N_2-25-544_29072025.pdf
+  source_page: null
+  legal: true
+  publisher: Bulletin officiel (SGG)
+  mirrors:
+  - url: https://adala.justice.gov.ma/api/uploads/2026/05/12/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.25.547%20%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D9%81%D8%B9%D9%84%D9%8A%20%D9%84%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9.docx-1778585692751.pdf
+    label: Décret 2-25-547 seul, copie Adala (ministère de la Justice)
+  note: 'Extrait de 2 pages du Bulletin officiel, tel que publié par le ministère chargé de la fonction publique (le nom du fichier dit 2-25-544). La première page porte aussi la fin du décret 2-24-226.
+    Le numéro complet est au catalogue : decret-2-24-226-statut-type-professionnels-sante-gst.'
+  lang: ar
+  original_sha256: 3ac0b90ac1138623258afcb40e3946fbceb99b7d2a89c7aae8983b9b387c007c
+  file: archive/reglementation/decrets-2-25-547-et-2-25-531-gst-tanger-indemnites-ar.pdf
+  size: 107802
+  sha256: 3ac0b90ac1138623258afcb40e3946fbceb99b7d2a89c7aae8983b9b387c007c
+  archived: '2027-01-01'
+  pages: 2
+- id: arrete-2106-25-election-conseils-gst-ar
+  title: 'قرار رقم 2106.25 بتحديد شروط وكيفيات انتخاب بعض أعضاء مجالس إدارة المجموعات الصحية الترابية (arrêté n° 2106-25 du 1er septembre 2025 : élection des représentants du personnel aux conseils d''administration
+    des GST, BO n° 7459 du 24 novembre 2025)'
+  year: 2025
+  theme: reglementation
+  type: Arrêté
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/12/01/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%B1%D9%82%D9%85%202106.25%20%D8%B5%D8%A7%D8%B3%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7-1764602658235.pdf
+  source_page: null
+  legal: true
+  note: Représentants des médecins, médecins dentistes et pharmaciens, et des infirmiers et techniciens de santé. Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 7877d92f92291066fa2a67f1b6decec8b9e26fd96eb5d0f7fe9b8a3ef20b3ec0
+  file: archive/reglementation/arrete-2106-25-election-conseils-gst-ar.pdf
+  size: 534413
+  sha256: 7877d92f92291066fa2a67f1b6decec8b9e26fd96eb5d0f7fe9b8a3ef20b3ec0
+  archived: '2027-01-01'
+  pages: 8
+- id: arrete-conjoint-2529-25-election-enseignants-conseils-gst-ar
+  title: 'قرار مشترك رقم 2529.25 بتحديد شروط وكيفيات انتخاب ممثلي الأساتذة الباحثين في مجالس إدارة المجموعات الصحية الترابية (arrêté conjoint n° 2529-25 du 27 octobre 2025 : élection des enseignants-chercheurs
+    aux conseils des GST, BO n° 7459 du 24 novembre 2025)'
+  year: 2025
+  theme: reglementation
+  type: Arrêté
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/12/02/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%85%D8%B4%D8%AA%D8%B1%D9%83%20%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20%D9%88%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-1764664815253.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 83bdb6a2443908e4c7d44eae461186b4a18e47b159263ce8709b277194c98c3b
+  file: archive/reglementation/arrete-conjoint-2529-25-election-enseignants-conseils-gst-ar.pdf
+  size: 2522730
+  sha256: 83bdb6a2443908e4c7d44eae461186b4a18e47b159263ce8709b277194c98c3b
+  archived: '2027-01-01'
+  pages: 8
+- id: decret-2-24-989-attributions-ministre-sante-2024-ar
+  title: مرسوم رقم 2.24.989 يتعلق باختصاصات وزير الصحة والحماية الاجتماعية (décret n° 2-24-989 du 28 octobre 2024 relatif aux attributions du ministre de la Santé et de la Protection sociale, BO n° 7347
+    du 28 octobre 2024)
+  year: 2024
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2024/10/31/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.24.989%20%20%D9%8A%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%D8%A7%D8%AA%20%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-1730383245725.pdf
+  source_page: null
+  legal: true
+  note: Pour l'organisation du ministère, voir aussi le décret 2-25-615 du 25 février 2026. Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 7289ae8704bcd2274e7c900ef76700ecee5f4da391a9d4ef49b8ba0b2d968b2a
+  file: archive/reglementation/decret-2-24-989-attributions-ministre-sante-2024-ar.pdf
+  size: 563215
+  sha256: 7289ae8704bcd2274e7c900ef76700ecee5f4da391a9d4ef49b8ba0b2d968b2a
+  archived: '2027-01-01'
+  pages: 3
+- id: decret-2-26-340-mutations-professionnels-sante-gst-ar
+  title: 'مرسوم رقم 2.26.340 بتحديد كيفيات تطبيق أحكام المادة 24 من القانون رقم 09.22 (décret n° 2-26-340 du 23 juillet 2026 : mouvement (mutations) des professionnels de santé des groupements sanitaires
+    territoriaux, article 24 de la loi n° 09-22, BO n° 7530 du 30 juillet 2026)'
+  year: 2026
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/08/07/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.26.340%20%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%83%D9%8A%D9%81%D9%8A%D8%A7%D8%AA%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9%2024-1786103623609.pdf
+  source_page: null
+  legal: true
+  note: Mutations dans un même GST, entre GST, et entre les GST et l'administration centrale ou les organismes sous tutelle. Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 0a4f5a8bf359500086708a00e82c50018336e58344b13621103452de271189a8
+  file: archive/reglementation/decret-2-26-340-mutations-professionnels-sante-gst-ar.pdf
+  size: 1211903
+  sha256: 0a4f5a8bf359500086708a00e82c50018336e58344b13621103452de271189a8
+  archived: '2027-01-01'
+  pages: 6
+- id: decret-2-23-1055-application-loi-10-22-ammps-ar
+  title: مرسوم رقم 2.23.1055 بتطبيق أحكام القانون رقم 10.22 (décret n° 2-23-1055 du 23 juillet 2024 pris pour l'application de la loi n° 10-22 créant l'Agence marocaine des médicaments et des produits de
+    santé, BO n° 7322 du 1er août 2024)
+  year: 2024
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/12/18/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.23.1055%20%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2010.22-1766054886887.pdf
+  source_page: null
+  legal: true
+  note: Tutelle et conseil d'administration de l'AMMPS. Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 24db8f4c7d4aef2f2c3b7a2cbf6fdd472cec1a1144bdd72a0e08ec6bd49ac961
+  file: archive/reglementation/decret-2-23-1055-application-loi-10-22-ammps-ar.pdf
+  size: 255703
+  sha256: 24db8f4c7d4aef2f2c3b7a2cbf6fdd472cec1a1144bdd72a0e08ec6bd49ac961
+  archived: '2027-01-01'
+  pages: 3
+- id: decret-2-23-1056-application-loi-11-22-agence-sang-ar
+  title: مرسوم رقم 2.23.1056 بتطبيق بعض أحكام القانون رقم 11.22 (décret n° 2-23-1056 du 23 juillet 2024 pris pour l'application de la loi n° 11-22 créant l'Agence marocaine du sang et de ses dérivés, BO
+    n° 7322 du 1er août 2024)
+  year: 2024
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/12/16/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.23.1056%20%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A8%D8%B9%D8%B6%20%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2011.22%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82-1765877198655.pdf
+  source_page: null
+  legal: true
+  note: Tutelle et conseil d'administration de l'agence du sang. Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: f17aa5e5f6a10f582a53f881971fc45c9b270a35c86e0079cb8dc99d69c7759b
+  file: archive/reglementation/decret-2-23-1056-application-loi-11-22-agence-sang-ar.pdf
+  size: 265384
+  sha256: f17aa5e5f6a10f582a53f881971fc45c9b270a35c86e0079cb8dc99d69c7759b
+  archived: '2027-01-01'
+  pages: 3
+- id: decret-2-24-642-haute-autorite-sante-biens-ar
+  title: 'مرسوم رقم 2.24.642 بتطبيق أحكام المادة 32 من القانون رقم 07.22 (décret n° 2-24-642 du 27 janvier 2025 : biens mis à la disposition de la Haute autorité de la santé ou transférés par l''ANAM, article
+    32 de la loi n° 07-22, BO n° 7379 du 17 février 2025)'
+  year: 2025
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/05/12/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.24.642%20%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9%2032-1778599426402.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: e0fc63297fc52b332f0985beba2c620b231df72cbbd211312ae0270267de0b12
+  file: archive/reglementation/decret-2-24-642-haute-autorite-sante-biens-ar.pdf
+  size: 380931
+  sha256: e0fc63297fc52b332f0985beba2c620b231df72cbbd211312ae0270267de0b12
+  archived: '2027-01-01'
+  pages: 2
+- id: decret-2-24-643-conseil-haute-autorite-sante-ar
+  title: 'مرسوم رقم 2.24.643 بتحديد كيفيات تعيين أعضاء مجلس الهيئة العليا للصحة (décret n° 2-24-643 du 11 février 2025 : modalités de nomination des membres du conseil de la Haute autorité de la santé,
+    BO n° 7379 du 17 février 2025)'
+  year: 2025
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/05/15/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.24.643%20%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%83%D9%8A%D9%81%D9%8A%D8%A7%D8%AA%20%D8%AA%D8%B9%D9%8A%D9%8A%D9%86%20%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1%20%D9%85%D8%AC%D9%84%D8%B3%20%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7%20%D9%84%D9%84%D8%B5%D8%AD%D8%A9-1778835140810.pdf
+  source_page: null
+  legal: true
+  note: 'Règles de nomination seulement : aucune personne n''y est nommée. Copie mise en page par le ministère de la Justice.'
+  lang: ar
+  original_sha256: 9122f03e1146be85701304ea425e58318ce1991b71fa90a50a91b8f0d0fc7f50
+  file: archive/reglementation/decret-2-24-643-conseil-haute-autorite-sante-ar.pdf
+  size: 407281
+  sha256: 9122f03e1146be85701304ea425e58318ce1991b71fa90a50a91b8f0d0fc7f50
+  archived: '2027-01-01'
+  pages: 3
+- id: decret-2-26-28-visa-sanitaire-medicaments-ar
+  title: مرسوم رقم 2.26.28 يتعلق بالتأشيرة الصحية الخاصة بالأدوية المعدة للاستعمال البشري (décret n° 2-26-28 du 2 avril 2026 relatif au visa sanitaire des médicaments à usage humain, BO n° 7497 du 6 avril
+    2026)
+  year: 2026
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/05/05/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.26.28%20%D9%8A%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D8%AA%D8%A3%D8%B4%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%A8%D8%A7%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D8%A9-1777993978082.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 2daca07faa72e5c6a4b19fee1baddf7b190ad31c42aa2766fb954c9efe8997df
+  file: archive/reglementation/decret-2-26-28-visa-sanitaire-medicaments-ar.pdf
+  size: 281377
+  sha256: 2daca07faa72e5c6a4b19fee1baddf7b190ad31c42aa2766fb954c9efe8997df
+  archived: '2027-01-01'
+  pages: 6
+- id: arrete-861-26-application-decret-visa-sanitaire-ar
+  title: قرار رقم 861.26 بتطبيق مقتضيات المادتين 4 و8 من المرسوم رقم 2.26.28 (arrêté n° 861-26 du 23 avril 2026 pris pour l'application des articles 4 et 8 du décret n° 2-26-28 sur le visa sanitaire des
+    médicaments, BO n° 7503 du 27 avril 2026)
+  year: 2026
+  theme: reglementation
+  type: Arrêté
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/05/04/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%B1%D9%82%D9%85%20861.26%20%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%85%D9%82%D8%AA%D8%B6%D9%8A%D8%A7%D8%AA-1777896751864.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 0dd3278f0f0b9454deae9583aea40ef00b1c633a46952b522b73071a7c209b38
+  file: archive/reglementation/arrete-861-26-application-decret-visa-sanitaire-ar.pdf
+  size: 472108
+  sha256: 0dd3278f0f0b9454deae9583aea40ef00b1c633a46952b522b73071a7c209b38
+  archived: '2027-01-01'
+  pages: 4
+- id: decret-2-24-346-publicite-medicaments-ar
+  title: 'مرسوم رقم 2.24.346 بتطبيق أحكام المادتين 42 و44 من القانون رقم 17.04 (décret n° 2-24-346 du 5 décembre 2024 : publicité des médicaments, articles 42 et 44 de la loi n° 17-04, BO n° 7363 du 23
+    décembre 2024)'
+  year: 2024
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/12/23/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.24.346%20%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%AA%D9%8A%D9%86%2042%20%D9%8844-1766479907273.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 0b08e6bda51c88856f5c1a49766622270299a28593ef35e7d1d4d706ef61a413
+  file: archive/reglementation/decret-2-24-346-publicite-medicaments-ar.pdf
+  size: 322408
+  sha256: 0b08e6bda51c88856f5c1a49766622270299a28593ef35e7d1d4d706ef61a413
+  archived: '2027-01-01'
+  pages: 7
+- id: decret-2-07-1064-exercice-pharmacie-version-avril-2026-ar
+  title: مرسوم رقم 2.07.1064 يتعلق بمزاولة الصيدلة وإحداث الصيدليات والمؤسسات الصيدلية وفتحها، صيغة محينة بتاريخ 6 أبريل 2026 (décret n° 2-07-1064 du 9 juillet 2008 sur l'exercice de la pharmacie, version
+    à jour au 6 avril 2026)
+  year: 2026
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/04/20/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.07.1064%20%D8%B5%D8%A7%D8%AF%D8%B1%20%D9%81%D9%8A%205%20%D8%B1%D8%AC%D8%A8%201429-1776690747993.pdf
+  source_page: null
+  legal: true
+  note: Modifié par le décret 2-26-266 du 2 avril 2026 (BO n° 7497). La version française au catalogue est celle de 2008. Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: df0d59e9d578cc2f96aa096fca839dadaa8243dd73fe1177449d8208f5cd0d49
+  file: archive/reglementation/decret-2-07-1064-exercice-pharmacie-version-avril-2026-ar.pdf
+  size: 7249335
+  sha256: df0d59e9d578cc2f96aa096fca839dadaa8243dd73fe1177449d8208f5cd0d49
+  archived: '2027-01-01'
+  pages: 24
+- id: decret-2-13-852-prix-medicaments-version-aout-2026-ar
+  title: مرسوم رقم 2.13.852 يتعلق بشروط وكيفيات تحديد سعر بيع الأدوية للعموم، صيغة محينة بتاريخ 6 أغسطس 2026 (décret n° 2-13-852 du 18 décembre 2013 sur la fixation du prix public des médicaments, version
+    à jour au 6 août 2026)
+  year: 2026
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/08/13/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.13.852%20%D9%8A%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%B4%D8%B1%D9%88%D8%B7%20%D9%88%D9%83%D9%8A%D9%81%D9%8A%D8%A7%D8%AA%20%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D8%B3%D8%B9%D8%B1%20%D8%A8%D9%8A%D8%B9%20%D8%A7-1786629237373.pdf
+  source_page: null
+  legal: true
+  note: Modifié par le décret 2-25-631 du 23 juillet 2026 (BO n° 7532). La version française au catalogue est celle de 2013. Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: f4c60f296e680d812e25dd080c2b694c8cff553bcd3c4c3790e5a19c483b83dd
+  file: archive/reglementation/decret-2-13-852-prix-medicaments-version-aout-2026-ar.pdf
+  size: 847896
+  sha256: f4c60f296e680d812e25dd080c2b694c8cff553bcd3c4c3790e5a19c483b83dd
+  archived: '2027-01-01'
+  pages: 15
+- id: arrete-683-25-liste-produits-de-sante-ar
+  title: 'قرار رقم 683.25 بتحديد قائمة المنتجات الصحية غير المستلزمات الطبية والكواشف (arrêté n° 683-25 du 27 octobre 2025 : liste des produits de santé autres que les dispositifs médicaux et les réactifs,
+    BO n° 7457 du 17 novembre 2025)'
+  year: 2025
+  theme: reglementation
+  type: Arrêté
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/12/01/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%B1%D9%82%D9%85%20683.25-1764602308419.pdf
+  source_page: null
+  legal: true
+  note: Pris pour l'application de l'article 3 du décret 2-23-1055 (AMMPS). Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 8b65c8643fa4f3cb0139be8abe75c60ed8f73dbfc684686cf69fcb874bbf15b9
+  file: archive/reglementation/arrete-683-25-liste-produits-de-sante-ar.pdf
+  size: 273595
+  sha256: 8b65c8643fa4f3cb0139be8abe75c60ed8f73dbfc684686cf69fcb874bbf15b9
+  archived: '2027-01-01'
+  pages: 3
+- id: arrete-629-26-maintenance-dispositifs-medicaux-ar
+  title: 'قرار رقم 629.26 بتحديد لائحة المستلزمات الطبية المعنية بإجبارية الصيانة (arrêté n° 629-26 du 19 mars 2026 : dispositifs médicaux soumis à la maintenance obligatoire, BO n° 7553 du 19 octobre 2026)'
+  year: 2026
+  theme: reglementation
+  type: Arrêté
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/10/23/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%B1%D9%82%D9%85%20629.26%20%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-1792755028415.pdf
+  source_page: null
+  legal: true
+  note: Pris pour l'application de l'article 11 du décret 2-14-607 (loi 84-12). Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 8f5349cc6542f5b96e12a09b8daa7355c073924fa8b915ea862f33fb23256934
+  file: archive/reglementation/arrete-629-26-maintenance-dispositifs-medicaux-ar.pdf
+  size: 251824
+  sha256: 8f5349cc6542f5b96e12a09b8daa7355c073924fa8b915ea862f33fb23256934
+  archived: '2027-01-01'
+  pages: 3
+- id: arrete-630-26-dispositifs-medicaux-usages-renoves-ar
+  title: 'قرار رقم 630.26 بتطبيق مقتضيات المادة 7 من المرسوم رقم 2.14.607 (arrêté n° 630-26 du 19 mars 2026 : âge et classes des dispositifs médicaux usagés ou rénovés qui peuvent être enregistrés, BO n°
+    7527 du 20 juillet 2026)'
+  year: 2026
+  theme: reglementation
+  type: Arrêté
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/07/28/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%B1%D9%82%D9%85%20630.26%20%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%85%D9%82%D8%AA%D8%B6%D9%8A%D8%A7%D8%AA-1785245497020.pdf
+  source_page: null
+  legal: true
+  note: Pris pour l'application de l'article 7 du décret 2-14-607 (loi 84-12). Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: bd2b773fc112de6a9b1c1570737133bfef76d6c36b8fc69e2a4b4f56732c4a78
+  file: archive/reglementation/arrete-630-26-dispositifs-medicaux-usages-renoves-ar.pdf
+  size: 266265
+  sha256: bd2b773fc112de6a9b1c1570737133bfef76d6c36b8fc69e2a4b4f56732c4a78
+  archived: '2027-01-01'
+  pages: 4
+- id: decret-2-24-729-liberation-officielle-lot-fr
+  title: Décret n° 2-24-729 du 30 septembre 2024 fixant les conditions et les modalités d'octroi du certificat de libération officielle du lot (BO n° 7340 du 3 octobre 2024)
+  year: 2024
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/12/04/d%C3%A9cret%202-24-729%20fixant%20les%20conditions%20d%27octroi%20du%20certificat%20de%20lib%C3%A9ration%20du%20lot-1764836536139.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: fr
+  original_sha256: 622bfb7df9ce56858337bca5dd61b4d3808280a0c092b51f814e22eba5aad7f9
+  file: archive/reglementation/decret-2-24-729-liberation-officielle-lot-fr.pdf
+  size: 323190
+  sha256: 622bfb7df9ce56858337bca5dd61b4d3808280a0c092b51f814e22eba5aad7f9
+  archived: '2027-01-01'
+  pages: 6
+- id: decret-2-18-879-commission-nationale-pharmacovigilance-fr
+  title: Décret n° 2-18-879 du 29 mars 2021 fixant les attributions, la composition et les modalités de fonctionnement de la Commission nationale de pharmacovigilance
+  year: 2021
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/03/11/DCRETN~1.PDF-1773228993596.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: fr
+  original_sha256: aef2f1970b7f3c212495827abde3f0990a75a9dc7ed719d30680942ed85bd48e
+  file: archive/reglementation/decret-2-18-879-commission-nationale-pharmacovigilance-fr.pdf
+  size: 313002
+  sha256: aef2f1970b7f3c212495827abde3f0990a75a9dc7ed719d30680942ed85bd48e
+  archived: '2027-01-01'
+  pages: 6
+- id: arrete-1131-13-analyses-orientation-pharmaciens-fr
+  title: Arrêté n° 1131-13 du 2 avril 2013 fixant la liste des analyses d'orientation clinique pouvant être pratiquées par les pharmaciens d'officine (BO n° 6158 du 6 juin 2013)
+  year: 2013
+  theme: reglementation
+  type: Arrêté
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/12/03/Arr%C3%AAt%C3%A9%20du%20ministre%20de%20la%20sante%20n%C2%BA%201131-13%20du%2021%20joumada%20I%201434%20%282%20avril%202013%29%20fixant%20la%20liste%20des%20analyses%20d%27orientation%20clinique%20pouvant%20%C3%AAtre%20p-1796310766838.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: fr
+  original_sha256: 66a56882282337603e63837d2cdb77c95be01ed987a8a494dae15e71f57f6ebf
+  file: archive/reglementation/arrete-1131-13-analyses-orientation-pharmaciens-fr.pdf
+  size: 306496
+  sha256: 66a56882282337603e63837d2cdb77c95be01ed987a8a494dae15e71f57f6ebf
+  archived: '2027-01-01'
+  pages: 3
+- id: arrete-2598-10-guide-bonne-execution-analyses-fr
+  title: Arrêté n° 2598-10 du 7 septembre 2010 relatif au guide de bonne exécution des analyses de biologie médicale (BO n° 5892 du 18 novembre 2010)
+  year: 2010
+  theme: reglementation
+  type: Arrêté
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/09/17/Arr%C3%AAt%C3%A9%20de%20la%20ministre%20de%20la%20sant%C3%A9%20n%C2%B0%202598-10%20relatif%20au%20guide%20de%20bonne%20ex%C3%A9cution%20des%20analyses%20de%20biologie%20m%C3%A9dicale-1789639273466.pdf
+  source_page: null
+  legal: true
+  note: Le guide est annexé à l'arrêté. Copie mise en page par le ministère de la Justice.
+  lang: fr
+  original_sha256: 0863cc9dea3d28c07c17006e235b833f1403c5806488eaaab866cbc5e8a33ca1
+  file: archive/reglementation/arrete-2598-10-guide-bonne-execution-analyses-fr.pdf
+  size: 241549
+  sha256: 0863cc9dea3d28c07c17006e235b833f1403c5806488eaaab866cbc5e8a33ca1
+  archived: '2027-01-01'
+  pages: 18
+- id: decret-royal-747-67-statut-internes-version-octobre-2025-ar
+  title: مرسوم ملكي رقم 747.67 بشأن النظام الأساسي للداخليين في مستشفيات الصحة العمومية، صيغة محينة بتاريخ 30 أكتوبر 2025 (décret royal n° 747-67 du 27 février 1968 portant statut des internes des hôpitaux,
+    version à jour au 30 octobre 2025)
+  year: 2025
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/12/30/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D9%85%D9%84%D9%83%D9%8A%20%D8%B1%D9%82%D9%85%20747.67%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2028%20%D8%B0%D9%8A%20%D8%A7%D9%84%D9%82%D8%B9%D8%AF%D8%A9%201387-1767090591766.pdf
+  source_page: null
+  legal: true
+  note: Comprend la dernière modification, du 16 octobre 2025 (BO n° 7452 du 30 octobre 2025). Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: e40cc8dd306fefad8264b727bc0fd780fdc20464bdf8869cf6f2a530bee9c860
+  file: archive/reglementation/decret-royal-747-67-statut-internes-version-octobre-2025-ar.pdf
+  size: 2888567
+  sha256: e40cc8dd306fefad8264b727bc0fd780fdc20464bdf8869cf6f2a530bee9c860
+  archived: '2027-01-01'
+  pages: 9
+- id: decret-2-20-326-recherche-biomedicale-version-mai-2026-ar
+  title: مرسوم رقم 2.20.326 بتطبيق القانون رقم 28.13 المتعلق بحماية الأشخاص المشاركين في الأبحاث البيوطبية، صيغة محينة بتاريخ 4 ماي 2026 (décret n° 2-20-326 du 5 avril 2021 pris pour l'application de la
+    loi n° 28-13 sur la recherche biomédicale, version à jour au 4 mai 2026)
+  year: 2026
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/05/13/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.20.326%20%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2028.13-1778681021696.pdf
+  source_page: null
+  legal: true
+  note: Modifié par le décret 2-26-223 du 30 avril 2026 (BO n° 7505). Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 7b5c0e04eb4304b2f04c8e174d51922d777924da64fc83f75b5ec3245af6832f
+  file: archive/reglementation/decret-2-20-326-recherche-biomedicale-version-mai-2026-ar.pdf
+  size: 700366
+  sha256: 7b5c0e04eb4304b2f04c8e174d51922d777924da64fc83f75b5ec3245af6832f
+  archived: '2027-01-01'
+  pages: 17
+- id: loi-60-22-amo-sans-activite-version-aout-2024-ar
+  title: القانون رقم 60.22 المتعلق بنظام التأمين الإجباري الأساسي عن المرض الخاص بالأشخاص القادرين على تحمل واجبات الاشتراك الذين لا يزاولون أي نشاط، صيغة محينة بتاريخ 22 أغسطس 2024 (loi n° 60-22 sur l'AMO
+    des personnes capables de cotiser et sans activité, version à jour au 22 août 2024)
+  year: 2024
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/06/22/%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2060.22%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-1782136457769.pdf
+  source_page: null
+  legal: true
+  note: Comprend la loi 21-24 (dahir n° 1-24-34 du 24 juillet 2024, BO n° 7328). Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: c45fcc29b6ed0575d9b3118050f9561cd40084453ae56670cf539f89a421a860
+  file: archive/reglementation/loi-60-22-amo-sans-activite-version-aout-2024-ar.pdf
+  size: 2912598
+  sha256: c45fcc29b6ed0575d9b3118050f9561cd40084453ae56670cf539f89a421a860
+  archived: '2027-01-01'
+  pages: 8
+- id: decret-2-22-1075-carte-personne-handicap-ar
+  title: مرسوم رقم 2.22.1075 يتعلق بمنح بطاقة شخص في وضعية إعاقة (décret n° 2-22-1075 du 27 janvier 2025 relatif à la carte de personne en situation de handicap, BO n° 7376 du 6 février 2025)
+  year: 2025
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/06/26/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.22.1075%20%20%D9%8A%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D9%85%D9%86%D8%AD%20%D8%A8%D8%B7%D8%A7%D9%82%D8%A9%20%D8%B4%D8%AE%D8%B5%20%D9%81%D9%8A%20%D9%88%D8%B6%D8%B9%D9%8A%D8%A9%20%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-1782462801213.pdf
+  source_page: null
+  legal: true
+  note: 'Pris pour l''application de l''article 23 de la loi-cadre 97-13 : dossier, évaluation, délivrance de la carte. Copie mise en page par le ministère de la Justice.'
+  lang: ar
+  original_sha256: 24dfc58ded8e0d874d1c85db7853a488fe5c46f7089a8dd1d7adef4a4151d454
+  file: archive/reglementation/decret-2-22-1075-carte-personne-handicap-ar.pdf
+  size: 304655
+  sha256: 24dfc58ded8e0d874d1c85db7853a488fe5c46f7089a8dd1d7adef4a4151d454
+  archived: '2027-01-01'
+  pages: 7
+- id: loi-cadre-97-13-droits-personnes-handicap-fr
+  title: Dahir n° 1-16-52 du 27 avril 2016 portant promulgation de la loi-cadre n° 97-13 relative à la protection et à la promotion des droits des personnes en situation de handicap
+  year: 2016
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/07/21/DAHIR%20N%C2%B01-16-52%20%20LA%20LOI-CADRE%20N%C2%B0%2097-13%20PERSONNES%20EN%20SITUATION%20DE%20HANDICAP%20%281%29-1784645254594.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: fr
+  original_sha256: 63d47b4217ab5c53ac6b0acd47790983129c6df51b458f39dd64ef8426c0ddf4
+  file: archive/reglementation/loi-cadre-97-13-droits-personnes-handicap-fr.pdf
+  size: 595833
+  sha256: 63d47b4217ab5c53ac6b0acd47790983129c6df51b458f39dd64ef8426c0ddf4
+  archived: '2027-01-01'
+  pages: 12
+- id: decret-2-22-831-sel-alimentaire-fr
+  title: Décret n° 2-22-831 du 21 mars 2024 relatif à la qualité et la sécurité sanitaire du sel alimentaire (BO n° 7288 du 4 avril 2024)
+  year: 2024
+  theme: reglementation
+  type: Décret
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2024/07/19/D%C3%A9cret%20relatif%20%C3%A0%20la%20qualit%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20sanitaire%20du%20sel%20alimentaire-1721388188273.pdf
+  source_page: null
+  legal: true
+  note: Pris pour l'application de la loi 28-07. À lire avec les textes sur l'iodation du sel. Copie mise en page par le ministère de la Justice.
+  lang: fr
+  original_sha256: c0fcc6040f70905228b98aeafd6cbf67bb1c7641cb2d18dffc28c8d796579183
+  file: archive/reglementation/decret-2-22-831-sel-alimentaire-fr.pdf
+  size: 631139
+  sha256: c0fcc6040f70905228b98aeafd6cbf67bb1c7641cb2d18dffc28c8d796579183
+  archived: '2027-01-01'
+  pages: 7
+- id: arrete-1255-25-modele-permis-inhumer-ar
+  title: قرار لوزير الداخلية رقم 1255.25 المتعلق بتحديد نموذج رخصة الدفن (arrêté du ministre de l'Intérieur n° 1255-25 du 13 mai 2025 fixant le modèle du permis d'inhumer, BO n° 7482 du 12 février 2026)
+  year: 2025
+  theme: reglementation
+  type: Arrêté
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/03/13/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9%20%D8%B1%D9%82%D9%85%201255.25%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%B1%D8%AE%D8%B5%D8%A9%20%D8%A7%D9%84%D8%AF%D9%81%D9%86-1773403890365.pdf
+  source_page: null
+  legal: true
+  note: Pris pour l'application du décret 2-22-218 sur la constatation du décès ; voir aussi les arrêtés 1250-25 à 1253-25. Copie mise en page par le ministère de la Justice.
+  lang: ar
+  original_sha256: 1fb5218dbfd2abc607fd47ae9d61af54bde97f295deef07fbc761761b6999882
+  file: archive/reglementation/arrete-1255-25-modele-permis-inhumer-ar.pdf
+  size: 250088
+  sha256: 1fb5218dbfd2abc607fd47ae9d61af54bde97f295deef07fbc761761b6999882
+  archived: '2027-01-01'
+  pages: 3
+- id: strategies-lutte-carences-micronutriments-etat-des-lieux-2008
+  title: 'Les stratégies de lutte contre les carences en micronutriments au Maroc : état des lieux et perspectives (juillet 2008)'
+  year: 2008
+  theme: nutrition
+  type: Rapport
+  source: Recherche web (agent IA)
+  url: https://evaluationreports.unicef.org/GetDocument?documentID=4978&fileID=29633
+  source_page: null
+  publisher: MSPS
+  note: 'Anémie ferriprive, vitamine A, iode, vitamine D : fréquence des carences, supplémentation, fortification de la farine, de l''huile, du lait et du sel. Rapport du ministère de la Santé, trouvé dans
+    la base d''évaluations de l''UNICEF. Document ancien : pour l''histoire du programme, pas pour les doses.'
+  lang: fr
+  original_sha256: dac0904697fae08fb914a79e06bb5da42b150ed231a91f64b6cbcfc83fca7a0a
+  file: archive/nutrition/strategies-lutte-carences-micronutriments-etat-des-lieux-2008.pdf
+  size: 448895
+  sha256: dac0904697fae08fb914a79e06bb5da42b150ed231a91f64b6cbcfc83fca7a0a
+  archived: '2027-01-01'
+  pages: 61
