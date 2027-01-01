@@ -150,7 +150,7 @@ First snapshot: [msps-data-maroc-snapshot-2026-12-20](https://archive.org/detail
 
 ## What's new
 
-**Better search words (1 January 2027).** « Chercher sur le web » now says which words to search, in French and Arabic: santé, sanitaire, médical, professionnels de santé, établissements, médicaments, assurance maladie and their neighbours, each with a ready Google link. The same list ([`data/search-words.yml`](./data/search-words.yml)) drives the search scripts: it finds 83 % of our own titles, against 67 % before.
+**Better search words (1 January 2027).** « Chercher sur le web » now says which words to search, in French and Arabic: santé, sanitaire, médical, professionnels de santé, établissements, médicaments, assurance maladie and their neighbours, each with a ready Google link. The same list ([`data/search-words.yml`](./data/search-words.yml)) drives the search scripts: it finds 83 % of our own titles, against 67 % before. [`search.md`](./search.md) now opens with a research guide: which methods brought the useful documents.
 
 **HIV and hepatitis figures (1 January 2027).** *Liens utiles* now links ALCS (testing centres, clinics, yearly figures, publications) and explains how to read the numbers: prevalence from the Ministry's reports, test positivity from ALCS.
 

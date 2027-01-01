@@ -35,4 +35,5 @@ Done more broadly (2026-12-19): every document, large or not, gets its own Inter
 ## 4. RAG search over the database
 
 - **Synonyms, ready since 2027-01-01:** `data/search-words.yml` pairs French and Arabic words by theme and topic. Use it to widen a question (« rage » → « antirabique », `السعار`).
+- **Two levels (owner, 2027-01-01), TRAJECTORY T085:** first a compact index, each file reduced to its name and keywords, for the quick search; then the full OCR text, only for the files it picked.
 Not now. Issue #15, TRAJECTORY T038. Builds on item 1's interactive copy (text layer + bookmarks as chunk boundaries).
