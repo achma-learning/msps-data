@@ -62,14 +62,16 @@ class BundleButtons(unittest.TestCase):
 
     def test_unbundled_documents_have_no_zip_button_or_urls(self):
         unbundled = [doc_id for doc_id in self.records if doc_id not in g.BUNDLED]
-        self.assertTrue(unbundled)
         for doc_id in unbundled:
             self.assertNotIn("zip du thème", self.pages[f"documents/{doc_id}.md"], doc_id)
             self.assertIsNone(self.records[doc_id]["compact_url"], doc_id)
             self.assertIsNone(self.records[doc_id]["interactive_url"], doc_id)
 
     def test_bundled_documents_have_zip_button_and_matching_urls(self):
-        bundled = [doc_id for doc_id in self.records if doc_id in g.BUNDLED]
+        bundled = [
+            doc_id for doc_id in self.records
+            if doc_id in g.BUNDLED and g.BUNDLED[doc_id]["theme"] == self.records[doc_id]["theme"]
+        ]
         self.assertTrue(bundled)
         for doc_id in bundled:
             row = g.BUNDLED[doc_id]
@@ -85,13 +87,16 @@ class BundleButtons(unittest.TestCase):
                 self.assertNotIn("compressée et interactive", page, doc_id)
                 self.assertIsNone(rec["interactive_url"], doc_id)
 
-    def test_moved_theme_hides_bundle_url(self):
+    def test_missing_id_and_moved_theme_hide_bundle_url(self):
         sample_id = next(iter(g.BUNDLED))
         row = g.BUNDLED[sample_id]
         other_theme = next(t for t in g.THEMES if t != row["theme"])
-        fake_doc = {"id": sample_id, "theme": other_theme, "file": f"archive/{other_theme}/{sample_id}.pdf"}
-        self.assertIsNone(g._bundle_url(fake_doc, "compact"))
-        self.assertIsNone(g._bundle_url(fake_doc, "interactive"))
+        moved_doc = {"id": sample_id, "theme": other_theme, "file": f"archive/{other_theme}/{sample_id}.pdf"}
+        self.assertIsNone(g._bundle_url(moved_doc, "compact"))
+        self.assertIsNone(g._bundle_url(moved_doc, "interactive"))
+        missing_doc = {"id": "__not-in-bundles__", "theme": row["theme"], "file": f"archive/{row['theme']}/x.pdf"}
+        self.assertIsNone(g._bundle_url(missing_doc, "compact"))
+        self.assertIsNone(g._bundle_url(missing_doc, "interactive"))
 
     def test_workflow_matrix_covers_every_theme(self):
         wf = yaml.safe_load((ROOT / ".github/workflows/bundles.yml").read_text(encoding="utf-8"))

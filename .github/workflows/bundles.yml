@@ -24,7 +24,7 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           TAG="bundles-$(date -u +%F)-${{ github.run_number }}"
-          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false \
             --title "Copies de sauvegarde et interactives ($(date -u +%F))" \
             --notes "Built from commit $GITHUB_SHA. The originals, for printing, stay in archive/ in the repo. compact-<theme>.zip: compressed copy for a local backup. interactive-<theme>.zip: bookmarks + « Accueil » button on every page + text layer (OCR), for browsing. See to-do.md §1."
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
@@ -71,7 +71,6 @@ jobs:
           echo "$T: https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"
   publish:
     needs: [release, build]
-    if: always() && needs.release.result == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -87,6 +86,7 @@ jobs:
         id: save
         env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ needs.release.outputs.tag }}" }
         run: |
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest
           mkdir -p reports
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" -p "*-report-*.tsv" -D reports
           python3 scripts/bundles_index.py reports --release "$TAG" --out data/bundles.tsv

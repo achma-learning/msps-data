@@ -40,7 +40,7 @@ Entries up to pull request 66 come word for word from the README, where the hist
 - Weekly issue: beyond 80 waiting documents, the rest was forgotten if its page disappeared, and long addresses could make the text too big for GitHub. The rest now waits in `data/new-documents-waiting.jsonl`. `(#71, T100)`
 - Weekly check: when it broke, it left no dated line, and two months of breakdown could have stopped every scheduled job. It now leaves one. `(#71, T100)`
 - The Internet Archive job stayed green when every upload was refused (13 runs from 25 to 31 December). It now turns red. `(#70, T041)`
-- Document pages and JSON/CSV exports showed the theme-bundle zip button and URLs even for the 753 documents absent from the 20 December release. The hook now checks `data/bundles.tsv`, which `bundles.yml` refreshes from each release's reports via `scripts/bundles_index.py`. `(T089)`
+- Document pages and JSON/CSV exports showed the theme-bundle zip button and URLs even for the 753 documents absent from the 20 December release. The hook now checks `data/bundles.tsv`, which `bundles.yml` refreshes from each release's reports via `scripts/bundles_index.py`. `(#77, T089)`
 
 ---
 
