@@ -5763,6 +5763,8 @@ documents:
   sha256: d4d1ac7f30efa289227f22ca00543781ff67a6493118771a3ace1f1866708103
   archived: '2026-12-13'
   lang: fr
+  superseded_by: loi-cadre-06-22-systeme-national-de-sante-fr
+  note: Abrogée par l'article 34 de la loi-cadre 06-22 (2022).
 - id: loi-n06-22-relative-au-systeme-national-de-sante-2
   title: Loi n°06.22 relative au système national de santé.
   year: null
@@ -17399,6 +17401,8 @@ documents:
   archived: '2026-12-19'
   lang: ar
   pages: 5
+  superseded_by: loi-n06-22-relative-au-systeme-national-de-sante
+  note: Abrogée par l'article 34 de la loi-cadre 06-22 (2022).
 - id: 2-14-562-34-09-decret-n-2-14-562
   title: مرسوم رقم 2.14.562 بتطبيق القانون 34.09 فيما يخص تنظيم عرض العلاجات (décret n° 2-14-562)
   year: 2015
@@ -41137,3 +41141,207 @@ documents:
   sha256: 91ef52f7cb9e6364afa9d1acbaa422ffa553d071c10b902076512cd421518a54
   archived: '2026-12-31'
   pages: 6
+- id: loi-27-26-modifiant-loi-17-04-ar
+  title: ظهير شريف رقم 1.26.29 بتنفيذ القانون رقم 27.26 بتغيير وتتميم القانون رقم 17.04 بمثابة مدونة الأدوية والصيدلة (loi n° 27-26 modifiant la loi n° 17-04, code du médicament et de la pharmacie, 3 juillet 2026)
+  year: 2026
+  theme: reglementation
+  type: Loi / Dahir
+  source: AMMPS — Lois
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/lois/bo-7526-ar-2-1785333861.PDF
+  source_page: https://www.ammps.gov.ma/reglementation/lois
+  legal: true
+  note: Extrait du Bulletin officiel n° 7526 (16 juillet 2026), pages 4423 à 4425. En vigueur depuis sa publication, sauf les articles 6, 8 bis et 131 bis, qui attendent leurs textes d'application. À lire avec la loi 17-04, qu'elle modifie.
+  lang: ar
+  original_sha256: 87a928ba4716f9ab4cb42a19268031766b165fd3ecb5871b119fa4be1292640f
+  file: archive/reglementation/loi-27-26-modifiant-loi-17-04-ar.pdf
+  size: 269047
+  sha256: 87a928ba4716f9ab4cb42a19268031766b165fd3ecb5871b119fa4be1292640f
+  archived: '2027-01-01'
+  pages: 3
+- id: loi-10-22-agence-medicament-fr
+  title: Dahir n° 1-23-54 du 12 juillet 2023 portant promulgation de la loi n° 10-22 relative à la création de l'Agence marocaine du médicament et des produits de santé (BO n° 7462, 4 décembre 2025, français)
+  year: 2025
+  theme: reglementation
+  type: Loi / Dahir
+  source: AMMPS — Lois
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/lois/loi-10-22-creation-ammps-version-francaise.pdf
+  source_page: https://www.ammps.gov.ma/reglementation/lois
+  legal: true
+  note: Traduction officielle en français ; le texte arabe est dans le fichier des lois 08-22, 09-22, 10-22, 11-22 et 23-23.
+  lang: fr
+  original_sha256: 75c00ae51421164f02fdb5f914a9913f53a48b30274a5d61c46e44ad6ff9466a
+  file: archive/reglementation/loi-10-22-agence-medicament-fr.pdf
+  size: 87419
+  sha256: 75c00ae51421164f02fdb5f914a9913f53a48b30274a5d61c46e44ad6ff9466a
+  archived: '2027-01-01'
+  pages: 5
+- id: loi-98-18-ordre-national-pharmaciens-ar
+  title: ظهير شريف رقم 1.24.11 بتنفيذ القانون رقم 98.18 المتعلق بالهيئة الوطنية للصيادلة (loi n° 98-18 relative à l'Ordre national des pharmaciens, BO n° 7278, 29 février 2024)
+  year: 2024
+  theme: reglementation
+  type: Loi / Dahir
+  source: AMMPS — Lois
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/lois/loi-98-18-relative-a-l-ordre-national-des-pharmaciens-29-fevrier-2024.pdf
+  source_page: https://www.ammps.gov.ma/reglementation/lois
+  legal: true
+  note: 'Numéro du Bulletin officiel en entier : la loi 98-18 commence à la page 3 du PDF (page 1399 du BO). Le même numéro publie la loi 46-23, qui modifie la loi 98-15 sur l''AMO des indépendants. Remplace le dahir de 1976 sur l''Ordre des pharmaciens à son entrée en vigueur.'
+  lang: ar
+  original_sha256: 950e8608ca9bf9282b0c832255b5132a93bcb262d0a65766a450abe34ddfa6ab
+  file: archive/reglementation/loi-98-18-ordre-national-pharmaciens-ar.pdf
+  size: 502906
+  sha256: 950e8608ca9bf9282b0c832255b5132a93bcb262d0a65766a450abe34ddfa6ab
+  archived: '2027-01-01'
+  pages: 32
+- id: loi-28-07-securite-sanitaire-produits-alimentaires-fr
+  title: Loi n° 28-07 relative à la sécurité sanitaire des produits alimentaires, promulguée par le dahir n° 1-10-08 du 11 février 2010 (BO n° 5822, 18 mars 2010)
+  year: 2010
+  theme: reglementation
+  type: Loi / Dahir
+  source: ONSSA — Réglementation
+  url: https://www.onssa.gov.ma/wp-content/uploads/2022/06/Reglementation/A.Reglementation-Transversale/3.%20Securite-Sanitaire/3.1.%20S%C3%A9curit%C3%A9%20Sanitaire%20des%20Produits%20Alimentaires/LOI.28-07.FR.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par l'ONSSA.
+  lang: fr
+  original_sha256: 65743986d8879d24adc144782f56b027361b72f2ba12e2f152038107e0aecf1c
+  file: archive/reglementation/loi-28-07-securite-sanitaire-produits-alimentaires-fr.pdf
+  size: 130752
+  sha256: 65743986d8879d24adc144782f56b027361b72f2ba12e2f152038107e0aecf1c
+  archived: '2027-01-01'
+  pages: 12
+- id: dahir-1-58-247-protection-enfants-premier-age-fr
+  title: 'Dahir n° 1-58-247 édictant des mesures pour la protection des enfants du premier âge : biberons, tétines et sucettes (BO du 12 décembre 1958)'
+  year: 1958
+  theme: reglementation
+  type: Loi / Dahir
+  source: AMMPS — Lois
+  url: https://www.ammps.gov.ma/uploads/textes-reglementaires/lois/dahir-1-58-247-protection-des-enfants-du-premier-age-12-decembre-1958.pdf
+  source_page: https://www.ammps.gov.ma/reglementation/lois
+  legal: true
+  note: Copie dactylographiée publiée par l'AMMPS.
+  lang: fr
+  original_sha256: 1b031c53943aaf0d938d77f372bc5451e8154cbbbca8f807dd4a3e6a0717afbc
+  file: archive/reglementation/dahir-1-58-247-protection-enfants-premier-age-fr.pdf
+  size: 87823
+  sha256: 1b031c53943aaf0d938d77f372bc5451e8154cbbbca8f807dd4a3e6a0717afbc
+  archived: '2027-01-01'
+  pages: 2
+- id: loi-65-00-couverture-medicale-version-janvier-2026-ar
+  title: القانون رقم 65.00 المتعلق بالتأمين الإجباري الأساسي عن المرض، صيغة محينة بتاريخ 29 يناير 2026 (loi n° 65-00 sur l'assurance maladie obligatoire, version à jour au 29 janvier 2026)
+  year: 2026
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2026/03/06/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.02.296%20%D8%B5%D8%A7%D8%AF%D8%B1%20%D9%81%D9%8A%20%282%29-1772789292321.pdf
+  source_page: null
+  legal: true
+  note: 'Texte à jour publié par le ministère de la Justice. Il contient déjà les changements de la loi 54-23 (BO n° 7478 du 29 janvier 2026 : gestion de la CNOPS confiée à la CNSS), qui entrent en vigueur douze mois après le premier jour du mois suivant la publication, soit le 1er février 2027 selon notre calcul. Avant cette date, comparer avec le texte antérieur.'
+  lang: ar
+  original_sha256: 503680f704c54e4ea82cab0471e20b025b66c571b5f81c547464e36c9e0b26da
+  file: archive/reglementation/loi-65-00-couverture-medicale-version-janvier-2026-ar.pdf
+  size: 15807040
+  sha256: 503680f704c54e4ea82cab0471e20b025b66c571b5f81c547464e36c9e0b26da
+  archived: '2027-01-01'
+  pages: 56
+- id: loi-cadre-06-22-systeme-national-de-sante-fr
+  title: Dahir n° 1-22-77 du 9 décembre 2022 portant promulgation de la loi-cadre n° 06-22 relative au système national de santé (BO n° 7178, 16 mars 2023, français)
+  year: 2023
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/01/16/Loi-cadre%20relative%20au%20syst%C3%A8me%20national%20de%20sante-1737024163318.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice. Cette loi-cadre abroge la loi-cadre 34-09.
+  lang: fr
+  original_sha256: 0112848fb73d6a2b02b636505198fbeea47e71ecc63480ae03a61e0f5a46a67b
+  file: archive/reglementation/loi-cadre-06-22-systeme-national-de-sante-fr.pdf
+  size: 430110
+  sha256: 0112848fb73d6a2b02b636505198fbeea47e71ecc63480ae03a61e0f5a46a67b
+  archived: '2027-01-01'
+  pages: 16
+- id: loi-70-13-centres-hospitalo-universitaires-fr
+  title: Dahir n° 1-16-62 du 24 mai 2016 portant promulgation de la loi n° 70-13 relative aux centres hospitalo-universitaires (BO n° 6480, 7 juillet 2016)
+  year: 2016
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/11/26/Dahir%20n%C2%B0%201-16-62%20du%2017%20chaabane%201437%20%2824%20mai%202016%29%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2070-13%20relative%20aux%20centres%20hospitalo-universitaires-1764162770956.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice. Son article 25 abroge la loi 37-80 à la publication du texte réglementaire prévu à l'article 5. Voir aussi la loi 08-22 sur les groupements sanitaires territoriaux.
+  lang: fr
+  original_sha256: 790e78381e6bf7545493c7f4c293a15bc28f9172fb53540c6f2f5208c3ba4607
+  file: archive/reglementation/loi-70-13-centres-hospitalo-universitaires-fr.pdf
+  size: 340466
+  sha256: 790e78381e6bf7545493c7f4c293a15bc28f9172fb53540c6f2f5208c3ba4607
+  archived: '2027-01-01'
+  pages: 16
+- id: loi-98-18-ordre-national-pharmaciens-fr
+  title: Dahir n° 1-24-11 du 20 février 2024 portant promulgation de la loi n° 98-18 relative à l'Ordre national des pharmaciens (BO n° 7280, 7 mars 2024, français)
+  year: 2024
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/12/08/Dahir%20n%C2%B0%201-24-11%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2098-18%20relative%20%C3%A0%20l%E2%80%99Ordre%20national%20des%20pharmaciens-1765205494539.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice. Remplace le dahir de 1976 sur l'Ordre des pharmaciens à son entrée en vigueur.
+  lang: fr
+  original_sha256: fba4287975fbb3c742932fc8275f81abcabceb8339963efe1bbda2e348372271
+  file: archive/reglementation/loi-98-18-ordre-national-pharmaciens-fr.pdf
+  size: 534434
+  sha256: fba4287975fbb3c742932fc8275f81abcabceb8339963efe1bbda2e348372271
+  archived: '2027-01-01'
+  pages: 42
+- id: loi-45-13-professions-de-reeducation-fr
+  title: Dahir n° 1-19-119 du 9 août 2019 portant promulgation de la loi n° 45-13 relative à l'exercice des professions de rééducation, de réadaptation et de réhabilitation fonctionnelle (BO n° 6892, 18 juin 2020, français)
+  year: 2020
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2025/10/23/Dahir%20n%C2%BA%201-19-119%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2045-13%20relative%20%C3%A0%20l%27exercice%20des%20professions%20de%20r%C3%A9%C3%A9ducation-1761208890894.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice. Kinésithérapeute, opticien lunetier, orthoprothésiste, audioprothésiste, orthoptiste, orthophoniste, psychomotricien, pédicure-podologue. Remplace le dahir de 1954 sur les opticiens.
+  lang: fr
+  original_sha256: 3107accd0a5bd77c08577a106dcf9bccdc668503883e1ebdd7c2eea3f9480678
+  file: archive/reglementation/loi-45-13-professions-de-reeducation-fr.pdf
+  size: 285354
+  sha256: 3107accd0a5bd77c08577a106dcf9bccdc668503883e1ebdd7c2eea3f9480678
+  archived: '2027-01-01'
+  pages: 23
+- id: loi-77-17-medecine-legale-fr
+  title: Dahir n° 1-20-08 du 6 mars 2020 portant promulgation de la loi n° 77-17 relative à l'organisation de l'exercice des missions de la médecine légale (BO n° 6962, 18 février 2021, français)
+  year: 2021
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2024/03/15/L%E2%80%99EXERCICE%20DES%20MISSIONS%20DE%20LA%20MEDECINE%20LEGALE-1710503463673.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: fr
+  original_sha256: 8b5cc47c2b7a75354ba75381322cd85c4d524686d4cdbc01b97fdad1c5c07dbe
+  file: archive/reglementation/loi-77-17-medecine-legale-fr.pdf
+  size: 1161839
+  sha256: 8b5cc47c2b7a75354ba75381322cd85c4d524686d4cdbc01b97fdad1c5c07dbe
+  archived: '2027-01-01'
+  pages: 14
+- id: loi-13-21-usages-licites-du-cannabis-fr
+  title: Dahir n° 1-21-59 du 14 juillet 2021 portant promulgation de la loi n° 13-21 relative aux usages licites du cannabis (BO n° 7010, 5 août 2021)
+  year: 2021
+  theme: reglementation
+  type: Loi / Dahir
+  source: Adala (ministère de la Justice)
+  url: https://adala.justice.gov.ma/api/uploads/2024/03/25/usages%20licites%20du%20cannabis-1711358998943.pdf
+  source_page: null
+  legal: true
+  note: Copie mise en page par le ministère de la Justice.
+  lang: fr
+  original_sha256: d18888420127a62098758a1445e522954200f759345fe29c07e322549d8091e7
+  file: archive/reglementation/loi-13-21-usages-licites-du-cannabis-fr.pdf
+  size: 2409194
+  sha256: d18888420127a62098758a1445e522954200f759345fe29c07e322549d8091e7
+  archived: '2027-01-01'
+  pages: 25
