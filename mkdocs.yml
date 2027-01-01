@@ -68,6 +68,7 @@ not_in_nav: |
 
 nav:
   - Accueil: index.md
+  - "L'essentiel · الأساسي": essentiel.md
   - Documents:
       - Tous les documents: tous.md
       - Par année: annees.md
@@ -76,6 +77,7 @@ nav:
       - "Guides2print (médecin généraliste)": guides2print.md
       - Le centre de santé en pratique: centre-de-sante.md
       - Les lois de la santé: lois-sante.md
+      - "La France, pour comparer": comparaison-france.md
   - Thèmes:
       - themes/infectieux.md
       - themes/mere-enfant.md

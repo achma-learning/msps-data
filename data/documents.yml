@@ -6579,8 +6579,8 @@ documents:
   archived: '2026-12-13'
   lang: ar
 - id: dahir-n-1-58-008-du-24-fevrier-1966-portant-statut-general-d
-  title: Dahir n° 1-58-008 du 24 février 1966 portant statut général de la fonction publique
-  year: 1966
+  title: Dahir n° 1-58-008 du 24 février 1958 portant statut général de la fonction publique
+  year: 1958
   theme: reglementation
   type: Loi / Dahir
   source: Réglementation
@@ -9363,6 +9363,8 @@ documents:
   url: https://www.sante.gov.ma/Reglementation/PRATIQUEDESMETIERSDESANTEDANSLESECTEURPRIVE/1-60-150.pdf
   source_page: https://www.sante.gov.ma/Reglementation/Pages/Affaires%20Professionnelles_Para.aspx
   legal: true
+  superseded_by: dahir-1-16-82-du-22-juin-2016-portant-promulgation-de-la-loi
+  note: "Modifie le dahir n° 1-57-008, abrogé et remplacé par la loi n° 43-13 (article 56)."
   original_sha256: ab897fb60feeaa47194c341ee912bdf436e10c6b1670fed3c76b0d240b8f0cad
   file: archive/reglementation/dahir-n-1-60-150-du-premier-septembre-1960-modifiant-le-dahi.pdf
   size: 118011
@@ -26820,6 +26822,8 @@ documents:
   url: https://www.sante.gov.ma/Reglementation/ProfSante/Documents/INFIR.pdf
   source_page: https://www.sante.gov.ma/Reglementation/ProfSante/Documents
   legal: true
+  superseded_by: dahir-1-16-82-du-22-juin-2016-portant-promulgation-de-la-loi
+  note: "Abrogé et remplacé par la loi n° 43-13 (article 56), à la date d'effet de ses textes d'application."
   original_sha256: dbed14cd639fda57fd281bc2890f82bc6387917f3c5a945cd914b16990446d29
   file: archive/reglementation/dahir-n-1-57-008-du-21-chaabane-1379-19-fevrier-1960-regleme.pdf
   size: 39743

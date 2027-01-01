@@ -1,6 +1,6 @@
 # Les lois de la santé au Maroc
 
-Les lois à connaître, par sujet. Chaque lien ouvre la page du texte dans ce wiki, avec sa copie et l'adresse officielle.
+Les lois à connaître, par sujet. Chaque lien ouvre la page du texte dans ce wiki, avec sa copie et l'adresse officielle. Pressé ? [L'essentiel](essentiel.md) tient sur une page.
 
 !!! warning "Vérifier avant de citer"
     Relevé du 1er janvier 2027. Une loi est souvent modifiée par une autre : la version à appliquer est celle du [Bulletin officiel](https://www.sgg.gov.ma/BulletinOfficiel.aspx), ou la version à jour d'[Adala](https://adala.justice.gov.ma/). Cette page n'est pas un avis juridique.
