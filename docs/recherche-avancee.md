@@ -86,7 +86,11 @@ Sur les sites du Ministère, et dans les résultats de Google, ce script ajoute 
 Un petit panneau, en bas à gauche, compte les documents de chaque couleur et **copie leurs liens** en un clic, prêts à coller dans une [demande d'ajout](contribuer.md). Le bouton « – » le réduit à une petite icône *wiki*, avec le nombre de nouveaux documents ; un clic le rouvre, et votre choix est gardé d'une page à l'autre. Le bouton 🔼 ouvre la dernière version du script dans l'extension : confirmer, puis recharger la page. Le script répare aussi les liens `auth-`. Il lit la [liste des adresses connues](adresses.json) de ce wiki et, sur GitHub, la liste publique des documents en attente ; il n'envoie rien sur les pages que vous visitez.
 
 ??? note "La liste DRH (propriétaire seulement)"
-    L'archive DRH est privée, donc sa liste n'est publiée nulle part. Sur drh.sante.gov.ma, cliquer sur *Charger la liste DRH* dans le panneau, puis choisir `fichiers.csv` et `fichiers-lies.csv` (dossier `data` de `drh-sante-docs`). La liste reste dans votre navigateur ; à refaire quand l'archive a grandi.
+    L'archive DRH est privée, donc sa liste n'est publiée nulle part. Sur drh.sante.gov.ma, cliquer sur *Connecter GitHub* dans le panneau : le script demande la liste à GitHub avec la connexion déjà ouverte dans ce navigateur. Aucun mot de passe ni jeton n'est demandé ou gardé, et un autre visiteur ne reçoit rien. Ensuite les listes se relisent seules, une fois par jour. Il lit aussi la liste de `msps-waiting-room`, pour ouvrir la copie gardée d'un document en attente.
+
+    Si GitHub se déconnecte (environ deux semaines sans l'utiliser), les dernières listes servent toujours ; le panneau l'écrit et l'icône prend un bord orange. Se reconnecter à GitHub suffit.
+
+    Si GitHub ne répond pas ou si le navigateur bloque les cookies tiers : *Choisir les fichiers*, puis `fichiers.csv` et `fichiers-lies.csv` (*Releases* de `drh-sante-docs`, « Listes DRH »). La liste reste dans votre navigateur.
 
 1. Installer l'extension [Tampermonkey](https://www.tampermonkey.net/) (Chrome, Edge, Firefox). Dans Chrome, ouvrir ensuite les détails de l'extension et activer **Autoriser les scripts utilisateur**.
 2. Ouvrir [**msps-helper.user.js**](assets/msps-helper.user.js), puis cliquer sur *Installer*.

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         MSPS helper
 // @namespace    https://github.com/achma-learning/msps-data
-// @version      1.2.0
+// @version      1.3.0
 // @description  Sur les sites du Ministère de la Santé (Maroc) : montre par une couleur et un mot où est déjà chaque document (wiki msps-data, archive DRH, en attente) et lesquels sont nouveaux, copie les nouveaux liens, répare les liens « auth- ».
 // @author       achma-learning
 // @homepageURL  https://achma-learning.github.io/msps-data/recherche-avancee/
@@ -17,6 +17,7 @@
 // @match        *://www.google.co.ma/search*
 // @match        *://www.google.fr/search*
 // @connect      achma-learning.github.io
+// @connect      github.com
 // @connect      api.github.com
 // @connect      raw.githubusercontent.com
 // @grant        GM_xmlhttpRequest
@@ -30,8 +31,10 @@
 /* It reads three public lists: the wiki's known addresses (adresses.json, built by hooks/generate_pages.py), and
    the documents waiting for the owner's tick (the weekly issue, and the overflow that has no room in it).
    Nothing about the pages you visit is sent anywhere.
-   The DRH archive is private: its list is never published or downloaded. The owner picks its CSV files on their own
-   computer, and the addresses stay in this browser. Never write a DRH address in this file: it is public. */
+   The DRH archive and the waiting room are private: their lists are never published. « Connecter GitHub » asks
+   github.com for them with the sign-in this browser already has, so there is no password or token here: anyone else gets « not found ». Or the
+   owner picks the DRH files by hand. The addresses stay in the extension's storage, out of reach of the pages.
+   Never write a DRH address or a token in this file: it is public. */
 (() => {
   'use strict';
 
@@ -41,6 +44,9 @@
   const ISSUES = `https://api.github.com/repos/${REPO}/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100`;
   const ISSUE_TITLE = 'Nouveaux documents du Ministère à ajouter au wiki';   // TITLE in new-documents.yml
   const OVERFLOW = `https://raw.githubusercontent.com/${REPO}/main/data/new-documents-waiting.jsonl`;
+  const DRH_REPO = 'https://github.com/achma-learning/drh-sante-docs';
+  const DRH_FILES = ['fichiers.csv', 'fichiers-lies.csv'].map(f => `${DRH_REPO}/raw/main/data/${f}`);
+  const ROOM_REPO = 'https://github.com/achma-learning/msps-waiting-room';
   const DRH = /(^|[.-])drh\.sante\.gov\.ma$/;
   const MAX_AGE = 6 * 3600 * 1000;
   const MINISTRY = /(^|\.)(sante\.gov\.ma|capm-sante\.ma|sehati\.gov\.ma|santejeunes\.ma|inh\.ma|ammps\.gov\.ma)$/;
@@ -124,19 +130,63 @@
     return { page: issue.page, keys: new Set([...issue.urls, ...more].map(key)) };
   }
 
-  /* Addresses of the files really saved, in data/fichiers.csv or data/fichiers-lies.csv of the DRH archive. */
-  function savedIn(csv) {
+  /* A CSV text as a list of { column: value }. */
+  function rowsOf(csv) {
     const rows = csv.replace(/^\ufeff/, '').split(/\r?\n/).filter(Boolean)
       .map(line => [...line.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g)].map(m => m[1]?.replace(/""/g, '"') ?? m[2]));
-    const head = rows.shift() || [], state = head.indexOf('etat'), url = head.indexOf('adresse');
-    return state < 0 || url < 0 ? [] : rows.filter(c => c[state] === 'ok' && /^https?:/.test(c[url])).map(c => c[url]);
+    const head = rows.shift() || [];
+    return rows.map(cells => Object.fromEntries(head.map((name, i) => [name, cells[i] ?? ''])));
+  }
+
+  /* Addresses of the files really saved, in data/fichiers.csv or data/fichiers-lies.csv of the DRH archive. */
+  function savedIn(csv) {
+    return rowsOf(csv).filter(r => r.etat === 'ok' && /^https?:/.test(r.adresse)).map(r => r.adresse);
+  }
+
+  /* Documents still waiting, in list.csv of the waiting room, with their private copy if there is one. */
+  function roomIn(csv) {
+    return rowsOf(csv).filter(r => r.status === 'waiting' && /^https?:/.test(r.url)).map(r => ({ url: r.url, title: r.title, file: r.file }));
   }
 
   /* Read only when a page has a DRH link: the list is long. */
   let drhSaved;
   const drhList = () => drhSaved ??= (v => v && { at: v.at, keys: new Set(v.keys) })(GM_getValue('drh', null));
 
-  // One color AND one word for each place, so it can be read without seeing colors: [word, text, background, border, title]
+  /* Added to the list already there: the archive only grows. Returns false if nothing was read. */
+  function keepDrh(csvs) {
+    const urls = csvs.flatMap(savedIn);
+    if (!urls.length) return false;
+    GM_setValue('drh', { at: Date.now(), keys: [...new Set([...(drhList()?.keys || []), ...urls.map(key)])] });
+    drhSaved = undefined; trouble = false;
+    return true;
+  }
+
+  /* A file of a private repository, with this browser's GitHub sign-in. Rejects with 'access' (GitHub says no) or 'network'. */
+  const privateFile = (url, good) => new Promise((resolve, reject) => {
+    const failed = () => reject('network');
+    GM_xmlhttpRequest({
+      method: 'GET', url, timeout: 30000, onerror: failed, ontimeout: failed,
+      onload: r => (r.status === 200 && good.test(r.responseText) ? resolve(r.responseText) : reject(r.status >= 500 || r.status === 429 ? 'network' : 'access')),
+    });
+  });
+
+  /* What the two private repositories hold. All or nothing: a list is replaced only by a complete answer. */
+  async function readGithub() {
+    const [room, ...drh] = await Promise.all([privateFile(`${ROOM_REPO}/raw/main/list.csv`, /^\ufeff?title,url,/),
+      ...DRH_FILES.map(url => privateFile(url, /^\ufeff?fichier,etat,/))]);
+    keepDrh(drh);
+    GM_setValue('room', Object.fromEntries(roomIn(room).map(d => [key(d.url), d])));
+    privateRoom = undefined;
+  }
+  let privateRoom;
+  const roomList = () => privateRoom ??= GM_getValue('room', {});
+
+  /* The connection: { ok: it worked once, lost: GitHub has said no since, next: time of the next reading }.
+     A lost connection never removes a list: the last one still serves, and the panel says so. */
+  const link = () => GM_getValue('github', null) || {};
+  const HOUR = 3600 * 1000;
+
+  // One color AND one word  // One color AND one word for each place, so it can be read without seeing colors: [word, text, background, border, title]
   const LOOK = {
     new: ['nouveau', '#fff', '#b3001b', '#b3001b', 'Nulle part encore : ni wiki, ni archive DRH, ni attente'],
     waiting: ['en attente', '#5c3b00', '#ffe3a3', '#c98a00', 'Déjà trouvé : attend votre coche (copie dans msps-waiting-room)'],
@@ -167,11 +217,11 @@
       if (!drhList()) return 'unsure';
       if (drhList().keys.has(k)) return 'drh';
     }
-    return list.skippedSet.has(k) ? 'skipped' : 'new';
+    return list.skippedSet.has(k) ? 'skipped' : roomList()[k] ? 'waiting' : 'new';
   }
 
   const found = new Map();   // key -> { state, url, title, link }
-  let seen = new WeakSet(), badges = [], list, waiting, panel, jump = -1;
+  let seen = new WeakSet(), badges = [], list, waiting, panel, jump = -1, trouble = false;   // trouble: the panel shows an error, kept until the next try
 
   function scan() {
     fixAuthLinks();
@@ -182,7 +232,7 @@
       seen.add(link);
       const k = key(url), state = stateOf(k, url);
       if (link.tagName === 'A') {
-        const mark = badge(state, state === 'known' ? `${list.site}documents/${list.known[k]}/` : state === 'waiting' ? waiting.page : '');
+        const mark = badge(state, state === 'known' ? `${list.site}documents/${list.known[k]}/` : state === 'waiting' ? waiting?.page : '');
         link.after(mark);
         badges.push(mark);
       }
@@ -210,6 +260,9 @@
     return svg;
   }
 
+  const outside = (text, href) => el('a', { textContent: text, href, target: '_blank', rel: 'noopener noreferrer' });
+  const signIn = () => outside('Se connecter à GitHub', `https://github.com/login?return_to=${encodeURIComponent(DRH_REPO)}`);
+
   function makePanel() {
     const host = el('div');   // on the left: the DRH userscript has its button and panel on the right
     host.style.cssText = 'all:initial;position:fixed;left:16px;bottom:16px;z-index:2147483647';
@@ -222,7 +275,8 @@
       ul { list-style: none; margin: 8px 0 0; padding: 0; font-size: 13px; } li { margin: 4px 0; }
       li i { display: inline-block; min-width: 74px; margin-right: 8px; padding: 0 6px; border: 1px solid; border-radius: 9px; text-align: center; font: 600 11px/16px system-ui, sans-serif; }
       small:not(:empty) { margin-top: 8px; }
-      button.drh { border-color: #5b3fa8; color: #5b3fa8; }
+      button.drh { border-color: #5b3fa8; color: #5b3fa8; } button.drh.main { background: #5b3fa8; color: #fff; } button:disabled { opacity: .6; cursor: wait; }
+      small a { color: #1a5fa0; }
       p { margin: 0 74px 0 0; } b { font-size: 16px; } small { display: block; color: #555; font-size: 13px; }
       button { font: inherit; cursor: pointer; margin: 10px 6px 0 0; padding: 5px 10px; border: 1px solid #b3001b; border-radius: 5px; background: #fff; color: #b3001b; }
       button.main { background: #b3001b; color: #fff; }
@@ -233,6 +287,7 @@
       button.icon svg { display: block; margin: 0 auto; }
       button.icon b { position: absolute; top: -7px; right: -7px; box-sizing: border-box; min-width: 22px; padding: 0 5px; border: 2px solid #fff; border-radius: 11px;
         background: #b3001b; font: 700 12px/18px system-ui, sans-serif; } button.icon b.unsure { background: #5b3fa8; }
+      button.icon.lost { outline: 3px solid #f0a000; outline-offset: 1px; } small strong { color: #8a4b00; }
       button:focus-visible, a:focus-visible { outline: 2px solid #1a6fb5; outline-offset: 2px; }
       [hidden], button.icon[hidden] { display: none; }`);
     root.adoptedStyleSheets = [css];
@@ -240,18 +295,36 @@
     const copy = el('button', { className: 'main', textContent: 'Copier les liens' });
     const next = el('button', { textContent: 'Voir' });
     const file = el('input', { type: 'file', accept: '.csv', multiple: true, hidden: true });
-    const drh = el('button', { className: 'drh', title: 'Choisir fichiers.csv et fichiers-lies.csv (dossier data de drh-sante-docs). Rien n’est envoyé : la liste reste dans ce navigateur.', onclick: () => file.click() });
+    const drh = el('button', { className: 'drh', textContent: 'Choisir les fichiers', title: 'Sans GitHub : choisir fichiers.csv et fichiers-lies.csv (dossier data de drh-sante-docs). Rien n’est envoyé : la liste reste dans ce navigateur.', onclick: () => file.click() });
     file.onchange = async () => {
-      const urls = (await Promise.all([...file.files].map(f => f.text()))).flatMap(savedIn);
+      const csvs = await Promise.all([...file.files].map(f => f.text()));
       file.value = '';
-      if (!urls.length) { note.textContent = 'Aucune adresse lue. Choisissez fichiers.csv et fichiers-lies.csv, dans le dossier data de drh-sante-docs.'; return; }
-      // added to the list already there: the archive only grows, and the two files can be picked one by one
-      const keys = [...new Set([...(drhList()?.keys || []), ...urls.map(key)])];
-      GM_setValue('drh', { at: Date.now(), keys });
-      drhSaved = undefined;
+      if (!keepDrh(csvs)) { trouble = true; note.textContent = 'Aucune adresse lue. Choisissez fichiers.csv et fichiers-lies.csv, dans le dossier data de drh-sante-docs.'; return; }
       rescan();
     };
-    const box = el('div', {}, el('p', {}, count), places, note, copy, next, drh, file,
+    const github = el('button', { className: 'drh main' });
+    const connect = async quiet => {
+      github.disabled = true;
+      const before = link();
+      GM_setValue('github', { ...before, next: Date.now() + HOUR });   // another tab does not ask at the same time
+      try {
+        await readGithub();
+        GM_setValue('github', { ok: true, lost: false, next: Date.now() + 24 * HOUR });
+        trouble = false;
+        rescan();
+      } catch (why) {
+        // lost: asked again at the next page after 10 minutes, so signing in to GitHub is enough
+        if (why === 'access' && before.ok) { GM_setValue('github', { ok: true, lost: true, next: Date.now() + HOUR / 6 }); trouble = false; draw(); }
+        else if (!quiet) {
+          trouble = true;
+          if (why === 'access') note.replaceChildren('GitHub ne montre pas l’archive à ce navigateur. ', signIn(), ' avec votre compte, puis cliquer encore ici. Si cela ne suffit pas : « Choisir les fichiers ».');
+          else note.textContent = 'GitHub ne répond pas. Réessayez plus tard.';
+        }
+      } finally { github.disabled = false; }
+    };
+    github.onclick = () => connect(false);
+    const refresh = () => { if (link().ok && Date.now() > link().next) connect(true); };
+    const box = el('div', {}, el('p', {}, count), places, note, copy, next, github, drh, file,
       el('button', { className: 'close', textContent: '×', title: 'Fermer', ariaLabel: 'Fermer', onclick: () => host.remove() }));
     const min = el('button', { className: 'min', textContent: '–', title: 'Réduire', ariaLabel: 'Réduire', onclick: () => fold(true) });
     // A plain link: the extension recognises a .user.js file and opens its own update page. Same sign and words as the DRH userscript.
@@ -281,7 +354,7 @@
     };
     root.append(box, icon);
     document.documentElement.append(host);
-    return { box, count, places, note, copy, next, drh, icon, number, fresh };
+    return { box, count, places, note, copy, next, github, refresh, drh, icon, number, fresh };
   }
 
   function draw() {
@@ -302,10 +375,21 @@
     }));
     const onDrh = [...found.values()].some(f => DRH.test(new URL(f.url).hostname)), mine = onDrh && drhList();
     panel.drh.hidden = !onDrh;
-    panel.drh.textContent = mine ? 'Mettre à jour la liste DRH' : 'Charger la liste DRH';
-    panel.note.textContent = [mine && `Liste DRH du ${new Date(mine.at).toLocaleDateString('fr-FR')} : ${mine.keys.size} fichiers.`,
-      !waiting && 'Liste d’attente injoignable : un « nouveau » est peut-être déjà en attente.'].filter(Boolean).join(' ');
+    const { ok, lost } = link();
+    panel.github.hidden = !(onDrh || lost || n('waiting'));
+    panel.github.textContent = lost ? 'Reconnecter GitHub' : ok ? 'Actualiser les listes privées' : 'Connecter GitHub';
+    panel.github.title = 'Lire les listes de l’archive DRH et de la salle d’attente avec la connexion GitHub de ce navigateur. Aucun mot de passe n’est demandé ni gardé.';
+    panel.icon.classList.toggle('lost', !!lost);
+    if (lost) panel.icon.title = panel.icon.ariaLabel = `GitHub est déconnecté. ${panel.icon.title}`;
+    const copies = [...found].filter(([k, f]) => f.state === 'waiting' && roomList()[k]?.file).map(([k]) => roomList()[k]);
+    if (!trouble) panel.note.replaceChildren(
+      ...(lost ? [el('strong', { textContent: '⚠ GitHub est déconnecté.' }), ' Les dernières listes lues servent toujours. ', signIn(), ', puis « Reconnecter GitHub ». '] : []),
+      mine ? `Liste DRH du ${new Date(mine.at).toLocaleDateString('fr-FR')} : ${mine.keys.size} fichiers. ` : '',
+      waiting ? '' : 'Liste d’attente injoignable : un « nouveau » est peut-être déjà en attente. ',
+      // private addresses: only here, in the closed panel, never in the page
+      ...copies.slice(0, 5).flatMap(d => [outside(`Copie gardée : ${d.title}`, `${ROOM_REPO}/blob/main/${encodeURI(d.file)}`), ' ']));
     panel.copy.hidden = panel.next.hidden = !fresh;
+    panel.refresh();
   }
 
   fixAuthLinks();
